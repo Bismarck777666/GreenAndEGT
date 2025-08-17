@@ -1,0 +1,81 @@
+{
+    "frames": {
+        "04_000.png": {
+            "frame": { "x": 1, "y": 1, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "04_001.png": {
+            "frame": { "x": 1, "y": 201, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "04_002.png": {
+            "frame": { "x": 1, "y": 401, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "04_003.png": {
+            "frame": { "x": 201, "y": 1, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "04_004.png": {
+            "frame": { "x": 401, "y": 1, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "04_005.png": {
+            "frame": { "x": 201, "y": 1, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "04_006.png": {
+            "frame": { "x": 1, "y": 401, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "04_007.png": {
+            "frame": { "x": 1, "y": 201, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        }
+    },
+    "animations": {
+        "04": [
+            "04_000.png",
+            "04_001.png",
+            "04_002.png",
+            "04_003.png",
+            "04_004.png",
+            "04_005.png",
+            "04_006.png",
+            "04_007.png"
+        ]
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "04-0.jpg",
+        "format": "RGBA8888",
+        "size": { "w": 600, "h": 600 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:57a7f302eafc2fecdfa09f5baae2b006:acc60d32322d78cdd00475c42ab7d32a:0fd63b401a74e1584415ec3766f4760d$"
+    }
+}

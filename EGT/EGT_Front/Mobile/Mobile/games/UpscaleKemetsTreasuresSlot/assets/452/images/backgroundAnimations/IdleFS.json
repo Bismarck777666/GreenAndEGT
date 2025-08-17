@@ -1,0 +1,762 @@
+{
+"skeleton": {
+	"hash": "bs0SKELw+4s",
+	"spine": "4.1-from-4.2.39",
+	"x": -723.6,
+	"y": -280.95,
+	"width": 2594.68,
+	"height": 884.99,
+	"images": "./images/",
+	"audio": "C:/KAGPID/Amusnet/Kemet's Treasures/FREE Spins Idle"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "Resize", "parent": "root", "x": 0.16, "y": 2.55, "scaleX": 1.125, "scaleY": 1.125 },
+	{ "name": "ROOT 02", "parent": "Resize", "x": -3.34 },
+	{ "name": "BLICK L", "parent": "ROOT 02", "x": -561.24, "y": 217.12 },
+	{ "name": "BLICK R", "parent": "ROOT 02", "x": 555.71, "y": 217.12 },
+	{ "name": "Master Columns", "parent": "ROOT 02" },
+	{ "name": "COLUMNS L", "parent": "Master Columns", "x": -468, "y": 23, "scaleX": 2, "scaleY": 2 },
+	{ "name": "Master Columns2", "parent": "ROOT 02", "scaleX": -1 },
+	{ "name": "COLUMNS L2", "parent": "Master Columns2", "x": -468, "y": 23, "scaleX": 2, "scaleY": 2 },
+	{ "name": "MASTER PORTRAIT C", "parent": "Resize", "x": -3.34 },
+	{ "name": "bone", "parent": "MASTER PORTRAIT C", "scaleX": 2, "scaleY": 2 },
+	{ "name": "MASTER PORTRAIT C2", "parent": "Resize", "x": -3.34, "scaleX": -1 },
+	{ "name": "bone2", "parent": "MASTER PORTRAIT C2", "scaleX": 2, "scaleY": 2 },
+	{ "name": "ornaments2", "parent": "Resize", "x": 497.78, "y": 6.85, "scaleY": 1.01 },
+	{ "name": "ornaments", "parent": "Resize", "x": -495.7, "y": 5.61, "scaleY": 0 }
+],
+"slots": [
+	{ "name": "columns 02-FRAME_000", "bone": "COLUMNS L", "attachment": "columns 02/FRAME_029", "blend": "additive" },
+	{ "name": "columns 02-FRAME_0", "bone": "COLUMNS L2", "attachment": "columns 02/FRAME_029", "blend": "additive" },
+	{ "name": "BLICK L MASK real", "bone": "ROOT 02", "attachment": "BLICK L MASK real" },
+	{ "name": "BLICK", "bone": "BLICK L", "color": "ffffffbd", "attachment": "BLICK", "blend": "additive" },
+	{ "name": "BLICK2", "bone": "BLICK R", "color": "ffffffb6", "attachment": "BLICK", "blend": "additive" },
+	{ "name": "BLICK R MASK", "bone": "ROOT 02" },
+	{ "name": "columns 03-portrait columns_000", "bone": "bone", "attachment": "columns 03/portrait columns_029", "blend": "additive" },
+	{ "name": "columns 03-portrait columns_0", "bone": "bone2", "attachment": "columns 03/portrait columns_029", "blend": "additive" },
+	{ "name": "ornaments", "bone": "ornaments", "attachment": "ornaments" },
+	{ "name": "ornaments2", "bone": "ornaments2", "attachment": "ornaments2" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"BLICK": {
+				"BLICK": { "x": 470.68, "y": -42.46, "width": 1280, "height": 720 }
+			},
+			"BLICK2": {
+				"BLICK": { "x": 470.68, "y": -42.46, "width": 1280, "height": 720 }
+			},
+			"BLICK L MASK real": {
+				"BLICK L MASK real": {
+					"type": "clipping",
+					"end": "BLICK",
+					"vertexCount": 47,
+					"vertices": [ -148.32, 282.3, 483.23, 281.15, 526.91, 281.33, 482.35, 277.02, 472.48, 272.39, 472.3, 259.67, 473.6, 258.57, 473.19, -222.61, 471.37, -225.31, 471.33, -235.07, 490, -253.53, 538.96, -253.78, 539.17, -246.03, 528.61, -238.86, 528.52, -230.91, 518.83, -223.44, 518.66, 259.9, 527.93, 266.29, 527.9, 273.02, 536.88, 281.49, 537.29, 289.54, 45.9, 289.79, -199.68, 289.34, -532.43, 289.11, -531.75, 281.12, -522.15, 275.39, -521.89, 266.6, -513.6, 259.94, -512.8, 255.99, -512.26, 253.61, -511.69, 89.14, -511.31, -115.76, -511.24, -223.47, -522.23, -230.81, -521.69, -237.71, -530.68, -246.67, -530.81, -253.86, 489.85, -253.77, 471.09, -235.1, -465.7, -234.77, -465.42, -224.84, -467.52, -223.25, -466.76, -44.46, -468.58, 259.12, -465.6, 261.94, -467.25, 273.28, -492.21, 281.5 ],
+					"color": "ce3a3aff"
+				}
+			},
+			"BLICK R MASK": {
+				"BLICK R MASK": {
+					"type": "clipping",
+					"end": "BLICK2",
+					"vertexCount": 33,
+					"vertices": [ -531.04, 288.86, -531.52, 281.64, 520.11, 281.21, 513.63, 276.28, 477.2, 276.72, 477.09, 267.4, 467.99, 256.94, 467.27, 174.14, 467.81, 4.61, 467.09, -165.48, 467.81, -220.48, 465.29, -223, 465.65, -230.92, 207.15, -231.1, 187.8, -248.74, 533.15, -248.92, 533.33, -242.8, 522.53, -233.98, 521.99, -226.78, 512.27, -220.12, 512.99, -141.36, 512.99, -14.57, 512.39, 236.34, 512.2, 260.47, 499.75, 261.34, 506.69, 267.51, 520.89, 267, 521.07, 273.11, 524.89, 276.11, 527.85, 279.92, 530.85, 282.56, 530.62, 288.85, 512.99, 288.91 ],
+					"color": "ce3a3aff"
+				}
+			},
+			"columns 02-FRAME_0": {
+				"columns 02/FRAME_000": { "width": 172, "height": 253 },
+				"columns 02/FRAME_001": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_002": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_003": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_004": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_005": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_006": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_007": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_008": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_009": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_010": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_011": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_012": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_013": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_014": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_015": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_016": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_017": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_018": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_019": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_020": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_021": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_022": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_023": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_024": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_025": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_026": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_027": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_028": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_029": { "y": 0.25, "width": 172, "height": 253 }
+			},
+			"columns 02-FRAME_000": {
+				"columns 02/FRAME_000": { "width": 172, "height": 253 },
+				"columns 02/FRAME_001": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_002": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_003": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_004": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_005": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_006": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_007": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_008": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_009": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_010": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_011": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_012": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_013": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_014": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_015": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_016": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_017": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_018": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_019": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_020": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_021": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_022": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_023": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_024": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_025": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_026": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_027": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_028": { "y": 0.25, "width": 172, "height": 253 },
+				"columns 02/FRAME_029": { "y": 0.25, "width": 172, "height": 253 }
+			},
+			"columns 03-portrait columns_0": {
+				"columns 03/portrait columns_000": { "width": 172, "height": 253 },
+				"columns 03/portrait columns_001": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_002": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_003": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_004": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_005": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_006": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_007": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_008": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_009": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_010": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_011": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_012": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_013": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_014": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_015": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_016": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_017": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_018": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_019": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_020": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_021": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_022": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_023": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_024": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_025": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_026": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_027": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_028": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_029": { "y": 0.5, "width": 172, "height": 253 }
+			},
+			"columns 03-portrait columns_000": {
+				"columns 03/portrait columns_000": { "width": 172, "height": 253 },
+				"columns 03/portrait columns_001": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_002": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_003": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_004": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_005": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_006": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_007": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_008": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_009": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_010": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_011": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_012": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_013": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_014": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_015": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_016": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_017": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_018": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_019": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_020": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_021": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_022": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_023": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_024": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_025": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_026": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_027": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_028": { "y": 0.5, "width": 172, "height": 253 },
+				"columns 03/portrait columns_029": { "y": 0.5, "width": 172, "height": 253 }
+			},
+			"ornaments": {
+				"ornaments": { "x": -4.32, "y": 15.99, "width": 102, "height": 546 }
+			},
+			"ornaments2": {
+				"ornaments2": { "x": 0.55, "y": 19.75, "width": 67, "height": 511 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"BLICK": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.5, "color": "ffffff80" },
+					{ "time": 5.1333, "color": "ffffff7d" },
+					{ "time": 6, "color": "ffe53e83" },
+					{ "time": 9.2, "color": "ffe53e85" },
+					{ "time": 10.8333, "color": "ffffff7d", "curve": "stepped" },
+					{ "time": 14.3667, "color": "ffffff7d" },
+					{ "time": 15.5333, "color": "ffe53e83" },
+					{ "time": 19.5, "color": "fffce97d" },
+					{ "time": 20, "color": "ffffff01" }
+				]
+			},
+			"BLICK2": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.5, "color": "ffffff86" },
+					{ "time": 5.1333, "color": "ffffffb6" },
+					{ "time": 6, "color": "ffe53ebd", "curve": "stepped" },
+					{ "time": 9.1, "color": "ffe53ebd" },
+					{ "time": 10.3, "color": "ffffffb6", "curve": "stepped" },
+					{ "time": 14.4, "color": "ffffffb6" },
+					{ "time": 15.4333, "color": "ffe53ebd", "curve": "stepped" },
+					{ "time": 19.5, "color": "ffe53ebd" },
+					{ "time": 20, "color": "ffe53d00" }
+				]
+			},
+			"columns 02-FRAME_0": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{},
+					{ "time": 0.0333, "name": "columns 02/FRAME_001" },
+					{ "time": 0.0667, "name": "columns 02/FRAME_002" },
+					{ "time": 0.1, "name": "columns 02/FRAME_003" },
+					{ "time": 0.1333, "name": "columns 02/FRAME_004" },
+					{ "time": 0.1667, "name": "columns 02/FRAME_005" },
+					{ "time": 0.2, "name": "columns 02/FRAME_006" },
+					{ "time": 0.2333, "name": "columns 02/FRAME_007" },
+					{ "time": 0.2667, "name": "columns 02/FRAME_008" },
+					{ "time": 0.3, "name": "columns 02/FRAME_009" },
+					{ "time": 0.3333, "name": "columns 02/FRAME_010" },
+					{ "time": 0.3667, "name": "columns 02/FRAME_011" },
+					{ "time": 0.4, "name": "columns 02/FRAME_012" },
+					{ "time": 0.4333, "name": "columns 02/FRAME_013" },
+					{ "time": 0.4667, "name": "columns 02/FRAME_014" },
+					{ "time": 0.5, "name": "columns 02/FRAME_015" },
+					{ "time": 0.5333, "name": "columns 02/FRAME_016" },
+					{ "time": 0.5667, "name": "columns 02/FRAME_017" },
+					{ "time": 0.6, "name": "columns 02/FRAME_018" },
+					{ "time": 0.6333, "name": "columns 02/FRAME_019" },
+					{ "time": 0.6667, "name": "columns 02/FRAME_020" },
+					{ "time": 0.7, "name": "columns 02/FRAME_021" },
+					{ "time": 0.7333, "name": "columns 02/FRAME_022" },
+					{ "time": 0.7667, "name": "columns 02/FRAME_023" },
+					{ "time": 0.8, "name": "columns 02/FRAME_024" },
+					{ "time": 0.8333, "name": "columns 02/FRAME_025" },
+					{ "time": 0.8667, "name": "columns 02/FRAME_026" },
+					{ "time": 0.9, "name": "columns 02/FRAME_027" },
+					{ "time": 0.9333, "name": "columns 02/FRAME_028" },
+					{ "time": 0.9667, "name": "columns 02/FRAME_029" },
+					{ "time": 1, "name": "columns 02/FRAME_000" }
+				]
+			},
+			"columns 02-FRAME_000": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "columns 02/FRAME_000" },
+					{ "time": 0.0333, "name": "columns 02/FRAME_001" },
+					{ "time": 0.0667, "name": "columns 02/FRAME_002" },
+					{ "time": 0.1, "name": "columns 02/FRAME_003" },
+					{ "time": 0.1333, "name": "columns 02/FRAME_004" },
+					{ "time": 0.1667, "name": "columns 02/FRAME_005" },
+					{ "time": 0.2, "name": "columns 02/FRAME_006" },
+					{ "time": 0.2333, "name": "columns 02/FRAME_007" },
+					{ "time": 0.2667, "name": "columns 02/FRAME_008" },
+					{ "time": 0.3, "name": "columns 02/FRAME_009" },
+					{ "time": 0.3333, "name": "columns 02/FRAME_010" },
+					{ "time": 0.3667, "name": "columns 02/FRAME_011" },
+					{ "time": 0.4, "name": "columns 02/FRAME_012" },
+					{ "time": 0.4333, "name": "columns 02/FRAME_013" },
+					{ "time": 0.4667, "name": "columns 02/FRAME_014" },
+					{ "time": 0.5, "name": "columns 02/FRAME_015" },
+					{ "time": 0.5333, "name": "columns 02/FRAME_016" },
+					{ "time": 0.5667, "name": "columns 02/FRAME_017" },
+					{ "time": 0.6, "name": "columns 02/FRAME_018" },
+					{ "time": 0.6333, "name": "columns 02/FRAME_019" },
+					{ "time": 0.6667, "name": "columns 02/FRAME_020" },
+					{ "time": 0.7, "name": "columns 02/FRAME_021" },
+					{ "time": 0.7333, "name": "columns 02/FRAME_022" },
+					{ "time": 0.7667, "name": "columns 02/FRAME_023" },
+					{ "time": 0.8, "name": "columns 02/FRAME_024" },
+					{ "time": 0.8333, "name": "columns 02/FRAME_025" },
+					{ "time": 0.8667, "name": "columns 02/FRAME_026" },
+					{ "time": 0.9, "name": "columns 02/FRAME_027" },
+					{ "time": 0.9333, "name": "columns 02/FRAME_028" },
+					{ "time": 0.9667, "name": "columns 02/FRAME_029" },
+					{ "time": 1, "name": "columns 02/FRAME_000" }
+				]
+			},
+			"columns 03-portrait columns_0": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"columns 03-portrait columns_000": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"ornaments": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.5, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 19.5, "color": "ffffffff" },
+					{ "time": 20, "color": "ffffff01" }
+				]
+			},
+			"ornaments2": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.5, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 19.5, "color": "ffffffff" },
+					{ "time": 20, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"BLICK L": {
+				"translate": [
+					{
+						"curve": [ 1.258, 0, 3.775, 0, 1.258, 0, 3.775, -473.28 ]
+					},
+					{
+						"time": 5.0333,
+						"y": -473.28,
+						"curve": [ 6.275, 0, 8.758, 1051.34, 6.275, -473.28, 8.758, -459.64 ]
+					},
+					{
+						"time": 10,
+						"x": 1051.34,
+						"y": -459.64,
+						"curve": [ 11.25, 1051.34, 13.75, 1051.93, 11.25, -459.64, 13.75, 90.42 ]
+					},
+					{
+						"time": 15,
+						"x": 1051.93,
+						"y": 90.42,
+						"curve": [ 16.25, 1051.93, 18.75, 0, 16.25, 90.42, 18.75, 0 ]
+					},
+					{ "time": 20 }
+				]
+			},
+			"BLICK R": {
+				"translate": [
+					{
+						"x": -10.84,
+						"y": -394.2,
+						"curve": [ 1.25, -10.84, 3.75, -10.84, 1.25, -394.2, 3.75, 63.92 ]
+					},
+					{
+						"time": 5,
+						"x": -10.84,
+						"y": 63.92,
+						"curve": [ 6.25, -10.84, 8.75, -974.27, 6.25, 63.92, 8.75, 50.23 ]
+					},
+					{
+						"time": 10,
+						"x": -974.27,
+						"y": 50.23,
+						"curve": [ 11.25, -974.27, 13.75, -1065.98, 11.25, 50.23, 13.75, -467.66 ]
+					},
+					{
+						"time": 15,
+						"x": -1065.98,
+						"y": -467.66,
+						"curve": [ 16.25, -1065.98, 18.75, -10.84, 16.25, -467.66, 18.75, -394.2 ]
+					},
+					{ "time": 20, "x": -10.84, "y": -394.2 }
+				]
+			}
+		},
+		"drawOrder": [
+			{
+				"offsets": [
+					{ "slot": "BLICK", "offset": 1 }
+				]
+			}
+		]
+	},
+	"animation2": {
+		"slots": {
+			"BLICK": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"BLICK2": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"BLICK L MASK real": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"BLICK R MASK": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"columns 02-FRAME_0": {
+				"attachment": [
+					{ "name": "columns 02/FRAME_000" },
+					{ "time": 0.0333, "name": "columns 02/FRAME_001" },
+					{ "time": 0.0667, "name": "columns 02/FRAME_002" },
+					{ "time": 0.1, "name": "columns 02/FRAME_003" },
+					{ "time": 0.1333, "name": "columns 02/FRAME_004" },
+					{ "time": 0.1667, "name": "columns 02/FRAME_005" },
+					{ "time": 0.2, "name": "columns 02/FRAME_006" },
+					{ "time": 0.2333, "name": "columns 02/FRAME_007" },
+					{ "time": 0.2667, "name": "columns 02/FRAME_008" },
+					{ "time": 0.3, "name": "columns 02/FRAME_009" },
+					{ "time": 0.3333, "name": "columns 02/FRAME_010" },
+					{ "time": 0.3667, "name": "columns 02/FRAME_011" },
+					{ "time": 0.4, "name": "columns 02/FRAME_012" },
+					{ "time": 0.4333, "name": "columns 02/FRAME_013" },
+					{ "time": 0.4667, "name": "columns 02/FRAME_014" },
+					{ "time": 0.5, "name": "columns 02/FRAME_015" },
+					{ "time": 0.5333, "name": "columns 02/FRAME_016" },
+					{ "time": 0.5667, "name": "columns 02/FRAME_017" },
+					{ "time": 0.6, "name": "columns 02/FRAME_018" },
+					{ "time": 0.6333, "name": "columns 02/FRAME_019" },
+					{ "time": 0.6667, "name": "columns 02/FRAME_020" },
+					{ "time": 0.7, "name": "columns 02/FRAME_021" },
+					{ "time": 0.7333, "name": "columns 02/FRAME_022" },
+					{ "time": 0.7667, "name": "columns 02/FRAME_023" },
+					{ "time": 0.8, "name": "columns 02/FRAME_024" },
+					{ "time": 0.8333, "name": "columns 02/FRAME_025" },
+					{ "time": 0.8667, "name": "columns 02/FRAME_026" },
+					{ "time": 0.9, "name": "columns 02/FRAME_027" },
+					{ "time": 0.9333, "name": "columns 02/FRAME_028" },
+					{ "time": 0.9667, "name": "columns 02/FRAME_029" },
+					{ "time": 1, "name": "columns 02/FRAME_000" }
+				]
+			},
+			"columns 02-FRAME_000": {
+				"attachment": [
+					{ "name": "columns 02/FRAME_000" },
+					{ "time": 0.0333, "name": "columns 02/FRAME_001" },
+					{ "time": 0.0667, "name": "columns 02/FRAME_002" },
+					{ "time": 0.1, "name": "columns 02/FRAME_003" },
+					{ "time": 0.1333, "name": "columns 02/FRAME_004" },
+					{ "time": 0.1667, "name": "columns 02/FRAME_005" },
+					{ "time": 0.2, "name": "columns 02/FRAME_006" },
+					{ "time": 0.2333, "name": "columns 02/FRAME_007" },
+					{ "time": 0.2667, "name": "columns 02/FRAME_008" },
+					{ "time": 0.3, "name": "columns 02/FRAME_009" },
+					{ "time": 0.3333, "name": "columns 02/FRAME_010" },
+					{ "time": 0.3667, "name": "columns 02/FRAME_011" },
+					{ "time": 0.4, "name": "columns 02/FRAME_012" },
+					{ "time": 0.4333, "name": "columns 02/FRAME_013" },
+					{ "time": 0.4667, "name": "columns 02/FRAME_014" },
+					{ "time": 0.5, "name": "columns 02/FRAME_015" },
+					{ "time": 0.5333, "name": "columns 02/FRAME_016" },
+					{ "time": 0.5667, "name": "columns 02/FRAME_017" },
+					{ "time": 0.6, "name": "columns 02/FRAME_018" },
+					{ "time": 0.6333, "name": "columns 02/FRAME_019" },
+					{ "time": 0.6667, "name": "columns 02/FRAME_020" },
+					{ "time": 0.7, "name": "columns 02/FRAME_021" },
+					{ "time": 0.7333, "name": "columns 02/FRAME_022" },
+					{ "time": 0.7667, "name": "columns 02/FRAME_023" },
+					{ "time": 0.8, "name": "columns 02/FRAME_024" },
+					{ "time": 0.8333, "name": "columns 02/FRAME_025" },
+					{ "time": 0.8667, "name": "columns 02/FRAME_026" },
+					{ "time": 0.9, "name": "columns 02/FRAME_027" },
+					{ "time": 0.9333, "name": "columns 02/FRAME_028" },
+					{ "time": 0.9667, "name": "columns 02/FRAME_029" },
+					{ "time": 1, "name": "columns 02/FRAME_000" }
+				]
+			},
+			"columns 03-portrait columns_0": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"columns 03-portrait columns_000": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"ornaments": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"ornaments2": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			}
+		},
+		"bones": {
+			"COLUMNS L": {
+				"translate": [
+					{ "y": 0.5 },
+					{ "time": 0.0333, "curve": "stepped" },
+					{ "time": 0.9667 },
+					{ "time": 1, "y": 0.5 }
+				]
+			},
+			"ROOT 02": {
+				"translate": [
+					{ "x": 3.34 }
+				]
+			},
+			"Resize": {
+				"translate": [
+					{ "x": -0.16, "y": -2.55 }
+				]
+			}
+		}
+	},
+	"animation3": {
+		"slots": {
+			"BLICK": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"BLICK2": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"BLICK L MASK real": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"BLICK R MASK": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"columns 02-FRAME_0": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{},
+					{ "time": 0.0333, "name": "columns 02/FRAME_001" },
+					{ "time": 0.0667, "name": "columns 02/FRAME_002" },
+					{ "time": 0.1, "name": "columns 02/FRAME_003" },
+					{ "time": 0.1333, "name": "columns 02/FRAME_004" },
+					{ "time": 0.1667, "name": "columns 02/FRAME_005" },
+					{ "time": 0.2, "name": "columns 02/FRAME_006" },
+					{ "time": 0.2333, "name": "columns 02/FRAME_007" },
+					{ "time": 0.2667, "name": "columns 02/FRAME_008" },
+					{ "time": 0.3, "name": "columns 02/FRAME_009" },
+					{ "time": 0.3333, "name": "columns 02/FRAME_010" },
+					{ "time": 0.3667, "name": "columns 02/FRAME_011" },
+					{ "time": 0.4, "name": "columns 02/FRAME_012" },
+					{ "time": 0.4333, "name": "columns 02/FRAME_013" },
+					{ "time": 0.4667, "name": "columns 02/FRAME_014" },
+					{ "time": 0.5, "name": "columns 02/FRAME_015" },
+					{ "time": 0.5333, "name": "columns 02/FRAME_016" },
+					{ "time": 0.5667, "name": "columns 02/FRAME_017" },
+					{ "time": 0.6, "name": "columns 02/FRAME_018" },
+					{ "time": 0.6333, "name": "columns 02/FRAME_019" },
+					{ "time": 0.6667, "name": "columns 02/FRAME_020" },
+					{ "time": 0.7, "name": "columns 02/FRAME_021" },
+					{ "time": 0.7333, "name": "columns 02/FRAME_022" },
+					{ "time": 0.7667, "name": "columns 02/FRAME_023" },
+					{ "time": 0.8, "name": "columns 02/FRAME_024" },
+					{ "time": 0.8333, "name": "columns 02/FRAME_025" },
+					{ "time": 0.8667, "name": "columns 02/FRAME_026" },
+					{ "time": 0.9, "name": "columns 02/FRAME_027" },
+					{ "time": 0.9333, "name": "columns 02/FRAME_028" },
+					{ "time": 0.9667, "name": "columns 02/FRAME_029" }
+				]
+			},
+			"columns 02-FRAME_000": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{},
+					{ "time": 0.0333, "name": "columns 02/FRAME_001" },
+					{ "time": 0.0667, "name": "columns 02/FRAME_002" },
+					{ "time": 0.1, "name": "columns 02/FRAME_003" },
+					{ "time": 0.1333, "name": "columns 02/FRAME_004" },
+					{ "time": 0.1667, "name": "columns 02/FRAME_005" },
+					{ "time": 0.2, "name": "columns 02/FRAME_006" },
+					{ "time": 0.2333, "name": "columns 02/FRAME_007" },
+					{ "time": 0.2667, "name": "columns 02/FRAME_008" },
+					{ "time": 0.3, "name": "columns 02/FRAME_009" },
+					{ "time": 0.3333, "name": "columns 02/FRAME_010" },
+					{ "time": 0.3667, "name": "columns 02/FRAME_011" },
+					{ "time": 0.4, "name": "columns 02/FRAME_012" },
+					{ "time": 0.4333, "name": "columns 02/FRAME_013" },
+					{ "time": 0.4667, "name": "columns 02/FRAME_014" },
+					{ "time": 0.5, "name": "columns 02/FRAME_015" },
+					{ "time": 0.5333, "name": "columns 02/FRAME_016" },
+					{ "time": 0.5667, "name": "columns 02/FRAME_017" },
+					{ "time": 0.6, "name": "columns 02/FRAME_018" },
+					{ "time": 0.6333, "name": "columns 02/FRAME_019" },
+					{ "time": 0.6667, "name": "columns 02/FRAME_020" },
+					{ "time": 0.7, "name": "columns 02/FRAME_021" },
+					{ "time": 0.7333, "name": "columns 02/FRAME_022" },
+					{ "time": 0.7667, "name": "columns 02/FRAME_023" },
+					{ "time": 0.8, "name": "columns 02/FRAME_024" },
+					{ "time": 0.8333, "name": "columns 02/FRAME_025" },
+					{ "time": 0.8667, "name": "columns 02/FRAME_026" },
+					{ "time": 0.9, "name": "columns 02/FRAME_027" },
+					{ "time": 0.9333, "name": "columns 02/FRAME_028" },
+					{ "time": 0.9667, "name": "columns 02/FRAME_029" }
+				]
+			},
+			"columns 03-portrait columns_0": {
+				"attachment": [
+					{ "name": "columns 03/portrait columns_000" },
+					{ "time": 0.0333, "name": "columns 03/portrait columns_001" },
+					{ "time": 0.0667, "name": "columns 03/portrait columns_002" },
+					{ "time": 0.1, "name": "columns 03/portrait columns_003" },
+					{ "time": 0.1333, "name": "columns 03/portrait columns_004" },
+					{ "time": 0.1667, "name": "columns 03/portrait columns_005" },
+					{ "time": 0.2, "name": "columns 03/portrait columns_006" },
+					{ "time": 0.2333, "name": "columns 03/portrait columns_007" },
+					{ "time": 0.2667, "name": "columns 03/portrait columns_008" },
+					{ "time": 0.3, "name": "columns 03/portrait columns_009" },
+					{ "time": 0.3333, "name": "columns 03/portrait columns_010" },
+					{ "time": 0.3667, "name": "columns 03/portrait columns_011" },
+					{ "time": 0.4, "name": "columns 03/portrait columns_012" },
+					{ "time": 0.4333, "name": "columns 03/portrait columns_013" },
+					{ "time": 0.4667, "name": "columns 03/portrait columns_014" },
+					{ "time": 0.5, "name": "columns 03/portrait columns_015" },
+					{ "time": 0.5333, "name": "columns 03/portrait columns_016" },
+					{ "time": 0.5667, "name": "columns 03/portrait columns_017" },
+					{ "time": 0.6, "name": "columns 03/portrait columns_018" },
+					{ "time": 0.6333, "name": "columns 03/portrait columns_019" },
+					{ "time": 0.6667, "name": "columns 03/portrait columns_020" },
+					{ "time": 0.7, "name": "columns 03/portrait columns_021" },
+					{ "time": 0.7333, "name": "columns 03/portrait columns_022" },
+					{ "time": 0.7667, "name": "columns 03/portrait columns_023" },
+					{ "time": 0.8, "name": "columns 03/portrait columns_024" },
+					{ "time": 0.8333, "name": "columns 03/portrait columns_025" },
+					{ "time": 0.8667, "name": "columns 03/portrait columns_026" },
+					{ "time": 0.9, "name": "columns 03/portrait columns_027" },
+					{ "time": 0.9333, "name": "columns 03/portrait columns_028" },
+					{ "time": 0.9667, "name": "columns 03/portrait columns_029" }
+				]
+			},
+			"columns 03-portrait columns_000": {
+				"attachment": [
+					{ "name": "columns 03/portrait columns_000" },
+					{ "time": 0.0333, "name": "columns 03/portrait columns_001" },
+					{ "time": 0.0667, "name": "columns 03/portrait columns_002" },
+					{ "time": 0.1, "name": "columns 03/portrait columns_003" },
+					{ "time": 0.1333, "name": "columns 03/portrait columns_004" },
+					{ "time": 0.1667, "name": "columns 03/portrait columns_005" },
+					{ "time": 0.2, "name": "columns 03/portrait columns_006" },
+					{ "time": 0.2333, "name": "columns 03/portrait columns_007" },
+					{ "time": 0.2667, "name": "columns 03/portrait columns_008" },
+					{ "time": 0.3, "name": "columns 03/portrait columns_009" },
+					{ "time": 0.3333, "name": "columns 03/portrait columns_010" },
+					{ "time": 0.3667, "name": "columns 03/portrait columns_011" },
+					{ "time": 0.4, "name": "columns 03/portrait columns_012" },
+					{ "time": 0.4333, "name": "columns 03/portrait columns_013" },
+					{ "time": 0.4667, "name": "columns 03/portrait columns_014" },
+					{ "time": 0.5, "name": "columns 03/portrait columns_015" },
+					{ "time": 0.5333, "name": "columns 03/portrait columns_016" },
+					{ "time": 0.5667, "name": "columns 03/portrait columns_017" },
+					{ "time": 0.6, "name": "columns 03/portrait columns_018" },
+					{ "time": 0.6333, "name": "columns 03/portrait columns_019" },
+					{ "time": 0.6667, "name": "columns 03/portrait columns_020" },
+					{ "time": 0.7, "name": "columns 03/portrait columns_021" },
+					{ "time": 0.7333, "name": "columns 03/portrait columns_022" },
+					{ "time": 0.7667, "name": "columns 03/portrait columns_023" },
+					{ "time": 0.8, "name": "columns 03/portrait columns_024" },
+					{ "time": 0.8333, "name": "columns 03/portrait columns_025" },
+					{ "time": 0.8667, "name": "columns 03/portrait columns_026" },
+					{ "time": 0.9, "name": "columns 03/portrait columns_027" },
+					{ "time": 0.9333, "name": "columns 03/portrait columns_028" },
+					{ "time": 0.9667, "name": "columns 03/portrait columns_029" }
+				]
+			},
+			"ornaments": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			},
+			"ornaments2": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				],
+				"attachment": [
+					{}
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"translate": [
+					{ "x": -189.08, "y": -272.7 }
+				]
+			},
+			"bone2": {
+				"translate": [
+					{ "x": -194.19, "y": -271.99 }
+				]
+			}
+		}
+	}
+}
+}

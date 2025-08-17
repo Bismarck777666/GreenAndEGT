@@ -1,0 +1,297 @@
+{
+    "skeleton": {
+        "hash": "Sz5qzvlsbng",
+        "spine": "4.1.23",
+        "x": -810,
+        "y": -1436.4,
+        "width": 1620,
+        "height": 2880,
+        "images": "./imagesExport/",
+        "audio": "K:/Games/00_Single Code/Buffalo Strike/05_Buy Bonus"
+    },
+    "bones": [
+        { "name": "root", "scaleX": 0.75, "scaleY": 0.75 },
+        { "name": "mainBone", "parent": "root", "y": 7.2 },
+        { "name": "black", "parent": "root" },
+        { "name": "buttons", "parent": "mainBone" },
+        { "name": "betCurrency", "parent": "mainBone", "y": 171.85, "color": "fff900ff" },
+        { "name": "hitPortrait", "parent": "mainBone", "scaleX": 4, "scaleY": 4 },
+        { "name": "hitLandscape", "parent": "mainBone", "scaleX": 4, "scaleY": 4 }
+    ],
+    "slots": [
+        { "name": "black", "bone": "black", "attachment": "black" },
+        { "name": "doubleChanceLandscape", "bone": "root" },
+        { "name": "doubleChancePortrait", "bone": "root" },
+        { "name": "hitPortrait", "bone": "hitPortrait", "attachment": "empty" },
+        { "name": "hitLandscape", "bone": "hitLandscape", "attachment": "empty" },
+        { "name": "frame", "bone": "mainBone", "attachment": "frame" },
+        { "name": "betCurrency", "bone": "betCurrency", "attachment": "empty" },
+        { "name": "acceptHitArea", "bone": "buttons", "attachment": "empty" },
+        { "name": "declineHitArea", "bone": "buttons", "attachment": "empty" },
+        { "name": "doubleChanceTitle", "bone": "buttons", "attachment": "empty" },
+        { "name": "freeSpinsText", "bone": "buttons", "attachment": "empty" },
+        { "name": "acceptButton", "bone": "buttons", "attachment": "empty" },
+        { "name": "declineButton", "bone": "buttons", "attachment": "empty" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "acceptButton": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "acceptHitArea": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "betCurrency": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "black": {
+                    "black": { "width": 810, "height": 1440 }
+                },
+                "declineButton": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "declineHitArea": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "doubleChanceTitle": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "frame": {
+                    "frame": { "width": 810, "height": 1440 }
+                },
+                "freeSpinsText": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "hitLandscape": {
+                    "empty": { "width": 810, "height": 1440 }
+                },
+                "hitPortrait": {
+                    "empty": { "width": 810, "height": 1440 }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "idle": {
+            "slots": {
+                "black": {
+                    "rgba": [
+                        { "color": "ffffff68", "curve": "stepped" },
+                        { "time": 2.3333, "color": "ffffff68" }
+                    ]
+                }
+            },
+            "bones": {
+                "mainBone": {
+                    "translate": [{ "y": -163.2 }]
+                },
+                "black": {
+                    "scale": [{ "x": 6.343, "y": 2.575 }]
+                }
+            }
+        },
+        "idlePortrait": {
+            "slots": {
+                "black": {
+                    "rgba": [
+                        { "color": "ffffff68", "curve": "stepped" },
+                        { "time": 2.3333, "color": "ffffff68" }
+                    ]
+                }
+            },
+            "bones": {
+                "black": {
+                    "scale": [{ "x": 6.343, "y": 2.575 }]
+                }
+            }
+        },
+        "intro": {
+            "slots": {
+                "acceptButton": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                },
+                "betCurrency": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                },
+                "black": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2667, "color": "ffffff68" }]
+                },
+                "declineButton": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                },
+                "frame": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                }
+            },
+            "bones": {
+                "mainBone": {
+                    "translate": [{ "y": -163.2 }],
+                    "scale": [
+                        { "x": 0.1, "y": 0.1 },
+                        {
+                            "time": 0.2333,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [0.284, 1.1, 0.361, 0.982, 0.284, 1.1, 0.361, 0.982]
+                        },
+                        {
+                            "time": 0.4333,
+                            "x": 0.969,
+                            "y": 0.969,
+                            "curve": [0.455, 0.98, 0.453, 1.027, 0.455, 0.98, 0.453, 1.027]
+                        },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "black": {
+                    "scale": [{ "x": 6.343, "y": 2.575 }]
+                }
+            }
+        },
+        "introPortrait": {
+            "slots": {
+                "acceptButton": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                },
+                "betCurrency": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                },
+                "black": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2667, "color": "ffffff68" }]
+                },
+                "declineButton": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                },
+                "frame": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2333, "color": "ffffffff" }]
+                }
+            },
+            "bones": {
+                "mainBone": {
+                    "scale": [
+                        { "x": 0.1, "y": 0.1 },
+                        {
+                            "time": 0.2333,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [0.284, 1.1, 0.361, 0.982, 0.284, 1.1, 0.361, 0.982]
+                        },
+                        {
+                            "time": 0.4333,
+                            "x": 0.969,
+                            "y": 0.969,
+                            "curve": [0.455, 0.98, 0.453, 1.027, 0.455, 0.98, 0.453, 1.027]
+                        },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "black": {
+                    "scale": [{ "x": 6.343, "y": 2.575 }]
+                }
+            }
+        },
+        "outro": {
+            "slots": {
+                "acceptButton": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                },
+                "betCurrency": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                },
+                "black": {
+                    "rgba": [{ "color": "ffffff68" }, { "time": 0.2667, "color": "ffffff00" }]
+                },
+                "declineButton": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                },
+                "frame": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "mainBone": {
+                    "translate": [{ "y": -163.2 }],
+                    "scale": [
+                        {
+                            "curve": [0.043, 1.036, 0.04, 1.189, 0.043, 1.036, 0.04, 1.189]
+                        },
+                        {
+                            "time": 0.2,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [0.318, 1.1, 0.498, 0.194, 0.318, 1.1, 0.498, 0.194]
+                        },
+                        { "time": 0.6667, "x": 0.1, "y": 0.1 }
+                    ]
+                },
+                "black": {
+                    "scale": [{ "x": 6.343, "y": 2.575 }]
+                }
+            }
+        },
+        "outroPortrait": {
+            "slots": {
+                "acceptButton": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                },
+                "betCurrency": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                },
+                "black": {
+                    "rgba": [{ "color": "ffffff68" }, { "time": 0.2667, "color": "ffffff00" }]
+                },
+                "declineButton": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                },
+                "frame": {
+                    "rgba": [
+                        { "time": 0.2, "color": "ffffffff" },
+                        { "time": 0.6667, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "mainBone": {
+                    "scale": [
+                        {
+                            "curve": [0.043, 1.036, 0.04, 1.189, 0.043, 1.036, 0.04, 1.189]
+                        },
+                        {
+                            "time": 0.2,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [0.318, 1.1, 0.498, 0.194, 0.318, 1.1, 0.498, 0.194]
+                        },
+                        { "time": 0.6667, "x": 0.1, "y": 0.1 }
+                    ]
+                },
+                "black": {
+                    "scale": [{ "x": 6.343, "y": 2.575 }]
+                }
+            }
+        }
+    }
+}

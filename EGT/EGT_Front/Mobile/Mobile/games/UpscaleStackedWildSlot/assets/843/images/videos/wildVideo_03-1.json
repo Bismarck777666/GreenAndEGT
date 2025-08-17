@@ -1,0 +1,84 @@
+{
+    "frames": {
+        "wildVideo_03_007.png": {
+            "frame": { "x": 1, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_008.png": {
+            "frame": { "x": 267, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_009.png": {
+            "frame": { "x": 533, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_010.png": {
+            "frame": { "x": 799, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_011.png": {
+            "frame": { "x": 1065, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_012.png": {
+            "frame": { "x": 1331, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_013.png": {
+            "frame": { "x": 1597, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_021.png": {
+            "frame": { "x": 1, "y": 678, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_022.png": {
+            "frame": { "x": 267, "y": 678, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_023.png": {
+            "frame": { "x": 533, "y": 678, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "wildVideo_03-1.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "related_multi_packs": ["wildVideo_03-0.json"],
+        "smartupdate": "$TexturePacker:SmartUpdate:954f983c74e133e64a3e263b5fbe3f15:b3af290067806b530dac41b5be5d71e4:7a020bc514302d21ab63ab3565e8fa60$"
+    }
+}

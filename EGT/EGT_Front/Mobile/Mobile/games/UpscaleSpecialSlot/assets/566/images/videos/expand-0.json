@@ -1,0 +1,84 @@
+{"frames": {
+
+"expand_000.png":
+{
+	"frame": {"x":1,"y":1,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_001.png":
+{
+	"frame": {"x":180,"y":1,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_002.png":
+{
+	"frame": {"x":359,"y":1,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_003.png":
+{
+	"frame": {"x":538,"y":1,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_004.png":
+{
+	"frame": {"x":717,"y":1,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_005.png":
+{
+	"frame": {"x":1,"y":153,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_006.png":
+{
+	"frame": {"x":1,"y":305,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_007.png":
+{
+	"frame": {"x":1,"y":457,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+},
+"expand_008.png":
+{
+	"frame": {"x":1,"y":609,"w":177,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":150},
+	"sourceSize": {"w":177,"h":150}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "expand-0.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:4a9032654a4180da548cbecbd2e4bb91:e0eb35e3948ffcbc7e44671fa3761439:6f3c68e3d3c2a83f5692e93d02a37a49$"
+}
+}

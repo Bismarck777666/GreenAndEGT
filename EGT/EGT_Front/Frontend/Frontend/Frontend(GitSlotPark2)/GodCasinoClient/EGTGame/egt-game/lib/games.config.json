@@ -1,0 +1,4807 @@
+{
+    "gameEngines": {
+        "ActionMoneySlot": {
+            "gins": [],
+            "pixiVersion": "v4"
+        },
+        "UpscaleActionMoneySlot": {
+            "gins": [
+                518,
+                839,
+                851,
+                876
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "AlohaPartySlot": {
+            "gins": []
+        },
+        "UpscaleAlohaPartySlot": {
+            "gins": [
+                884
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleArtOfGoldSlot": {
+            "gins": [
+                449,
+                5145
+            ],
+            "pixiVersion": "v5",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "JackpotLinkArtOfGoldSlot": {
+            "gins": [
+                8006,
+                8020
+            ],
+            "hasSeparateConfig": true,
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "UpscaleAztecForestSlot": {
+            "gins": [
+                443,
+                5148,
+                457
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "BaseSlot": {
+            "gins": [],
+            "shouldUseCacheTimestamp": true
+        },
+        "SingleBaseSlot": {
+            "gins": []
+        },
+        "UpscaleBaseSlot": {
+            "gins": [
+                801,
+                806,
+                804,
+                5140,
+                802,
+                803,
+                529,
+                5127,
+                530,
+                5136,
+                533,
+                548,
+                5134,
+                810,
+                546,
+                5139,
+                532,
+                847,
+                854,
+                544,
+                849,
+                814,
+                882,
+                527,
+                5130,
+                528,
+                408,
+                812,
+                865,
+                846,
+                502,
+                836,
+                813,
+                850,
+                880,
+                898,
+                805,
+                5131,
+                506,
+                829,
+                514,
+                501,
+                811,
+                562,
+                579,
+                509,
+                560,
+                406,
+                563,
+                564,
+                569,
+                861,
+                536,
+                400,
+                537,
+                570,
+                578,
+                845,
+                20224,
+                893,
+                553,
+                522,
+                807,
+                842,
+                20215,
+                856,
+                521,
+                885,
+                513,
+                886,
+                863,
+                505,
+                535,
+                815,
+                831,
+                5132,
+                897,
+                855,
+                809,
+                859,
+                547,
+                895,
+                889,
+                512,
+                879,
+                826,
+                899,
+                848,
+                549,
+                821,
+                808,
+                589,
+                615,
+                616,
+                607,
+                624,
+                410,
+                427,
+                428,
+                5146,
+                441,
+                5147,
+                458,
+                462,
+                433,
+                638,
+                5086,
+                5087,
+                5088,
+                5089,
+                401,
+                444,
+                627,
+                456,
+                619,
+                463,
+                430,
+                451,
+                485,
+                608,
+                620,
+                492,
+                606,
+                609,
+                610,
+                5070,
+                625,
+                5154,
+                480,
+                5152
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "SpicyPricySlot": {
+            "gins": [
+                453
+            ]
+        },
+        "ShiningMineSlot": {
+            "gins": [],
+            "pixiVersion": "v5",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "ShiningCrownBuyBonusSlot": {
+            "gins": [
+                5000,
+                5128,
+                5083,
+                5082,
+                5084,
+                5085
+            ],
+            "pixiVersion": "v5",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "FlamingHotSixReelsSlot": {
+            "gins": []
+        },
+        "UpscaleFlamingHotSixReelsSlot": {
+            "gins": [
+                432
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleMightySpartaSlot": {
+            "gins": [
+                404
+            ],
+            "paytable": "coins",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "UpscaleBlueOceansSlot": {
+            "gins": [
+                594
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleBraveCatSlot": {
+            "gins": [
+                525
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleSecretsOfCairoSlot": {
+            "gins": [],
+            "pixiVersion": "v5"
+        },
+        "BulkyFruitsSlot": {
+            "gins": []
+        },
+        "UpscaleBulkyFruitsSlot": {
+            "gins": [],
+            "paytable": "bulkyFruits",
+            "pixiVersion": "v5"
+        },
+        "LegacyBulkyFruitsSlot": {
+            "gins": [],
+            "pixiVersion": "v5",
+            "paytable": "bulkyFruits"
+        },
+        "JackpotLinkBulkyFruitsSlot": {
+            "gins": [
+                8004,
+                8005,
+                8011,
+                8016,
+                8018
+            ],
+            "hasSeparateConfig": true,
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "UpscaleCavemenAndDinosaursSlot": {
+            "gins": [
+                442,
+                663
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleCandyPalaceSlot": {
+            "gins": [
+                405,
+                5143,
+                469,
+                455,
+                621,
+                628
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "paytable": "candy",
+            "betCalculator": "CandyPalace",
+            "pixiVersion": "v5",
+            "platform": "Mobile",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true
+        },
+        "CandyPalaceSlot": {
+            "gins": [],
+            "paytable": "candy",
+            "betCalculator": "CandyPalace",
+            "pixiVersion": "v4",
+            "platform": "Mobile",
+            "usingSingleCodeBase": true
+        },
+        "GorgonsLuckSlot": {
+            "gins": [
+                482,
+                617
+            ],
+            "pixiVersion": "v5"
+        },
+        "UpscaleCascadeSlot": {
+            "gins": [
+                573,
+                5138,
+                558,
+                577,
+                403,
+                828,
+                853,
+                894,
+                612
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "WildGoalsSlot": {
+            "gins": [],
+            "pixiVersion": "v5",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "UpscaleWildGoalsSlot": {
+            "gins": [
+                629,
+                641,
+                5069
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "UpscaleCatsRoyalSlot": {
+            "gins": [
+                871
+            ],
+            "pixiVersion": "v5",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "ChoiceSlot": {
+            "gins": []
+        },
+        "UpscaleCloverIslandsSlot": {
+            "gins": [
+                459
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "UpscaleChoiceSlot": {
+            "gins": [
+                508,
+                510,
+                576,
+                837,
+                834,
+                872,
+                877,
+                864,
+                832
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "RetroCabaretSlot": {
+            "gins": []
+        },
+        "UpscaleRetroCabaretSlot": {
+            "gins": [
+                575
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "CoinsSlot": {
+            "gins": []
+        },
+        "SingleCoinsSlot": {
+            "gins": []
+        },
+        "LegacyCoinsSlot": {
+            "gins": [],
+            "pixiVersion": "v5"
+        },
+        "UpscaleCoinsSlot": {
+            "gins": [
+                418,
+                465,
+                468,
+                5142,
+                470,
+                5141,
+                483,
+                592,
+                5153,
+                622,
+                636,
+                637
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleDancingDeadSlot": {
+            "gins": [
+                437
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "DarkQueenSlot": {
+            "gins": []
+        },
+        "UpscaleDarkQueenSlot": {
+            "gins": [
+                833,
+                858,
+                590
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "DiamondSlot": {
+            "gins": []
+        },
+        "UpscaleDiamondSlot": {
+            "gins": [
+                515,
+                516
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "DropsOfWaterSlot": {
+            "gins": []
+        },
+        "UpscaleDropsOfWaterSlot": {
+            "gins": [
+                425,
+                467
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "ExpandSlot": {
+            "gins": []
+        },
+        "GoldenFishSlot": {
+            "gins": [
+                488
+            ],
+            "pixiVersion": "v5"
+        },
+        "UpscaleExpandSlot": {
+            "gins": [
+                511,
+                817,
+                818,
+                819,
+                820,
+                830,
+                883
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "ExtraSlot": {
+            "gins": []
+        },
+        "SingleExtraSlot": {
+            "gins": []
+        },
+        "UpscaleExtraSlot": {
+            "gins": [
+                822,
+                857
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "ExtremeSlot": {
+            "gins": []
+        },
+        "UpscaleExtremeSlot": {
+            "gins": [
+                568,
+                5129
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "ForestBandSlot": {
+            "gins": []
+        },
+        "SingleForestBandSlot": {
+            "gins": []
+        },
+        "UpscaleForestBandSlot": {
+            "gins": [
+                580,
+                835,
+                896
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleKamakuraSlot": {
+            "gins": [
+                597
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "GlossyHotSlot": {
+            "gins": []
+        },
+        "UpscaleGreekFortuneSlot": {
+            "gins": [
+                416
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "GreatSlot": {
+            "gins": [
+                420,
+                555
+            ],
+            "paytable": "noScatter",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "HotDecoSlot": {
+            "gins": []
+        },
+        "UpscaleHotDecoSlot": {
+            "gins": [
+                411,
+                5149,
+                439,
+                472
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "JuggleSlot": {
+            "gins": []
+        },
+        "SingleJuggleSlot": {
+            "gins": []
+        },
+        "UpscaleJuggleSlot": {
+            "gins": [
+                557
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "BurningKenoEngine": {
+            "gins": [
+                201,
+                208
+            ],
+            "platform": "Mobile",
+            "gameProxy": "BurningKenoProxy",
+            "communicationProxy": "BurningKenoCommunicationProxy",
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": true,
+            "isNonSlotEngine": true
+        },
+        "LegacyBurningKenoEngine": {
+            "gins": [
+                201,
+                208
+            ],
+            "platform": "Mobile",
+            "gameProxy": "BurningKenoProxy",
+            "communicationProxy": "BurningKenoCommunicationProxy",
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": true,
+            "isNonSlotEngine": true
+        },
+        "HotRacingEngine": {
+            "gins": [
+                210
+            ],
+            "platform": "Mobile",
+            "gameProxy": "HotRacingProxy",
+            "communicationProxy": "HotRacingCommunicationProxy",
+            "fullHD": true,
+            "pixiVersion": "v5",
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": true,
+            "shouldUseOwnSpineJS": true,
+            "isNonSlotEngine": true
+        },
+        "CrashEngine": {
+            "gins": [
+                211,
+                212,
+                213,
+                214,
+                215,
+                216,
+                218,
+                219
+            ],
+            "platform": "Mobile",
+            "gameProxy": "HotRacingProxy",
+            "communicationProxy": "HotRacingCommunicationProxy",
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "pixiVersion": "v5",
+            "isNonSlotEngine": true,
+            "shouldNotUsePixiResolution": true
+        },
+        "KnightsHeartSlot": {
+            "gins": []
+        },
+        "UpscaleKnightsHeartSlot": {
+            "gins": [
+                574
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "LotteryEngine": {
+            "gins": [
+                200
+            ],
+            "platform": "Mobile",
+            "gameProxy": "LotteryProxy",
+            "communicationProxy": "LotteryCommunicationProxy",
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": true,
+            "isNonSlotEngine": true
+        },
+        "LuckyBuzzSlot": {
+            "gins": [],
+            "pixiVersion": "v4"
+        },
+        "UpscaleLuckyBuzzSlot": {
+            "gins": [
+                504,
+                881
+            ],
+            "pixiVersion": "v5",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "MagicGuardiansSlot": {
+            "gins": []
+        },
+        "UpscaleMagicGuardiansSlot": {
+            "gins": [
+                598
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "MagSlot": {
+            "gins": []
+        },
+        "SingleMagSlot": {
+            "gins": []
+        },
+        "UpscaleMagSlot": {
+            "gins": [
+                825,
+                588
+            ],
+            "pixiVersion": "v5",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleMovingSymbolsSlot": {
+            "gins": [
+                520,
+                561
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleStoichkovSlot": {
+            "gins": [
+                475
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "MovingSymbolsSlot": {
+            "gins": []
+        },
+        "MultiSlot": {
+            "gins": []
+        },
+        "UpscaleMultiSlot": {
+            "gins": [
+                888
+            ],
+            "paytable": "noScatter",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "OrientStorySlot": {
+            "gins": []
+        },
+        "UpscaleOrientStorySlot": {
+            "gins": [
+                593
+            ],
+            "pixiVersion": "v5",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleOrientStoryDeluxeSlot": {
+            "gins": [
+                464,
+                632,
+                5151
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5"
+        },
+        "UpscaleExtraCrownSlot": {
+            "gins": [
+                446,
+                481,
+                777,
+                5067,
+                5073
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true,
+            "resolutionType": "M"
+        },
+        "DragonsBirthSlot": {
+            "gins": [
+                422
+            ]
+        },
+        "PenguinStyleSlot": {
+            "gins": []
+        },
+        "UpscalePenguinStyleSlot": {
+            "gins": [
+                852,
+                867
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleRichnessFactorySlot": {
+            "gins": [
+                414,
+                450
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "SavannahsLifeSlot": {
+            "gins": [
+                892
+            ],
+            "pixiVersion": "v4"
+        },
+        "Roulette": {
+            "gins": [
+                3,
+                6,
+                8,
+                9,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                47,
+                49,
+                20201,
+                3000
+            ],
+            "hasSeparateConfig": true,
+            "gameProxy": "AutomaticRouletteProxy",
+            "communicationProxy": "AutomaticRouletteCommunicationProxy",
+            "paytable": "liveGame",
+            "gameUrl": "/games/live-casino-games/Roulette/index.html"
+        },
+        "VirtualRoulette": {
+            "gins": [
+                603,
+                604,
+                605,
+                44,
+                45,
+                46
+            ],
+            "hasSeparateConfig": true,
+            "paytable": "slotRoulette",
+            "config": "none",
+            "betCalculator": "SlotRoulette",
+            "gameUrl": "/games/live-casino-games/Roulette/index.html"
+        },
+        "SlotRoulette": {
+            "gins": [
+                20,
+                500,
+                550,
+                591
+            ],
+            "hasSeparateConfig": true,
+            "pixiVersion": "v3",
+            "paytable": "slotRoulette",
+            "config": "none",
+            "betCalculator": "SlotRoulette"
+        },
+        "SpecialSlot": {
+            "gins": []
+        },
+        "SingleSpecialSlot": {
+            "gins": []
+        },
+        "UpscaleSpecialSlot": {
+            "gins": [
+                545,
+                565,
+                566,
+                5126,
+                571,
+                5133,
+                572,
+                823,
+                824,
+                5137,
+                860,
+                866,
+                868,
+                869,
+                875,
+                5135,
+                613,
+                614
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "hasExternalUI": true,
+            "usingSingleCodeBase": true
+        },
+        "StackedWildSlot": {
+            "gins": [
+                20221,
+                20218
+            ]
+        },
+        "UpscaleStackedWildSlot": {
+            "gins": [
+                534,
+                554,
+                559,
+                843,
+                844
+            ],
+            "pixiVersion": "v5",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "TheSecretsOfLondonSlot": {
+            "gins": []
+        },
+        "SingleTheSecretsOfLondonSlot": {
+            "gins": []
+        },
+        "UpscaleTheSecretsOfLondonSlot": {
+            "gins": [
+                413,
+                873
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "ThirtySummerBlissSlot": {
+            "gins": [],
+            "pixiVersion": "v4"
+        },
+        "UpscaleThirtySummerBlissSlot": {
+            "gins": [
+                581
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "UltraRespinSlot": {
+            "gins": []
+        },
+        "UpscaleUltraRespinSlot": {
+            "gins": [
+                531
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleVampireBitesSlot": {
+            "gins": [
+                461,
+                661,
+                662
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "VideoPoker": {
+            "gins": [],
+            "pixiVersion": "v4",
+            "config": "none",
+            "betCalculator": "VideoPoker"
+        },
+        "SingleVideoPoker": {
+            "gins": [
+                901,
+                902,
+                903,
+                20208,
+                20210,
+                20202
+            ],
+            "pixiVersion": "v5",
+            "config": "none",
+            "betCalculator": "VideoPoker"
+        },
+        "UpscaleVikingRisingSlot": {
+            "gins": [
+                596,
+                484
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "WarEngine": {
+            "gins": [
+                601
+            ]
+        },
+        "WinsSlot": {
+            "gins": []
+        },
+        "UpscaleWinsSlot": {
+            "gins": [
+                556,
+                409
+            ],
+            "paytable": "mystery",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "UpscaleEternalHotSlot": {
+            "gins": [
+                421,
+                5155
+            ],
+            "paytable": "mystery",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "WonderheartSlot": {
+            "gins": [
+                523,
+                567,
+                841,
+                874
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true,
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "UpscaleTirolFestSlot": {
+            "gins": [
+                595
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "PlusExtraSlot": {
+            "gins": [
+                438,
+                402,
+                705,
+                496,
+                497,
+                498,
+                495,
+                489
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "UpscaleEmpressCharmSlot": {
+            "gins": [
+                599
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "MegawinsSlot": {
+            "gins": [
+                431,
+                454,
+                407
+            ],
+            "paytable": "totalBet",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "UpscaleFruityTimeSlot": {
+            "gins": [],
+            "paytable": "totalBet",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5"
+        },
+        "UpscalePowerHotMegawinsSlot": {
+            "gins": [],
+            "paytable": "totalBet",
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5"
+        },
+        "JackpotLinkPowerHotSlot": {
+            "gins": [
+                8000,
+                8003,
+                8015,
+                8017,
+                8426
+            ],
+            "hasSeparateConfig": true,
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "PowerHotSlot": {
+            "gins": [
+                426,
+                434,
+                5150,
+                435,
+                474,
+                476,
+                477,
+                478,
+                490,
+                491,
+                631,
+                633
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "SuperbKenoEngine": {
+            "gins": [
+                703
+            ],
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": false,
+            "paytable": "none",
+            "isNonSlotEngine": true,
+            "betCalculator": "Keno",
+            "pixiVersion": "v5"
+        },
+        "LegacySuperbKenoEngine": {
+            "gins": [],
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": true,
+            "paytable": "none",
+            "isNonSlotEngine": true,
+            "betCalculator": "Keno"
+        },
+        "HotKenoEngine": {
+            "gins": [
+                704
+            ],
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": false,
+            "paytable": "none",
+            "isNonSlotEngine": true,
+            "betCalculator": "Keno",
+            "pixiVersion": "v5"
+        },
+        "LegacyHotKenoEngine": {
+            "gins": [
+                704
+            ],
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": true,
+            "paytable": "none",
+            "isNonSlotEngine": true,
+            "betCalculator": "Keno"
+        },
+        "BaseBingoEngine": {
+            "gins": [
+                702
+            ],
+            "platform": "Mobile",
+            "fullHD": true,
+            "supportTallDevice": true,
+            "usingSingleCodeBase": true,
+            "shouldNotUsePixiResolution": true,
+            "pixiVersion": "v5",
+            "gameProxy": "BingoProxy",
+            "communicationProxy": "BingoCommunicationProxy",
+            "shouldUseOwnSpineJS": true,
+            "isNonSlotEngine": true
+        },
+        "CocktailRushSlot": {
+            "gins": [],
+            "pixiVersion": "v4"
+        },
+        "UpscaleCocktailRushSlot": {
+            "gins": [
+                412,
+                487,
+                486
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "FruitsAndGoldSlot": {
+            "gins": []
+        },
+        "UpscaleFruitsAndGoldSlot": {
+            "gins": [
+                417,
+                471,
+                473,
+                424,
+                5068
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "EqBaseSlot": {
+            "gins": [
+                540,
+                539,
+                538,
+                542,
+                582,
+                584,
+                586
+            ],
+            "pixiVersion": "v4"
+        },
+        "EqMagSlot": {
+            "gins": [
+                543,
+                583
+            ],
+            "pixiVersion": "v4"
+        },
+        "EqDarkQueenSlot": {
+            "gins": [
+                541,
+                585
+            ],
+            "pixiVersion": "v4"
+        },
+        "EqStackedWildSlot": {
+            "gins": [
+                587
+            ],
+            "pixiVersion": "v4"
+        },
+        "FrogStorySlot": {
+            "gins": []
+        },
+        "NewGamesCascadeSlot": {
+            "gins": []
+        },
+        "UpscalePhoenixStarSlot": {
+            "gins": [
+                440
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "FrogStoryEasterEditionSlot": {
+            "gins": []
+        },
+        "UpscaleFrogStoryEasterEditionSlot": {
+            "gins": [
+                447,
+                5005
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true
+        },
+        "UpscaleKemetsTreasuresSlot": {
+            "gins": [
+                452,
+                640
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleBierOMeterSlot": {
+            "gins": [
+                460
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "UpscaleWildTracesSlot": {
+            "gins": [
+                479
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "JackpotLinkShiningCrystalsSlot": {
+            "gins": [
+                8001,
+                8002,
+                8007,
+                8019
+            ],
+            "hasSeparateConfig": true,
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "ShiningCrystalsSlot": {
+            "gins": [],
+            "pixiVersion": "v5"
+        },
+        "UpscaleShiningCrystalsSlot": {
+            "gins": [
+                623,
+                630,
+                639,
+                445,
+                5144
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "resolutionType": "M",
+            "usingSingleCodeBase": true,
+            "pixiVersion": "v5",
+            "shouldUseMobileResolutionOnDesktop": true,
+            "hasExternalUI": true
+        },
+        "ShiningCrystalsRemoteSlot": {
+            "gins": [],
+            "pixiVersion": "v5",
+            "shouldUseMobileResolutionOnDesktop": true,
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "SpartaLegendSlot": {
+            "gins": [
+                645
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "hasExternalUI": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "shouldUseMobileResolutionOnDesktop": true,
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "CoinGobblerSlot": {
+            "gins": [],
+            "pixiVersion": "v5"
+        },
+        "UpscaleCoinGobblerSlot": {
+            "gins": [
+                910,
+                911,
+                912
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "hasExternalUI": true
+        },
+        "BuffaloSlot": {
+            "gins": [
+                499
+            ],
+            "pixiVersion": "v5"
+        },
+        "UpscaleCrazyRedSlot": {
+            "gins": [
+                611
+            ],
+            "pixiVersion": "v5"
+        },
+        "TenLuckyWildsSlot": {
+            "gins": [
+                493
+            ],
+            "pixiVersion": "v5"
+        },
+        "TikiTikiBooBooSlot": {
+            "gins": [
+                375
+            ],
+            "pixiVersion": "v5",
+            "hasExternalUI": true
+        },
+        "WildGobblerSlot": {
+            "gins": [
+                626
+            ],
+            "pixiVersion": "v5",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "WenshiLionSlot": {
+            "gins": [
+                635
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "shouldUseMobileResolutionOnDesktop": true,
+            "usingSingleCodeBase": true,
+            "hasExternalUI": true,
+            "resolutionType": "M"
+        },
+        "HippoAdventureSlot": {
+            "gins": [],
+            "pixiVersion": "v5",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "CarameloSortudoSlot": {
+            "gins": [
+                5056
+            ],
+            "hasSeparateConfig": true,
+            "isHistoryModeEnabled": true,
+            "pixiVersion": "v5",
+            "platform": "Mobile",
+            "paytable": "mystery",
+            "hasExternalUI": true
+        },
+        "RomanCoinsSlot": {
+            "gins": [
+                5042
+            ],
+            "hasSeparateConfig": true
+        }
+    },
+    "gameConfig": {
+        "3": {
+            "gameType": "Roulette"
+        },
+        "6": {
+            "gameType": "Roulette"
+        },
+        "8": {
+            "gameType": "Roulette"
+        },
+        "9": {
+            "gameType": "Roulette"
+        },
+        "11": {
+            "gameType": "Roulette"
+        },
+        "12": {
+            "gameType": "Roulette"
+        },
+        "13": {
+            "gameType": "Roulette"
+        },
+        "14": {
+            "gameType": "Roulette"
+        },
+        "15": {
+            "gameType": "Roulette"
+        },
+        "16": {
+            "gameType": "Roulette"
+        },
+        "17": {
+            "gameType": "Roulette"
+        },
+        "18": {
+            "gameType": "Roulette"
+        },
+        "19": {
+            "gameType": "Roulette",
+            "isThirdPartyConfigured": true,
+            "isHistoryModeEnabled": true,
+            "isMultiplayer": true,
+            "promoMode": {},
+            "imageURL": {
+                "placeholder": "./third-party-configured-games/19/icons/placeholder.jpg?v=1",
+                "tall": "./third-party-configured-games/19/icons/tall.jpg?v=1",
+                "small": "./third-party-configured-games/19/icons/small.jpg?v=1"
+            },
+            "gameUrl": "/games/live-casino-games/Roulette/index.html",
+            "testGameUrl": "/games/live-casino-games/Test/Roulette/"
+        },
+        "20": {
+            "gameType": "RLTJPlusSlot",
+            "mobileVariant": "SLOT_ROULETTE_MOBILE"
+        },
+        "21": {
+            "gameType": "Roulette"
+        },
+        "22": {
+            "gameType": "Roulette"
+        },
+        "23": {
+            "gameType": "Roulette"
+        },
+        "24": {
+            "gameType": "Roulette"
+        },
+        "25": {
+            "gameType": "Roulette"
+        },
+        "26": {
+            "gameType": "Roulette"
+        },
+        "27": {
+            "gameType": "Roulette"
+        },
+        "28": {
+            "gameType": "Roulette"
+        },
+        "29": {
+            "gameType": "Roulette"
+        },
+        "30": {
+            "gameType": "Roulette",
+            "isThirdPartyConfigured": true,
+            "isHistoryModeEnabled": true,
+            "isMultiplayer": true,
+            "promoMode": {},
+            "imageURL": {
+                "placeholder": "./third-party-configured-games/30/icons/placeholder.jpg?v=1",
+                "tall": "./third-party-configured-games/30/icons/tall.jpg?v=1",
+                "small": "./third-party-configured-games/30/icons/small.jpg?v=1"
+            },
+            "gameUrl": "/games/live-casino-games/Roulette/index.html",
+            "testGameUrl": "/games/live-casino-games/Test/Roulette/"
+        },
+        "31": {
+            "gameType": "Roulette"
+        },
+        "32": {
+            "gameType": "Roulette"
+        },
+        "33": {
+            "gameType": "Roulette"
+        },
+        "34": {
+            "gameType": "Roulette"
+        },
+        "35": {
+            "gameType": "Roulette"
+        },
+        "36": {
+            "gameType": "Roulette"
+        },
+        "37": {
+            "gameType": "Roulette"
+        },
+        "38": {
+            "gameType": "Roulette"
+        },
+        "39": {
+            "gameType": "Roulette"
+        },
+        "40": {
+            "gameType": "Roulette",
+            "isThirdPartyConfigured": true,
+            "isHistoryModeEnabled": true,
+            "isMultiplayer": true,
+            "promoMode": {},
+            "imageURL": {
+                "placeholder": "./third-party-configured-games/40/icons/placeholder.jpg?v=1",
+                "tall": "./third-party-configured-games/40/icons/tall.jpg?v=1",
+                "small": "./third-party-configured-games/40/icons/small.jpg?v=1"
+            },
+            "gameUrl": "/games/live-casino-games/Roulette/index.html"
+        },
+        "41": {
+            "gameType": "Roulette"
+        },
+        "42": {
+            "gameType": "Roulette"
+        },
+        "43": {
+            "gameType": "Roulette",
+            "isHistoryModeEnabled": true,
+            "isThirdPartyConfigured": true,
+            "isMultiplayer": true,
+            "promoMode": {},
+            "imageURL": {
+                "placeholder": "./third-party-configured-games/43/icons/placeholder.jpg?v=1",
+                "tall": "./third-party-configured-games/43/icons/tall.jpg?v=1",
+                "small": "./third-party-configured-games/43/icons/small.jpg?v=1"
+            },
+            "gameUrl": "/games/live-casino-games/Roulette/index.html"
+        },
+        "44": {
+            "gameType": "RLTJSlot",
+            "promoMode": {
+                "Galabet_B": {
+                    "modeType": "RLTGalabetJSlot",
+                    "gameIconName": "44-Galabet"
+                },
+                "Ganobet_B": {
+                    "modeType": "RLTGanoBetJSlot",
+                    "gameIconName": "44-Ganobet"
+                },
+                "BetConstruct_B": {
+                    "modeType": "RLTBetConstructJSlot",
+                    "gameIconName": "44-Betconstruct"
+                },
+                "Jojobet_B": {
+                    "modeType": "RLTJojobetJSlot",
+                    "gameIconName": "44-Jojobet"
+                },
+                "Maxbet_B": {
+                    "modeType": "RLTMaxbetJSlot",
+                    "gameIconName": "44-Maxbet"
+                },
+                "Supercasino_B": {
+                    "modeType": "RLTSupercasinoJSlot",
+                    "gameIconName": "44-Supercasino"
+                }
+            },
+            "url": "/games/live-casino-games/Roulette/index.html",
+            "testUrl": "/games/live-casino-games/Test/Roulette/"
+        },
+        "45": {
+            "gameType": "RLTJSlot",
+            "promoMode": {
+                "Sesame_B": {
+                    "modeType": "RLTSesameJSlot",
+                    "gameIconName": "45-Sesame"
+                }
+            }
+        },
+        "46": {
+            "gameType": "RLTJSlot",
+            "promoMode": {
+                "Cosmobet_B": {
+                    "modeType": "RLTCosmobetJSlot",
+                    "gameIconName": "46-Cosmobet"
+                },
+                "Fastbet_B": {
+                    "modeType": "RLTFastbetJSlot",
+                    "gameIconName": "46-Fastbet"
+                }
+            }
+        },
+        "47": {
+            "gameType": "Roulette",
+            "isThirdPartyConfigured": true,
+            "isHistoryModeEnabled": true,
+            "isMultiplayer": true,
+            "promoMode": {
+                "AmusnetOne_B": {
+                    "modeType": "AmusnetOne_B",
+                    "gameIconName": "47",
+                    "gameUrl": "/games/live-casino-games/Roulette/index.html",
+                    "imageURL": {
+                        "placeholder": "./third-party-configured-games/47/icons/placeholder.jpg?v=1",
+                        "tall": "./third-party-configured-games/47/icons/tall.jpg?v=1",
+                        "small": "./third-party-configured-games/47/icons/small.jpg?v=1"
+                    }
+                },
+                "AmusnetTwo_B": {
+                    "modeType": "AmusnetTwo_B",
+                    "gameIconName": "47",
+                    "gameUrl": "/games/live-casino-games/Roulette/index.html",
+                    "imageURL": {
+                        "placeholder": "./third-party-configured-games/47/icons/placeholder.jpg?v=1",
+                        "tall": "./third-party-configured-games/47/icons/tall.jpg?v=1",
+                        "small": "./third-party-configured-games/47/icons/small.jpg?v=1"
+                    }
+                },
+                "BetArabia_B": {
+                    "modeType": "BetArabia_B",
+                    "gameIconName": "47-Betarabia",
+                    "gameUrl": "/games/live-casino-games/Roulette/index.html",
+                    "imageURL": {
+                        "placeholder": "./third-party-configured-games/47/icons/placeholder.jpg?v=1",
+                        "tall": "./third-party-configured-games/47/icons/tall.jpg?v=1",
+                        "small": "./third-party-configured-games/47/icons/small.jpg?v=1"
+                    }
+                }
+            },
+            "imageURL": {
+                "placeholder": "./third-party-configured-games/47/icons/placeholder.jpg?v=1",
+                "tall": "./third-party-configured-games/47/icons/tall.jpg?v=1",
+                "small": "./third-party-configured-games/47/icons/small.jpg?v=1"
+            },
+            "gameUrl": "/games/live-casino-games/Roulette/index.html"
+        },
+        "49": {
+            "gameType": "Roulette"
+        },
+        "200": {
+            "gameType": "LottoExpress"
+        },
+        "201": {
+            "gameType": "Keno",
+            "promoMode": {
+                "Legacy": {
+                    "modeType": "Keno",
+                    "engine": "LegacyBurningKenoEngine",
+                    "resolutionType": "S",
+                    "gameIconName": "201"
+                }
+            }
+        },
+        "208": {
+            "gameType": "Keno",
+            "promoMode": {
+                "Legacy": {
+                    "modeType": "Keno",
+                    "engine": "LegacyBurningKenoEngine",
+                    "resolutionType": "S",
+                    "gameIconName": "208"
+                }
+            }
+        },
+        "210": {
+            "gameType": "HotRacing"
+        },
+        "211": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "212": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "213": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "214": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "215": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "216": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "218": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "219": {
+            "gameType": "HotRacing",
+            "resolutionType": "Ms"
+        },
+        "375": {
+            "gameType": "TTBBJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "400": {
+            "gameType": "BODJSlot"
+        },
+        "401": {
+            "gameType": "SOSJSlot"
+        },
+        "402": {
+            "gameType": "DPJSlot",
+            "usingSingleCodeBase": true,
+            "promoMode": {
+                "PameStoixima": {
+                    "modeType": "PameStoixima",
+                    "gameIconName": "402",
+                    "shouldUseCommonResources": true
+                },
+                "WorldCup": {
+                    "modeType": "WorldCup",
+                    "gameIconName": "402-worldcup",
+                    "shouldUseCommonResources": true
+                },
+                "Stoichkov": {
+                    "modeType": "Stoichkov",
+                    "gameIconName": "402-stoichkov",
+                    "shouldUseCommonResources": true
+                },
+                "Codere": {
+                    "modeType": "Codere",
+                    "gameIconName": "402-codere",
+                    "shouldUseCommonResources": true
+                },
+                "ValentineDP_N": {
+                    "modeType": "Valentine",
+                    "gameIconName": "402-Valentine",
+                    "shouldUseCommonResources": true
+                }
+            },
+            "resolutionType": "M"
+        },
+        "403": {
+            "gameType": "FRDJSlot"
+        },
+        "404": {
+            "gameType": "MSPJSlot"
+        },
+        "405": {
+            "gameType": "CPJSlot",
+            "promoMode": {
+                "Bgame": {
+                    "modeType": "Bgame",
+                    "gameIconName": "405-bgame",
+                    "shouldUseCommonResources": true
+                },
+                "Novibet": {
+                    "modeType": "Novibet",
+                    "gameIconName": "405-Novibet",
+                    "shouldUseCommonResources": true
+                },
+                "Tipobet": {
+                    "modeType": "Tipobet",
+                    "gameIconName": "405-Tipobet",
+                    "shouldUseCommonResources": true
+                },
+                "Totogaming": {
+                    "modeType": "Totogaming",
+                    "gameIconName": "405-totogaming",
+                    "shouldUseCommonResources": true
+                },
+                "Galabet": {
+                    "modeType": "Galabet",
+                    "gameIconName": "405-Galabet",
+                    "shouldUseCommonResources": true
+                },
+                "Mozzartbet": {
+                    "modeType": "Mozzartbet",
+                    "gameIconName": "405-mozzartbet",
+                    "shouldUseCommonResources": true
+                },
+                "PSK": {
+                    "engine": "CandyPalaceSlot",
+                    "resolutionType": "S",
+                    "modeType": "CPPSKJSlot",
+                    "gameIconName": "405-psk"
+                },
+                "Grandpashabet": {
+                    "modeType": "Grandpashabet",
+                    "gameIconName": "405-Grandpashabet",
+                    "shouldUseCommonResources": true
+                },
+                "MyCasino": {
+                    "modeType": "MyCasino",
+                    "gameIconName": "405-mycasino",
+                    "shouldUseCommonResources": true
+                },
+                "VolcanobetCP": {
+                    "modeType": "Volcanobet",
+                    "gameIconName": "405-Volcanobet",
+                    "shouldUseCommonResources": true
+                },
+                "Restbet": {
+                    "modeType": "Restbet",
+                    "gameIconName": "405-Restbet",
+                    "shouldUseCommonResources": true
+                },
+                "Cratosroyalbet": {
+                    "modeType": "Cratosroyalbet",
+                    "gameIconName": "405-Cratosroyalbet",
+                    "shouldUseCommonResources": true
+                },
+                "Dumanbet": {
+                    "modeType": "Dumanbet",
+                    "gameIconName": "405-Dumanbet",
+                    "shouldUseCommonResources": true
+                },
+                "Favbet": {
+                    "modeType": "Favbet",
+                    "gameIconName": "405-Favbet",
+                    "shouldUseCommonResources": true
+                },
+                "Betvole": {
+                    "modeType": "Betvole",
+                    "gameIconName": "405-Betvole",
+                    "shouldUseCommonResources": true
+                },
+                "Betgit": {
+                    "modeType": "Betgit",
+                    "gameIconName": "405-Betgit",
+                    "shouldUseCommonResources": true
+                },
+                "Pokerdom": {
+                    "modeType": "Pokerdom",
+                    "gameIconName": "405-Pokerdom",
+                    "shouldUseCommonResources": true
+                },
+                "Synottip": {
+                    "modeType": "Synottip",
+                    "gameIconName": "405-Synottip",
+                    "shouldUseCommonResources": true
+                },
+                "Betarabia": {
+                    "modeType": "Betarabia",
+                    "gameIconName": "405-Betarabia",
+                    "shouldUseCommonResources": true
+                },
+                "Betkanyon": {
+                    "modeType": "Betkanyon",
+                    "gameIconName": "405-Betkanyon",
+                    "shouldUseCommonResources": true
+                },
+                "Bahsegel": {
+                    "modeType": "Bahsegel",
+                    "gameIconName": "405-Bahsegel",
+                    "shouldUseCommonResources": true
+                },
+                "Madridbet": {
+                    "modeType": "Madridbet",
+                    "gameIconName": "405-Madridbet",
+                    "shouldUseCommonResources": true
+                },
+                "Betoffice": {
+                    "modeType": "Betoffice",
+                    "gameIconName": "405-Betoffice",
+                    "shouldUseCommonResources": true
+                },
+                "Biabet": {
+                    "modeType": "Biabet",
+                    "gameIconName": "405-Biabet",
+                    "shouldUseCommonResources": true
+                },
+                "Vaycasino": {
+                    "modeType": "Vaycasino",
+                    "gameIconName": "405-Vaycasino",
+                    "shouldUseCommonResources": true
+                },
+                "Ganobet": {
+                    "modeType": "Ganobet",
+                    "gameIconName": "405-Ganobet",
+                    "shouldUseCommonResources": true
+                },
+                "Jojobet": {
+                    "engine": "CandyPalaceSlot",
+                    "resolutionType": "S",
+                    "modeType": "CPJojobetJSlot",
+                    "gameIconName": "621-Jojobet"
+                },
+                "Betebet": {
+                    "modeType": "Betebet",
+                    "gameIconName": "405-Betebet",
+                    "shouldUseCommonResources": true
+                },
+                "Jasminbet": {
+                    "modeType": "Jasminbet",
+                    "gameIconName": "405-Jasminbet",
+                    "shouldUseCommonResources": true
+                },
+                "Interbahis": {
+                    "modeType": "Interbahis",
+                    "gameIconName": "405-Interbahis",
+                    "shouldUseCommonResources": true
+                },
+                "Levant": {
+                    "modeType": "Levant",
+                    "gameIconName": "405-Levant",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "406": {
+            "gameType": "EXDJSlot"
+        },
+        "407": {
+            "gameType": "FRTJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "408": {
+            "gameType": "FLDJSlot"
+        },
+        "409": {
+            "gameType": "TNDJSlot"
+        },
+        "410": {
+            "gameType": "BFJSlot",
+            "promoMode": {
+                "Alphawin": {
+                    "modeType": "Alphawin",
+                    "gameIconName": "410-alphawin",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "411": {
+            "gameType": "HDCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "Olybet": {
+                    "modeType": "Olybet",
+                    "gameIconName": "411-Olybet",
+                    "shouldUseCommonResources": true
+                },
+                "Lobbet": {
+                    "modeType": "Lobbet",
+                    "gameIconName": "411-lobbet",
+                    "shouldUseCommonResources": true
+                },
+                "Supercasino": {
+                    "modeType": "Supercasino",
+                    "gameIconName": "411-supercasino",
+                    "shouldUseCommonResources": true
+                },
+                "Goodwin": {
+                    "modeType": "Goodwin",
+                    "gameIconName": "411-goodwin",
+                    "shouldUseCommonResources": true
+                },
+                "Pamestoixima": {
+                    "modeType": "Pamestoixima",
+                    "gameIconName": "411-pamestoixima",
+                    "shouldUseCommonResources": true
+                },
+                "MaxBet": {
+                    "modeType": "MaxBet",
+                    "gameIconName": "411-MaxBet",
+                    "shouldUseCommonResources": true
+                },
+                "Esc": {
+                    "modeType": "Estorilsol",
+                    "gameIconName": "411-Estorilsol",
+                    "shouldUseCommonResources": true
+                },
+                "Inbet": {
+                    "modeType": "Inbet",
+                    "gameIconName": "411-Inbet",
+                    "shouldUseCommonResources": true
+                },
+                "Jalla": {
+                    "modeType": "Jalla",
+                    "gameIconName": "411-Jalla",
+                    "shouldUseCommonResources": true
+                },
+                "Betsafe": {
+                    "modeType": "Betsafe",
+                    "gameIconName": "411-betsafe",
+                    "shouldUseCommonResources": true
+                },
+                "MaltCasino": {
+                    "modeType": "MaltCasino",
+                    "gameIconName": "411-MaltCasino",
+                    "shouldUseCommonResources": true
+                },
+                "BetAndreas": {
+                    "modeType": "BetAndreas",
+                    "gameIconName": "411-BetAndreas",
+                    "shouldUseCommonResources": true
+                },
+                "MyCasino": {
+                    "modeType": "MyCasino",
+                    "gameIconName": "411-myCasino",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "412": {
+            "gameType": "CTRJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "CREEJSlotOnlyForCertificationsPurpose": {
+                    "engine": "CocktailRushSlot",
+                    "modeType": "CREEJSlot",
+                    "resolutionType": "S",
+                    "gameIconName": "487",
+                    "shouldUseCommonResources": false
+                },
+                "BetPlay_N": {
+                    "modeType": "BetPlay",
+                    "gameIconName": "412-Melissa-Martinez",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "413": {
+            "gameType": "ETJSlot"
+        },
+        "414": {
+            "gameType": "RFJSlot"
+        },
+        "416": {
+            "gameType": "GFJSlot"
+        },
+        "417": {
+            "gameType": "FNGJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "GermaniaSport": {
+                    "modeType": "GermaniaSport",
+                    "gameIconName": "417-Germania",
+                    "shouldUseCommonResources": true
+                },
+                "Volcanobet": {
+                    "modeType": "Volcanobet",
+                    "gameIconName": "417-volcanobet",
+                    "shouldUseCommonResources": true
+                },
+                "Winmasters": {
+                    "modeType": "Winmasters",
+                    "gameIconName": "417-Winmasters",
+                    "shouldUseCommonResources": true
+                },
+                "7Bet": {
+                    "modeType": "7Bet",
+                    "gameIconName": "417-7Bet",
+                    "shouldUseCommonResources": true
+                },
+                "ApuestaTotal": {
+                    "modeType": "ApuestaTotal",
+                    "gameIconName": "417-ApuestaTotal",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "418": {
+            "gameType": "TGDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "DiceEdition": {
+                    "modeType": "DiceEdition",
+                    "gameIconName": "418-diceEdition",
+                    "shouldUseCommonResources": true
+                },
+                "Oria": {
+                    "modeType": "Oria",
+                    "gameIconName": "418-Oria",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "420": {
+            "gameType": "GAFJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "421": {
+            "gameType": "TSEHJSlot"
+        },
+        "422": {
+            "gameType": "DBJSlot",
+            "usingSingleCodeBase": true
+        },
+        "424": {
+            "gameType": "LTHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "425": {
+            "gameType": "DOWJSlot"
+        },
+        "426": {
+            "gameType": "FPHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "isHistoryModeEnabled": false,
+                "Onwin": {
+                    "modeType": "Onwin",
+                    "gameIconName": "426-Onwin",
+                    "shouldUseCommonResources": true
+                },
+                "Circus": {
+                    "modeType": "Circus",
+                    "gameIconName": "426-Circus",
+                    "shouldUseCommonResources": true
+                },
+                "Netbet": {
+                    "modeType": "Netbet",
+                    "gameIconName": "426-Netbet",
+                    "shouldUseCommonResources": true
+                },
+                "Slotoking": {
+                    "modeType": "Slotoking",
+                    "gameIconName": "426-Slotoking",
+                    "shouldUseCommonResources": true
+                },
+                "Betwoon": {
+                    "modeType": "Betwoon",
+                    "gameIconName": "426-Betwoon",
+                    "shouldUseCommonResources": true
+                },
+                "Perabet": {
+                    "modeType": "Perabet",
+                    "gameIconName": "426-Perabet",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "427": {
+            "gameType": "TBFJSlot",
+            "promoMode": {
+                "Sesame": {
+                    "modeType": "Sesame",
+                    "gameIconName": "427-Sesame",
+                    "shouldUseCommonResources": true
+                },
+                "Betsson": {
+                    "modeType": "Betsson",
+                    "gameIconName": "427-Betsson",
+                    "shouldUseCommonResources": true,
+                    "shouldUseOwnPaytableHTML": true
+                }
+            }
+        },
+        "428": {
+            "gameType": "FBFJSlot"
+        },
+        "430": {
+            "gameType": "GACJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "431": {
+            "gameType": "PHMJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "432": {
+            "gameType": "FHSRJSlot"
+        },
+        "433": {
+            "gameType": "BLDJSlot"
+        },
+        "434": {
+            "gameType": "HPHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "Ninjacasino": {
+                    "modeType": "Ninjacasino",
+                    "gameIconName": "434-Ninjacasino",
+                    "shouldUseCommonResources": true
+                },
+                "ArenaCasino": {
+                    "modeType": "ArenaCasino",
+                    "gameIconName": "434",
+                    "shouldUseCommonResources": true
+                },
+                "BetClic": {
+                    "modeType": "BetClic",
+                    "gameIconName": "434-Betclic",
+                    "shouldUseCommonResources": true
+                },
+                "Hititbet": {
+                    "modeType": "Hititbet",
+                    "gameIconName": "434-Hititbet",
+                    "shouldUseCommonResources": true
+                },
+                "AdmiralBet": {
+                    "modeType": "AdmiralBet",
+                    "gameIconName": "434-AdmiralBet",
+                    "shouldUseCommonResources": true
+                },
+                "Klondaika": {
+                    "modeType": "Klondaika",
+                    "gameIconName": "434-Klondaika",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "435": {
+            "gameType": "TPHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {}
+        },
+        "437": {
+            "gameType": "DDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "438": {
+            "gameType": "DPLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "439": {
+            "gameType": "DDOJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "440": {
+            "gameType": "PHSJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "441": {
+            "gameType": "HBFJSlot"
+        },
+        "442": {
+            "gameType": "CADJSlot"
+        },
+        "443": {
+            "gameType": "AFJSlot"
+        },
+        "444": {
+            "gameType": "DSWJSlot"
+        },
+        "445": {
+            "gameType": "FBFSJSlot",
+            "usingSingleCodeBase": true
+        },
+        "446": {
+            "gameType": "EXCJSlot",
+            "promoMode": {
+                "BetConstruct": {
+                    "modeType": "BetConstruct",
+                    "gameIconName": "446-Betconstruct",
+                    "shouldUseCommonResources": true
+                },
+                "Untold": {
+                    "modeType": "Untold",
+                    "gameIconName": "446-untold",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "447": {
+            "gameType": "EFJSlot"
+        },
+        "449": {
+            "gameType": "AOGJSlot"
+        },
+        "450": {
+            "gameType": "RCHDJSlot"
+        },
+        "451": {
+            "gameType": "FGHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "452": {
+            "gameType": "KMTJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "453": {
+            "gameType": "SPRJSlot",
+            "usingSingleCodeBase": true
+        },
+        "454": {
+            "gameType": "DWJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "455": {
+            "gameType": "CNDJSlot",
+            "promoMode": {
+                "Peppermill": {
+                    "modeType": "Peppermill",
+                    "gameIconName": "455-Peppermill",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "456": {
+            "gameType": "TUDJSlot"
+        },
+        "457": {
+            "gameType": "AZDJSlot"
+        },
+        "458": {
+            "gameType": "BFSEJSlot",
+            "assetsPath": "410",
+            "promoMode": {
+                "Alphawin_B": {
+                    "modeType": "Alphawin",
+                    "gameIconName": "410-alphawin",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "459": {
+            "gameType": "CLIJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "460": {
+            "gameType": "BMJSlot"
+        },
+        "461": {
+            "gameType": "VBJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "VampireBeast": {
+                    "modeType": "VampireBeast",
+                    "gameIconName": "461-VampireBeast",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "462": {
+            "gameType": "TBFSEJSlot",
+            "assetsPath": "427",
+            "promoMode": {
+                "Sesame_B": {
+                    "modeType": "Sesame",
+                    "gameIconName": "427-Sesame",
+                    "shouldUseCommonResources": true
+                },
+                "Betsson_B": {
+                    "modeType": "Betsson",
+                    "gameIconName": "427-Betsson",
+                    "shouldUseCommonResources": true,
+                    "shouldUseOwnPaytableHTML": true
+                }
+            }
+        },
+        "463": {
+            "gameType": "SOCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "464": {
+            "gameType": "OSDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "465": {
+            "gameType": "TGCSEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "gameIconName": "592-Upscale",
+            "assetsPath": "592",
+            "promoMode": {
+                "Solverde_B": {
+                    "modeType": "Solverde",
+                    "gameIconName": "592-Solverde",
+                    "shouldUseCommonResources": true
+                },
+                "Totogaming_B": {
+                    "modeType": "Totogaming",
+                    "gameIconName": "592-Totogaming",
+                    "shouldUseCommonResources": true
+                },
+                "Palmsbet_B": {
+                    "modeType": "Palmsbet",
+                    "gameIconName": "592-PalmsBet",
+                    "shouldUseCommonResources": true
+                },
+                "Efbet_B": {
+                    "modeType": "Efbet",
+                    "gameIconName": "592-efbet",
+                    "shouldUseCommonResources": true
+                },
+                "CasinoUA_B": {
+                    "modeType": "CasinoUA",
+                    "gameIconName": "592-CasinoUA",
+                    "shouldUseCommonResources": true
+                },
+                "ChristmasTGC_B": {
+                    "modeType": "Christmas",
+                    "gameIconName": "622",
+                    "shouldUseCommonResources": true
+                },
+                "Vbet_B": {
+                    "modeType": "Vbet",
+                    "gameIconName": "592-Vbet",
+                    "shouldUseCommonResources": true
+                },
+                "Sekabet_B": {
+                    "modeType": "Sekabet",
+                    "gameIconName": "592-Sekabet",
+                    "shouldUseCommonResources": true
+                },
+                "Tipobet_B": {
+                    "modeType": "Tipobet",
+                    "gameIconName": "592-Tipobet",
+                    "shouldUseCommonResources": true
+                },
+                "Stoiximan_B": {
+                    "modeType": "Stoiximan",
+                    "gameIconName": "592-Stoiximan",
+                    "shouldUseCommonResources": true
+                },
+                "Bwin_B": {
+                    "modeType": "Bwin",
+                    "gameIconName": "592-Bwin",
+                    "shouldUseCommonResources": true
+                },
+                "Soccerbet_B": {
+                    "modeType": "Soccerbet",
+                    "gameIconName": "592-Soccerbet",
+                    "shouldUseCommonResources": true
+                },
+                "Grandpashabet_B": {
+                    "modeType": "Grandpashabet",
+                    "gameIconName": "592-Grandpashabet",
+                    "shouldUseCommonResources": true
+                },
+                "Snai_B": {
+                    "modeType": "Snai",
+                    "gameIconName": "592-Snai",
+                    "shouldUseCommonResources": true
+                },
+                "Casino777_B": {
+                    "modeType": "Casino777",
+                    "gameIconName": "592-Casino777",
+                    "shouldUseCommonResources": true
+                },
+                "Topsport_B": {
+                    "modeType": "Topsport",
+                    "gameIconName": "592-TopSport",
+                    "shouldUseCommonResources": true
+                },
+                "Optibet_B": {
+                    "modeType": "Optibet",
+                    "gameIconName": "592-Optibet",
+                    "shouldUseCommonResources": true
+                },
+                "Imajbet_B": {
+                    "modeType": "Imajbet",
+                    "gameIconName": "592-Imajbet",
+                    "shouldUseCommonResources": true
+                },
+                "Codere_B": {
+                    "modeType": "Codere",
+                    "gameIconName": "592-Codere",
+                    "shouldUseCommonResources": true
+                },
+                "Cosmolot_B": {
+                    "modeType": "Cosmolot",
+                    "gameIconName": "592-Cosmolot",
+                    "shouldUseCommonResources": true
+                },
+                "Princess_B": {
+                    "modeType": "Princess",
+                    "gameIconName": "592-Princess",
+                    "shouldUseCommonResources": true
+                },
+                "BetClic_B": {
+                    "modeType": "BetClic",
+                    "gameIconName": "592-Betclic",
+                    "shouldUseCommonResources": true
+                },
+                "Betera_B": {
+                    "modeType": "Betera",
+                    "gameIconName": "592-Betera",
+                    "shouldUseCommonResources": true
+                },
+                "PlayUzu_B": {
+                    "modeType": "PlayUzu",
+                    "gameIconName": "592-PlayUzu",
+                    "shouldUseCommonResources": true
+                },
+                "Mostbet_B": {
+                    "modeType": "Mostbet",
+                    "gameIconName": "592-Mostbet",
+                    "shouldUseCommonResources": true
+                },
+                "Senator_B": {
+                    "modeType": "Senator",
+                    "gameIconName": "592-Senator",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "467": {
+            "gameType": "WRDJSlot"
+        },
+        "468": {
+            "gameType": "FGCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "469": {
+            "gameType": "CPSEJSlot",
+            "assetsPath": "405",
+            "promoMode": {
+                "Bgame_B": {
+                    "modeType": "Bgame",
+                    "gameIconName": "405-bgame",
+                    "shouldUseCommonResources": true
+                },
+                "Novibet_B": {
+                    "modeType": "Novibet",
+                    "gameIconName": "405-Novibet",
+                    "shouldUseCommonResources": true
+                },
+                "Tipobet_B": {
+                    "modeType": "Tipobet",
+                    "gameIconName": "405-Tipobet",
+                    "shouldUseCommonResources": true
+                },
+                "Totogaming_B": {
+                    "modeType": "Totogaming",
+                    "gameIconName": "405-totogaming",
+                    "shouldUseCommonResources": true
+                },
+                "Galabet_B": {
+                    "modeType": "Galabet",
+                    "gameIconName": "405-Galabet",
+                    "shouldUseCommonResources": true
+                },
+                "Mozzartbet_B": {
+                    "modeType": "Mozzartbet",
+                    "gameIconName": "405-mozzartbet",
+                    "shouldUseCommonResources": true
+                },
+                "PSK_B": {
+                    "engine": "CandyPalaceSlot",
+                    "resolutionType": "S",
+                    "modeType": "CPPSKJSlot",
+                    "gameIconName": "405-psk"
+                },
+                "Grandpashabet_B": {
+                    "modeType": "Grandpashabet",
+                    "gameIconName": "405-Grandpashabet",
+                    "shouldUseCommonResources": true
+                },
+                "MyCasino_B": {
+                    "modeType": "MyCasino",
+                    "gameIconName": "405-mycasino",
+                    "shouldUseCommonResources": true
+                },
+                "VolcanobetCP_B": {
+                    "modeType": "Volcanobet",
+                    "gameIconName": "405-Volcanobet",
+                    "shouldUseCommonResources": true
+                },
+                "Restbet_B": {
+                    "modeType": "Restbet",
+                    "gameIconName": "405-Restbet",
+                    "shouldUseCommonResources": true
+                },
+                "Cratosroyalbet_B": {
+                    "modeType": "Cratosroyalbet",
+                    "gameIconName": "405-Cratosroyalbet",
+                    "shouldUseCommonResources": true
+                },
+                "Dumanbet_B": {
+                    "modeType": "Dumanbet",
+                    "gameIconName": "405-Dumanbet",
+                    "shouldUseCommonResources": true
+                },
+                "Favbet_B": {
+                    "modeType": "Favbet",
+                    "gameIconName": "405-Favbet",
+                    "shouldUseCommonResources": true
+                },
+                "Betvole_B": {
+                    "modeType": "Betvole",
+                    "gameIconName": "405-Betvole",
+                    "shouldUseCommonResources": true
+                },
+                "Betgit_B": {
+                    "modeType": "Betgit",
+                    "gameIconName": "405-Betgit",
+                    "shouldUseCommonResources": true
+                },
+                "Pokerdom_B": {
+                    "modeType": "Pokerdom",
+                    "gameIconName": "405-Pokerdom",
+                    "shouldUseCommonResources": true
+                },
+                "Synottip_B": {
+                    "modeType": "Synottip",
+                    "gameIconName": "405-Synottip",
+                    "shouldUseCommonResources": true
+                },
+                "Betarabia_B": {
+                    "modeType": "Betarabia",
+                    "gameIconName": "405-Betarabia",
+                    "shouldUseCommonResources": true
+                },
+                "Betkanyon_B": {
+                    "modeType": "Betkanyon",
+                    "gameIconName": "405-Betkanyon",
+                    "shouldUseCommonResources": true
+                },
+                "Bahsegel_B": {
+                    "modeType": "Bahsegel",
+                    "gameIconName": "405-Bahsegel",
+                    "shouldUseCommonResources": true
+                },
+                "Madridbet_B": {
+                    "modeType": "Madridbet",
+                    "gameIconName": "405-Madridbet",
+                    "shouldUseCommonResources": true
+                },
+                "Gorabet_B": {
+                    "modeType": "Gorabet",
+                    "gameIconName": "405-Gorabet",
+                    "shouldUseCommonResources": true
+                },
+                "Betoffice_B": {
+                    "modeType": "Betoffice",
+                    "gameIconName": "405-Betoffice",
+                    "shouldUseCommonResources": true
+                },
+                "Biabet_B": {
+                    "modeType": "Biabet",
+                    "gameIconName": "405-Biabet",
+                    "shouldUseCommonResources": true
+                },
+                "Vaycasino_B": {
+                    "modeType": "Vaycasino",
+                    "gameIconName": "405-Vaycasino",
+                    "shouldUseCommonResources": true
+                },
+                "Ganobet_B": {
+                    "modeType": "Ganobet",
+                    "gameIconName": "405-Ganobet",
+                    "shouldUseCommonResources": true
+                },
+                "Jojobet_B": {
+                    "modeType": "Jojobet",
+                    "gameIconName": "621-Jojobet",
+                    "shouldUseCommonResources": true
+                },
+                "Betebet": {
+                    "modeType": "Betebet",
+                    "gameIconName": "405-Betebet",
+                    "shouldUseCommonResources": true
+                },
+                "Jasminbet_B": {
+                    "modeType": "Jasminbet",
+                    "gameIconName": "405-Jasminbet",
+                    "shouldUseCommonResources": true
+                },
+                "Interbahis_B": {
+                    "modeType": "Interbahis",
+                    "gameIconName": "405-Interbahis",
+                    "shouldUseCommonResources": true
+                },
+                "Fonbet": {
+                    "modeType": "Fonbet",
+                    "gameIconName": "405-Fonbet",
+                    "shouldUseCommonResources": true
+                },
+                "Levant_B": {
+                    "modeType": "Levant",
+                    "gameIconName": "405-Levant",
+                    "shouldUseCommonResources": true
+                },
+                "Kladionica_B": {
+                    "modeType": "Kladionica",
+                    "gameIconName": "405-Kladionica",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "470": {
+            "gameType": "HGCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "471": {
+            "gameType": "FNGDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "472": {
+            "gameType": "HDCSEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "411",
+            "promoMode": {
+                "Olybet_B": {
+                    "modeType": "Olybet",
+                    "gameIconName": "411-Olybet",
+                    "shouldUseCommonResources": true
+                },
+                "Lobbet_B": {
+                    "modeType": "Lobbet",
+                    "gameIconName": "411-lobbet",
+                    "shouldUseCommonResources": true
+                },
+                "Supercasino_B": {
+                    "modeType": "Supercasino",
+                    "gameIconName": "411-supercasino",
+                    "shouldUseCommonResources": true
+                },
+                "Goodwin_B": {
+                    "modeType": "Goodwin",
+                    "gameIconName": "411-goodwin",
+                    "shouldUseCommonResources": true
+                },
+                "Pamestoixima_B": {
+                    "modeType": "Pamestoixima",
+                    "gameIconName": "411-pamestoixima",
+                    "shouldUseCommonResources": true
+                },
+                "Inbet_B": {
+                    "modeType": "Inbet",
+                    "gameIconName": "411-Inbet",
+                    "shouldUseCommonResources": true
+                },
+                "Esc_B": {
+                    "modeType": "Estorilsol",
+                    "gameIconName": "411-Estorilsol",
+                    "shouldUseCommonResources": true
+                },
+                "MaxBet_B": {
+                    "modeType": "MaxBet",
+                    "gameIconName": "411-MaxBet",
+                    "shouldUseCommonResources": true
+                },
+                "Jalla_B": {
+                    "modeType": "Jalla",
+                    "gameIconName": "411-Jalla",
+                    "shouldUseCommonResources": true
+                },
+                "Betsafe_B": {
+                    "modeType": "Betsafe",
+                    "gameIconName": "411-betsafe",
+                    "shouldUseCommonResources": true
+                },
+                "MaltCasino_B": {
+                    "modeType": "MaltCasino",
+                    "gameIconName": "411-MaltCasino",
+                    "shouldUseCommonResources": true
+                },
+                "BetAndreas_B": {
+                    "modeType": "BetAndreas",
+                    "gameIconName": "411-BetAndreas",
+                    "shouldUseCommonResources": true
+                },
+                "MyCasino_B": {
+                    "modeType": "MyCasino",
+                    "gameIconName": "411-myCasino",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "473": {
+            "gameType": "FNGSEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "417",
+            "promoMode": {
+                "GermaniaSport_B": {
+                    "modeType": "GermaniaSport",
+                    "gameIconName": "417-Germania",
+                    "shouldUseCommonResources": true
+                },
+                "Volcanobet_B": {
+                    "modeType": "Volcanobet",
+                    "gameIconName": "417-volcanobet",
+                    "shouldUseCommonResources": true
+                },
+                "Winmasters_B": {
+                    "modeType": "Winmasters",
+                    "gameIconName": "417-Winmasters",
+                    "shouldUseCommonResources": true
+                },
+                "7Bet_B": {
+                    "modeType": "7Bet",
+                    "gameIconName": "417-7Bet",
+                    "shouldUseCommonResources": true
+                },
+                "ApuestaTotal_B": {
+                    "modeType": "ApuestaTotal",
+                    "gameIconName": "417-ApuestaTotal",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "474": {
+            "gameType": "FPHSEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "426",
+            "promoMode": {
+                "Onwin_B": {
+                    "modeType": "Onwin",
+                    "gameIconName": "426-Onwin",
+                    "shouldUseCommonResources": true
+                },
+                "Circus_B": {
+                    "modeType": "Circus",
+                    "gameIconName": "426-Circus",
+                    "shouldUseCommonResources": true
+                },
+                "Netbet_B": {
+                    "modeType": "Netbet",
+                    "gameIconName": "426-Netbet",
+                    "shouldUseCommonResources": true
+                },
+                "Slotoking_B": {
+                    "modeType": "Slotoking",
+                    "gameIconName": "426-Slotoking",
+                    "shouldUseCommonResources": true
+                },
+                "Betwoon_B": {
+                    "modeType": "Betwoon",
+                    "gameIconName": "426-Betwoon",
+                    "shouldUseCommonResources": true
+                },
+                "Perabet_B": {
+                    "modeType": "Perabet",
+                    "gameIconName": "426-Perabet",
+                    "shouldUseCommonResources": true
+                },
+                "Betvole_B": {
+                    "modeType": "Betvole",
+                    "gameIconName": "426-Betvole",
+                    "shouldUseCommonResources": true
+                },
+                "Betcio_B": {
+                    "modeType": "Betcio",
+                    "gameIconName": "426-Betcio",
+                    "shouldUseCommonResources": true
+                },
+                "KingRoyal": {
+                    "modeType": "KingRoyal",
+                    "gameIconName": "426-KingRoyal",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "475": {
+            "gameType": "STEJSlot"
+        },
+        "476": {
+            "gameType": "TPHDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "477": {
+            "gameType": "FPHDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "FPHD_Cert": {
+                    "modeType": "FPHDJSlot",
+                    "gameIconName": "477-cert"
+                }
+            }
+        },
+        "478": {
+            "gameType": "HPHDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "HPHD_Cert": {
+                    "modeType": "HPHDJSlot",
+                    "gameIconName": "478-cert"
+                },
+                "GoldenPalace": {
+                    "modeType": "GoldenPalace",
+                    "gameIconName": "478-GoldenPalace",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "479": {
+            "gameType": "WTRJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "480": {
+            "gameType": "SNCJSlot"
+        },
+        "481": {
+            "gameType": "EXCSEJSlot",
+            "assetsPath": "446",
+            "promoMode": {
+                "BetConstruct_B": {
+                    "modeType": "BetConstruct",
+                    "gameIconName": "446-Betconstruct",
+                    "shouldUseCommonResources": true
+                },
+                "Alphawin_B": {
+                    "modeType": "Alphawin",
+                    "gameIconName": "446-Alphawin",
+                    "shouldUseCommonResources": true
+                },
+                "Untold_B": {
+                    "modeType": "Untold",
+                    "gameIconName": "446-untold",
+                    "shouldUseCommonResources": true
+                },
+                "Betsson": {
+                    "modeType": "Betsson",
+                    "gameIconName": "446-Betsson",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "482": {
+            "gameType": "GLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "483": {
+            "gameType": "BGCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "484": {
+            "gameType": "DVJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "485": {
+            "gameType": "FGDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "486": {
+            "gameType": "CRDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "487": {
+            "gameType": "CREEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "488": {
+            "gameType": "TGCRFJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "489": {
+            "gameType": "DPVJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "490": {
+            "gameType": "FVPHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "491": {
+            "gameType": "TNPHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "492": {
+            "gameType": "ECCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "493": {
+            "gameType": "TLWJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "495": {
+            "gameType": "DPFEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "496": {
+            "gameType": "FVDPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "497": {
+            "gameType": "TDPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "498": {
+            "gameType": "FDPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "499": {
+            "gameType": "BFLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms"
+        },
+        "500": {
+            "gameType": "RLTJPlusSlot",
+            "mobileVariant": "SLOT_ROULETTE_MOBILE"
+        },
+        "501": {
+            "gameType": "FMJSlot"
+        },
+        "502": {
+            "gameType": "MPJSlot"
+        },
+        "504": {
+            "gameType": "RMJSlot"
+        },
+        "505": {
+            "gameType": "WTJSlot"
+        },
+        "506": {
+            "gameType": "CHJSlot",
+            "promoMode": {
+                "ChristmasCH": {
+                    "modeType": "CHCJSlot",
+                    "gameIconName": "616",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "508": {
+            "gameType": "DGRJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "509": {
+            "gameType": "FDJSlot"
+        },
+        "510": {
+            "gameType": "LRJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "511": {
+            "gameType": "AGJSlot"
+        },
+        "512": {
+            "gameType": "QORJSlot"
+        },
+        "513": {
+            "gameType": "TBJJSlot"
+        },
+        "514": {
+            "gameType": "CIJSlot"
+        },
+        "515": {
+            "gameType": "LADJSlot"
+        },
+        "516": {
+            "gameType": "MLADJSlot"
+        },
+        "518": {
+            "gameType": "CRBJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "520": {
+            "gameType": "ARJSlot"
+        },
+        "521": {
+            "gameType": "CDJSlot",
+            "promoMode": {
+                "ChristmasCD": {
+                    "gameIconName": "615",
+                    "modeType": "CDCJSlot",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "522": {
+            "gameType": "ASJSlot"
+        },
+        "523": {
+            "gameType": "WHJSlot"
+        },
+        "525": {
+            "gameType": "BCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "527": {
+            "gameType": "HSHJSlot"
+        },
+        "528": {
+            "gameType": "TSFJSlot"
+        },
+        "529": {
+            "gameType": "FBHJSlot"
+        },
+        "530": {
+            "gameType": "TBHJSlot"
+        },
+        "531": {
+            "gameType": "FURJSlot"
+        },
+        "532": {
+            "gameType": "FBHTJSlot"
+        },
+        "533": {
+            "gameType": "TBHTJSlot"
+        },
+        "534": {
+            "gameType": "HSDJSlot"
+        },
+        "535": {
+            "gameType": "THSDJSlot"
+        },
+        "536": {
+            "gameType": "FBDJSlot"
+        },
+        "537": {
+            "gameType": "TBDJSlot"
+        },
+        "538": {
+            "gameType": "ROREQSlot"
+        },
+        "539": {
+            "gameType": "BHEQSlot"
+        },
+        "540": {
+            "gameType": "TSHEQSlot"
+        },
+        "541": {
+            "gameType": "HWEQSlot"
+        },
+        "542": {
+            "gameType": "CBEQSlot"
+        },
+        "543": {
+            "gameType": "ESEQSlot"
+        },
+        "544": {
+            "gameType": "TDHJSlot"
+        },
+        "545": {
+            "gameType": "FHNCJSlot",
+            "usingSingleCodeBase": true
+        },
+        "546": {
+            "gameType": "FLKJSlot"
+        },
+        "547": {
+            "gameType": "FMCJSlot"
+        },
+        "548": {
+            "gameType": "HBHJSlot"
+        },
+        "549": {
+            "gameType": "EOWJSlot"
+        },
+        "550": {
+            "gameType": "RLTJSlot",
+            "mobileVariant": "SLOT_ROULETTE_MOBILE"
+        },
+        "553": {
+            "gameType": "FGSJSlot"
+        },
+        "554": {
+            "gameType": "TJRJSlot"
+        },
+        "555": {
+            "gameType": "GTSJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "556": {
+            "gameType": "TSWJSlot"
+        },
+        "557": {
+            "gameType": "FJFJSlot"
+        },
+        "558": {
+            "gameType": "THBJSlot"
+        },
+        "559": {
+            "gameType": "TJDJSlot"
+        },
+        "560": {
+            "gameType": "SHDJSlot"
+        },
+        "561": {
+            "gameType": "FARJSlot"
+        },
+        "562": {
+            "gameType": "VNJSlot"
+        },
+        "563": {
+            "gameType": "FABJSlot"
+        },
+        "564": {
+            "gameType": "VWJSlot"
+        },
+        "565": {
+            "gameType": "BHSJSlot",
+            "usingSingleCodeBase": true
+        },
+        "566": {
+            "gameType": "FBHSJSlot",
+            "usingSingleCodeBase": true
+        },
+        "567": {
+            "gameType": "ADJSlot"
+        },
+        "568": {
+            "gameType": "FHEJSlot"
+        },
+        "569": {
+            "gameType": "FOKJSlot"
+        },
+        "570": {
+            "gameType": "EODJSlot"
+        },
+        "571": {
+            "gameType": "IVJSlot",
+            "usingSingleCodeBase": true
+        },
+        "572": {
+            "gameType": "RLJSlot",
+            "usingSingleCodeBase": true
+        },
+        "573": {
+            "gameType": "LWJSlot"
+        },
+        "574": {
+            "gameType": "KHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "575": {
+            "gameType": "RCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "576": {
+            "gameType": "PQJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "577": {
+            "gameType": "MTJSlot"
+        },
+        "578": {
+            "gameType": "EPJSlot"
+        },
+        "579": {
+            "gameType": "DFJSlot"
+        },
+        "580": {
+            "gameType": "TSOATJSlot"
+        },
+        "581": {
+            "gameType": "TSBJSlot"
+        },
+        "582": {
+            "gameType": "BDEQSlot"
+        },
+        "583": {
+            "gameType": "EDEQSlot"
+        },
+        "584": {
+            "gameType": "BRDEQSlot"
+        },
+        "585": {
+            "gameType": "HWDEQSlot"
+        },
+        "586": {
+            "gameType": "DOREQSlot"
+        },
+        "587": {
+            "gameType": "TSDEQSlot"
+        },
+        "588": {
+            "gameType": "EDJSlot"
+        },
+        "589": {
+            "gameType": "BRDJSlot"
+        },
+        "590": {
+            "gameType": "HWDJSlot"
+        },
+        "591": {
+            "gameType": "RLTJPlusSlot",
+            "mobileVariant": "SLOT_ROULETTE_MOBILE"
+        },
+        "592": {
+            "gameType": "TGCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "gameIconName": "592-Upscale",
+            "promoMode": {
+                "Palmsbet": {
+                    "modeType": "Palmsbet",
+                    "gameIconName": "592-PalmsBet",
+                    "shouldUseCommonResources": true
+                },
+                "Efbet": {
+                    "modeType": "Efbet",
+                    "gameIconName": "592-efbet",
+                    "shouldUseCommonResources": true
+                },
+                "CasinoUA": {
+                    "modeType": "CasinoUA",
+                    "gameIconName": "592-CasinoUA",
+                    "shouldUseCommonResources": true
+                },
+                "ChristmasTGC_N": {
+                    "modeType": "Christmas",
+                    "gameIconName": "622",
+                    "shouldUseCommonResources": true
+                },
+                "Vbet": {
+                    "modeType": "Vbet",
+                    "gameIconName": "592-Vbet",
+                    "shouldUseCommonResources": true
+                },
+                "Sekabet": {
+                    "modeType": "Sekabet",
+                    "gameIconName": "592-Sekabet",
+                    "shouldUseCommonResources": true
+                },
+                "Tipobet": {
+                    "modeType": "Tipobet",
+                    "gameIconName": "592-Tipobet",
+                    "shouldUseCommonResources": true
+                },
+                "Stoiximan": {
+                    "modeType": "Stoiximan",
+                    "gameIconName": "592-Stoiximan",
+                    "shouldUseCommonResources": true
+                },
+                "Casino777": {
+                    "modeType": "Casino777",
+                    "gameIconName": "592-Casino777",
+                    "shouldUseCommonResources": true
+                },
+                "Soccerbet": {
+                    "modeType": "Soccerbet",
+                    "gameIconName": "592-Soccerbet",
+                    "shouldUseCommonResources": true
+                },
+                "Snai": {
+                    "modeType": "Snai",
+                    "gameIconName": "592-Snai",
+                    "shouldUseCommonResources": true
+                },
+                "Grandpashabet": {
+                    "modeType": "Grandpashabet",
+                    "gameIconName": "592-Grandpashabet",
+                    "shouldUseCommonResources": true
+                },
+                "Topsport": {
+                    "modeType": "Topsport",
+                    "gameIconName": "592-TopSport",
+                    "shouldUseCommonResources": true
+                },
+                "Optibet": {
+                    "modeType": "Optibet",
+                    "gameIconName": "592-Optibet",
+                    "shouldUseCommonResources": true
+                },
+                "Imajbet": {
+                    "modeType": "Imajbet",
+                    "gameIconName": "592-Imajbet",
+                    "shouldUseCommonResources": true
+                },
+                "Codere": {
+                    "modeType": "Codere",
+                    "gameIconName": "592-Codere",
+                    "shouldUseCommonResources": true
+                },
+                "Cosmolot": {
+                    "modeType": "Cosmolot",
+                    "gameIconName": "592-Cosmolot",
+                    "shouldUseCommonResources": true
+                },
+                "Princess": {
+                    "modeType": "Princess",
+                    "gameIconName": "592-Princess",
+                    "shouldUseCommonResources": true
+                },
+                "BetClic": {
+                    "modeType": "BetClic",
+                    "gameIconName": "592-Betclic",
+                    "shouldUseCommonResources": true
+                },
+                "Betera": {
+                    "modeType": "Betera",
+                    "gameIconName": "592-Betera",
+                    "shouldUseCommonResources": true
+                },
+                "PlayUzu": {
+                    "modeType": "PlayUzu",
+                    "gameIconName": "592-PlayUzu",
+                    "shouldUseCommonResources": true
+                },
+                "Bwin": {
+                    "modeType": "Bwin",
+                    "gameIconName": "592-Bwin",
+                    "shouldUseCommonResources": true
+                },
+                "Mostbet": {
+                    "modeType": "Mostbet",
+                    "gameIconName": "592-Mostbet",
+                    "shouldUseCommonResources": true
+                },
+                "Senator": {
+                    "modeType": "Senator",
+                    "gameIconName": "592-Senator",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "593": {
+            "gameType": "OSJSlot"
+        },
+        "594": {
+            "gameType": "BOJSlot"
+        },
+        "595": {
+            "gameType": "TFJSlot"
+        },
+        "596": {
+            "gameType": "VRJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "597": {
+            "gameType": "KMKJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "598": {
+            "gameType": "MGJSlot",
+            "usingSingleCodeBase": true
+        },
+        "599": {
+            "gameType": "ECJSlot"
+        },
+        "602": {
+            "gameType": "Blackjack"
+        },
+        "603": {
+            "gameType": "RLTJSlot",
+            "promoMode": {
+                "Galabet": {
+                    "modeType": "RLTGalabetJSlot",
+                    "gameIconName": "44-Galabet"
+                },
+                "BetConstruct": {
+                    "modeType": "RLTBetConstructJSlot",
+                    "gameIconName": "44-Betconstruct"
+                }
+            }
+        },
+        "604": {
+            "gameType": "RLTJSlot"
+        },
+        "605": {
+            "gameType": "RLTJSlot"
+        },
+        "606": {
+            "gameType": "TECJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "607": {
+            "gameType": "FECJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "608": {
+            "gameType": "TGHJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "609": {
+            "gameType": "FEXCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "610": {
+            "gameType": "HEXCJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "611": {
+            "gameType": "CRRJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "612": {
+            "gameType": "MDEJSlot"
+        },
+        "613": {
+            "gameType": "DRCJSlot",
+            "usingSingleCodeBase": true
+        },
+        "614": {
+            "gameType": "RDCJSlot",
+            "usingSingleCodeBase": true
+        },
+        "615": {
+            "gameType": "CDCJSlot"
+        },
+        "616": {
+            "gameType": "CHCJSlot"
+        },
+        "617": {
+            "gameType": "BOSJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms",
+            "shouldUseMobileResolutionOnDesktop": true
+        },
+        "619": {
+            "gameType": "EBFJSlot"
+        },
+        "620": {
+            "gameType": "EGHJSlot",
+            "usingSingleCodeBase": true
+        },
+        "621": {
+            "gameType": "CPCEJSlot"
+        },
+        "622": {
+            "gameType": "TGCCEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "623": {
+            "gameType": "FECSRJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "624": {
+            "gameType": "HAGJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "625": {
+            "gameType": "SNCDJSlot"
+        },
+        "626": {
+            "gameType": "WGJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms"
+        },
+        "627": {
+            "gameType": "AOGSRJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "628": {
+            "gameType": "CNDSEJSlot",
+            "assetsPath": "455",
+            "promoMode": {
+                "Peppermill_B": {
+                    "modeType": "Peppermill",
+                    "gameIconName": "455-Peppermill",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "629": {
+            "gameType": "TWGJSlot"
+        },
+        "630": {
+            "gameType": "HECSRJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "631": {
+            "gameType": "TPHSEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "435",
+            "promoMode": {}
+        },
+        "632": {
+            "gameType": "EXCDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "633": {
+            "gameType": "HPHSEJSlot",
+            "usingSingleCodeBase": true,
+            "assetsPath": "434",
+            "resolutionType": "M",
+            "promoMode": {
+                "ArenaCasino": {
+                    "modeType": "ArenaCasino",
+                    "gameIconName": "434-ArenaCasino",
+                    "shouldUseCommonResources": true
+                },
+                "Ninjacasino_B": {
+                    "modeType": "Ninjacasino",
+                    "gameIconName": "434-Ninjacasino",
+                    "shouldUseCommonResources": true
+                },
+                "BetClic_B": {
+                    "modeType": "BetClic",
+                    "gameIconName": "434-Betclic",
+                    "shouldUseCommonResources": true
+                },
+                "Hititbet_B": {
+                    "modeType": "Hititbet",
+                    "gameIconName": "434-Hititbet",
+                    "shouldUseCommonResources": true
+                },
+                "AdmiralBet_B": {
+                    "modeType": "AdmiralBet",
+                    "gameIconName": "434-AdmiralBet",
+                    "shouldUseCommonResources": true
+                },
+                "Klondaika_b": {
+                    "modeType": "Klondaika",
+                    "gameIconName": "434-Klondaika",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "635": {
+            "gameType": "WLJSlot"
+        },
+        "636": {
+            "gameType": "FGDIJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "637": {
+            "gameType": "HGDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "638": {
+            "gameType": "FBLDJSlot"
+        },
+        "639": {
+            "gameType": "FBDSRJSlot"
+        },
+        "640": {
+            "gameType": "KMDJSlot"
+        },
+        "641": {
+            "gameType": "TPBJSlot"
+        },
+        "645": {
+            "gameType": "SPLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "661": {
+            "gameType": "TVBJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "VampireBeast": {
+                    "modeType": "VampireBeast",
+                    "gameIconName": "661-VampireBeast",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "662": {
+            "gameType": "TWVBJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "promoMode": {
+                "VampireBeast": {
+                    "modeType": "VampireBeast",
+                    "gameIconName": "662-VampireBeast",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "663": {
+            "gameType": "DADJSlot"
+        },
+        "702": {
+            "gameType": "WJBingo",
+            "usingSingleCodeBase": true
+        },
+        "703": {
+            "gameType": "SuperbKeno",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms",
+            "promoMode": {
+                "Legacy": {
+                    "modeType": "SuperbKeno",
+                    "engine": "LegacySuperbKenoEngine",
+                    "resolutionType": "S",
+                    "gameIconName": "703"
+                }
+            }
+        },
+        "704": {
+            "gameType": "HotKeno",
+            "usingSingleCodeBase": true,
+            "resolutionType": "Ms",
+            "promoMode": {
+                "Legacy": {
+                    "modeType": "HotKeno",
+                    "engine": "LegacyHotKenoEngine",
+                    "resolutionType": "S",
+                    "gameIconName": "704"
+                }
+            }
+        },
+        "705": {
+            "gameType": "DPSEJSlot",
+            "usingSingleCodeBase": true,
+            "assetsPath": "402",
+            "promoMode": {
+                "PameStoixima_B": {
+                    "modeType": "PameStoixima",
+                    "gameIconName": "402-PameStoixima",
+                    "shouldUseCommonResources": true
+                },
+                "WorldCup_B": {
+                    "modeType": "WorldCup",
+                    "gameIconName": "402-worldcup",
+                    "shouldUseCommonResources": true
+                },
+                "Stoichkov_B": {
+                    "modeType": "Stoichkov",
+                    "gameIconName": "402-stoichkov",
+                    "shouldUseCommonResources": true
+                },
+                "Codere_B": {
+                    "modeType": "Codere",
+                    "gameIconName": "402-codere",
+                    "shouldUseCommonResources": true
+                },
+                "ValentineDP_B": {
+                    "modeType": "Valentine",
+                    "gameIconName": "402-Valentine",
+                    "shouldUseCommonResources": true
+                }
+            },
+            "resolutionType": "M"
+        },
+        "777": {
+            "gameType": "ECDJSlot"
+        },
+        "801": {
+            "gameType": "BHJSlot"
+        },
+        "802": {
+            "gameType": "UHJSlot"
+        },
+        "803": {
+            "gameType": "TSHJSlot"
+        },
+        "804": {
+            "gameType": "FSHJSlot"
+        },
+        "805": {
+            "gameType": "FHJSlot"
+        },
+        "806": {
+            "gameType": "RORJSlot"
+        },
+        "807": {
+            "gameType": "ZWJSlot"
+        },
+        "808": {
+            "gameType": "AAJSlot"
+        },
+        "809": {
+            "gameType": "RSJSlot"
+        },
+        "810": {
+            "gameType": "FDHJSlot"
+        },
+        "811": {
+            "gameType": "FKJSlot"
+        },
+        "812": {
+            "gameType": "AOTJSlot"
+        },
+        "813": {
+            "gameType": "DRJSlot"
+        },
+        "814": {
+            "gameType": "BHTJSlot"
+        },
+        "815": {
+            "gameType": "WCJSlot"
+        },
+        "817": {
+            "gameType": "GOCJSlot"
+        },
+        "818": {
+            "gameType": "VGJSlot"
+        },
+        "819": {
+            "gameType": "OGJSlot"
+        },
+        "820": {
+            "gameType": "FSJSlot"
+        },
+        "821": {
+            "gameType": "SHJSlot"
+        },
+        "822": {
+            "gameType": "XSJSlot"
+        },
+        "823": {
+            "gameType": "GOLJSlot",
+            "usingSingleCodeBase": true
+        },
+        "824": {
+            "gameType": "DARJSlot",
+            "usingSingleCodeBase": true,
+            "promoMode": {
+                "ChristmasDAR": {
+                    "modeType": "ChristmasDAR",
+                    "gameIconName": "613",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "825": {
+            "gameType": "ESJSlot"
+        },
+        "826": {
+            "gameType": "BOMJSlot"
+        },
+        "828": {
+            "gameType": "SOAJSlot"
+        },
+        "829": {
+            "gameType": "CBJSlot"
+        },
+        "830": {
+            "gameType": "MFJSlot"
+        },
+        "831": {
+            "gameType": "SCJSlot"
+        },
+        "832": {
+            "gameType": "VDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "833": {
+            "gameType": "HWJSlot"
+        },
+        "834": {
+            "gameType": "TEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "835": {
+            "gameType": "FBJSlot"
+        },
+        "836": {
+            "gameType": "KLJSlot"
+        },
+        "837": {
+            "gameType": "GAJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "839": {
+            "gameType": "ORJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "841": {
+            "gameType": "IWJSlot"
+        },
+        "842": {
+            "gameType": "BDJSlot"
+        },
+        "843": {
+            "gameType": "TSDJSlot"
+        },
+        "844": {
+            "gameType": "FSDJSlot"
+        },
+        "845": {
+            "gameType": "SDJSlot"
+        },
+        "846": {
+            "gameType": "KGJSlot"
+        },
+        "847": {
+            "gameType": "HCJSlot"
+        },
+        "848": {
+            "gameType": "OCJSlot"
+        },
+        "849": {
+            "gameType": "LHJSlot"
+        },
+        "850": {
+            "gameType": "CMJSlot"
+        },
+        "851": {
+            "gameType": "AMJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "852": {
+            "gameType": "PSJSlot"
+        },
+        "853": {
+            "gameType": "FRSJSlot"
+        },
+        "854": {
+            "gameType": "TDJSlot"
+        },
+        "855": {
+            "gameType": "SBJSlot"
+        },
+        "856": {
+            "gameType": "DORJSlot"
+        },
+        "857": {
+            "gameType": "XJJSlot"
+        },
+        "858": {
+            "gameType": "DQJSlot"
+        },
+        "859": {
+            "gameType": "ABJSlot"
+        },
+        "860": {
+            "gameType": "RDJSlot",
+            "usingSingleCodeBase": true,
+            "promoMode": {
+                "ChristmasRD": {
+                    "modeType": "ChristmasRD",
+                    "gameIconName": "614",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "861": {
+            "gameType": "NDJSlot"
+        },
+        "863": {
+            "gameType": "TWWJSlot"
+        },
+        "864": {
+            "gameType": "GEJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "865": {
+            "gameType": "IGTJSlot"
+        },
+        "866": {
+            "gameType": "HNCJSlot",
+            "usingSingleCodeBase": true
+        },
+        "867": {
+            "gameType": "IDJSlot"
+        },
+        "868": {
+            "gameType": "LAWJSlot",
+            "usingSingleCodeBase": true
+        },
+        "869": {
+            "gameType": "MLAWJSlot",
+            "usingSingleCodeBase": true
+        },
+        "871": {
+            "gameType": "CRJSlot"
+        },
+        "872": {
+            "gameType": "GEOLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "873": {
+            "gameType": "TSOLJSlot"
+        },
+        "874": {
+            "gameType": "IMDJSlot"
+        },
+        "875": {
+            "gameType": "MDARJSlot",
+            "usingSingleCodeBase": true
+        },
+        "876": {
+            "gameType": "FTJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "877": {
+            "gameType": "DSJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "879": {
+            "gameType": "FHSJSlot"
+        },
+        "880": {
+            "gameType": "EHJSlot"
+        },
+        "881": {
+            "gameType": "LBJSlot"
+        },
+        "882": {
+            "gameType": "TDRJSlot"
+        },
+        "883": {
+            "gameType": "RGJSlot"
+        },
+        "884": {
+            "gameType": "APJSlot"
+        },
+        "885": {
+            "gameType": "GETJSlot"
+        },
+        "886": {
+            "gameType": "FHDJSlot"
+        },
+        "887": {
+            "gameType": "MBHSlot"
+        },
+        "888": {
+            "gameType": "DHJSlot",
+            "isUnavailableInPortrait": true
+        },
+        "889": {
+            "gameType": "RTSJSlot"
+        },
+        "890": {
+            "gameType": "MSHSlot"
+        },
+        "891": {
+            "gameType": "MUHSlot"
+        },
+        "892": {
+            "gameType": "SLJSlot"
+        },
+        "893": {
+            "gameType": "HDJSlot"
+        },
+        "894": {
+            "gameType": "MDJSlot"
+        },
+        "895": {
+            "gameType": "SPJSlot"
+        },
+        "896": {
+            "gameType": "TSOAJSlot"
+        },
+        "897": {
+            "gameType": "STJSlot"
+        },
+        "898": {
+            "gameType": "MSJSlot"
+        },
+        "899": {
+            "gameType": "RWJSlot"
+        },
+        "901": {
+            "gameType": "JOBJPoker",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "902": {
+            "gameType": "JPJPoker",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "903": {
+            "gameType": "FOKBJPoker",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "910": {
+            "gameType": "CGJSlot"
+        },
+        "911": {
+            "gameType": "CGCEJSlot"
+        },
+        "912": {
+            "gameType": "CGSTEJSlot",
+            "resolutionType": "Ms"
+        },
+        "1000": {
+            "gameType": "HotRacing"
+        },
+        "1234": {
+            "gameType": "thirdParty",
+            "url": "Desktop/exampleThirdPartyGame.html?gin=1234"
+        },
+        "3000": {
+            "gameType": "Roulette",
+            "mobileVariant": "ROULETTE_MOBILE"
+        },
+        "5000": {
+            "gameType": "SCBBJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "5005": {
+            "gameType": "EFDJSlot"
+        },
+        "5056": {
+            "gameType": "CSJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "5067": {
+            "gameType": "EXCJSlot"
+        },
+        "5068": {
+            "gameType": "LTHDJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "5069": {
+            "gameType": "TWGDJSlot"
+        },
+        "5070": {
+            "gameType": "ECCDJSlot",
+            "usingSingleCodeBase": true,
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "5073": {
+            "gameType": "HRCDJSlot"
+        },
+        "5082": {
+            "gameType": "ECCBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "5083": {
+            "gameType": "TECBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "5084": {
+            "gameType": "FECBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "5085": {
+            "gameType": "HECBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "5086": {
+            "gameType": "BFBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "5087": {
+            "gameType": "TBFBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "5088": {
+            "gameType": "FBFBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "5089": {
+            "gameType": "HBFBBJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy"
+        },
+        "5126": {
+            "gameType": "FBHSVIPJSlot",
+            "usingSingleCodeBase": true,
+            "assetsPath": "566"
+        },
+        "5127": {
+            "gameType": "FBHVIPJSlot",
+            "assetsPath": "529"
+        },
+        "5128": {
+            "gameType": "SCBBVIPJSlot",
+            "communicationProxy": "RemoteSlotCommunicationProxy",
+            "assetsPath": "5000"
+        },
+        "5129": {
+            "gameType": "FHEVIPJSlot",
+            "assetsPath": "568"
+        },
+        "5130": {
+            "gameType": "HSHVIPJSlot",
+            "assetsPath": "527"
+        },
+        "5131": {
+            "gameType": "FHVIPJSlot",
+            "assetsPath": "805"
+        },
+        "5132": {
+            "gameType": "SCVIPJSlot",
+            "assetsPath": "831"
+        },
+        "5133": {
+            "gameType": "IVVIPJSlot",
+            "usingSingleCodeBase": true,
+            "assetsPath": "571"
+        },
+        "5134": {
+            "gameType": "HBHVIPJSlot",
+            "assetsPath": "548"
+        },
+        "5135": {
+            "gameType": "MDARVIPJSlot",
+            "usingSingleCodeBase": true,
+            "assetsPath": "875"
+        },
+        "5136": {
+            "gameType": "TBHVIPJSlot",
+            "assetsPath": "530"
+        },
+        "5137": {
+            "gameType": "DARVIPJSlot",
+            "usingSingleCodeBase": true,
+            "assetsPath": "824",
+            "promoMode": {
+                "ChristmasDAR": {
+                    "modeType": "ChristmasDAR",
+                    "gameIconName": "613",
+                    "shouldUseCommonResources": true
+                }
+            }
+        },
+        "5138": {
+            "gameType": "LWVIPJSlot",
+            "assetsPath": "573"
+        },
+        "5139": {
+            "gameType": "FLKVIPJSlot",
+            "assetsPath": "546"
+        },
+        "5140": {
+            "gameType": "FSHVIPJSlot",
+            "assetsPath": "804"
+        },
+        "5141": {
+            "gameType": "HGCVIPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "470"
+        },
+        "5142": {
+            "gameType": "FGCVIPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "468"
+        },
+        "5143": {
+            "gameType": "CPJVIPSlot",
+            "assetsPath": "405"
+        },
+        "5144": {
+            "gameType": "FBFSVIPJSlot",
+            "assetsPath": "445"
+        },
+        "5145": {
+            "gameType": "AOGVIPJSlot",
+            "assetsPath": "449"
+        },
+        "5146": {
+            "gameType": "FBFVIPJSlot",
+            "assetsPath": "428"
+        },
+        "5147": {
+            "gameType": "HBFVIPJSlot",
+            "assetsPath": "441"
+        },
+        "5148": {
+            "gameType": "AFVIPJSlot",
+            "assetsPath": "443"
+        },
+        "5149": {
+            "gameType": "HDCVIPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "411"
+        },
+        "5150": {
+            "gameType": "HPHVIPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "434"
+        },
+        "5151": {
+            "gameType": "EXCDVIPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "assetsPath": "632"
+        },
+        "5152": {
+            "gameType": "SNCVIPJSlot",
+            "assetsPath": "480"
+        },
+        "5153": {
+            "gameType": "TGCVIPJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M",
+            "gameIconName": "592-Upscale",
+            "assetsPath": "592"
+        },
+        "5154": {
+            "gameType": "SNCDVIPJSlot",
+            "assetsPath": "625"
+        },
+        "5155": {
+            "gameType": "TSEHVIPJSlot",
+            "assetsPath": "421"
+        },
+        "8000": {
+            "gameType": "FPHJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8001": {
+            "gameType": "FECJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8002": {
+            "gameType": "FECJLReskin1JSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8003": {
+            "gameType": "HPHJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8004": {
+            "gameType": "FBFJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8005": {
+            "gameType": "HBFJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8006": {
+            "gameType": "AOGJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8007": {
+            "gameType": "TGHJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8011": {
+            "gameType": "FBFJLReskin1JSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8015": {
+            "gameType": "FPHDJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8016": {
+            "gameType": "FBLDJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8017": {
+            "gameType": "HPHDJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8018": {
+            "gameType": "HBLDJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8019": {
+            "gameType": "FECDJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "8020": {
+            "gameType": "AOGDJLJSlot",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "20201": {
+            "gameType": "Roulette",
+            "mobileVariant": "ROULETTE_MOBILE"
+        },
+        "20202": {
+            "gameType": "JOBJPoker",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "20208": {
+            "gameType": "JPJPoker",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "20210": {
+            "gameType": "FOKBJPoker",
+            "usingSingleCodeBase": true,
+            "resolutionType": "M"
+        },
+        "20215": {
+            "gameType": "BDJSlot"
+        },
+        "20218": {
+            "gameType": "TSDJSlot"
+        },
+        "20221": {
+            "gameType": "FSDJSlot"
+        },
+        "20224": {
+            "gameType": "SDJSlot"
+        }
+    },
+    "currencyInfo": {
+        "EGT": {
+            "displayType": "hideCents",
+            "isFunCurrency": true
+        },
+        "FUN": {
+            "isFunCurrency": true
+        },
+        "KRW": {
+            "displayType": "displayOnlyCredits"
+        },
+        "RUB": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "NOK": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "DKK": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "SEK": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "MKD": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "HUF": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "TZS": {
+            "displayType": "hideCents"
+        },
+        "UGX": {
+            "displayType": "hideCents"
+        },
+        "BYR": {
+            "displayType": "hideCents"
+        },
+        "MNT": {
+            "displayType": "displayOnlyCredits"
+        },
+        "UZS": {
+            "displayType": "displayOnlyCredits"
+        },
+        "COP": {
+            "displayType": "doNotDisplayCredits"
+        },
+        "XAF": {
+            "displayType": "displayOnlyCredits"
+        },
+        "IRR": {
+            "displayType": "displayOnlyCredits"
+        },
+        "CLP": {
+            "displayType": "displayOnlyCredits"
+        },
+        "KES": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "KZT": {
+            "displayType": "displayOnlyCredits"
+        },
+        "AMD": {
+            "displayType": "hideCents",
+            "lotteryDisplayType": "hideCentsOnlyInJackpotBoxes",
+            "kenoDisplayType": "hideCentsOnlyInJackpotBoxes"
+        },
+        "RSD": {
+            "displayType": "hideCentsOnlyInJackpotBoxes"
+        }
+    },
+    "communicationProxyOptions": {
+        "RemoteSlotCommunicationProxy": {
+            "isRemote": true
+        }
+    },
+    "supportingReconnectProxies": {
+        "SlotProxy": true,
+        "BurningKenoProxy": false
+    },
+    "supportingReconnectEngines": {
+        "engineNameStartWith": [
+            "Single",
+            "Upscale"
+        ],
+        "engineNameEndsWith": [
+            "Slot"
+        ],
+        "engineIs": [
+            "SlotRoulette",
+            "BurningKenoEngine"
+        ],
+        "engineIsNot": [
+            "JackpotLinkPowerHotSlot",
+            "JackpotLinkShiningCrystalsSlot",
+            "JackpotLinkBulkyFruitsSlot",
+            "JackpotLinkArtOfGoldSlot"
+        ],
+        "ginIsNot": []
+    }
+}

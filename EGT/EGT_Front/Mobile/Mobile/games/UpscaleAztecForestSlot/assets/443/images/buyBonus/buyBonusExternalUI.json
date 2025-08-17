@@ -1,0 +1,100 @@
+{"frames": {
+
+"button-minus-disabled.svg":
+{
+	"frame": {"x":16,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"button-minus-enabled.svg":
+{
+	"frame": {"x":119,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"button-minus-hovered.svg":
+{
+	"frame": {"x":222,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"button-minus-pressed.svg":
+{
+	"frame": {"x":325,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"button-plus-disabled.svg":
+{
+	"frame": {"x":428,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"button-plus-enabled.svg":
+{
+	"frame": {"x":531,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"button-plus-hovered.svg":
+{
+	"frame": {"x":634,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"button-plus-pressed.svg":
+{
+	"frame": {"x":737,"y":16,"w":101,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":4,"w":101,"h":112},
+	"sourceSize": {"w":120,"h":120}
+},
+"buy-bonus-image-card.png":
+{
+	"frame": {"x":16,"y":130,"w":746,"h":292},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":746,"h":292},
+	"sourceSize": {"w":746,"h":292}
+},
+"free-buy-bonus-image-card-bundle.png":
+{
+	"frame": {"x":16,"y":424,"w":746,"h":192},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":746,"h":192},
+	"sourceSize": {"w":746,"h":192}
+},
+"free-buy-bonus-image-card.png":
+{
+	"frame": {"x":16,"y":618,"w":746,"h":292},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":746,"h":292},
+	"sourceSize": {"w":746,"h":292}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "buyBonusExternalUI.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:e0f43f2f0b8eef1b7c2bb9f34eb7141a:af3161c161ba97b05aaba78c54f86967:aeed9ec505702cb743f1193f20bfc5fc$"
+}
+}

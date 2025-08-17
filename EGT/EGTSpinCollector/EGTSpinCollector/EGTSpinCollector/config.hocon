@@ -1,0 +1,8 @@
+greentube {
+	gameUrl			= "egt_5_hot_dice"
+	gameType		= "FHDJSlot"
+	gameName		= "5HotDice"
+	minOdd			= 0.0
+	maxSpinCount	= 3000
+	betAmount		= 5
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Akka.Logger.NLog</name>
+    </assembly>
+    <members>
+        <member name="T:Akka.Logger.NLog.NLogLogger">
+            <summary>
+            This class is used to receive log events and sends them to
+            the configured NLog logger. The following log events are
+            recognized: <see cref="T:Akka.Event.Debug"/>, <see cref="T:Akka.Event.Info"/>,
+            <see cref="T:Akka.Event.Warning"/> and <see cref="T:Akka.Event.Error"/>.
+            </summary>
+        </member>
+        <member name="M:Akka.Logger.NLog.NLogLogger.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Akka.Logger.NLog.NLogLogger"/> class.
+            </summary>
+        </member>
+        <member name="T:Akka.Logger.NLog.NLogMessageFormatter">
+            <summary>
+            This class contains methods used to convert MessageTemplated messages
+            into normal text messages.
+            </summary>
+            <remarks>
+            You need to enable the Akka.Logger.NLog.NLogMessageFormatter across your entire ActorSystem - this will replace Akka.NET's default ILogMessageFormatter with NLog's.
+            
+            You can accomplish this by setting the akka.logger-formatter setting like below:
+            <code>
+            akka.logger-formatter="Akka.Logger.NLog.NLogMessageFormatter, Akka.Logger.NLog"
+            </code>
+            </remarks>
+        </member>
+        <member name="M:Akka.Logger.NLog.NLogMessageFormatter.Format(System.String,System.Object[])">
+            <inheritdoc />
+        </member>
+        <member name="M:Akka.Logger.NLog.NLogMessageFormatter.Format(System.String,System.Collections.Generic.IEnumerable{System.Object})">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

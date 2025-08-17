@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|e:\\work\\casino\\greentube\\greendemobot\\greendemobotpool\\greentubefetchers\\spindatafetcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\greentubefetchers\\spindatafetcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\bitreader\\amadecrypt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\bitreader\\amadecrypt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\amaticmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\amaticmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\greentubefetchers\\fetchmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\greentubefetchers\\fetchmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\database\\sqlitewriteworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\database\\sqlitewriteworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\config.hocon||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\config.hocon||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\database\\sqlitewriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\database\\sqlitewriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\greenbotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\greenbotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CCCEF9-ADF5-4EE2-B24F-4C88EAC4812D}|PreProcessReelData\\PreProcessReelData.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\preprocessreeldata\\sqlitedatabasework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CCCEF9-ADF5-4EE2-B24F-4C88EAC4812D}|PreProcessReelData\\PreProcessReelData.csproj|solutionrelative:preprocessreeldata\\sqlitedatabasework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CCCEF9-ADF5-4EE2-B24F-4C88EAC4812D}|PreProcessReelData\\PreProcessReelData.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\preprocessreeldata\\preprocessreeldatas\\bigpandapreprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CCCEF9-ADF5-4EE2-B24F-4C88EAC4812D}|PreProcessReelData\\PreProcessReelData.csproj|solutionrelative:preprocessreeldata\\preprocessreeldatas\\bigpandapreprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\greendemobotpool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09080DB3-FDC2-4A2B-BB82-FA394EA1E7A0}|GreenDemoBotPool\\GreenDemoBotPool.csproj|solutionrelative:greendemobotpool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CCCEF9-ADF5-4EE2-B24F-4C88EAC4812D}|PreProcessReelData\\PreProcessReelData.csproj|E:\\work\\Casino\\Greentube\\GreenDemoBot\\preprocessreeldata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CCCEF9-ADF5-4EE2-B24F-4C88EAC4812D}|PreProcessReelData\\PreProcessReelData.csproj|solutionrelative:preprocessreeldata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SqliteWriter.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Database\\SqliteWriter.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\Database\\SqliteWriter.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Database\\SqliteWriter.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\Database\\SqliteWriter.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAMwD0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T14:05:16.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AmaticMessage.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\AmaticMessage.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\AmaticMessage.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\AmaticMessage.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\AmaticMessage.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAawB0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T21:49:49.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Logger.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\Logger.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Logger.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T19:35:53.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GreenBotService.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\GreenBotService.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\GreenBotService.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\GreenBotService.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\GreenBotService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwDkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T12:07:59.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SpinDataFetcher.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\GreentubeFetchers\\SpinDataFetcher.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\GreentubeFetchers\\SpinDataFetcher.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\GreentubeFetchers\\SpinDataFetcher.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\GreentubeFetchers\\SpinDataFetcher.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAASwIsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T11:46:39.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AmaDecrypt.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\BitReader\\AmaDecrypt.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\BitReader\\AmaDecrypt.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\BitReader\\AmaDecrypt.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\BitReader\\AmaDecrypt.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAuwKkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T13:07:52.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Global.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Global.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\Global.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Global.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\Global.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwB8AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T19:31:47.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "config.hocon",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\config.hocon",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\config.hocon",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\config.hocon",
+              "RelativeToolTip": "GreenDemoBotPool\\config.hocon",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-06-14T19:52:03.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SqliteDatabaseWork.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\PreProcessReelData\\SqliteDatabaseWork.cs",
+              "RelativeDocumentMoniker": "PreProcessReelData\\SqliteDatabaseWork.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\PreProcessReelData\\SqliteDatabaseWork.cs",
+              "RelativeToolTip": "PreProcessReelData\\SqliteDatabaseWork.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIAwwDIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T06:53:05.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FetchManager.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\GreentubeFetchers\\FetchManager.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\GreentubeFetchers\\FetchManager.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\GreentubeFetchers\\FetchManager.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\GreentubeFetchers\\FetchManager.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAqwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T19:35:38.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\PreProcessReelData\\Program.cs",
+              "RelativeDocumentMoniker": "PreProcessReelData\\Program.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\PreProcessReelData\\Program.cs",
+              "RelativeToolTip": "PreProcessReelData\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T19:34:26.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Program.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\Program.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Program.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T07:11:52.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BigPandaPreProcess.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\PreProcessReelData\\PreprocessReelDatas\\BigPandaPreProcess.cs",
+              "RelativeDocumentMoniker": "PreProcessReelData\\PreprocessReelDatas\\BigPandaPreProcess.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\PreProcessReelData\\PreprocessReelDatas\\BigPandaPreProcess.cs",
+              "RelativeToolTip": "PreProcessReelData\\PreprocessReelDatas\\BigPandaPreProcess.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAMwCIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T08:33:28.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SqliteWriteWorker.cs",
+              "DocumentMoniker": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Database\\SqliteWriteWorker.cs",
+              "RelativeDocumentMoniker": "GreenDemoBotPool\\Database\\SqliteWriteWorker.cs",
+              "ToolTip": "E:\\work\\Casino\\Greentube\\GreenDemoBot\\GreenDemoBotPool\\Database\\SqliteWriteWorker.cs",
+              "RelativeToolTip": "GreenDemoBotPool\\Database\\SqliteWriteWorker.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAgwPQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T20:47:09.059Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

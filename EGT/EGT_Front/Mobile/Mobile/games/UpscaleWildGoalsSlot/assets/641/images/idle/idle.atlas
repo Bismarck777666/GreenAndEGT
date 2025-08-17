@@ -1,0 +1,76 @@
+idle.png
+size:2048,2048
+filter:Linear,Linear
+BG Cloud L1 Land
+bounds:1699,1295,114,58
+BG Cloud L2 Land
+bounds:1699,1372,115,89
+BG Cloud L4 Land
+bounds:1724,16,226,192
+offsets:23,60,274,253
+BG Cloud L6 Land
+bounds:1572,681,136,129
+BG Cloud R2 Land
+bounds:1822,1299,252,214
+rotate:90
+BG Islands Land
+bounds:2,1463,1819,573
+offsets:2,9,1822,729
+BG Ship Land
+bounds:1724,210,1087,277
+offsets:125,0,1342,277
+rotate:90
+BG barrels Land
+bounds:2,28,1652,79
+BG boat Port
+bounds:1266,812,649,431
+rotate:90
+BG ripples L Port
+bounds:63,67,138,40
+BG ripples R Port
+bounds:203,69,133,38
+BG water Land
+bounds:2,109,1721,540
+offsets:107,0,1935,540
+BG wave L Land
+bounds:1823,1559,477,139
+offsets:0,0,486,139
+rotate:90
+BG wave R Land
+bounds:1266,661,304,149
+shadows
+bounds:2,651,810,1262
+offsets:1,179,812,1442
+rotate:90
+
+idle_2.png
+size:2048,2048
+filter:Linear,Linear
+BG Cloud L3 Land
+bounds:952,1600,226,187
+offsets:23,66,274,253
+BG Cloud L5 Land
+bounds:720,1609,230,178
+BG Cloud L7 Land
+bounds:319,1635,196,152
+BG Cloud R1 Land
+bounds:1180,1238,549,507
+rotate:90
+BG Cloud R3 Land
+bounds:517,1600,187,201
+rotate:90
+BG Ocean Port
+bounds:964,425,812,823
+rotate:90
+BG Rope Land
+bounds:128,1180,484,940
+rotate:270
+BG Sky blue Land
+bounds:2,637,961,541
+BG barrel L Port
+bounds:2,1623,126,164
+offsets:209,344,812,1442
+BG barrel R Port
+bounds:124,1628,159,194
+offsets:560,305,812,1442
+rotate:90

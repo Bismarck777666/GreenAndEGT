@@ -1,0 +1,565 @@
+{
+"skeleton": { "hash": "XdYNu48wKVw", "spine": "4.1.23", "x": -657.36, "y": -392.53, "width": 1440, "height": 810 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "Upscale", "parent": "root", "y": -1.18 },
+	{ "name": "FX", "parent": "Upscale", "scaleX": 1.333, "scaleY": 1.333 },
+	{ "name": "compress/Eight_Anim_25%_FX", "parent": "FX", "scaleX": 2, "scaleY": 2 },
+	{ "name": "REF", "parent": "root", "x": 62.64, "y": 12.47 },
+	{ "name": "compress/Eight_Anim_25%_0", "parent": "Upscale", "scaleX": 1.0249 },
+	{ "name": "07_shadow", "parent": "Upscale" },
+	{ "name": "Static/07-static_0", "parent": "root" }
+],
+"slots": [
+	{ "name": "LandscapeREF2", "bone": "REF", "color": "54a62eff" },
+	{ "name": "BG_25%", "bone": "Upscale", "attachment": "BG_25%" },
+	{ "name": "Frame_25%", "bone": "Upscale", "attachment": "Frame_25%" },
+	{ "name": "07_shadow", "bone": "07_shadow", "attachment": "07_shadow", "blend": "multiply" },
+	{ "name": "compress/Eight_Anim_25%_0", "bone": "compress/Eight_Anim_25%_0", "attachment": "compress/Eight_Anim_25%_000" },
+	{ "name": "compress/Eight_Anim_25%_FX", "bone": "compress/Eight_Anim_25%_FX", "blend": "additive" },
+	{ "name": "blinks", "bone": "Upscale", "attachment": "blinks", "blend": "additive" },
+	{ "name": "LandscapeREF", "bone": "REF", "color": "54a62eff" },
+	{ "name": "Static/07-static_0", "bone": "Static/07-static_0", "attachment": "Static/07-static_0" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"07_shadow": {
+				"07_shadow": {
+					"type": "mesh",
+					"uvs": [ 0.84985, 0.93393, 0.14403, 0.93393, 0.14105, 0.13826, 0.84687, 0.13826, 0.44068, 0.29748, 0.44366, 0.41939, 0.55962, 0.29451, 0.56259, 0.42831, 0.5611, 0.5517, 0.55813, 0.69293, 0.44217, 0.55021, 0.44068, 0.69591 ],
+					"triangles": [ 0, 1, 11, 10, 1, 2, 0, 8, 3, 6, 2, 3, 0, 11, 9, 11, 1, 10, 9, 8, 0, 8, 7, 3, 11, 10, 9, 2, 5, 10, 9, 10, 8, 8, 10, 7, 10, 5, 7, 5, 2, 4, 5, 6, 7, 7, 6, 3, 5, 4, 6, 4, 2, 6 ],
+					"vertices": [ 1, 6, 69.97, -86.79, 1, 1, 6, -71.19, -86.79, 1, 1, 6, -71.79, 72.35, 1, 1, 6, 69.37, 72.35, 1, 1, 0, -11.86, 40.5, 1, 1, 0, -11.27, 16.12, 1, 1, 0, 11.92, 41.1, 1, 1, 0, 12.52, 14.34, 1, 1, 0, 12.22, -10.34, 1, 1, 0, 11.63, -38.59, 1, 1, 0, -11.57, -10.04, 1, 1, 0, -11.86, -39.18, 1 ],
+					"hull": 4
+				}
+			},
+			"BG_25%": {
+				"BG_25%": { "width": 200, "height": 200 }
+			},
+			"blinks": {
+				"blinks": {
+					"type": "mesh",
+					"uvs": [ 0.82284, 0.91142, 0.10094, 0.9073, 0.10506, 0.10918, 0.84962, 0.11742 ],
+					"triangles": [ 0, 1, 2, 3, 0, 2 ],
+					"vertices": [ 64.57, -82.28, -79.81, -81.46, -78.99, 78.16, 69.92, 76.52 ],
+					"hull": 4
+				}
+			},
+			"compress/Eight_Anim_25%_0": {
+				"compress/Eight_Anim_25%_000": { "path": "Eight_Anim_25%_000", "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_001": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_002": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_003": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_004": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_005": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_006": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_007": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_008": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_009": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_010": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_011": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_012": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_013": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_014": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_015": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_016": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_017": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_018": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_019": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_020": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_021": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_022": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_023": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_024": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_025": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_026": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_027": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_028": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_029": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_030": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_031": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_032": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_033": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_034": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_035": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_036": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_037": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_038": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_039": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_040": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_041": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_042": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_043": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_044": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_045": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_046": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_047": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_048": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_049": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_050": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_051": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_052": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_053": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_054": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_055": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_056": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_057": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_058": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_059": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_060": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_061": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_062": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_063": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_064": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_065": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_066": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_067": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_068": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_069": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_070": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_071": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_072": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_073": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_074": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_075": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_076": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_077": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_078": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_079": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_080": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_081": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_082": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_083": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_084": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_085": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_086": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_087": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_088": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_089": { "width": 200, "height": 200 },
+				"compress/Eight_Anim_25%_090": { "width": 200, "height": 200 }
+			},
+			"compress/Eight_Anim_25%_FX": {
+				"compress/Eight_Anim_25%_FX_023": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_024": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_025": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_026": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_027": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_028": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_029": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_030": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_031": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_032": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_033": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_034": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_035": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_036": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_037": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_038": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_039": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_040": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_041": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_042": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_043": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_044": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_045": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_046": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_047": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_048": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_049": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_050": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_051": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_052": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_053": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_054": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_055": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_056": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_057": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_058": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_059": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_060": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_061": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_062": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_063": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_064": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_065": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_066": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_067": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_068": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_069": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_070": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_071": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_072": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_073": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_074": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_075": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_076": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_077": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_078": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_079": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_080": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_081": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_082": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_083": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_084": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_085": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_086": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_087": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_088": { "width": 188, "height": 188 },
+				"compress/Eight_Anim_25%_FX_089": { "width": 188, "height": 188 }
+			},
+			"Frame_25%": {
+				"Frame_25%": { "width": 200, "height": 200 }
+			},
+			"Static/07-static_0": {
+				"Static/07-static_0": { "width": 300, "height": 300 }
+			}
+		}
+	}
+],
+"animations": {
+	"static": {
+		"slots": {
+			"07_shadow": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"BG_25%": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"blinks": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"compress/Eight_Anim_25%_0": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"compress/Eight_Anim_25%_FX": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"Frame_25%": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"LandscapeREF": {
+				"rgba": [
+					{ "color": "ffffffff" }
+				]
+			},
+			"LandscapeREF2": {
+				"rgba": [
+					{ "color": "54a62e00" }
+				]
+			}
+		},
+		"bones": {
+			"Upscale": {
+				"scale": [
+					{ "x": 1.16, "y": 1.152 }
+				]
+			},
+			"REF": {
+				"translate": [
+					{ "x": -62.94, "y": -112.96 }
+				]
+			}
+		}
+	},
+	"win": {
+		"slots": {
+			"07_shadow": {
+				"rgba": [
+					{
+						"color": "ffffffff",
+						"curve": [ 0.286, 1, 0.867, 1, 0.286, 1, 0.867, 1, 0.286, 1, 0.867, 1, 0.286, 1, 0.867, 0 ]
+					},
+					{ "time": 0.8667, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.2,
+						"color": "ffffff00",
+						"curve": [ 2.392, 1, 2.775, 1, 2.392, 1, 2.775, 1, 2.392, 1, 2.775, 1, 2.392, 0, 2.775, 1 ]
+					},
+					{ "time": 2.9667, "color": "ffffffff" }
+				]
+			},
+			"BG_25%": {
+				"rgba": [
+					{
+						"time": 0.7333,
+						"color": "ffffffff",
+						"curve": [ 1.414, 1, 1.235, 0.67, 1.414, 1, 1.235, 0.67, 1.414, 1, 1.235, 0.67, 1.414, 1, 1.235, 1 ]
+					},
+					{
+						"time": 1.7333,
+						"color": "abababff",
+						"curve": [ 2.569, 0.67, 2.658, 1, 2.569, 0.67, 2.658, 1, 2.569, 0.67, 2.658, 1, 2.569, 1, 2.658, 1 ]
+					},
+					{ "time": 2.9667, "color": "ffffffff" }
+				]
+			},
+			"blinks": {
+				"rgba": [
+					{ "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2.6333, "color": "ffffff00" },
+					{ "time": 2.9667, "color": "ffffffff" }
+				]
+			},
+			"compress/Eight_Anim_25%_0": {
+				"attachment": [
+					{ "time": 0.0333, "name": "compress/Eight_Anim_25%_001" },
+					{ "time": 0.0667, "name": "compress/Eight_Anim_25%_002" },
+					{ "time": 0.1, "name": "compress/Eight_Anim_25%_003" },
+					{ "time": 0.1333, "name": "compress/Eight_Anim_25%_004" },
+					{ "time": 0.1667, "name": "compress/Eight_Anim_25%_005" },
+					{ "time": 0.2, "name": "compress/Eight_Anim_25%_006" },
+					{ "time": 0.2333, "name": "compress/Eight_Anim_25%_007" },
+					{ "time": 0.2667, "name": "compress/Eight_Anim_25%_008" },
+					{ "time": 0.3, "name": "compress/Eight_Anim_25%_009" },
+					{ "time": 0.3333, "name": "compress/Eight_Anim_25%_010" },
+					{ "time": 0.3667, "name": "compress/Eight_Anim_25%_011" },
+					{ "time": 0.4, "name": "compress/Eight_Anim_25%_012" },
+					{ "time": 0.4333, "name": "compress/Eight_Anim_25%_013" },
+					{ "time": 0.4667, "name": "compress/Eight_Anim_25%_014" },
+					{ "time": 0.5, "name": "compress/Eight_Anim_25%_015" },
+					{ "time": 0.5333, "name": "compress/Eight_Anim_25%_016" },
+					{ "time": 0.5667, "name": "compress/Eight_Anim_25%_017" },
+					{ "time": 0.6, "name": "compress/Eight_Anim_25%_018" },
+					{ "time": 0.6333, "name": "compress/Eight_Anim_25%_019" },
+					{ "time": 0.6667, "name": "compress/Eight_Anim_25%_020" },
+					{ "time": 0.7, "name": "compress/Eight_Anim_25%_021" },
+					{ "time": 0.7333, "name": "compress/Eight_Anim_25%_022" },
+					{ "time": 0.7667, "name": "compress/Eight_Anim_25%_023" },
+					{ "time": 0.8, "name": "compress/Eight_Anim_25%_024" },
+					{ "time": 0.8333, "name": "compress/Eight_Anim_25%_025" },
+					{ "time": 0.8667, "name": "compress/Eight_Anim_25%_026" },
+					{ "time": 0.9, "name": "compress/Eight_Anim_25%_027" },
+					{ "time": 0.9333, "name": "compress/Eight_Anim_25%_028" },
+					{ "time": 0.9667, "name": "compress/Eight_Anim_25%_029" },
+					{ "time": 1, "name": "compress/Eight_Anim_25%_030" },
+					{ "time": 1.0333, "name": "compress/Eight_Anim_25%_031" },
+					{ "time": 1.0667, "name": "compress/Eight_Anim_25%_032" },
+					{ "time": 1.1, "name": "compress/Eight_Anim_25%_033" },
+					{ "time": 1.1333, "name": "compress/Eight_Anim_25%_034" },
+					{ "time": 1.1667, "name": "compress/Eight_Anim_25%_035" },
+					{ "time": 1.2, "name": "compress/Eight_Anim_25%_036" },
+					{ "time": 1.2333, "name": "compress/Eight_Anim_25%_037" },
+					{ "time": 1.2667, "name": "compress/Eight_Anim_25%_038" },
+					{ "time": 1.3, "name": "compress/Eight_Anim_25%_039" },
+					{ "time": 1.3333, "name": "compress/Eight_Anim_25%_040" },
+					{ "time": 1.3667, "name": "compress/Eight_Anim_25%_041" },
+					{ "time": 1.4, "name": "compress/Eight_Anim_25%_042" },
+					{ "time": 1.4333, "name": "compress/Eight_Anim_25%_043" },
+					{ "time": 1.4667, "name": "compress/Eight_Anim_25%_044" },
+					{ "time": 1.5, "name": "compress/Eight_Anim_25%_045" },
+					{ "time": 1.5333, "name": "compress/Eight_Anim_25%_046" },
+					{ "time": 1.5667, "name": "compress/Eight_Anim_25%_047" },
+					{ "time": 1.6, "name": "compress/Eight_Anim_25%_048" },
+					{ "time": 1.6333, "name": "compress/Eight_Anim_25%_049" },
+					{ "time": 1.6667, "name": "compress/Eight_Anim_25%_050" },
+					{ "time": 1.7, "name": "compress/Eight_Anim_25%_051" },
+					{ "time": 1.7333, "name": "compress/Eight_Anim_25%_052" },
+					{ "time": 1.7667, "name": "compress/Eight_Anim_25%_053" },
+					{ "time": 1.8, "name": "compress/Eight_Anim_25%_054" },
+					{ "time": 1.8333, "name": "compress/Eight_Anim_25%_055" },
+					{ "time": 1.8667, "name": "compress/Eight_Anim_25%_056" },
+					{ "time": 1.9, "name": "compress/Eight_Anim_25%_057" },
+					{ "time": 1.9333, "name": "compress/Eight_Anim_25%_058" },
+					{ "time": 1.9667, "name": "compress/Eight_Anim_25%_059" },
+					{ "time": 2, "name": "compress/Eight_Anim_25%_060" },
+					{ "time": 2.0333, "name": "compress/Eight_Anim_25%_061" },
+					{ "time": 2.0667, "name": "compress/Eight_Anim_25%_062" },
+					{ "time": 2.1, "name": "compress/Eight_Anim_25%_063" },
+					{ "time": 2.1333, "name": "compress/Eight_Anim_25%_064" },
+					{ "time": 2.1667, "name": "compress/Eight_Anim_25%_065" },
+					{ "time": 2.2, "name": "compress/Eight_Anim_25%_066" },
+					{ "time": 2.2333, "name": "compress/Eight_Anim_25%_067" },
+					{ "time": 2.2667, "name": "compress/Eight_Anim_25%_068" },
+					{ "time": 2.3, "name": "compress/Eight_Anim_25%_069" },
+					{ "time": 2.3333, "name": "compress/Eight_Anim_25%_070" },
+					{ "time": 2.3667, "name": "compress/Eight_Anim_25%_071" },
+					{ "time": 2.4, "name": "compress/Eight_Anim_25%_072" },
+					{ "time": 2.4333, "name": "compress/Eight_Anim_25%_073" },
+					{ "time": 2.4667, "name": "compress/Eight_Anim_25%_074" },
+					{ "time": 2.5, "name": "compress/Eight_Anim_25%_075" },
+					{ "time": 2.5333, "name": "compress/Eight_Anim_25%_076" },
+					{ "time": 2.5667, "name": "compress/Eight_Anim_25%_077" },
+					{ "time": 2.6, "name": "compress/Eight_Anim_25%_078" },
+					{ "time": 2.6333, "name": "compress/Eight_Anim_25%_079" },
+					{ "time": 2.6667, "name": "compress/Eight_Anim_25%_080" },
+					{ "time": 2.7, "name": "compress/Eight_Anim_25%_081" },
+					{ "time": 2.7333, "name": "compress/Eight_Anim_25%_082" },
+					{ "time": 2.7667, "name": "compress/Eight_Anim_25%_083" },
+					{ "time": 2.8, "name": "compress/Eight_Anim_25%_084" },
+					{ "time": 2.8333, "name": "compress/Eight_Anim_25%_085" },
+					{ "time": 2.8667, "name": "compress/Eight_Anim_25%_086" },
+					{ "time": 2.9, "name": "compress/Eight_Anim_25%_087" },
+					{ "time": 2.9333, "name": "compress/Eight_Anim_25%_088" },
+					{ "time": 2.9667, "name": "compress/Eight_Anim_25%_089" }
+				]
+			},
+			"compress/Eight_Anim_25%_FX": {
+				"attachment": [
+					{ "time": 0.7667, "name": "compress/Eight_Anim_25%_FX_023" },
+					{ "time": 0.8, "name": "compress/Eight_Anim_25%_FX_024" },
+					{ "time": 0.8333, "name": "compress/Eight_Anim_25%_FX_025" },
+					{ "time": 0.8667, "name": "compress/Eight_Anim_25%_FX_026" },
+					{ "time": 0.9, "name": "compress/Eight_Anim_25%_FX_027" },
+					{ "time": 0.9333, "name": "compress/Eight_Anim_25%_FX_028" },
+					{ "time": 0.9667, "name": "compress/Eight_Anim_25%_FX_029" },
+					{ "time": 1, "name": "compress/Eight_Anim_25%_FX_030" },
+					{ "time": 1.0333, "name": "compress/Eight_Anim_25%_FX_031" },
+					{ "time": 1.0667, "name": "compress/Eight_Anim_25%_FX_032" },
+					{ "time": 1.1, "name": "compress/Eight_Anim_25%_FX_033" },
+					{ "time": 1.1333, "name": "compress/Eight_Anim_25%_FX_034" },
+					{ "time": 1.1667, "name": "compress/Eight_Anim_25%_FX_035" },
+					{ "time": 1.2, "name": "compress/Eight_Anim_25%_FX_036" },
+					{ "time": 1.2333, "name": "compress/Eight_Anim_25%_FX_037" },
+					{ "time": 1.2667, "name": "compress/Eight_Anim_25%_FX_038" },
+					{ "time": 1.3, "name": "compress/Eight_Anim_25%_FX_039" },
+					{ "time": 1.3333, "name": "compress/Eight_Anim_25%_FX_040" },
+					{ "time": 1.3667, "name": "compress/Eight_Anim_25%_FX_041" },
+					{ "time": 1.4, "name": "compress/Eight_Anim_25%_FX_042" },
+					{ "time": 1.4333, "name": "compress/Eight_Anim_25%_FX_043" },
+					{ "time": 1.4667, "name": "compress/Eight_Anim_25%_FX_044" },
+					{ "time": 1.5, "name": "compress/Eight_Anim_25%_FX_045" },
+					{ "time": 1.5333, "name": "compress/Eight_Anim_25%_FX_046" },
+					{ "time": 1.5667, "name": "compress/Eight_Anim_25%_FX_047" },
+					{ "time": 1.6, "name": "compress/Eight_Anim_25%_FX_048" },
+					{ "time": 1.6333, "name": "compress/Eight_Anim_25%_FX_049" },
+					{ "time": 1.6667, "name": "compress/Eight_Anim_25%_FX_050" },
+					{ "time": 1.7, "name": "compress/Eight_Anim_25%_FX_051" },
+					{ "time": 1.7333, "name": "compress/Eight_Anim_25%_FX_052" },
+					{ "time": 1.7667, "name": "compress/Eight_Anim_25%_FX_053" },
+					{ "time": 1.8, "name": "compress/Eight_Anim_25%_FX_054" },
+					{ "time": 1.8333, "name": "compress/Eight_Anim_25%_FX_055" },
+					{ "time": 1.8667, "name": "compress/Eight_Anim_25%_FX_056" },
+					{ "time": 1.9, "name": "compress/Eight_Anim_25%_FX_057" },
+					{ "time": 1.9333, "name": "compress/Eight_Anim_25%_FX_058" },
+					{ "time": 1.9667, "name": "compress/Eight_Anim_25%_FX_059" },
+					{ "time": 2, "name": "compress/Eight_Anim_25%_FX_060" },
+					{ "time": 2.0333, "name": "compress/Eight_Anim_25%_FX_061" },
+					{ "time": 2.0667, "name": "compress/Eight_Anim_25%_FX_062" },
+					{ "time": 2.1, "name": "compress/Eight_Anim_25%_FX_063" },
+					{ "time": 2.1333, "name": "compress/Eight_Anim_25%_FX_064" },
+					{ "time": 2.1667, "name": "compress/Eight_Anim_25%_FX_065" },
+					{ "time": 2.2, "name": "compress/Eight_Anim_25%_FX_066" },
+					{ "time": 2.2333, "name": "compress/Eight_Anim_25%_FX_067" },
+					{ "time": 2.2667, "name": "compress/Eight_Anim_25%_FX_068" },
+					{ "time": 2.3, "name": "compress/Eight_Anim_25%_FX_069" },
+					{ "time": 2.3333, "name": "compress/Eight_Anim_25%_FX_070" },
+					{ "time": 2.3667, "name": "compress/Eight_Anim_25%_FX_071" },
+					{ "time": 2.4, "name": "compress/Eight_Anim_25%_FX_072" },
+					{ "time": 2.4333, "name": "compress/Eight_Anim_25%_FX_073" },
+					{ "time": 2.4667, "name": "compress/Eight_Anim_25%_FX_074" },
+					{ "time": 2.5, "name": "compress/Eight_Anim_25%_FX_075" },
+					{ "time": 2.5333, "name": "compress/Eight_Anim_25%_FX_076" },
+					{ "time": 2.5667, "name": "compress/Eight_Anim_25%_FX_077" },
+					{ "time": 2.6, "name": "compress/Eight_Anim_25%_FX_078" },
+					{ "time": 2.6333, "name": "compress/Eight_Anim_25%_FX_079" },
+					{ "time": 2.6667, "name": "compress/Eight_Anim_25%_FX_080" },
+					{ "time": 2.7, "name": "compress/Eight_Anim_25%_FX_081" },
+					{ "time": 2.7333, "name": "compress/Eight_Anim_25%_FX_082" },
+					{ "time": 2.7667, "name": "compress/Eight_Anim_25%_FX_083" },
+					{ "time": 2.8, "name": "compress/Eight_Anim_25%_FX_084" },
+					{ "time": 2.8333, "name": "compress/Eight_Anim_25%_FX_085" },
+					{ "time": 2.8667, "name": "compress/Eight_Anim_25%_FX_086" },
+					{ "time": 2.9, "name": "compress/Eight_Anim_25%_FX_087" },
+					{ "time": 2.9333, "name": "compress/Eight_Anim_25%_FX_088" },
+					{ "time": 2.9667, "name": "compress/Eight_Anim_25%_FX_089" }
+				]
+			},
+			"LandscapeREF": {
+				"rgba": [
+					{ "color": "ffffffff" }
+				]
+			},
+			"Static/07-static_0": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"compress/Eight_Anim_25%_FX": {
+				"scale": [
+					{ "x": 0.5, "y": 0.5 }
+				]
+			},
+			"07_shadow": {
+				"scale": [
+					{
+						"curve": [ 0, 0.806, 0.228, 0.712, 0, 0.918, 0.228, 0.878 ]
+					},
+					{ "time": 0.8667, "x": 0.712, "y": 0.878, "curve": "stepped" },
+					{ "time": 2.2 }
+				]
+			},
+			"Upscale": {
+				"scale": [
+					{ "x": 1.16, "y": 1.152 }
+				]
+			},
+			"REF": {
+				"translate": [
+					{ "x": -62.94, "y": -112.96 }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"07_shadow": {
+					"07_shadow": {
+						"deform": [
+							{
+								"curve": [ 0.167, 0, 0.5, 1 ]
+							},
+							{
+								"time": 0.6667,
+								"offset": 8,
+								"vertices": [ -4.69335, 0, -4.69335, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5.9733, 0, -5.9733 ],
+								"curve": "stepped"
+							},
+							{
+								"time": 0.7,
+								"offset": 8,
+								"vertices": [ -4.69335, 0, -4.69335, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5.9733, 0, -5.9733 ],
+								"curve": [ 0.708, 0, 0.725, 1 ]
+							},
+							{ "time": 0.7333 }
+						]
+					}
+				},
+				"blinks": {
+					"blinks": {
+						"deform": [
+							{
+								"curve": [ 0.083, 0, 0.333, 1 ]
+							},
+							{
+								"time": 0.3333,
+								"vertices": [ -6.0776, 13.05648, 12.20225, 12.95215, 9.79924, -6.10838, -6.75571, -7.04907 ],
+								"curve": "stepped"
+							},
+							{
+								"time": 2.6333,
+								"vertices": [ 18.63307, 3.8618, -19.34305, -9.85316, 14.39658, 5.95965, 9.33496, 11.91492 ]
+							},
+							{ "time": 2.9667 }
+						]
+					}
+				}
+			}
+		}
+	}
+}
+}

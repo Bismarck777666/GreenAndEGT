@@ -1,0 +1,55 @@
+
+bonusFreeSpinsSplash.png
+size: 2048, 2048
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Drop1
+  rotate: false
+  xy: 964, 1034
+  size: 32, 61
+  orig: 32, 61
+  offset: 0, 0
+  index: -1
+Drop2
+  rotate: false
+  xy: 2, 2
+  size: 34, 37
+  orig: 34, 37
+  offset: 0, 0
+  index: -1
+Drop3
+  rotate: false
+  xy: 615, 518
+  size: 33, 35
+  orig: 33, 35
+  offset: 0, 0
+  index: -1
+black_fade
+  rotate: false
+  xy: 2, 555
+  size: 960, 540
+  orig: 960, 540
+  offset: 0, 0
+  index: -1
+empty
+  rotate: false
+  xy: 964, 1031
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+numbers_EMPTY
+  rotate: false
+  xy: 964, 1031
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+puddle
+  rotate: false
+  xy: 2, 41
+  size: 611, 512
+  orig: 611, 512
+  offset: 0, 0
+  index: -1

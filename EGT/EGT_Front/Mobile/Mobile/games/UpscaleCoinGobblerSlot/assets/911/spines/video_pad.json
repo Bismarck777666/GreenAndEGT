@@ -1,0 +1,67 @@
+{
+  "skeleton": {
+    "hash": "/mmWk7NhfMI",
+    "spine": "4.1.23",
+    "x": -131,
+    "y": -131,
+    "width": 262,
+    "height": 262,
+    "images": "",
+    "audio": "C:/KAGPID/Amusnet/67th Coin Gobbler/03 videos/video pad"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1,
+      "scaleY": 1
+    }
+  ],
+  "slots": [
+    {
+      "name": "video pad_000",
+      "bone": "root",
+      "attachment": "images/video pad_",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "video pad_000": {
+          "images/video pad_": {
+            "width": 524,
+            "height": 524,
+            "sequence": {
+              "count": 30,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {
+      "attachments": {
+        "default": {
+          "video pad_000": {
+            "images/video pad_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                },
+                {
+                  "time": 1,
+                  "mode": "once"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

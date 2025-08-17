@@ -1,0 +1,433 @@
+#PaytableContent {
+    padding: 0 157px;
+    -webkit-text-size-adjust: 100% !important;
+    background: #000;
+}
+/*#PaytableContent .scale {*/
+/*    transform: scale(0.89);*/
+/*}*/
+#PaytableContent .panel {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 70px;
+}
+
+#PaytableContent .panel.wild {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+}
+
+#PaytableContent .panel.wild > p {
+    margin-top: 60px;
+}
+#PaytableContent .panel.ka p {
+    font-size: 22px;
+}
+#PaytableContent p,
+#PaytableContent div {
+    font: 33px arial, sans-serif;
+    line-height: 42px;
+    color: #ffffff;
+    text-align: center;
+}
+
+#PaytableContent .panel.half.scatter {
+    width: 49%;
+}
+
+#PaytableContent .jsValue {
+    color: #bab71c;
+}
+
+#PaytableContent .container-wild h1,
+#PaytableContent .panel.half.wild h1,
+#PaytableContent .panel.half.scatter h1 {
+    color: #bab71c;
+    margin-bottom: 10px;
+}
+
+#PaytableContent h1 {
+    font: bold 45px arial, sans-serif;
+    color: #ffffff;
+    text-align: center;
+    margin: 0px auto 0px auto;
+}
+
+#PaytableContent .flex {
+    display: flex;
+}
+#PaytableContent .paytable-line-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#PaytableContent .paytable-line {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 16px;
+}
+#PaytableContent .line-bullet-container {
+    display: flex;
+    flex-direction: column;
+}
+#PaytableContent .line-bullet {
+    color: #bab71c;
+    line-height: 42px;
+    font: 36px arial, sans-serif;
+    position: relative;
+}
+#PaytableContent.EUR .line-bullet {
+    font: 39px arial, sans-serif;
+}
+#PaytableContent.COP .line-bullet {
+    font: 29px arial, sans-serif;
+}
+#PaytableContent.RUB .line-bullet {
+    font: 33px arial, sans-serif;
+}
+#PaytableContent .line-bullet.line-coef {
+    color: #ffffff;
+    text-shadow: none;
+}
+
+#PaytableContent.COP .line-bullet {
+    font-size: 31px;
+}
+/* flex; */
+#PaytableContent .currency {
+    font-size: 21px;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+#PaytableContent .scatter-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+#PaytableContent .clearfix {
+    clear: both;
+}
+#PaytableContent .gradient-line {
+    width: 100%;
+    height: 2px;
+    margin: 0px 0px 70px 0px;
+    background-image: linear-gradient(to right, #000 0%, #a7a7a7 48%, #000 100%);
+}
+#PaytableContent .flex-container img:first-of-type {
+    margin: 0px 0px 32px 0px;
+}
+#PaytableContent .gamble h1 {
+    margin-bottom: 8px;
+}
+#PaytableContent .paylinesAndRules h1 {
+    margin-bottom: 24px;
+}
+#PaytableContent .sprite {
+    background-image: url('../Mobile/games/UpscaleSpecialSlot/assets/566/paytable/sprite.jpg?v=2');
+    display: flex;
+    float: none;
+    margin: auto;
+    width: 214px;
+    height: 198px;
+}
+#PaytableContent .sprite.title {
+    background-position: 0 -472px;
+    width: 576px;
+    height: 59px;
+    margin: 10px auto 30px auto;
+}
+#PaytableContent .sprite.image-08 {
+    background-position: 0 0;
+    width: 277px;
+    height: 214px;
+    float: left;
+    margin: unset;
+}
+#PaytableContent .sprite.image-010-small {
+    background-position: -604px -472px;
+    width: 90px;
+    height: 90px;
+    display: inline-flex;
+    vertical-align: middle;
+}
+#PaytableContent .sprite.image-09-small {
+    background-position: -724px -472px;
+    width: 90px;
+    height: 90px;
+    display: inline-flex;
+    vertical-align: middle;
+    margin: 0 5px;
+}
+#PaytableContent .sprite.image-010 {
+    background-position: -551px 0;
+    display: flex;
+    height: 214px;
+    margin-bottom: 10px;
+}
+#PaytableContent .sprite.image-09 {
+    background-position: -307px 0;
+    display: flex;
+    height: 214px;
+    margin-bottom: 10px;
+}
+#PaytableContent .sprite.image-03 {
+    background-position: -554px -73.9px;
+    float: left;
+    width: 202px;
+    height: 190px;
+    margin: 0px 82px 0px 65px;
+}
+#PaytableContent .sprite.image-01.small {
+    background-position: -1242px -132px;
+    float: none;
+    margin: 0;
+    display: inline-block;
+    vertical-align: middle;
+    width: 77px;
+    height: 76px;
+}
+#PaytableContent .sprite.image-07 {
+    background-position: -795px 0;
+    margin-bottom: 6px;
+}
+#PaytableContent .sprite.image-05 {
+    background-position: -1039px 0;
+    margin-bottom: 6px;
+}
+#PaytableContent .sprite.image-06 {
+    background-position: 0 -244px;
+    margin-bottom: 6px;
+}
+#PaytableContent .sprite.image-04 {
+    background-position: -244px -244px;
+    margin-bottom: 2px;
+}
+#PaytableContent .sprite.image-02-03 {
+    background-position: -488px -244px;
+    width: 297px;
+    margin-bottom: 2px;
+}
+#PaytableContent .sprite.image-00-01 {
+    background-position: -815px -244px;
+    width: 297px;
+    margin-bottom: 2px;
+}
+#PaytableContent .sprite.image-10 {
+    background-position: -1061px -102px;
+    width: 144px;
+    height: 140px;
+    display: inline-block;
+    margin: 0px 28px 0px 35px;
+}
+#PaytableContent .sprite.image-11 {
+    background-position: -830px -101px;
+    width: 144px;
+    height: 140px;
+    display: inline-block;
+    margin: 0px 28px 0px 35px;
+}
+#PaytableContent .sprite.jackpotTitle {
+    background-position: -844px -472px;
+    width: 312px;
+    height: 103px;
+    margin: 0 auto 24px auto;
+}
+#PaytableContent .sprite.club {
+    background-position: -707px -605px;
+    width: 52px;
+    height: 56px;
+    display: inline-block;
+    vertical-align: middle;
+}
+#PaytableContent .sprite.diamond {
+    background-position: -789px -605px;
+    width: 49px;
+    height: 60px;
+    display: inline-block;
+    vertical-align: middle;
+}
+#PaytableContent .sprite.heart {
+    background-position: -868px -605px;
+    width: 54px;
+    height: 55px;
+    display: inline-block;
+    vertical-align: middle;
+}
+#PaytableContent .sprite.spade {
+    background-position: -952px -605px;
+    width: 52px;
+    height: 65px;
+    display: inline-block;
+    vertical-align: middle;
+}
+#PaytableContent .sprite.jackpotSJ {
+    background-position: -20px 103px;
+    width: 300px;
+    height: 85px;
+    margin: 10px auto 15px auto;
+}
+#PaytableContent .sprite.paylines {
+    background-position: -0px -1115px;
+    width: 850px;
+    height: 380px;
+    margin: 10px auto 24px auto;
+}
+
+#PaytableContent .jackpotGambleCurrency {
+    font-size: 21px;
+    margin-left: 0px;
+    top: 0px;
+}
+#PaytableContent .jackpotLabel {
+    color: #1a009b;
+    font-weight: bold;
+}
+#PaytableContent .cardsLabel {
+    color: #ff0000;
+    font-weight: bold;
+}
+#PaytableContent .scarabLabelJackpot {
+    color: #f3f007;
+}
+#PaytableContent .scarabLabelScarab {
+    color: #04bbed;
+}
+#PaytableContent .jsValue {
+    margin-left: 10px;
+    font-size: 34px;
+}
+#PaytableContent .panel.payoutsContainer {
+    width: 322px;
+    display: inline-block;
+}
+
+#PaytableContent .container-wild {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+    margin-left: 95px;
+}
+
+#PaytableContent .portrait-br {
+    display: none;
+}
+@media screen and (orientation: portrait) {
+    #PaytableContent {
+        padding: 0 4.5%;
+    }
+
+    #PaytableContent .sprite.title {
+        margin: 32px auto 32px auto;
+    }
+    #PaytableContent .container-wild h1,
+    #PaytableContent .panel.half.wild h1,
+    #PaytableContent .panel.half.scatter h1 {
+        margin-bottom: 4px;
+    }
+    #PaytableContent .sprite.image-010,
+    #PaytableContent .sprite.image-09,
+    #PaytableContent .sprite.image-07,
+    #PaytableContent .sprite.image-06,
+    #PaytableContent .sprite.image-05,
+    #PaytableContent .sprite.image-04 {
+        margin-bottom: 4px;
+    }
+    #PaytableContent .sprite.jackpotTitle {
+        margin-bottom: 18px;
+    }
+    #PaytableContent .gamble h1 {
+        margin-bottom: 6px;
+    }
+    #PaytableContent .paylinesAndRules h1 {
+        margin-bottom: 18px;
+    }
+    #PaytableContent .sprite.image-02-03,
+    #PaytableContent .sprite.image-00-01 {
+        margin-bottom: 0;
+    }
+    #PaytableContent .sprite.paylines {
+        background-position: -0px -605px;
+        width: 677px;
+        height: 480px;
+        margin: 10px auto 18px auto;
+    }
+
+    #PaytableContent .gradient-line.ka {
+        margin-top: 47px;
+    }
+    #PaytableContent img {
+        height: 2px;
+    }
+    /*#PaytableContent .panel.half.scatter {*/
+    /*    height: 268px;*/
+    /*}*/
+    #PaytableContent .sprite.image-01 {
+        margin-left: 257px;
+        margin-right: 47px;
+    }
+
+    #PaytableContent .sprite.image-03 {
+        margin-left: 266px;
+        margin-right: 45px;
+    }
+
+    #PaytableContent .panel.payoutsContainer {
+        width: 322px;
+    }
+    
+    #PaytableContent .panel.collect {
+        display: block;
+    }
+    #PaytableContent .panel.collect .paytableText {
+        display: block;
+        width: 234px;
+        float: left;
+    }
+    #PaytableContent .panel.bonus.coins div {
+        display: block;
+        margin: auto;
+    }
+    #PaytableContent .panel.bonus.coins p {
+        text-align: center;
+        width: 100%;
+    }
+    #PaytableContent .panel.half.wild .container {
+        display: block;
+    }
+    #PaytableContent .panel.wild {
+        flex-direction: column;
+    }
+    #PaytableContent .panel.jackpot,
+    #PaytableContent .panel.gamble,
+    #PaytableContent .panel.paylinesAndRules {
+        width: 100%;
+        margin: auto auto 70px auto;
+    }
+    #PaytableContent .container-wild {
+        margin: unset;
+    }
+    #PaytableContent .panel.wild > p {
+        align-self: center;
+        margin-top: 4px;
+    }
+    #PaytableContent .portrait-br {
+        display: initial;
+    }
+    #PaytableContent .landscape {
+        display: none;
+    }
+}

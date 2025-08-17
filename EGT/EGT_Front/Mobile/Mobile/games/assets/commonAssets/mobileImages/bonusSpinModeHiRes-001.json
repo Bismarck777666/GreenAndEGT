@@ -1,0 +1,62 @@
+{
+    "frames": {
+        "Bonus_btn_pop-up.png": {
+            "frame": { "x": 16, "y": 16, "w": 480, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 150 },
+            "sourceSize": { "w": 480, "h": 150 }
+        },
+        "Bonus_Icon_info_line.png": {
+            "frame": { "x": 498, "y": 16, "w": 162, "h": 132 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 162, "h": 132 },
+            "sourceSize": { "w": 162, "h": 132 }
+        },
+        "Bonus_Icon_pop-up.png": {
+            "frame": { "x": 662, "y": 16, "w": 219, "h": 174 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 219, "h": 174 },
+            "sourceSize": { "w": 219, "h": 174 }
+        },
+        "Bonus_info_line_desktop.png": {
+            "frame": { "x": 16, "y": 192, "w": 1476, "h": 176 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 1476, "h": 176 },
+            "sourceSize": { "w": 1476, "h": 176 }
+        },
+        "Bonus_info_line_landscape.png": {
+            "frame": { "x": 16, "y": 370, "w": 1212, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 1212, "h": 150 },
+            "sourceSize": { "w": 1212, "h": 150 }
+        },
+        "Bonus_info_line_portrait.png": {
+            "frame": { "x": 16, "y": 522, "w": 1428, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 1428, "h": 150 },
+            "sourceSize": { "w": 1428, "h": 150 }
+        },
+        "Bonus_pop-up.png": {
+            "frame": { "x": 16, "y": 674, "w": 1200, "h": 936 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 1200, "h": 936 },
+            "sourceSize": { "w": 1200, "h": 936 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.1",
+        "image": "bonusSpinModeHiRes-001.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:14d231245c4a6a7f316369ec6af6fa19:854aab4d8370f21904cc31222e634350:ddc6f022ddf54167cbe56e5f831a2495$"
+    }
+}

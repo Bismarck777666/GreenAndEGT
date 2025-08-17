@@ -1,0 +1,85 @@
+{"frames": {
+
+"specialExpand_009.png":
+{
+	"frame": {"x":1,"y":1,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_010.png":
+{
+	"frame": {"x":605,"y":1,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_011.png":
+{
+	"frame": {"x":1209,"y":1,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_012.png":
+{
+	"frame": {"x":1,"y":605,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_013.png":
+{
+	"frame": {"x":605,"y":605,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_014.png":
+{
+	"frame": {"x":1209,"y":605,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_015.png":
+{
+	"frame": {"x":1,"y":1209,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_016.png":
+{
+	"frame": {"x":605,"y":1209,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+},
+"specialExpand_017.png":
+{
+	"frame": {"x":1209,"y":1209,"w":602,"h":602},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":602,"h":602},
+	"sourceSize": {"w":602,"h":602}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "specialExpand-1.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"related_multi_packs": [ "specialExpand-0.json", "specialExpand-2.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:9dea7006f003a94ee1497e1c483b2464:ab84903eaf3ab9d14d34265d0e333bae:92aa4279cf4877613050683446695ef5$"
+}
+}

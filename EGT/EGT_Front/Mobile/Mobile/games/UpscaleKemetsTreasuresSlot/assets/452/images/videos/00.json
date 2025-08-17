@@ -1,0 +1,118 @@
+{
+"skeleton": { "hash": "+tFUdRXBPGUShFyxxA1RWpidUfQ", "spine": "3.8.99", "images": "", "audio": "M:/Shared drives/Game Design - Kraken 2023 (Internal)/Kemet's Treasures/03_videos/00_Export 810p/for tex pack" },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "00_000", "bone": "root" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"00_000": {
+				"00_000": { "width": 300, "height": 300 },
+				"00_001": { "width": 300, "height": 300 },
+				"00_002": { "width": 300, "height": 300 },
+				"00_003": { "width": 300, "height": 300 },
+				"00_004": { "width": 300, "height": 300 },
+				"00_005": { "width": 300, "height": 300 },
+				"00_006": { "width": 300, "height": 300 },
+				"00_007": { "width": 300, "height": 300 },
+				"00_008": { "width": 300, "height": 300 },
+				"00_009": { "width": 300, "height": 300 },
+				"00_010": { "width": 300, "height": 300 },
+				"00_011": { "width": 300, "height": 300 },
+				"00_012": { "width": 300, "height": 300 },
+				"00_013": { "width": 300, "height": 300 },
+				"00_014": { "width": 300, "height": 300 },
+				"00_015": { "width": 300, "height": 300 },
+				"00_016": { "width": 300, "height": 300 },
+				"00_017": { "width": 300, "height": 300 },
+				"00_018": { "width": 300, "height": 300 },
+				"00_019": { "width": 300, "height": 300 },
+				"00_020": { "width": 300, "height": 300 },
+				"00_021": { "width": 300, "height": 300 },
+				"00_022": { "width": 300, "height": 300 },
+				"00_023": { "width": 300, "height": 300 },
+				"00_024": { "width": 300, "height": 300 },
+				"00_025": { "width": 300, "height": 300 },
+				"00_026": { "width": 300, "height": 300 },
+				"00_027": { "width": 300, "height": 300 },
+				"00_028": { "width": 300, "height": 300 },
+				"00_029": { "width": 300, "height": 300 },
+				"00_030": { "width": 300, "height": 300 },
+				"00_031": { "width": 300, "height": 300 },
+				"00_032": { "width": 300, "height": 300 },
+				"00_033": { "width": 300, "height": 300 },
+				"00_034": { "width": 300, "height": 300 },
+				"00_035": { "width": 300, "height": 300 },
+				"00_036": { "width": 300, "height": 300 },
+				"00_037": { "width": 300, "height": 300 },
+				"00_038": { "width": 300, "height": 300 },
+				"00_039": { "width": 300, "height": 300 },
+				"00_040": { "width": 300, "height": 300 },
+				"00_041": { "width": 300, "height": 300 },
+				"00_042": { "width": 300, "height": 300 },
+				"00_043": { "width": 300, "height": 300 },
+				"00_044": { "width": 300, "height": 300 }
+			}
+		}
+	}
+],
+"animations": {
+	"win": {
+		"slots": {
+			"00_000": {
+				"attachment": [
+					{ "name": "00_000" },
+					{ "time": 0.0333, "name": "00_001" },
+					{ "time": 0.0667, "name": "00_002" },
+					{ "time": 0.1, "name": "00_003" },
+					{ "time": 0.1333, "name": "00_004" },
+					{ "time": 0.1667, "name": "00_005" },
+					{ "time": 0.2, "name": "00_006" },
+					{ "time": 0.2333, "name": "00_007" },
+					{ "time": 0.2667, "name": "00_008" },
+					{ "time": 0.3, "name": "00_009" },
+					{ "time": 0.3333, "name": "00_010" },
+					{ "time": 0.3667, "name": "00_011" },
+					{ "time": 0.4, "name": "00_012" },
+					{ "time": 0.4333, "name": "00_013" },
+					{ "time": 0.4667, "name": "00_014" },
+					{ "time": 0.5, "name": "00_015" },
+					{ "time": 0.5333, "name": "00_016" },
+					{ "time": 0.5667, "name": "00_017" },
+					{ "time": 0.6, "name": "00_018" },
+					{ "time": 0.6333, "name": "00_019" },
+					{ "time": 0.6667, "name": "00_020" },
+					{ "time": 0.7, "name": "00_021" },
+					{ "time": 0.7333, "name": "00_022" },
+					{ "time": 0.7667, "name": "00_023" },
+					{ "time": 0.8, "name": "00_024" },
+					{ "time": 0.8333, "name": "00_025" },
+					{ "time": 0.8667, "name": "00_026" },
+					{ "time": 0.9, "name": "00_027" },
+					{ "time": 0.9333, "name": "00_028" },
+					{ "time": 0.9667, "name": "00_029" },
+					{ "time": 1, "name": "00_030" },
+					{ "time": 1.0333, "name": "00_031" },
+					{ "time": 1.0667, "name": "00_032" },
+					{ "time": 1.1, "name": "00_033" },
+					{ "time": 1.1333, "name": "00_034" },
+					{ "time": 1.1667, "name": "00_035" },
+					{ "time": 1.2, "name": "00_036" },
+					{ "time": 1.2333, "name": "00_037" },
+					{ "time": 1.2667, "name": "00_038" },
+					{ "time": 1.3, "name": "00_039" },
+					{ "time": 1.3333, "name": "00_040" },
+					{ "time": 1.3667, "name": "00_041" },
+					{ "time": 1.4, "name": "00_042" },
+					{ "time": 1.4333, "name": "00_043" },
+					{ "time": 1.4667, "name": "00_044" }
+				]
+			}
+		}
+	}
+}
+}

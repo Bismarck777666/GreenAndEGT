@@ -1,0 +1,19 @@
+Idle.png
+size:2048,2048
+filter:Linear,Linear
+Images/Optical Flare 500
+bounds:2,929,1277,1088
+offsets:460,431,2000,2000
+Images/Optical Flare 500n
+bounds:1210,1019,807,998
+offsets:578,27,1920,1080
+Images/blue
+bounds:1533,795,206,205
+offsets:859,486,1920,1080
+Images/dots
+bounds:2,832,101,97
+offsets:0,882,1920,1080
+Images/violet
+bounds:1278,794,256,244
+offsets:53,594,1920,1080
+rotate:180

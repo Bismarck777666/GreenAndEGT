@@ -1,0 +1,252 @@
+{"frames": {
+
+"blackberry_000.png":
+{
+	"frame": {"x":663,"y":654,"w":120,"h":128},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":37,"w":120,"h":128},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_001.png":
+{
+	"frame": {"x":537,"y":1,"w":122,"h":128},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":37,"w":122,"h":128},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_002.png":
+{
+	"frame": {"x":661,"y":263,"w":122,"h":128},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":37,"w":122,"h":128},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_003.png":
+{
+	"frame": {"x":661,"y":1,"w":123,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":123,"h":129},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_004.png":
+{
+	"frame": {"x":661,"y":132,"w":123,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":123,"h":129},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_005.png":
+{
+	"frame": {"x":660,"y":393,"w":125,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":36,"w":125,"h":129},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_006.png":
+{
+	"frame": {"x":392,"y":441,"w":128,"h":133},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":36,"w":128,"h":133},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_007.png":
+{
+	"frame": {"x":403,"y":1,"w":132,"h":135},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":36,"w":132,"h":135},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_008.png":
+{
+	"frame": {"x":526,"y":138,"w":133,"h":131},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":35,"w":133,"h":131},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_009.png":
+{
+	"frame": {"x":522,"y":424,"w":136,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":35,"w":136,"h":129},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_010.png":
+{
+	"frame": {"x":400,"y":576,"w":137,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":35,"w":137,"h":129},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_011.png":
+{
+	"frame": {"x":409,"y":290,"w":138,"h":132},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":32,"w":138,"h":132},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_012.png":
+{
+	"frame": {"x":270,"y":300,"w":137,"h":139},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":25,"w":137,"h":139},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_013.png":
+{
+	"frame": {"x":263,"y":614,"w":135,"h":145},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":19,"w":135,"h":145},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_014.png":
+{
+	"frame": {"x":137,"y":1,"w":134,"h":149},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":15,"w":134,"h":149},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_015.png":
+{
+	"frame": {"x":1,"y":311,"w":134,"h":152},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":12,"w":134,"h":152},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_016.png":
+{
+	"frame": {"x":1,"y":1,"w":134,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":11,"w":134,"h":153},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_017.png":
+{
+	"frame": {"x":1,"y":156,"w":132,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":11,"w":132,"h":153},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_018.png":
+{
+	"frame": {"x":135,"y":156,"w":132,"h":151},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":13,"w":132,"h":151},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_019.png":
+{
+	"frame": {"x":1,"y":465,"w":131,"h":149},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":15,"w":131,"h":149},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_020.png":
+{
+	"frame": {"x":269,"y":152,"w":130,"h":146},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":18,"w":130,"h":146},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_021.png":
+{
+	"frame": {"x":134,"y":465,"w":129,"h":147},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":17,"w":129,"h":147},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_022.png":
+{
+	"frame": {"x":1,"y":616,"w":128,"h":148},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":17,"w":128,"h":148},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_023.png":
+{
+	"frame": {"x":131,"y":616,"w":130,"h":147},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":18,"w":130,"h":147},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_024.png":
+{
+	"frame": {"x":137,"y":309,"w":131,"h":146},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":19,"w":131,"h":146},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_025.png":
+{
+	"frame": {"x":273,"y":1,"w":128,"h":146},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":19,"w":128,"h":146},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_026.png":
+{
+	"frame": {"x":265,"y":457,"w":125,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":21,"w":125,"h":144},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_027.png":
+{
+	"frame": {"x":401,"y":149,"w":123,"h":139},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":26,"w":123,"h":139},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_028.png":
+{
+	"frame": {"x":660,"y":524,"w":122,"h":128},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":37,"w":122,"h":128},
+	"sourceSize": {"w":160,"h":200}
+},
+"blackberry_029.png":
+{
+	"frame": {"x":539,"y":654,"w":122,"h":128},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":37,"w":122,"h":128},
+	"sourceSize": {"w":160,"h":200}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "blackberry.png",
+	"format": "RGBA8888",
+	"size": {"w":786,"h":786},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:5d0533ffd7298410d665ff42dede69e8:fa686edb54b39b7865787b51c39f6920:7cb02948180644bad190e0bf15c54b78$"
+}
+}

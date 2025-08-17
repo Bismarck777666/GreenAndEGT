@@ -1,0 +1,150 @@
+{
+    "skeleton": {
+        "hash": "ydaLBc17/4A",
+        "spine": "4.1.23",
+        "x": -518.5,
+        "y": -512,
+        "width": 1017.7,
+        "height": 1024,
+        "images": "./images/",
+        "audio": "C:/Work/Shining Crystals/08"
+    },
+    "bones": [
+        { "name": "root", "scaleX": 0.75, "scaleY": 0.75 },
+        { "name": "Frame", "parent": "root" },
+        { "name": "Scale", "parent": "root" },
+        { "name": "ExtraScale", "parent": "Scale", "scaleX": 7.8, "scaleY": 7.8 },
+        { "name": "Seven", "parent": "ExtraScale", "scaleX": 0.25, "scaleY": 0.25 },
+        { "name": "Effect", "parent": "root", "x": -300, "scaleX": 2, "scaleY": 2 },
+        { "name": "Symbol", "parent": "Seven", "scaleX": 0.5, "scaleY": 0.5 },
+        { "name": "Frame2", "parent": "root" },
+        { "name": "Effect2", "parent": "root", "x": -525, "scaleX": 2, "scaleY": 2 }
+    ],
+    "slots": [
+        { "name": "Frame", "bone": "Frame", "attachment": "Frame" },
+        { "name": "Frame2", "bone": "Frame2" },
+        { "name": "Effect/Effect00", "bone": "Effect", "attachment": "Effect/Effect00", "blend": "additive" },
+        { "name": "Effect/Effect01", "bone": "Effect2", "attachment": "Effect/Effect00", "blend": "additive" },
+        { "name": "Seven/10000", "bone": "Seven", "attachment": "Seven/10000" },
+        { "name": "Static/Symbol", "bone": "Symbol" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "Effect/Effect00": {
+                    "Effect/Effect00": {
+                        "path": "Static/Effect",
+                        "width": 512,
+                        "height": 1024,
+                        "sequence": { "count": 90, "start": 0, "digits": 2 }
+                    }
+                },
+                "Effect/Effect01": {
+                    "Effect/Effect00": {
+                        "path": "Static/Effect",
+                        "width": 512,
+                        "height": 1024,
+                        "sequence": { "count": 90, "start": 0, "digits": 2 }
+                    }
+                },
+                "Frame": {
+                    "Frame": { "path": "Static/Frame", "width": 462, "height": 263 }
+                },
+                "Frame2": {
+                    "Frame": { "path": "Static/FrameShine", "width": 2048, "height": 2048 }
+                },
+                "Seven/10000": {
+                    "Seven/10000": {
+                        "path": "Seven/100",
+                        "width": 1024,
+                        "height": 1024,
+                        "sequence": { "count": 90, "start": 0, "digits": 2 }
+                    }
+                },
+                "Static/Symbol": {
+                    "Static/Symbol": { "width": 2048, "height": 2048 }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "static": {
+            "slots": {
+                "Effect/Effect00": {
+                    "attachment": [{}]
+                },
+                "Effect/Effect01": {
+                    "attachment": [{}]
+                },
+                "Seven/10000": {
+                    "attachment": [{}]
+                },
+                "Static/Symbol": {
+                    "attachment": [{ "name": "Static/Symbol" }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Seven/10000": {
+                        "Seven/10000": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "win": {
+            "slots": {
+                "Frame2": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00",
+                            "curve": [0.111, 1, 0.222, 1, 0.111, 1, 0.222, 1, 0.111, 1, 0.222, 1, 0.111, 0, 0.222, 1]
+                        },
+                        { "time": 0.3333, "color": "ffffffff", "curve": "stepped" },
+                        {
+                            "time": 1.5,
+                            "color": "ffffffff",
+                            "curve": [1.667, 1, 1.833, 1, 1.667, 1, 1.833, 1, 1.667, 1, 1.833, 1, 1.667, 1, 1.833, 0]
+                        },
+                        { "time": 2, "color": "ffffff00" }
+                    ],
+                    "attachment": [{ "name": "Frame" }]
+                }
+            },
+            "bones": {
+                "Scale": {
+                    "scale": [
+                        {},
+                        { "time": 0.3333, "x": 0.85, "y": 0.85 },
+                        { "time": 0.6667, "x": 1.15, "y": 1.15 },
+                        { "time": 3 }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Effect/Effect00": {
+                        "Effect/Effect00": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    },
+                    "Effect/Effect01": {
+                        "Effect/Effect00": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    },
+                    "Seven/10000": {
+                        "Seven/10000": {
+                            "sequence": [
+                                { "mode": "loop", "delay": 0.0333 },
+                                { "time": 3, "mode": "loop", "index": 89 }
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{"frames": {
+
+"buyBononusIdle.png":
+{
+	"frame": {"x":1,"y":1,"w":152,"h":131},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":131},
+	"sourceSize": {"w":152,"h":131}
+},
+"buyBonusClick.png":
+{
+	"frame": {"x":155,"y":1,"w":152,"h":131},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":131},
+	"sourceSize": {"w":152,"h":131}
+},
+"buyBonusHover.png":
+{
+	"frame": {"x":309,"y":1,"w":152,"h":131},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":131},
+	"sourceSize": {"w":152,"h":131}
+},
+"buyBonusInactive.png":
+{
+	"frame": {"x":1,"y":134,"w":152,"h":131},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":131},
+	"sourceSize": {"w":152,"h":131}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "buyBonusButton_en.png",
+	"format": "RGBA8888",
+	"size": {"w":512,"h":512},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:c4a4af4093e8fc1e84c8c2aefc447714:a7f131d42974e03e1918d7509f2539ef:c5a918431a4c48755a8af2692da558f9$"
+}
+}

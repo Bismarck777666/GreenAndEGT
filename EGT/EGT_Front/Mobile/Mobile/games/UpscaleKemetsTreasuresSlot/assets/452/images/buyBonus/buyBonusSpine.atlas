@@ -1,0 +1,41 @@
+
+buyBonusSpine.png
+size: 1949,546
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+black
+  rotate: true
+  xy: 548, 4
+  size: 540, 960
+  orig: 540, 960
+  offset: 0, 0
+  index: -1
+empty
+  rotate: false
+  xy: 1851, 330
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+frame
+  rotate: true
+  xy: 2, 2
+  size: 542, 544
+  orig: 542, 962
+  offset: 0, 330
+  index: -1
+numfield
+  rotate: true
+  xy: 1851, 333
+  size: 211, 96
+  orig: 542, 962
+  offset: 165, 433
+  index: -1
+rays/rays
+  rotate: true
+  xy: 1510, 35
+  size: 509, 339
+  orig: 509, 339
+  offset: 0, 0
+  index: -1

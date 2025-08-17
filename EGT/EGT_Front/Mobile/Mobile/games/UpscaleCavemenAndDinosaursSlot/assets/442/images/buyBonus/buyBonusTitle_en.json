@@ -1,0 +1,20 @@
+{
+    "frames": {
+        "buyBonusTitle.png": {
+            "frame": { "x": 1, "y": 1, "w": 244, "h": 118 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 151, "y": 177, "w": 244, "h": 118 },
+            "sourceSize": { "w": 540, "h": 960 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "buyBonusTitle_en.png",
+        "format": "RGBA8888",
+        "size": { "w": 246, "h": 120 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:2bd6bb3854e343fe34740d6103a3e153:a26d34863b918f81d71fab1d741be0f0:2997104101d9acdaa981595d652e2bf0$"
+    }
+}

@@ -1,0 +1,68 @@
+{"frames": {
+
+"intro_01.png":
+{
+	"frame": {"x":0,"y":0,"w":727,"h":73},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":117,"y":78,"w":727,"h":73},
+	"sourceSize": {"w":960,"h":540}
+},
+"intro_02.png":
+{
+	"frame": {"x":0,"y":73,"w":378,"h":80},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":291,"y":152,"w":378,"h":80},
+	"sourceSize": {"w":960,"h":540}
+},
+"intro_03.png":
+{
+	"frame": {"x":378,"y":73,"w":507,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":227,"y":353,"w":507,"h":89},
+	"sourceSize": {"w":960,"h":540}
+},
+"mystery_01.png":
+{
+	"frame": {"x":0,"y":0,"w":727,"h":73},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":117,"y":78,"w":727,"h":73},
+	"sourceSize": {"w":960,"h":540}
+},
+"mystery_02.png":
+{
+	"frame": {"x":0,"y":162,"w":738,"h":70},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":112,"y":155,"w":738,"h":70},
+	"sourceSize": {"w":960,"h":540}
+},
+"mystery_03.png":
+{
+	"frame": {"x":378,"y":73,"w":507,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":227,"y":353,"w":507,"h":89},
+	"sourceSize": {"w":960,"h":540}
+},
+"totalwin.png":
+{
+	"frame": {"x":0,"y":232,"w":669,"h":101},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":146,"y":141,"w":669,"h":101},
+	"sourceSize": {"w":960,"h":540}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "freespinResources_en.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:3f32d537185266c2cd1718323ae2b150:f1f6c98f57a62a4b6105f7d17c33c8f7:1d51a0827cd49459b50dacfe874af6e2$"
+}
+}

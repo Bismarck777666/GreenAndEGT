@@ -1,0 +1,335 @@
+
+idle.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Base/Floor
+  rotate: false
+  xy: 337, 561
+  size: 1280, 720
+  orig: 1280, 720
+  offset: 0, 0
+  index: -1
+Base/cloud
+  rotate: false
+  xy: 1409, 1791
+  size: 530, 219
+  orig: 1929, 1056
+  offset: 700, 418
+  index: -1
+Base/l_cliff
+  rotate: false
+  xy: 1720, 1409
+  size: 193, 381
+  orig: 1280, 720
+  offset: 0, 116
+  index: -1
+Base/r_cliff
+  rotate: false
+  xy: 663, 1617
+  size: 145, 293
+  orig: 1280, 720
+  offset: 1135, 208
+  index: -1
+Base/vines_L
+  rotate: false
+  xy: 1154, 1792
+  size: 254, 218
+  orig: 1280, 720
+  offset: 0, 502
+  index: -1
+Base/vines_R
+  rotate: false
+  xy: 232, 1747
+  size: 228, 232
+  orig: 1280, 720
+  offset: 1052, 488
+  index: -1
+Base/waterfall_back/waterfall_back_000
+  rotate: false
+  xy: 1963, 1290
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_001
+  rotate: false
+  xy: 1914, 1056
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_002
+  rotate: false
+  xy: 1655, 846
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_003
+  rotate: false
+  xy: 1703, 688
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_004
+  rotate: false
+  xy: 1751, 688
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_005
+  rotate: false
+  xy: 1799, 688
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_006
+  rotate: false
+  xy: 1847, 688
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_007
+  rotate: false
+  xy: 1, 657
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_008
+  rotate: false
+  xy: 49, 657
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_009
+  rotate: false
+  xy: 97, 657
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_010
+  rotate: false
+  xy: 145, 657
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_011
+  rotate: false
+  xy: 193, 657
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_012
+  rotate: false
+  xy: 241, 657
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_013
+  rotate: false
+  xy: 289, 657
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_back/waterfall_back_014
+  rotate: false
+  xy: 1962, 569
+  size: 47, 720
+  orig: 47, 720
+  offset: 0, 0
+  index: -1
+Base/waterfall_static/waterfall_static_000
+  rotate: false
+  xy: 3, 1988
+  size: 45, 22
+  orig: 200, 200
+  offset: 77, 89
+  index: -1
+Base/waterfall_static/waterfall_static_001
+  rotate: false
+  xy: 49, 1988
+  size: 45, 22
+  orig: 200, 200
+  offset: 77, 89
+  index: -1
+Base/waterfall_static/waterfall_static_002
+  rotate: false
+  xy: 95, 1986
+  size: 45, 24
+  orig: 200, 200
+  offset: 77, 86
+  index: -1
+Base/waterfall_static/waterfall_static_003
+  rotate: false
+  xy: 233, 1983
+  size: 45, 27
+  orig: 200, 200
+  offset: 77, 87
+  index: -1
+Base/waterfall_static/waterfall_static_004
+  rotate: false
+  xy: 279, 1980
+  size: 45, 30
+  orig: 200, 200
+  offset: 77, 85
+  index: -1
+Base/waterfall_static/waterfall_static_005
+  rotate: false
+  xy: 647, 1976
+  size: 45, 34
+  orig: 200, 200
+  offset: 77, 84
+  index: -1
+Base/waterfall_static/waterfall_static_006
+  rotate: false
+  xy: 325, 1980
+  size: 45, 30
+  orig: 200, 200
+  offset: 77, 85
+  index: -1
+Base/waterfall_static/waterfall_static_007
+  rotate: false
+  xy: 509, 1979
+  size: 45, 31
+  orig: 200, 200
+  offset: 77, 85
+  index: -1
+Base/waterfall_static/waterfall_static_008
+  rotate: false
+  xy: 555, 1977
+  size: 45, 33
+  orig: 200, 200
+  offset: 77, 84
+  index: -1
+Base/waterfall_static/waterfall_static_009
+  rotate: false
+  xy: 371, 1980
+  size: 45, 30
+  orig: 200, 200
+  offset: 77, 86
+  index: -1
+Base/waterfall_static/waterfall_static_010
+  rotate: false
+  xy: 417, 1980
+  size: 45, 30
+  orig: 200, 200
+  offset: 77, 85
+  index: -1
+Base/waterfall_static/waterfall_static_011
+  rotate: false
+  xy: 601, 1977
+  size: 45, 33
+  orig: 200, 200
+  offset: 77, 84
+  index: -1
+Base/waterfall_static/waterfall_static_012
+  rotate: false
+  xy: 463, 1980
+  size: 45, 30
+  orig: 200, 200
+  offset: 77, 84
+  index: -1
+Base/waterfall_static/waterfall_static_013
+  rotate: false
+  xy: 187, 1984
+  size: 45, 26
+  orig: 200, 200
+  offset: 77, 87
+  index: -1
+Base/waterfall_static/waterfall_static_014
+  rotate: false
+  xy: 141, 1985
+  size: 45, 25
+  orig: 200, 200
+  offset: 77, 88
+  index: -1
+FS/fs_cliff_glow
+  rotate: false
+  xy: 374, 1282
+  size: 1280, 284
+  orig: 1280, 720
+  offset: 0, 190
+  index: -1
+FS/fs_cloud
+  rotate: false
+  xy: 980, 1567
+  size: 739, 223
+  orig: 1929, 1131
+  offset: 601, 276
+  index: -1
+FS/l_clif
+  rotate: false
+  xy: 461, 1700
+  size: 201, 275
+  orig: 1982, 1402
+  offset: 317, 535
+  index: -1
+FS/r_clif
+  rotate: false
+  xy: 809, 1598
+  size: 170, 312
+  orig: 1929, 1218
+  offset: 1482, 411
+  index: -1
+FS/streak
+  rotate: false
+  xy: 1940, 1777
+  size: 22, 233
+  orig: 500, 500
+  offset: 240, 244
+  index: -1
+Splash/button
+  rotate: false
+  xy: 1, 2009
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Splash/text
+  rotate: false
+  xy: 1, 2009
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Splash/button_click
+  rotate: false
+  xy: 693, 1911
+  size: 319, 99
+  orig: 1280, 720
+  offset: 469, 46
+  index: -1
+flare/1
+  rotate: false
+  xy: 1, 1378
+  size: 372, 368
+  orig: 500, 500
+  offset: 64, 64
+  index: -1
+flare/2
+  rotate: false
+  xy: 1013, 1870
+  size: 140, 140
+  orig: 500, 500
+  offset: 180, 180
+  index: -1
+flare/3
+  rotate: false
+  xy: 1, 1753
+  size: 230, 230
+  orig: 500, 500
+  offset: 135, 135
+  index: -1

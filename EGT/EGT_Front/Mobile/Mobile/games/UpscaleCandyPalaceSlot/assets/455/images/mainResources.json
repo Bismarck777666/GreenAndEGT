@@ -1,0 +1,55 @@
+{
+    "frames": {
+        "gameName.png": {
+            "frame": { "x": 0, "y": 0, "w": 359, "h": 60 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 540, "y": 8, "w": 359, "h": 60 },
+            "sourceSize": { "w": 1440, "h": 810 }
+        },
+        "gameName_Portrait.png": {
+            "frame": { "x": 359, "y": 0, "w": 570, "h": 94 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 119, "y": 138, "w": 570, "h": 94 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "leftShadow.png": {
+            "frame": { "x": 929, "y": 0, "w": 139, "h": 68 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 139, "h": 68 },
+            "sourceSize": { "w": 139, "h": 68 }
+        },
+        "reelsBackground.png": {
+            "frame": { "x": 1068, "y": 0, "w": 758, "h": 620 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 341, "y": 64, "w": 758, "h": 620 },
+            "sourceSize": { "w": 1440, "h": 810 }
+        },
+        "reelsBackground_Portrait.png": {
+            "frame": { "x": 0, "y": 620, "w": 810, "h": 698 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 225, "w": 810, "h": 698 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "rightShadow.png": {
+            "frame": { "x": 810, "y": 620, "w": 139, "h": 68 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 139, "h": 68 },
+            "sourceSize": { "w": 139, "h": 68 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "mainResources.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:adb3b49d29528a9687e37ae11eb2e2ca:293b1cbbe3e7040c130218bc056b5659:7d5d1343b619bb663b2898c3a4911c1c$"
+    }
+}

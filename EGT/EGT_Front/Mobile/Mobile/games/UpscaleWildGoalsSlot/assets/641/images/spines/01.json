@@ -1,0 +1,154 @@
+{
+    "skeleton": {
+        "hash": "G2HP5f8S3yA",
+        "spine": "4.1.24",
+        "x": -125,
+        "y": -125,
+        "width": 250.43,
+        "height": 251.32,
+        "images": "./Images/",
+        "audio": "C:/GGGames/20 Pirate Bombs/03_Video/00-03_Royals/Spine"
+    },
+    "bones": [
+        { "name": "[RED]root", "color": "ff0000ff" },
+        { "name": "Master control", "parent": "[RED]root", "color": "00ff25ff" },
+        { "name": "effects", "parent": "[RED]root", "color": "ff0000ff" }
+    ],
+    "slots": [
+        { "name": "01 Glow", "bone": "Master control", "attachment": "01 Glow" },
+        { "name": "01 glow/01 Glow00", "bone": "effects", "attachment": "01 glow/01 Glow" },
+        { "name": "01 Extrude", "bone": "Master control", "attachment": "01 Extrude" },
+        { "name": "01 Face", "bone": "Master control", "attachment": "01 Face" },
+        { "name": "01 Face dark0", "bone": "Master control", "color": "ffffff00", "attachment": "01 Face dark0" },
+        { "name": "01 Texture", "bone": "Master control", "attachment": "01 Texture" },
+        { "name": "01 Bevel", "bone": "Master control", "attachment": "01 Bevel" },
+        { "name": "01 Stroke", "bone": "Master control", "attachment": "01 Stroke" },
+        { "name": "01 Shine/01 Shine00", "bone": "effects", "attachment": "01 Shine/01 Shine" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "01 Bevel": {
+                    "01 Bevel": { "x": -1, "y": 3.5, "width": 151, "height": 168 }
+                },
+                "01 Extrude": {
+                    "01 Extrude": { "x": 3.5, "y": -1.38, "width": 151, "height": 168 }
+                },
+                "01 Face": {
+                    "01 Face": { "x": -1, "y": 3.5, "width": 151, "height": 168 }
+                },
+                "01 Face dark0": {
+                    "01 Face dark0": { "x": 0.43, "y": 1.32, "width": 250, "height": 250 }
+                },
+                "01 Glow": {
+                    "01 Glow": { "x": 0.5, "y": 6.1, "width": 171, "height": 180 }
+                },
+                "01 glow/01 Glow00": {
+                    "01 glow/01 Glow": {
+                        "width": 250,
+                        "height": 250,
+                        "sequence": { "count": 60, "start": 0, "digits": 2 }
+                    }
+                },
+                "01 Shine/01 Shine00": {
+                    "01 Shine/01 Shine": {
+                        "width": 250,
+                        "height": 250,
+                        "sequence": { "count": 60, "start": 0, "digits": 2 }
+                    }
+                },
+                "01 Stroke": {
+                    "01 Stroke": { "x": 0.28, "y": 3.07, "width": 154, "height": 170 }
+                },
+                "01 Texture": {
+                    "01 Texture": { "x": -2, "y": 4.66, "width": 158, "height": 178 }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "win": {
+            "slots": {
+                "01 Face dark0": {
+                    "rgba": [
+                        { "time": 0.3333, "color": "ffffff00" },
+                        { "time": 0.6667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 1.6667, "color": "ffffffff" },
+                        { "time": 2, "color": "ffffff00" }
+                    ]
+                },
+                "01 Glow": {
+                    "rgba": [
+                        { "color": "ffffffff" },
+                        { "time": 0.3333, "color": "ffffff00", "curve": "stepped" },
+                        { "time": 1.6667, "color": "ffffff00" },
+                        { "time": 2, "color": "ffffffff" }
+                    ]
+                }
+            },
+            "bones": {
+                "Master control": {
+                    "rotate": [
+                        {
+                            "curve": [0.111, 0, 0.222, 2]
+                        },
+                        {
+                            "time": 0.3333,
+                            "value": 2,
+                            "curve": [0.66, 2, 0.778, 0]
+                        },
+                        {
+                            "time": 1,
+                            "value": -1,
+                            "curve": [1.222, -2, 1.444, -2]
+                        },
+                        {
+                            "time": 1.6667,
+                            "value": -2,
+                            "curve": [1.778, -2, 1.889, 0]
+                        },
+                        { "time": 2 }
+                    ],
+                    "translate": [{ "curve": "stepped" }, { "time": 2 }],
+                    "scale": [
+                        {
+                            "curve": [0.111, 1, 0.222, 0.8, 0.111, 1, 0.222, 0.8]
+                        },
+                        {
+                            "time": 0.3333,
+                            "x": 0.8,
+                            "y": 0.8,
+                            "curve": [0.834, 0.8, 0.778, 1.1, 0.834, 0.8, 0.778, 1.1]
+                        },
+                        { "time": 1, "x": 1.1, "y": 1.1, "curve": "stepped" },
+                        {
+                            "time": 1.6667,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [1.778, 1.1, 1.889, 1, 1.778, 1.1, 1.889, 1]
+                        },
+                        { "time": 2 }
+                    ]
+                },
+                "effects": {
+                    "translate": [{ "y": 0.82 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "01 glow/01 Glow00": {
+                        "01 glow/01 Glow": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    },
+                    "01 Shine/01 Shine00": {
+                        "01 Shine/01 Shine": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

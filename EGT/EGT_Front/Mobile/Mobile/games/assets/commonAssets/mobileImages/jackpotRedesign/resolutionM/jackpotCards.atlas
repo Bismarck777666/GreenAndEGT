@@ -1,0 +1,244 @@
+jackpotCards.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.56
+Cards/card-back
+	bounds: 615, 548, 171, 255
+	rotate: 90
+Cards/shadow
+	bounds: 631, 267, 186, 279
+Jackpot
+	bounds: 615, 770, 811, 179
+	offsets: 11, 0, 822, 179
+	rotate: 90
+LightStreak1
+	bounds: 2, 267, 276, 627
+	offsets: 25, 0, 315, 647
+	rotate: 90
+Particles/particles_000
+	bounds: 799, 1550, 1, 1
+Particles/particles_001
+	bounds: 799, 1550, 1, 1
+Particles/particles_002
+	bounds: 799, 1550, 1, 1
+Particles/particles_003
+	bounds: 799, 1550, 1, 1
+Particles/particles_004
+	bounds: 799, 1550, 1, 1
+Particles/particles_005
+	bounds: 799, 1550, 1, 1
+Particles/particles_044
+	bounds: 799, 1550, 1, 1
+empty
+	bounds: 799, 1550, 1, 1
+spark/spark_000
+	bounds: 799, 1550, 1, 1
+spark/spark_015
+	bounds: 799, 1550, 1, 1
+spark/spark_016
+	bounds: 799, 1550, 1, 1
+Particles/particles_006
+	bounds: 796, 1550, 1, 1
+	offsets: 123, 60, 274, 155
+Particles/particles_007
+	bounds: 796, 1040, 40, 38
+	offsets: 119, 56, 274, 155
+Particles/particles_008
+	bounds: 796, 1080, 47, 45
+	offsets: 114, 52, 274, 155
+Particles/particles_009
+	bounds: 986, 1156, 52, 52
+	offsets: 112, 49, 274, 155
+Particles/particles_010
+	bounds: 915, 971, 58, 60
+	offsets: 109, 45, 274, 155
+Particles/particles_011
+	bounds: 414, 15, 64, 67
+	offsets: 106, 42, 274, 155
+Particles/particles_012
+	bounds: 343, 9, 69, 73
+	offsets: 104, 39, 274, 155
+Particles/particles_013
+	bounds: 268, 4, 73, 78
+	offsets: 102, 37, 274, 155
+Particles/particles_014
+	bounds: 185, 6, 76, 81
+	offsets: 101, 36, 274, 155
+	rotate: 90
+Particles/particles_015
+	bounds: 100, 2, 80, 83
+	offsets: 98, 35, 274, 155
+	rotate: 90
+Particles/particles_016
+	bounds: 1333, 71, 83, 86
+	offsets: 96, 34, 274, 155
+Particles/particles_017
+	bounds: 1330, 1112, 86, 88
+	offsets: 95, 33, 274, 155
+Particles/particles_018
+	bounds: 1327, 853, 89, 88
+	offsets: 94, 33, 274, 155
+	rotate: 90
+Particles/particles_019
+	bounds: 1308, 760, 92, 91
+	offsets: 92, 32, 274, 155
+Particles/particles_020
+	bounds: 942, 1504, 94, 77
+	offsets: 91, 47, 274, 155
+Particles/particles_021
+	bounds: 2, 12, 96, 70
+	offsets: 90, 47, 274, 155
+Particles/particles_022
+	bounds: 1336, 1202, 100, 70
+	offsets: 88, 47, 274, 155
+	rotate: 90
+Particles/particles_023
+	bounds: 1308, 659, 99, 93
+	offsets: 91, 25, 274, 155
+	rotate: 90
+Particles/particles_024
+	bounds: 1272, 1001, 103, 109
+	offsets: 89, 23, 274, 155
+Particles/particles_025
+	bounds: 1268, 428, 103, 115
+	offsets: 88, 20, 274, 155
+Particles/particles_026
+	bounds: 1217, 159, 111, 121
+	offsets: 81, 17, 274, 155
+Particles/particles_027
+	bounds: 1209, 874, 116, 125
+	offsets: 78, 15, 274, 155
+Particles/particles_028
+	bounds: 1162, 586, 121, 131
+	offsets: 76, 12, 274, 155
+Particles/particles_029
+	bounds: 1127, 300, 127, 135
+	offsets: 72, 11, 274, 155
+Particles/particles_030
+	bounds: 1084, 159, 131, 139
+	offsets: 70, 9, 274, 155
+Particles/particles_031
+	bounds: 1005, 1010, 135, 140
+	offsets: 67, 9, 274, 155
+Particles/particles_032
+	bounds: 988, 300, 137, 141
+	offsets: 65, 9, 274, 155
+Particles/particles_033
+	bounds: 944, 155, 138, 143
+	offsets: 64, 8, 274, 155
+Particles/particles_034
+	bounds: 942, 1355, 140, 142
+	offsets: 63, 9, 274, 155
+Particles/particles_035
+	bounds: 942, 1210, 141, 143
+	offsets: 62, 9, 274, 155
+Particles/particles_036
+	bounds: 796, 1403, 144, 144
+	offsets: 61, 8, 274, 155
+Particles/particles_037
+	bounds: 1150, 437, 147, 116
+	offsets: 61, 37, 274, 155
+	rotate: 90
+Particles/particles_038
+	bounds: 748, 24, 150, 99
+	offsets: 60, 37, 274, 155
+Particles/particles_039
+	bounds: 1209, 719, 153, 97
+	offsets: 59, 38, 274, 155
+	rotate: 90
+Particles/particles_040
+	bounds: 1075, 727, 139, 131
+	offsets: 73, 4, 274, 155
+	rotate: 90
+Particles/particles_041
+	bounds: 1016, 443, 142, 132
+	offsets: 72, 3, 274, 155
+	rotate: 90
+Particles/particles_042
+	bounds: 1085, 1152, 142, 128
+	offsets: 72, 1, 274, 155
+	rotate: 90
+Particles/particles_043
+	bounds: 1085, 1296, 140, 128
+	offsets: 72, 0, 274, 155
+	rotate: 90
+ace clubs
+	bounds: 796, 1033, 221, 207
+	rotate: 90
+ace diamonds
+	bounds: 819, 267, 167, 199
+ace hearts
+	bounds: 944, 759, 249, 129
+	rotate: 90
+ace spades
+	bounds: 796, 721, 379, 150
+	rotate: 90
+black
+	bounds: 796, 1553, 28, 28
+cards
+	bounds: 2, 84, 744, 181
+clubs
+	bounds: 1256, 282, 119, 144
+diamonds
+	bounds: 1291, 1330, 116, 149
+	rotate: 180
+glow
+	bounds: 748, 125, 194, 140
+	offsets: 37, 10, 269, 151
+hearts
+	bounds: 1215, 1261, 119, 143
+spades
+	bounds: 1216, 1406, 119, 147
+spark/spark_001
+	bounds: 1330, 159, 86, 88
+	offsets: 126, 89, 336, 268
+spark/spark_002
+	bounds: 1215, 1141, 117, 113
+	offsets: 108, 78, 336, 268
+	rotate: 90
+spark/spark_003
+	bounds: 944, 34, 119, 125
+	offsets: 107, 72, 336, 268
+	rotate: 90
+spark/spark_004
+	bounds: 1142, 1010, 129, 128
+	offsets: 103, 68, 336, 268
+	rotate: 90
+spark/spark_005
+	bounds: 1025, 587, 135, 138
+	offsets: 99, 67, 336, 268
+spark/spark_006
+	bounds: 881, 614, 143, 142
+	offsets: 95, 63, 336, 268
+	rotate: 90
+spark/spark_007
+	bounds: 872, 468, 144, 142
+	offsets: 95, 63, 336, 268
+	rotate: 90
+spark/spark_008
+	bounds: 796, 1256, 144, 145
+	offsets: 95, 62, 336, 268
+spark/spark_009
+	bounds: 1071, 872, 136, 136
+	offsets: 98, 67, 336, 268
+spark/spark_010
+	bounds: 1084, 1438, 130, 132
+	offsets: 102, 68, 336, 268
+spark/spark_011
+	bounds: 1084, 32, 126, 125
+	offsets: 103, 73, 336, 268
+spark/spark_012
+	bounds: 1212, 36, 119, 121
+	offsets: 107, 76, 336, 268
+spark/spark_013
+	bounds: 1285, 545, 99, 112
+	offsets: 116, 79, 336, 268
+spark/spark_014
+	bounds: 1337, 1481, 83, 83
+	offsets: 126, 89, 336, 268
+test1_000
+	bounds: 2, 545, 611, 344
+test2_000
+	bounds: 2, 891, 611, 344
+test3_000
+	bounds: 2, 1237, 611, 344

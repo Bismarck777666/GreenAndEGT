@@ -1,0 +1,87 @@
+{"frames": {
+
+"stopVideo_09_000.png":
+{
+	"frame": {"x":1,"y":1,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_001.png":
+{
+	"frame": {"x":205,"y":1,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_002.png":
+{
+	"frame": {"x":409,"y":1,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_003.png":
+{
+	"frame": {"x":613,"y":1,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_004.png":
+{
+	"frame": {"x":817,"y":1,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_005.png":
+{
+	"frame": {"x":1,"y":156,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_006.png":
+{
+	"frame": {"x":205,"y":156,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_007.png":
+{
+	"frame": {"x":409,"y":156,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+},
+"stopVideo_09_008.png":
+{
+	"frame": {"x":613,"y":156,"w":202,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":202,"h":153},
+	"sourceSize": {"w":220,"h":167}
+}},
+"animations": {
+	"stopVideo_09": ["stopVideo_09_000.png","stopVideo_09_001.png","stopVideo_09_002.png","stopVideo_09_003.png","stopVideo_09_004.png","stopVideo_09_005.png","stopVideo_09_006.png","stopVideo_09_007.png","stopVideo_09_008.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "stopVideo_09.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:7507a667487d35d476a74bc17c823b6a:6d22da049355c99b18b8f4462af28cdf:3f9bc235921931213109faa7dc8b8b0a$"
+}
+}

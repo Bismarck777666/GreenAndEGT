@@ -1,0 +1,1278 @@
+
+idle.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Gradient
+  rotate: false
+  xy: 1299, 1971
+  size: 216, 48
+  orig: 216, 48
+  offset: 0, 0
+  index: -1
+Gradient2
+  rotate: false
+  xy: 1519, 1971
+  size: 216, 48
+  orig: 216, 48
+  offset: 0, 0
+  index: -1
+Star 01
+  rotate: false
+  xy: 1255, 1982
+  size: 40, 37
+  orig: 60, 60
+  offset: 10, 10
+  index: -1
+Star 02
+  rotate: false
+  xy: 18, 2011
+  size: 9, 8
+  orig: 60, 60
+  offset: 25, 25
+  index: -1
+Star 03
+  rotate: false
+  xy: 9, 2014
+  size: 5, 5
+  orig: 60, 60
+  offset: 27, 25
+  index: -1
+cloudlet
+  rotate: false
+  xy: 1309, 1252
+  size: 244, 144
+  orig: 422, 475
+  offset: 91, 163
+  index: -1
+clouds_L
+  rotate: false
+  xy: 576, 736
+  size: 669, 232
+  orig: 1280, 720
+  offset: 0, 488
+  index: -1
+clouds_R
+  rotate: false
+  xy: 1018, 972
+  size: 559, 224
+  orig: 1280, 720
+  offset: 721, 496
+  index: -1
+dragonfly/body
+  rotate: true
+  xy: 110, 2000
+  size: 19, 81
+  orig: 144, 124
+  offset: 62, 3
+  index: -1
+dragonfly/head
+  rotate: false
+  xy: 1165, 1991
+  size: 28, 28
+  orig: 144, 124
+  offset: 58, 69
+  index: -1
+dragonfly/legs
+  rotate: false
+  xy: 1197, 1988
+  size: 54, 31
+  orig: 144, 124
+  offset: 45, 45
+  index: -1
+dragonfly/wing
+  rotate: false
+  xy: 31, 2003
+  size: 75, 16
+  orig: 144, 124
+  offset: 69, 65
+  index: -1
+empty
+  rotate: false
+  xy: 4, 2018
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+foliege_L
+  rotate: true
+  xy: 4, 1130
+  size: 204, 568
+  orig: 1280, 720
+  offset: 0, 40
+  index: -1
+foliege_L_FS
+  rotate: true
+  xy: 4, 896
+  size: 230, 568
+  orig: 2280, 1720
+  offset: 474, 540
+  index: -1
+foliege_R1
+  rotate: true
+  xy: 1581, 915
+  size: 281, 438
+  orig: 1280, 720
+  offset: 999, 121
+  index: -1
+foliege_R1_FS
+  rotate: true
+  xy: 576, 1098
+  size: 232, 438
+  orig: 2280, 1720
+  offset: 1548, 621
+  index: -1
+foliege_R2
+  rotate: true
+  xy: 1695, 1375
+  size: 91, 227
+  orig: 1280, 720
+  offset: 1189, 102
+  index: -1
+foliege_R2_FS
+  rotate: true
+  xy: 785, 1334
+  size: 102, 234
+  orig: 2280, 1720
+  offset: 1689, 598
+  index: -1
+green_FS
+  rotate: false
+  xy: 548, 331
+  size: 1280, 202
+  orig: 2280, 1720
+  offset: 500, 892
+  index: -1
+green_FS_L
+  rotate: false
+  xy: 1148, 1409
+  size: 121, 73
+  orig: 1140, 860
+  offset: 250, 474
+  index: -1
+green_FS_R
+  rotate: false
+  xy: 1739, 1967
+  size: 122, 52
+  orig: 1140, 860
+  offset: 768, 458
+  index: -1
+green_L
+  rotate: false
+  xy: 1571, 1398
+  size: 120, 73
+  orig: 1140, 860
+  offset: 250, 474
+  index: -1
+green_R
+  rotate: false
+  xy: 1865, 1966
+  size: 124, 53
+  orig: 1140, 860
+  offset: 766, 456
+  index: -1
+lights
+  rotate: false
+  xy: 1557, 1200
+  size: 208, 171
+  orig: 684, 516
+  offset: 137, 226
+  index: -1
+lines
+  rotate: true
+  xy: 4, 1344
+  size: 94, 128
+  orig: 2280, 1720
+  offset: 583, 594
+  index: -1
+lines_fs
+  rotate: true
+  xy: 136, 1344
+  size: 94, 128
+  orig: 2280, 1720
+  offset: 583, 594
+  index: -1
+lines_fs_left
+  rotate: true
+  xy: 268, 1344
+  size: 94, 128
+  orig: 2280, 1720
+  offset: 583, 594
+  index: -1
+lines_leaves
+  rotate: false
+  xy: 1023, 1275
+  size: 139, 130
+  orig: 2280, 1720
+  offset: 544, 689
+  index: -1
+lines_leaves_FS
+  rotate: false
+  xy: 1166, 1266
+  size: 139, 130
+  orig: 2280, 1720
+  offset: 544, 689
+  index: -1
+lines_left
+  rotate: true
+  xy: 400, 1343
+  size: 94, 128
+  orig: 2280, 1720
+  offset: 583, 594
+  index: -1
+meteor/meteor_00
+  rotate: true
+  xy: 482, 1999
+  size: 20, 51
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_01
+  rotate: true
+  xy: 195, 2000
+  size: 19, 50
+  orig: 180, 180
+  offset: 80, 82
+  index: -1
+meteor/meteor_02
+  rotate: true
+  xy: 537, 1999
+  size: 20, 53
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_03
+  rotate: true
+  xy: 768, 1998
+  size: 21, 54
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_04
+  rotate: true
+  xy: 249, 2000
+  size: 19, 56
+  orig: 180, 180
+  offset: 80, 82
+  index: -1
+meteor/meteor_05
+  rotate: true
+  xy: 309, 2000
+  size: 19, 55
+  orig: 180, 180
+  offset: 80, 82
+  index: -1
+meteor/meteor_06
+  rotate: true
+  xy: 594, 1999
+  size: 20, 57
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_07
+  rotate: true
+  xy: 368, 2000
+  size: 19, 54
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_08
+  rotate: true
+  xy: 826, 1998
+  size: 21, 52
+  orig: 180, 180
+  offset: 78, 82
+  index: -1
+meteor/meteor_09
+  rotate: true
+  xy: 882, 1998
+  size: 21, 54
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_10
+  rotate: true
+  xy: 655, 1999
+  size: 20, 54
+  orig: 180, 180
+  offset: 80, 82
+  index: -1
+meteor/meteor_11
+  rotate: true
+  xy: 940, 1998
+  size: 21, 55
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_12
+  rotate: true
+  xy: 999, 1998
+  size: 21, 53
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_13
+  rotate: true
+  xy: 1056, 1998
+  size: 21, 51
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+meteor/meteor_14
+  rotate: true
+  xy: 426, 2000
+  size: 19, 52
+  orig: 180, 180
+  offset: 81, 82
+  index: -1
+meteor/meteor_15
+  rotate: true
+  xy: 713, 1999
+  size: 20, 51
+  orig: 180, 180
+  offset: 80, 82
+  index: -1
+meteor/meteor_16
+  rotate: true
+  xy: 1111, 1998
+  size: 21, 50
+  orig: 180, 180
+  offset: 79, 82
+  index: -1
+mountains
+  rotate: false
+  xy: 4, 11
+  size: 1287, 316
+  orig: 2280, 1720
+  offset: 493, 876
+  index: -1
+portraitFS_FG
+  rotate: false
+  xy: 1249, 537
+  size: 540, 374
+  orig: 540, 960
+  offset: 0, 0
+  index: -1
+portrait_FG
+  rotate: false
+  xy: 4, 518
+  size: 540, 374
+  orig: 540, 960
+  offset: 0, 0
+  index: -1
+tree
+  rotate: false
+  xy: 532, 1338
+  size: 249, 98
+  orig: 640, 360
+  offset: 213, 262
+  index: -1
+tree_leaves
+  rotate: false
+  xy: 1273, 1400
+  size: 294, 71
+  orig: 1140, 860
+  offset: 434, 557
+  index: -1
+water/water_000
+  rotate: true
+  xy: 4, 1938
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_001
+  rotate: true
+  xy: 147, 1938
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_002
+  rotate: true
+  xy: 290, 1938
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_003
+  rotate: true
+  xy: 433, 1937
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_004
+  rotate: true
+  xy: 576, 1937
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_005
+  rotate: true
+  xy: 719, 1936
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_006
+  rotate: true
+  xy: 862, 1936
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_007
+  rotate: true
+  xy: 1005, 1936
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_008
+  rotate: true
+  xy: 1148, 1920
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_009
+  rotate: true
+  xy: 1291, 1909
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_010
+  rotate: true
+  xy: 1434, 1909
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_011
+  rotate: true
+  xy: 1577, 1909
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_012
+  rotate: true
+  xy: 1720, 1905
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_013
+  rotate: true
+  xy: 1863, 1904
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_014
+  rotate: true
+  xy: 4, 1876
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_015
+  rotate: true
+  xy: 147, 1876
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_016
+  rotate: true
+  xy: 290, 1876
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_017
+  rotate: true
+  xy: 433, 1875
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_018
+  rotate: true
+  xy: 576, 1875
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_019
+  rotate: true
+  xy: 719, 1874
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_020
+  rotate: true
+  xy: 862, 1874
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_021
+  rotate: true
+  xy: 1005, 1874
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_022
+  rotate: true
+  xy: 1148, 1858
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_023
+  rotate: true
+  xy: 1291, 1847
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_024
+  rotate: true
+  xy: 1434, 1847
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_025
+  rotate: true
+  xy: 1577, 1847
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_026
+  rotate: true
+  xy: 1720, 1843
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_027
+  rotate: true
+  xy: 1863, 1842
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_028
+  rotate: true
+  xy: 4, 1814
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_029
+  rotate: true
+  xy: 147, 1814
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_030
+  rotate: true
+  xy: 290, 1814
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_031
+  rotate: true
+  xy: 433, 1813
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_032
+  rotate: true
+  xy: 576, 1813
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_033
+  rotate: true
+  xy: 719, 1812
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_034
+  rotate: true
+  xy: 862, 1812
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_035
+  rotate: true
+  xy: 1005, 1812
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_036
+  rotate: true
+  xy: 1148, 1796
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_037
+  rotate: true
+  xy: 1291, 1785
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_038
+  rotate: true
+  xy: 1434, 1785
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_039
+  rotate: true
+  xy: 1577, 1785
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_040
+  rotate: true
+  xy: 1720, 1781
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_041
+  rotate: true
+  xy: 1863, 1780
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_042
+  rotate: true
+  xy: 4, 1752
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_043
+  rotate: true
+  xy: 147, 1752
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_044
+  rotate: true
+  xy: 290, 1752
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_045
+  rotate: true
+  xy: 433, 1751
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_046
+  rotate: true
+  xy: 576, 1751
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_047
+  rotate: true
+  xy: 719, 1750
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_048
+  rotate: true
+  xy: 862, 1750
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_049
+  rotate: true
+  xy: 1005, 1750
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_050
+  rotate: true
+  xy: 1148, 1734
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_051
+  rotate: true
+  xy: 1291, 1723
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_052
+  rotate: true
+  xy: 1434, 1723
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_053
+  rotate: true
+  xy: 1577, 1723
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_054
+  rotate: true
+  xy: 1720, 1719
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_055
+  rotate: true
+  xy: 1863, 1718
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_056
+  rotate: true
+  xy: 4, 1690
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_057
+  rotate: true
+  xy: 147, 1690
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_058
+  rotate: true
+  xy: 290, 1690
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water/water_059
+  rotate: true
+  xy: 433, 1689
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_000
+  rotate: true
+  xy: 576, 1689
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_001
+  rotate: true
+  xy: 719, 1688
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_002
+  rotate: true
+  xy: 862, 1688
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_003
+  rotate: true
+  xy: 1005, 1688
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_004
+  rotate: true
+  xy: 1148, 1672
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_005
+  rotate: true
+  xy: 1291, 1661
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_006
+  rotate: true
+  xy: 1434, 1661
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_007
+  rotate: true
+  xy: 1577, 1661
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_008
+  rotate: true
+  xy: 1720, 1657
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_009
+  rotate: true
+  xy: 1863, 1656
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_010
+  rotate: true
+  xy: 4, 1628
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_011
+  rotate: true
+  xy: 147, 1628
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_012
+  rotate: true
+  xy: 290, 1628
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_013
+  rotate: true
+  xy: 433, 1627
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_014
+  rotate: true
+  xy: 576, 1627
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_015
+  rotate: true
+  xy: 719, 1626
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_016
+  rotate: true
+  xy: 862, 1626
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_017
+  rotate: true
+  xy: 1005, 1626
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_018
+  rotate: true
+  xy: 1148, 1610
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_019
+  rotate: true
+  xy: 1291, 1599
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_020
+  rotate: true
+  xy: 1434, 1599
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_021
+  rotate: true
+  xy: 1577, 1599
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_022
+  rotate: true
+  xy: 1720, 1595
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_023
+  rotate: true
+  xy: 1863, 1594
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_024
+  rotate: true
+  xy: 4, 1566
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_025
+  rotate: true
+  xy: 147, 1566
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_026
+  rotate: true
+  xy: 290, 1566
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_027
+  rotate: true
+  xy: 433, 1565
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_028
+  rotate: true
+  xy: 576, 1565
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_029
+  rotate: true
+  xy: 719, 1564
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_030
+  rotate: true
+  xy: 862, 1564
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_031
+  rotate: true
+  xy: 1005, 1564
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_032
+  rotate: true
+  xy: 1148, 1548
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_033
+  rotate: true
+  xy: 1291, 1537
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_034
+  rotate: true
+  xy: 1434, 1537
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_035
+  rotate: true
+  xy: 1577, 1537
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_036
+  rotate: true
+  xy: 1720, 1533
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_037
+  rotate: true
+  xy: 1863, 1532
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_038
+  rotate: true
+  xy: 4, 1504
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_039
+  rotate: true
+  xy: 147, 1504
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_040
+  rotate: true
+  xy: 290, 1504
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_041
+  rotate: true
+  xy: 433, 1503
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_042
+  rotate: true
+  xy: 576, 1503
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_043
+  rotate: true
+  xy: 719, 1502
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_044
+  rotate: true
+  xy: 862, 1502
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_045
+  rotate: true
+  xy: 1005, 1502
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_046
+  rotate: true
+  xy: 1148, 1486
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_047
+  rotate: true
+  xy: 1291, 1475
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_048
+  rotate: true
+  xy: 1434, 1475
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_049
+  rotate: true
+  xy: 1577, 1475
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_050
+  rotate: true
+  xy: 1720, 1471
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_051
+  rotate: true
+  xy: 1863, 1470
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_052
+  rotate: true
+  xy: 4, 1442
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_053
+  rotate: true
+  xy: 147, 1442
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_054
+  rotate: true
+  xy: 290, 1442
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_055
+  rotate: true
+  xy: 433, 1441
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_056
+  rotate: true
+  xy: 576, 1441
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_057
+  rotate: true
+  xy: 719, 1440
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_058
+  rotate: true
+  xy: 862, 1440
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+water_FS/water_059
+  rotate: true
+  xy: 1005, 1440
+  size: 58, 139
+  orig: 422, 237
+  offset: 182, 48
+  index: -1
+
+idle2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+NEW_TREE_FS
+  rotate: false
+  xy: 1295, 1484
+  size: 697, 536
+  orig: 1280, 720
+  offset: 370, 184
+  index: -1
+front
+  rotate: false
+  xy: 4, 295
+  size: 1280, 613
+  orig: 1280, 720
+  offset: 0, 0
+  index: -1
+mountains_FS
+  rotate: false
+  xy: 4, 1704
+  size: 1287, 316
+  orig: 2280, 1720
+  offset: 493, 876
+  index: -1
+tree_only1
+  rotate: false
+  xy: 943, 912
+  size: 1077, 568
+  orig: 1280, 720
+  offset: 203, 152
+  index: -1
+water
+  rotate: false
+  xy: 4, 1170
+  size: 935, 530
+  orig: 1280, 720
+  offset: 215, 0
+  index: -1
+
+idle3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+front_FS
+  rotate: false
+  xy: 4, 677
+  size: 1322, 649
+  orig: 2280, 1720
+  offset: 470, 464
+  index: -1
+tree_NEW_FIX
+  rotate: false
+  xy: 4, 39
+  size: 952, 634
+  orig: 1280, 720
+  offset: 207, 86
+  index: -1

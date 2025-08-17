@@ -1,0 +1,57 @@
+{
+"skeleton": {
+	"hash": "c/aNWMOLYFo",
+	"spine": "4.1.23",
+	"x": -196,
+	"y": -196,
+	"width": 392,
+	"height": 392,
+	"images": "../",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "01", "bone": "root", "attachment": "01/01/01_" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"01": {
+				"01/01/01_": {
+					"width": 392,
+					"height": 392,
+					"sequence": { "count": 60, "start": 0, "digits": 3 }
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"static": {
+		"slots": {
+			"01": {
+				"attachment": [
+					{ "name": "01/01/01_" }
+				]
+			}
+		}
+	},
+	"win": {
+		"attachments": {
+			"default": {
+				"01": {
+					"01/01/01_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 },
+							{ "time": 2, "mode": "once", "index": 59 }
+						]
+					}
+				}
+			}
+		}
+	}
+}
+}

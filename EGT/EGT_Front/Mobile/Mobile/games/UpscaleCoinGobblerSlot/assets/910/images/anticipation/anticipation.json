@@ -1,0 +1,132 @@
+{
+  "skeleton": {
+    "hash": "J6wyItEWEuM",
+    "spine": "4.1.23",
+    "x": -100,
+    "y": -250,
+    "width": 200,
+    "height": 500,
+    "images": "./Sequences/images/",
+    "audio": "C:/KAGPID/Amusnet/67th Coin Gobbler/10 anticipation"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "anticipation",
+      "parent": "root",
+      "scaleX": 2,
+      "scaleY": 2
+    }
+  ],
+  "slots": [
+    {
+      "name": "intro",
+      "bone": "anticipation",
+      "color": "ffffff00",
+      "attachment": "intro/intro_000"
+    },
+    {
+      "name": "loop",
+      "bone": "anticipation",
+      "color": "ffffff00",
+      "attachment": "loop/loop_000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "intro": {
+          "intro/intro_000": {
+            "path": "intro/intro_",
+            "width": 200,
+            "height": 500,
+            "sequence": {
+              "count": 45,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "loop": {
+          "loop/loop_000": {
+            "path": "loop/loop_",
+            "width": 200,
+            "height": 500,
+            "sequence": {
+              "count": 15,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "intro": {
+      "slots": {
+        "intro": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "intro": {
+            "intro/intro_000": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                },
+                {
+                  "time": 1.5,
+                  "mode": "once",
+                  "index": 44
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "loop": {
+      "slots": {
+        "loop": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "loop": {
+            "loop/loop_000": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                },
+                {
+                  "time": 0.4667,
+                  "mode": "once",
+                  "index": 14
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

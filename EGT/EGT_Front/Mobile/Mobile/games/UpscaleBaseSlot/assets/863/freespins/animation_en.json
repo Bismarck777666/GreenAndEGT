@@ -1,0 +1,196 @@
+{
+    "children": [
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 1280,
+                    "height": 720,
+                    "name": "splashBGR",
+                    "picID": "splashBGR.jpg",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": ""
+                }
+            ],
+            "type": "rectangle",
+            "x": -7,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "doorsContainer",
+            "movable": true,
+            "visible": true,
+            "graphicsAlpha": 0,
+            "id": "doorsContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 1280,
+                    "height": 720,
+                    "name": "en_intro",
+                    "picID": "en_intro.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": ""
+                }
+            ],
+            "type": "rectangle",
+            "x": -7,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "introContainer",
+            "movable": true,
+            "visible": true,
+            "graphicsAlpha": 0,
+            "id": "introContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 1280,
+                    "height": 720,
+                    "name": "en_retrigger",
+                    "picID": "en_retrigger.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": ""
+                }
+            ],
+            "type": "rectangle",
+            "x": -7,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "retriggerContainer",
+            "movable": false,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "retriggerContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 1280,
+                    "height": 720,
+                    "name": "en_outro",
+                    "picID": "en_outro.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": ""
+                },
+                {
+                    "type": "BText",
+                    "x": 272,
+                    "y": 340,
+                    "fontSize": 63,
+                    "name": "winAmount",
+                    "scale": 1,
+                    "text": "256 125.98",
+                    "id": "winAmount",
+                    "fontFamily": "numbers-export",
+                    "align": "left",
+                    "movable": true,
+                    "visible": true
+                },
+                {
+                    "type": "BText",
+                    "x": 972,
+                    "y": 472,
+                    "fontSize": 32,
+                    "name": "winAmountCurrency",
+                    "scale": 1,
+                    "text": "EUR",
+                    "id": "winAmountCurrency",
+                    "fontFamily": "numbers-export",
+                    "align": "left",
+                    "movable": true,
+                    "visible": true
+                }
+            ],
+            "type": "rectangle",
+            "x": -7,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "outroContainer",
+            "movable": true,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "outroContainer"
+        },
+        {
+            "type": "image",
+            "x": 299,
+            "y": 207,
+            "width": 426,
+            "height": 168,
+            "name": "pressStart_1",
+            "picID": "pressStartOn.png",
+            "movable": true,
+            "visible": false,
+            "scale": 1,
+            "id": "pressStart_1"
+        },
+        {
+            "type": "image",
+            "x": 299,
+            "y": 207,
+            "width": 426,
+            "height": 168,
+            "name": "pressStart_2",
+            "picID": "pressStartOff.png",
+            "movable": true,
+            "visible": false,
+            "scale": 1,
+            "id": "pressStart_2"
+        }
+    ],
+    "resources": [
+        "pressStart_en.json",
+        "background.json",
+        "en.json"
+    ],
+    "fontNames": [],
+    "videos": [],
+    "videoAlternative": [
+        "alternativeBackground.jpg"
+    ],
+    "bitmapFonts": [
+        "numbers-export"
+    ],
+    "fontStyles": []
+}

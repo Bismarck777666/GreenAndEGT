@@ -1,0 +1,643 @@
+
+06.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+blink
+  rotate: true
+  xy: 187, 1783
+  size: 132, 134
+  orig: 704, 512
+  offset: 284, 187
+  index: -1
+shoeExport/shoeExport_00
+  rotate: false
+  xy: 2, 1917
+  size: 176, 128
+  orig: 188, 140
+  offset: 6, 6
+  index: -1
+shoeExport/shoeExport_01
+  rotate: false
+  xy: 180, 1917
+  size: 176, 128
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_02
+  rotate: false
+  xy: 358, 1917
+  size: 176, 128
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_03
+  rotate: false
+  xy: 536, 1917
+  size: 176, 128
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_04
+  rotate: false
+  xy: 714, 1917
+  size: 176, 128
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_05
+  rotate: false
+  xy: 1250, 1915
+  size: 176, 130
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_06
+  rotate: false
+  xy: 691, 1781
+  size: 176, 134
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_07
+  rotate: false
+  xy: 1239, 1767
+  size: 176, 146
+  orig: 260, 260
+  offset: 42, 57
+  index: -1
+shoeExport/shoeExport_08
+  rotate: false
+  xy: 1009, 1451
+  size: 180, 159
+  orig: 260, 260
+  offset: 42, 48
+  index: -1
+shoeExport/shoeExport_09
+  rotate: false
+  xy: 981, 779
+  size: 195, 171
+  orig: 260, 260
+  offset: 35, 40
+  index: -1
+shoeExport/shoeExport_10
+  rotate: false
+  xy: 410, 606
+  size: 211, 179
+  orig: 260, 260
+  offset: 28, 34
+  index: -1
+shoeExport/shoeExport_11
+  rotate: false
+  xy: 1053, 587
+  size: 218, 187
+  orig: 260, 260
+  offset: 25, 29
+  index: -1
+shoeExport/shoeExport_12
+  rotate: false
+  xy: 1273, 562
+  size: 223, 189
+  orig: 260, 260
+  offset: 21, 28
+  index: -1
+shoeExport/shoeExport_13
+  rotate: false
+  xy: 623, 597
+  size: 218, 186
+  orig: 260, 260
+  offset: 24, 30
+  index: -1
+shoeExport/shoeExport_14
+  rotate: false
+  xy: 1779, 743
+  size: 205, 173
+  orig: 260, 260
+  offset: 30, 37
+  index: -1
+shoeExport/shoeExport_15
+  rotate: false
+  xy: 1714, 1087
+  size: 189, 164
+  orig: 260, 260
+  offset: 40, 43
+  index: -1
+shoeExport/shoeExport_16
+  rotate: false
+  xy: 1813, 1604
+  size: 178, 156
+  orig: 260, 260
+  offset: 42, 50
+  index: -1
+shoeExport/shoeExport_17
+  rotate: false
+  xy: 180, 1630
+  size: 176, 151
+  orig: 260, 260
+  offset: 42, 54
+  index: -1
+shoeExport/shoeExport_18
+  rotate: false
+  xy: 1781, 1762
+  size: 176, 150
+  orig: 260, 260
+  offset: 42, 54
+  index: -1
+shoeExport/shoeExport_19
+  rotate: false
+  xy: 1603, 1763
+  size: 176, 149
+  orig: 260, 260
+  offset: 42, 54
+  index: -1
+shoeExport/shoeExport_20
+  rotate: false
+  xy: 2, 1632
+  size: 176, 150
+  orig: 260, 260
+  offset: 42, 52
+  index: -1
+shoeExport/shoeExport_21
+  rotate: false
+  xy: 1191, 1450
+  size: 248, 159
+  orig: 260, 260
+  offset: 0, 44
+  index: -1
+shoeExport/shoeExport_22
+  rotate: false
+  xy: 1628, 1443
+  size: 247, 159
+  orig: 260, 260
+  offset: 0, 45
+  index: -1
+shoeExport/shoeExport_23
+  rotate: false
+  xy: 1187, 1288
+  size: 244, 160
+  orig: 260, 260
+  offset: 0, 46
+  index: -1
+shoeExport/shoeExport_24
+  rotate: false
+  xy: 1620, 1281
+  size: 238, 160
+  orig: 260, 260
+  offset: 0, 48
+  index: -1
+shoeExport/shoeExport_25
+  rotate: false
+  xy: 585, 1305
+  size: 222, 160
+  orig: 260, 260
+  offset: 8, 50
+  index: -1
+shoeExport/shoeExport_26
+  rotate: false
+  xy: 379, 1306
+  size: 204, 159
+  orig: 260, 260
+  offset: 15, 52
+  index: -1
+shoeExport/shoeExport_27
+  rotate: false
+  xy: 189, 1469
+  size: 193, 157
+  orig: 260, 260
+  offset: 25, 54
+  index: -1
+shoeExport/shoeExport_28
+  rotate: false
+  xy: 1266, 1611
+  size: 183, 154
+  orig: 260, 260
+  offset: 35, 57
+  index: -1
+shoeExport/shoeExport_29
+  rotate: false
+  xy: 900, 1622
+  size: 178, 153
+  orig: 260, 260
+  offset: 40, 57
+  index: -1
+shoeExport/shoeExport_30
+  rotate: false
+  xy: 1451, 1607
+  size: 177, 154
+  orig: 260, 260
+  offset: 41, 56
+  index: -1
+shoeExport/shoeExport_31
+  rotate: false
+  xy: 358, 1628
+  size: 177, 152
+  orig: 260, 260
+  offset: 41, 56
+  index: -1
+shoeExport/shoeExport_32
+  rotate: false
+  xy: 537, 1627
+  size: 179, 152
+  orig: 260, 260
+  offset: 39, 55
+  index: -1
+shoeExport/shoeExport_33
+  rotate: false
+  xy: 718, 1627
+  size: 180, 152
+  orig: 260, 260
+  offset: 38, 54
+  index: -1
+shoeExport/shoeExport_34
+  rotate: false
+  xy: 1630, 1605
+  size: 181, 155
+  orig: 260, 260
+  offset: 37, 50
+  index: -1
+shoeExport/shoeExport_35
+  rotate: false
+  xy: 2, 1472
+  size: 185, 156
+  orig: 260, 260
+  offset: 37, 49
+  index: -1
+shoeExport/shoeExport_36
+  rotate: false
+  xy: 189, 1307
+  size: 188, 160
+  orig: 260, 260
+  offset: 37, 46
+  index: -1
+shoeExport/shoeExport_37
+  rotate: false
+  xy: 936, 1125
+  size: 192, 162
+  orig: 260, 260
+  offset: 37, 44
+  index: -1
+shoeExport/shoeExport_38
+  rotate: false
+  xy: 2, 979
+  size: 194, 164
+  orig: 260, 260
+  offset: 37, 42
+  index: -1
+shoeExport/shoeExport_39
+  rotate: false
+  xy: 1713, 918
+  size: 196, 167
+  orig: 260, 260
+  offset: 36, 41
+  index: -1
+shoeExport/shoeExport_40
+  rotate: false
+  xy: 962, 956
+  size: 196, 166
+  orig: 260, 260
+  offset: 34, 41
+  index: -1
+shoeExport/shoeExport_41
+  rotate: false
+  xy: 242, 1143
+  size: 202, 161
+  orig: 260, 260
+  offset: 27, 43
+  index: -1
+shoeExport/shoeExport_42
+  rotate: false
+  xy: 384, 1467
+  size: 219, 158
+  orig: 260, 260
+  offset: 9, 45
+  index: -1
+shoeExport/shoeExport_43
+  rotate: false
+  xy: 2, 1145
+  size: 238, 160
+  orig: 260, 260
+  offset: 0, 41
+  index: -1
+shoeExport/shoeExport_44
+  rotate: false
+  xy: 446, 1142
+  size: 247, 161
+  orig: 260, 260
+  offset: 0, 39
+  index: -1
+shoeExport/shoeExport_45
+  rotate: false
+  xy: 695, 1137
+  size: 239, 161
+  orig: 260, 260
+  offset: 0, 41
+  index: -1
+shoeExport/shoeExport_46
+  rotate: false
+  xy: 605, 1467
+  size: 216, 158
+  orig: 260, 260
+  offset: 9, 45
+  index: -1
+shoeExport/shoeExport_47
+  rotate: false
+  xy: 1130, 1124
+  size: 200, 162
+  orig: 260, 260
+  offset: 26, 43
+  index: -1
+shoeExport/shoeExport_48
+  rotate: false
+  xy: 1160, 952
+  size: 193, 166
+  orig: 260, 260
+  offset: 36, 42
+  index: -1
+shoeExport/shoeExport_49
+  rotate: false
+  xy: 2, 809
+  size: 192, 168
+  orig: 260, 260
+  offset: 36, 40
+  index: -1
+shoeExport/shoeExport_50
+  rotate: false
+  xy: 196, 807
+  size: 197, 167
+  orig: 260, 260
+  offset: 35, 40
+  index: -1
+shoeExport/shoeExport_51
+  rotate: false
+  xy: 1178, 776
+  size: 201, 171
+  orig: 260, 260
+  offset: 33, 38
+  index: -1
+shoeExport/shoeExport_52
+  rotate: false
+  xy: 1381, 753
+  size: 203, 172
+  orig: 260, 260
+  offset: 33, 37
+  index: -1
+shoeExport/shoeExport_53
+  rotate: false
+  xy: 843, 591
+  size: 208, 186
+  orig: 260, 260
+  offset: 30, 36
+  index: -1
+shoeExport/shoeExport_54
+  rotate: false
+  xy: 1498, 553
+  size: 212, 189
+  orig: 260, 260
+  offset: 28, 35
+  index: -1
+shoeExport/shoeExport_55
+  rotate: false
+  xy: 1712, 551
+  size: 213, 190
+  orig: 260, 260
+  offset: 27, 32
+  index: -1
+shoeExport/shoeExport_56
+  rotate: false
+  xy: 202, 623
+  size: 206, 175
+  orig: 260, 260
+  offset: 32, 36
+  index: -1
+shoeExport/shoeExport_57
+  rotate: false
+  xy: 589, 787
+  size: 198, 169
+  orig: 260, 260
+  offset: 35, 39
+  index: -1
+shoeExport/shoeExport_58
+  rotate: false
+  xy: 198, 977
+  size: 194, 164
+  orig: 260, 260
+  offset: 36, 42
+  index: -1
+shoeExport/shoeExport_59
+  rotate: false
+  xy: 1332, 1120
+  size: 188, 162
+  orig: 260, 260
+  offset: 37, 46
+  index: -1
+shoeExport/shoeExport_60
+  rotate: true
+  xy: 1877, 1417
+  size: 185, 160
+  orig: 260, 260
+  offset: 37, 50
+  index: -1
+shoeExport/shoeExport_61
+  rotate: false
+  xy: 1441, 1446
+  size: 185, 159
+  orig: 260, 260
+  offset: 37, 53
+  index: -1
+shoeExport/shoeExport_62
+  rotate: false
+  xy: 2, 1311
+  size: 185, 159
+  orig: 260, 260
+  offset: 37, 55
+  index: -1
+shoeExport/shoeExport_63
+  rotate: false
+  xy: 1860, 1253
+  size: 185, 162
+  orig: 260, 260
+  offset: 37, 54
+  index: -1
+shoeExport/shoeExport_64
+  rotate: false
+  xy: 582, 970
+  size: 185, 165
+  orig: 260, 260
+  offset: 37, 51
+  index: -1
+shoeExport/shoeExport_65
+  rotate: false
+  xy: 1355, 949
+  size: 186, 166
+  orig: 260, 260
+  offset: 37, 49
+  index: -1
+shoeExport/shoeExport_66
+  rotate: true
+  xy: 1543, 927
+  size: 188, 168
+  orig: 260, 260
+  offset: 37, 46
+  index: -1
+shoeExport/shoeExport_67
+  rotate: false
+  xy: 789, 785
+  size: 190, 169
+  orig: 260, 260
+  offset: 37, 44
+  index: -1
+shoeExport/shoeExport_68
+  rotate: false
+  xy: 1586, 744
+  size: 191, 172
+  orig: 260, 260
+  offset: 37, 41
+  index: -1
+shoeExport/shoeExport_69
+  rotate: false
+  xy: 2, 632
+  size: 198, 173
+  orig: 260, 260
+  offset: 35, 39
+  index: -1
+shoeExport/shoeExport_70
+  rotate: false
+  xy: 395, 800
+  size: 192, 168
+  orig: 260, 260
+  offset: 36, 41
+  index: -1
+shoeExport/shoeExport_71
+  rotate: false
+  xy: 769, 958
+  size: 191, 165
+  orig: 260, 260
+  offset: 37, 43
+  index: -1
+shoeExport/shoeExport_72
+  rotate: false
+  xy: 1522, 1117
+  size: 190, 162
+  orig: 260, 260
+  offset: 38, 44
+  index: -1
+shoeExport/shoeExport_73
+  rotate: false
+  xy: 394, 976
+  size: 186, 164
+  orig: 260, 260
+  offset: 38, 45
+  index: -1
+shoeExport/shoeExport_74
+  rotate: false
+  xy: 809, 1300
+  size: 188, 160
+  orig: 260, 260
+  offset: 38, 47
+  index: -1
+shoeExport/shoeExport_75
+  rotate: false
+  xy: 999, 1289
+  size: 186, 160
+  orig: 260, 260
+  offset: 38, 48
+  index: -1
+shoeExport/shoeExport_76
+  rotate: false
+  xy: 1433, 1284
+  size: 185, 160
+  orig: 260, 260
+  offset: 38, 48
+  index: -1
+shoeExport/shoeExport_77
+  rotate: false
+  xy: 823, 1462
+  size: 184, 158
+  orig: 260, 260
+  offset: 39, 49
+  index: -1
+shoeExport/shoeExport_78
+  rotate: false
+  xy: 1080, 1612
+  size: 184, 153
+  orig: 260, 260
+  offset: 39, 55
+  index: -1
+shoeExport/shoeExport_79
+  rotate: false
+  xy: 1417, 1767
+  size: 184, 146
+  orig: 260, 260
+  offset: 39, 60
+  index: -1
+shoeExport/shoeExport_80
+  rotate: false
+  xy: 1054, 1777
+  size: 183, 137
+  orig: 260, 260
+  offset: 40, 66
+  index: -1
+shoeExport/shoeExport_81
+  rotate: false
+  xy: 869, 1781
+  size: 183, 134
+  orig: 260, 260
+  offset: 40, 66
+  index: -1
+shoeExport/shoeExport_82
+  rotate: false
+  xy: 507, 1782
+  size: 182, 133
+  orig: 260, 260
+  offset: 41, 66
+  index: -1
+shoeExport/shoeExport_83
+  rotate: false
+  xy: 323, 1783
+  size: 182, 132
+  orig: 260, 260
+  offset: 41, 66
+  index: -1
+shoeExport/shoeExport_84
+  rotate: false
+  xy: 1611, 1914
+  size: 184, 131
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_85
+  rotate: false
+  xy: 1797, 1914
+  size: 185, 131
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_86
+  rotate: false
+  xy: 2, 1784
+  size: 183, 131
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_87
+  rotate: false
+  xy: 1428, 1915
+  size: 181, 130
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_88
+  rotate: false
+  xy: 1070, 1916
+  size: 178, 129
+  orig: 260, 260
+  offset: 42, 66
+  index: -1
+shoeExport/shoeExport_89
+  rotate: false
+  xy: 892, 1917
+  size: 176, 128
+  orig: 260, 260
+  offset: 42, 66
+  index: -1

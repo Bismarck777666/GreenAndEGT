@@ -1,0 +1,93 @@
+{
+    "skeleton": {
+        "hash": "fPrVfob3ByY",
+        "spine": "4.1.24",
+        "x": -960,
+        "y": -720,
+        "width": 1920,
+        "height": 1440,
+        "images": "",
+        "audio": "C:/WORK/_LEGACY_upscale/7 & Crystals/06_Idle/Background/Spine"
+    },
+    "bones": [
+        { "name": "root" },
+        { "name": "SCALER", "parent": "root" },
+        { "name": "Main_Mover", "parent": "SCALER" },
+        { "name": "Frame_D", "parent": "Main_Mover" },
+        { "name": "Frame_P", "parent": "Main_Mover" }
+    ],
+    "slots": [
+        { "name": "Images/desktop1920x1080p_reference", "bone": "root" },
+        { "name": "Images/SC_Landscape_FullHD", "bone": "root" },
+        { "name": "Images/SC_Portrait_FullHD", "bone": "root" },
+        { "name": "Images/Frame_D/01", "bone": "Frame_D", "attachment": "Images/Frame_D/" },
+        { "name": "Images/Frame_M/01", "bone": "Frame_P", "attachment": "Images/Frame_M/" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "Images/Frame_D/01": {
+                    "Images/Frame_D/": {
+                        "width": 960,
+                        "height": 540,
+                        "sequence": { "count": 90, "digits": 2 }
+                    }
+                },
+                "Images/Frame_M/01": {
+                    "Images/Frame_M/": {
+                        "width": 407,
+                        "height": 722,
+                        "sequence": { "count": 91, "digits": 2 }
+                    }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "Desktop": {
+            "bones": {
+                "Frame_D": {
+                    "scale": [
+                        { "x": 2, "y": 2, "curve": "stepped" },
+                        { "time": 3, "x": 2, "y": 2 }
+                    ]
+                },
+                "SCALER": {
+                    "scale": [{ "x": 0.75, "y": 0.75 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Images/Frame_D/01": {
+                        "Images/Frame_D/": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "Mobile": {
+            "bones": {
+                "Frame_P": {
+                    "scale": [
+                        { "x": 2, "y": 2, "curve": "stepped" },
+                        { "time": 3, "x": 2, "y": 2 }
+                    ]
+                },
+                "SCALER": {
+                    "scale": [{}]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Images/Frame_M/01": {
+                        "Images/Frame_M/": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

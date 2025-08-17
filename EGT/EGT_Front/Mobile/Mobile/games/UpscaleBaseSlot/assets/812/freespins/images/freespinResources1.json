@@ -1,0 +1,28 @@
+{"frames": {
+
+"AoT_sp_door.jpg":
+{
+	"frame": {"x":1,"y":1,"w":480,"h":540},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":480,"h":540},
+	"sourceSize": {"w":480,"h":540}
+},
+"AoT_sp_door_side.jpg":
+{
+	"frame": {"x":483,"y":1,"w":45,"h":540},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":45,"h":540},
+	"sourceSize": {"w":45,"h":540}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "freespinResources1.jpg",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:d9fea056bd67cef539ddd73c87056326:b903453e77103651939f8f5e0e01e200:4e51be238c52ea032e9cb1b435007a74$"
+}
+}

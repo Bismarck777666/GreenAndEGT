@@ -1,0 +1,167 @@
+
+cascade.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Forest_element/Forest_element_000
+  rotate: false
+  xy: 193, 173
+  size: 187, 190
+  orig: 500, 500
+  offset: 147, 157
+  index: -1
+Forest_element/Forest_element_001
+  rotate: true
+  xy: 695, 889
+  size: 195, 207
+  orig: 500, 500
+  offset: 144, 144
+  index: -1
+Forest_element/Forest_element_002
+  rotate: false
+  xy: 204, 368
+  size: 195, 208
+  orig: 500, 500
+  offset: 144, 144
+  index: -1
+Forest_element/Forest_element_003
+  rotate: true
+  xy: 717, 1103
+  size: 194, 207
+  orig: 500, 500
+  offset: 145, 144
+  index: -1
+Forest_element/Forest_element_004
+  rotate: true
+  xy: 695, 695
+  size: 192, 205
+  orig: 500, 500
+  offset: 146, 145
+  index: -1
+Forest_element/Forest_element_005
+  rotate: false
+  xy: 697, 491
+  size: 190, 202
+  orig: 500, 500
+  offset: 147, 147
+  index: -1
+Forest_element/Forest_element_006
+  rotate: true
+  xy: 697, 300
+  size: 189, 200
+  orig: 500, 500
+  offset: 148, 148
+  index: -1
+Forest_element/Forest_element_007
+  rotate: false
+  xy: 2, 163
+  size: 189, 200
+  orig: 500, 500
+  offset: 148, 148
+  index: -1
+Forest_element/Forest_element_008
+  rotate: false
+  xy: 2, 365
+  size: 200, 211
+  orig: 500, 500
+  offset: 147, 148
+  index: -1
+Forest_element/Forest_element_009
+  rotate: false
+  xy: 477, 626
+  size: 211, 219
+  orig: 500, 500
+  offset: 147, 147
+  index: -1
+Forest_element/Forest_element_010
+  rotate: true
+  xy: 477, 847
+  size: 221, 216
+  orig: 500, 500
+  offset: 145, 146
+  index: -1
+Forest_element/Forest_element_011
+  rotate: true
+  xy: 252, 604
+  size: 221, 223
+  orig: 500, 500
+  offset: 143, 143
+  index: -1
+Forest_element/Forest_element_012
+  rotate: false
+  xy: 2, 578
+  size: 219, 234
+  orig: 500, 500
+  offset: 140, 140
+  index: -1
+Forest_element/Forest_element_013
+  rotate: true
+  xy: 236, 1070
+  size: 227, 246
+  orig: 500, 500
+  offset: 138, 139
+  index: -1
+Forest_element/Forest_element_014
+  rotate: false
+  xy: 2, 1048
+  size: 232, 249
+  orig: 500, 500
+  offset: 138, 139
+  index: -1
+Forest_element/Forest_element_015
+  rotate: true
+  xy: 2, 814
+  size: 232, 248
+  orig: 500, 500
+  offset: 139, 140
+  index: -1
+Forest_element/Forest_element_016
+  rotate: false
+  xy: 252, 827
+  size: 223, 241
+  orig: 500, 500
+  offset: 142, 143
+  index: -1
+Forest_element/Forest_element_017
+  rotate: true
+  xy: 484, 1086
+  size: 211, 231
+  orig: 500, 500
+  offset: 146, 147
+  index: -1
+Forest_element/Forest_element_018
+  rotate: true
+  xy: 477, 424
+  size: 200, 218
+  orig: 500, 500
+  offset: 152, 153
+  index: -1
+Forest_element/Forest_element_019
+  rotate: false
+  xy: 382, 169
+  size: 184, 197
+  orig: 500, 500
+  offset: 161, 162
+  index: -1
+Forest_element/Forest_element_020
+  rotate: false
+  xy: 193, 2
+  size: 162, 169
+  orig: 500, 500
+  offset: 171, 174
+  index: -1
+Forest_element/Forest_element_021
+  rotate: true
+  xy: 2, 36
+  size: 125, 124
+  orig: 500, 500
+  offset: 187, 193
+  index: -1
+symbol
+  rotate: false
+  xy: 236, 1067
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

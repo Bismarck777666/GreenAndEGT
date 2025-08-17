@@ -1,0 +1,616 @@
+idle_animations.png
+	size: 2048, 2048
+	filter: Linear, Linear
+Cake
+	bounds: 2, 106, 176, 385
+	offsets: 1106, 113, 1282, 722
+Smok/smoke_00
+	bounds: 330, 498, 108, 160
+	offsets: 0, 0, 110, 160
+	rotate: 90
+Smok/smoke_01
+	bounds: 1921, 849, 109, 160
+	offsets: 0, 0, 110, 160
+Smok/smoke_02
+	bounds: 790, 346, 109, 160
+	offsets: 0, 0, 110, 160
+	rotate: 90
+Smok/smoke_03
+	bounds: 1508, 558, 110, 160
+Smok/smoke_04
+	bounds: 168, 509, 110, 160
+	rotate: 90
+Smok/smoke_05
+	bounds: 180, 347, 110, 160
+Smok/smoke_06
+	bounds: 180, 185, 110, 160
+Smok/smoke_07
+	bounds: 492, 496, 110, 160
+	rotate: 90
+Smok/smoke_08
+	bounds: 292, 336, 110, 160
+Smok/smoke_09
+	bounds: 292, 174, 110, 160
+Smok/smoke_10
+	bounds: 404, 334, 110, 160
+Smok/smoke_11
+	bounds: 1500, 36, 110, 159
+	offsets: 0, 1, 110, 160
+	rotate: 90
+Smok/smoke_15
+	bounds: 516, 334, 110, 160
+Smok/smoke_16
+	bounds: 404, 222, 110, 160
+	rotate: 90
+Smok/smoke_17
+	bounds: 628, 372, 110, 160
+	rotate: 90
+Smok/smoke_18
+	bounds: 628, 260, 110, 160
+	rotate: 90
+Smok/smoke_19
+	bounds: 790, 234, 110, 160
+	rotate: 90
+Smok/smoke_20
+	bounds: 952, 240, 110, 160
+Smok/smoke_21
+	bounds: 1064, 240, 110, 160
+Smok/smoke_22
+	bounds: 404, 110, 110, 160
+	rotate: 90
+Smok/smoke_23
+	bounds: 566, 148, 110, 160
+	rotate: 90
+Smok/smoke_24
+	bounds: 566, 36, 110, 160
+	rotate: 90
+Smok/smoke_25
+	bounds: 728, 72, 110, 160
+Smok/smoke_26
+	bounds: 840, 72, 110, 160
+Smok/smoke_27
+	bounds: 952, 78, 110, 160
+Smok/smoke_28
+	bounds: 1064, 78, 110, 160
+Smok/smoke_29
+	bounds: 1176, 148, 110, 160
+Smok/smoke_30
+	bounds: 1288, 148, 110, 160
+Smok/smoke_31
+	bounds: 1176, 36, 110, 160
+	rotate: 90
+Smok/smoke_32
+	bounds: 1400, 148, 110, 160
+Smok/smoke_33
+	bounds: 1338, 36, 110, 160
+	rotate: 90
+Smok/smoke_34
+	bounds: 1512, 148, 110, 160
+Smok/smoke_35
+	bounds: 1624, 222, 110, 160
+Smok/smoke_36
+	bounds: 1736, 222, 110, 160
+Smok/smoke_37
+	bounds: 1661, 60, 110, 160
+Smok/smoke_38
+	bounds: 1773, 60, 110, 160
+Smok/smoke_39
+	bounds: 1839, 435, 110, 160
+	rotate: 90
+Smok/smoke_40
+	bounds: 1848, 273, 110, 160
+Smok/smoke_41
+	bounds: 1885, 111, 110, 160
+bells
+	bounds: 1661, 2, 56, 51
+	offsets: 94, 315, 1282, 722
+	rotate: 90
+light
+	bounds: 691, 1059, 181, 193
+reel_Glow/reelGlow_000
+	bounds: 674, 1075, 15, 18
+	offsets: 59, 154, 320, 180
+reel_Glow/reelGlow_001
+	bounds: 2030, 526, 16, 19
+	offsets: 58, 153, 320, 180
+reel_Glow/reelGlow_002
+	bounds: 1949, 1011, 18, 21
+	offsets: 57, 151, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_003
+	bounds: 790, 460, 19, 22
+	offsets: 56, 149, 320, 180
+reel_Glow/reelGlow_004
+	bounds: 1278, 727, 22, 23
+	offsets: 54, 148, 320, 180
+reel_Glow/reelGlow_005
+	bounds: 846, 1256, 22, 26
+	offsets: 55, 145, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_006
+	bounds: 952, 428, 24, 27
+	offsets: 54, 143, 320, 180
+reel_Glow/reelGlow_007
+	bounds: 728, 235, 23, 29
+	offsets: 55, 140, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_008
+	bounds: 1959, 1567, 25, 31
+	offsets: 54, 137, 320, 180
+reel_Glow/reelGlow_009
+	bounds: 647, 1059, 25, 34
+	offsets: 54, 133, 320, 180
+reel_Glow/reelGlow_010
+	bounds: 354, 1095, 26, 36
+	offsets: 54, 130, 320, 180
+reel_Glow/reelGlow_011
+	bounds: 846, 1280, 26, 39
+	offsets: 54, 125, 320, 180
+reel_Glow/reelGlow_012
+	bounds: 599, 289, 25, 43
+	offsets: 55, 120, 320, 180
+reel_Glow/reelGlow_013
+	bounds: 1848, 224, 25, 47
+	offsets: 55, 114, 320, 180
+reel_Glow/reelGlow_014
+	bounds: 1865, 595, 25, 53
+	offsets: 55, 107, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_015
+	bounds: 812, 1032, 25, 60
+	offsets: 55, 98, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_016
+	bounds: 252, 1158, 25, 68
+	offsets: 55, 87, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_017
+	bounds: 1969, 1148, 24, 77
+	offsets: 56, 74, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_018
+	bounds: 728, 46, 24, 93
+	offsets: 56, 54, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_019
+	bounds: 1278, 752, 26, 125
+	offsets: 53, 18, 320, 180
+reel_Glow/reelGlow_020
+	bounds: 980, 892, 28, 129
+	offsets: 51, 8, 320, 180
+reel_Glow/reelGlow_021
+	bounds: 132, 493, 34, 127
+	offsets: 50, 3, 320, 180
+reel_Glow/reelGlow_022
+	bounds: 252, 1185, 43, 119
+	offsets: 51, 3, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_023
+	bounds: 1959, 1600, 54, 108
+	offsets: 50, 3, 320, 180
+reel_Glow/reelGlow_024
+	bounds: 251, 110, 62, 94
+	offsets: 52, 3, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_025
+	bounds: 1969, 1174, 67, 72
+	offsets: 57, 3, 320, 180
+reel_Glow/reelGlow_026
+	bounds: 1539, 332, 70, 44
+	offsets: 64, 5, 320, 180
+reel_Glow/reelGlow_027
+	bounds: 566, 260, 72, 31
+	offsets: 72, 7, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_028
+	bounds: 1624, 148, 72, 31
+	offsets: 82, 7, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_029
+	bounds: 2001, 472, 73, 27
+	offsets: 91, 8, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_030
+	bounds: 1960, 359, 74, 26
+	offsets: 101, 8, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_031
+	bounds: 1969, 1125, 77, 21
+	offsets: 110, 10, 320, 180
+reel_Glow/reelGlow_032
+	bounds: 1714, 43, 79, 15
+	offsets: 120, 12, 320, 180
+reel_Glow/reelGlow_033
+	bounds: 1959, 1555, 82, 6
+	offsets: 129, 15, 320, 180
+reel_Glow/reelGlow_034
+	bounds: 1021, 1232, 87, 3
+	offsets: 138, 16, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_035
+	bounds: 809, 1569, 91, 6
+	offsets: 148, 13, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_036
+	bounds: 1817, 388, 96, 19
+	offsets: 157, 7, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_037
+	bounds: 373, 1133, 95, 23
+	offsets: 167, 7, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_038
+	bounds: 1948, 1248, 93, 28
+	offsets: 176, 7, 320, 180
+reel_Glow/reelGlow_039
+	bounds: 322, 1097, 86, 30
+	offsets: 185, 6, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_040
+	bounds: 2015, 1632, 76, 31
+	offsets: 195, 7, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_041
+	bounds: 2015, 1563, 67, 31
+	offsets: 204, 7, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_042
+	bounds: 191, 1548, 57, 31
+	offsets: 214, 7, 320, 180
+reel_Glow/reelGlow_043
+	bounds: 1471, 421, 48, 31
+	offsets: 223, 7, 320, 180
+reel_Glow/reelGlow_044
+	bounds: 1660, 1879, 39, 30
+	offsets: 232, 8, 320, 180
+reel_Glow/reelGlow_045
+	bounds: 562, 2, 32, 26
+	offsets: 239, 12, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_046
+	bounds: 1622, 1046, 24, 21
+	offsets: 247, 17, 320, 180
+	rotate: 90
+reel_Glow/reelGlow_047
+	bounds: 1322, 1215, 14, 14
+	offsets: 256, 23, 320, 180
+reel_Glow/reelGlow_048
+	bounds: 168, 497, 10, 10
+	offsets: 261, 28, 320, 180
+reel_Glow/reelGlow_049
+	bounds: 1471, 558, 3, 3
+	offsets: 266, 33, 320, 180
+reel_Glow/reelGlow_050
+	bounds: 1347, 1924, 1, 1
+reel_Glow/reel_Glow_063
+	bounds: 1347, 1924, 1, 1
+reel_Glow/reel_Glow_000
+	bounds: 1875, 222, 5, 49
+	offsets: 265, 663, 1280, 720
+reel_Glow/reel_Glow_001
+	bounds: 1875, 222, 5, 49
+	offsets: 265, 663, 1280, 720
+reel_Glow/reel_Glow_002
+	bounds: 1875, 222, 5, 49
+	offsets: 265, 663, 1280, 720
+reel_Glow/reel_Glow_003
+	bounds: 1875, 222, 5, 49
+	offsets: 265, 663, 1280, 720
+reel_Glow/reel_Glow_004
+	bounds: 1838, 384, 5, 49
+	offsets: 265, 663, 1280, 720
+reel_Glow/reel_Glow_005
+	bounds: 397, 122, 5, 50
+	offsets: 265, 662, 1280, 720
+reel_Glow/reel_Glow_006
+	bounds: 1913, 636, 5, 51
+	offsets: 265, 661, 1280, 720
+reel_Glow/reel_Glow_007
+	bounds: 960, 1920, 5, 56
+	offsets: 265, 656, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_008
+	bounds: 1471, 413, 6, 58
+	offsets: 265, 654, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_009
+	bounds: 1026, 1569, 7, 61
+	offsets: 265, 651, 1280, 720
+reel_Glow/reel_Glow_010
+	bounds: 1865, 622, 46, 65
+	offsets: 264, 647, 1280, 720
+reel_Glow/reel_Glow_011
+	bounds: 180, 106, 77, 69
+	offsets: 238, 643, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_012
+	bounds: 1539, 378, 79, 74
+	offsets: 236, 638, 1280, 720
+reel_Glow/reel_Glow_013
+	bounds: 1963, 1798, 83, 79
+	offsets: 232, 633, 1280, 720
+reel_Glow/reel_Glow_014
+	bounds: 1176, 315, 86, 85
+	offsets: 229, 627, 1280, 720
+reel_Glow/reel_Glow_015
+	bounds: 1949, 1031, 91, 92
+	offsets: 224, 620, 1280, 720
+reel_Glow/reel_Glow_016
+	bounds: 461, 17, 91, 99
+	offsets: 224, 613, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_017
+	bounds: 1885, 2, 96, 107
+	offsets: 218, 605, 1280, 720
+reel_Glow/reel_Glow_020
+	bounds: 327, 12, 96, 132
+	offsets: 218, 575, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_021
+	bounds: 204, 621, 102, 139
+	offsets: 217, 562, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_022
+	bounds: 1471, 454, 102, 147
+	offsets: 217, 548, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_023
+	bounds: 170, 2, 102, 155
+	offsets: 217, 533, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_024
+	bounds: 2, 2, 102, 166
+	offsets: 217, 515, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_025
+	bounds: 1265, 310, 101, 180
+	offsets: 218, 494, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_026
+	bounds: 1620, 384, 100, 195
+	offsets: 218, 470, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_027
+	bounds: 1620, 486, 100, 217
+	offsets: 219, 441, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_028
+	bounds: 1620, 588, 99, 243
+	offsets: 220, 406, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_029
+	bounds: 1948, 1278, 98, 275
+	offsets: 221, 362, 1280, 720
+reel_Glow/reel_Glow_030
+	bounds: 1649, 1125, 99, 318
+	offsets: 222, 305, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_031
+	bounds: 151, 1158, 99, 379
+	offsets: 222, 228, 1280, 720
+reel_Glow/reel_Glow_032
+	bounds: 2, 493, 128, 501
+	offsets: 191, 87, 1280, 720
+reel_Glow/reel_Glow_033
+	bounds: 420, 1920, 126, 538
+	offsets: 191, 29, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_034
+	bounds: 2, 996, 147, 541
+	offsets: 191, 0, 1280, 720
+reel_Glow/reel_Glow_035
+	bounds: 2, 1539, 187, 507
+	offsets: 191, 0, 1280, 720
+reel_Glow/reel_Glow_036
+	bounds: 191, 1581, 227, 465
+	offsets: 191, 0, 1280, 720
+reel_Glow/reel_Glow_037
+	bounds: 420, 1662, 256, 406
+	offsets: 202, 0, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_038
+	bounds: 398, 1243, 274, 323
+	offsets: 224, 0, 1280, 720
+reel_Glow/reel_Glow_039
+	bounds: 828, 1632, 286, 215
+	offsets: 252, 0, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_040
+	bounds: 398, 1095, 291, 146
+	offsets: 286, 21, 1280, 720
+reel_Glow/reel_Glow_041
+	bounds: 359, 608, 293, 138
+	offsets: 325, 29, 1280, 720
+reel_Glow/reel_Glow_042
+	bounds: 1920, 547, 295, 126
+	offsets: 364, 33, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_043
+	bounds: 1645, 1011, 302, 112
+	offsets: 401, 40, 1280, 720
+reel_Glow/reel_Glow_044
+	bounds: 1338, 1142, 309, 91
+	offsets: 439, 50, 1280, 720
+reel_Glow/reel_Glow_045
+	bounds: 1322, 1072, 321, 68
+	offsets: 475, 60, 1280, 720
+reel_Glow/reel_Glow_046
+	bounds: 175, 675, 334, 27
+	offsets: 512, 74, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_047
+	bounds: 163, 658, 351, 10
+	offsets: 550, 82, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_048
+	bounds: 132, 622, 372, 29
+	offsets: 587, 63, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_049
+	bounds: 420, 1568, 387, 92
+	offsets: 625, 27, 1280, 720
+reel_Glow/reel_Glow_050
+	bounds: 960, 1927, 388, 119
+	offsets: 663, 19, 1280, 720
+reel_Glow/reel_Glow_051
+	bounds: 1350, 1911, 379, 135
+	offsets: 700, 19, 1280, 720
+reel_Glow/reel_Glow_052
+	bounds: 252, 1230, 349, 144
+	offsets: 738, 19, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_053
+	bounds: 1338, 1235, 311, 152
+	offsets: 776, 19, 1280, 720
+reel_Glow/reel_Glow_054
+	bounds: 654, 484, 276, 155
+	offsets: 814, 19, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_055
+	bounds: 1266, 563, 240, 155
+	offsets: 850, 19, 1280, 720
+reel_Glow/reel_Glow_056
+	bounds: 1266, 413, 203, 148
+	offsets: 887, 26, 1280, 720
+reel_Glow/reel_Glow_057
+	bounds: 151, 1025, 169, 131
+	offsets: 921, 43, 1280, 720
+reel_Glow/reel_Glow_059
+	bounds: 1447, 310, 101, 90
+	offsets: 989, 84, 1280, 720
+	rotate: 90
+reel_Glow/reel_Glow_060
+	bounds: 1963, 1710, 67, 86
+	offsets: 1023, 88, 1280, 720
+reel_Glow/reel_Glow_061
+	bounds: 347, 124, 48, 48
+	offsets: 1042, 126, 1280, 720
+reel_Glow/reel_Glow_062
+	bounds: 1701, 1880, 29, 28
+	offsets: 1061, 146, 1280, 720
+	rotate: 90
+snow/snow00
+	bounds: 1651, 1226, 295, 161
+	offsets: 5, 19, 320, 180
+snow/snow01
+	bounds: 1646, 1389, 296, 164
+	offsets: 5, 15, 320, 180
+snow/snow02
+	bounds: 1622, 844, 297, 165
+	offsets: 5, 11, 320, 180
+snow/snow03
+	bounds: 1322, 720, 297, 173
+	offsets: 5, 7, 320, 180
+snow/snow04
+	bounds: 1322, 895, 298, 175
+	offsets: 5, 3, 320, 180
+snow/snow05
+	bounds: 1021, 1054, 299, 175
+	offsets: 5, 0, 320, 180
+snow/snow06
+	bounds: 1021, 879, 299, 173
+	offsets: 6, 7, 320, 180
+snow/snow07
+	bounds: 1045, 1568, 300, 176
+	offsets: 6, 4, 320, 180
+snow/snow08
+	bounds: 1045, 1746, 300, 179
+	offsets: 6, 0, 320, 180
+snow/snow09
+	bounds: 1657, 1555, 300, 160
+	offsets: 7, 17, 320, 180
+snow/snow10
+	bounds: 1660, 1717, 301, 160
+	offsets: 7, 15, 320, 180
+snow/snow11
+	bounds: 811, 457, 276, 165
+	offsets: 36, 15, 320, 180
+	rotate: 90
+snow/snow12
+	bounds: 1347, 1568, 308, 175
+	offsets: 7, 5, 320, 180
+snow/snow13
+	bounds: 846, 1321, 309, 178
+	offsets: 7, 2, 320, 180
+	rotate: 90
+snow/snow14
+	bounds: 1026, 1393, 310, 173
+	offsets: 7, 7, 320, 180
+snow/snow15
+	bounds: 1026, 1231, 310, 160
+	offsets: 7, 20, 320, 180
+snow/snow16
+	bounds: 1347, 1745, 311, 164
+	offsets: 7, 16, 320, 180
+snow/snow17
+	bounds: 1731, 1879, 312, 167
+	offsets: 7, 13, 320, 180
+snow/snow18
+	bounds: 674, 1254, 312, 170
+	offsets: 7, 10, 320, 180
+	rotate: 90
+snow/snow19
+	bounds: 1621, 689, 297, 153
+	offsets: 22, 25, 320, 180
+snow/snow20
+	bounds: 978, 402, 285, 154
+	offsets: 22, 21, 320, 180
+snow/snow21
+	bounds: 978, 558, 286, 162
+	offsets: 22, 18, 320, 180
+snow/snow22
+	bounds: 812, 735, 286, 166
+	offsets: 23, 14, 320, 180
+	rotate: 90
+snow/snow23
+	bounds: 359, 748, 286, 170
+	offsets: 23, 10, 320, 180
+snow/snow24
+	bounds: 359, 920, 286, 173
+	offsets: 24, 7, 320, 180
+snow/snow25
+	bounds: 1338, 1389, 306, 177
+	offsets: 5, 3, 320, 180
+snow/snow26
+	bounds: 647, 762, 295, 163
+	offsets: 5, 15, 320, 180
+	rotate: 90
+snow/snow27
+	bounds: 874, 1023, 296, 145
+	offsets: 4, 30, 320, 180
+	rotate: 90
+snow/snow28
+	bounds: 204, 725, 296, 153
+	offsets: 4, 27, 320, 180
+	rotate: 90
+snow/snow29
+	bounds: 980, 722, 296, 155
+	offsets: 4, 23, 320, 180
+
+idle_animations_2.png
+	size: 512, 512
+	filter: Linear, Linear
+Smok/smoke_12
+	bounds: 2, 2, 110, 158
+	offsets: 0, 2, 110, 160
+Smok/smoke_13
+	bounds: 114, 164, 110, 158
+	offsets: 0, 2, 110, 160
+Smok/smoke_14
+	bounds: 226, 326, 110, 158
+	offsets: 0, 2, 110, 160
+Smok/smoke_42
+	bounds: 2, 324, 110, 160
+Smok/smoke_43
+	bounds: 2, 162, 110, 160
+Smok/smoke_44
+	bounds: 114, 324, 110, 160
+reel_Glow/reel_Glow_018
+	bounds: 226, 208, 93, 116
+	offsets: 218, 596, 1280, 720
+reel_Glow/reel_Glow_019
+	bounds: 114, 36, 94, 126
+	offsets: 218, 586, 1280, 720
+reel_Glow/reel_Glow_058
+	bounds: 338, 370, 135, 114
+	offsets: 955, 60, 1280, 720

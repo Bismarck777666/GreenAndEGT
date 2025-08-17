@@ -1,0 +1,97 @@
+{
+    "frames": {
+        "amount_field_pop_up.png": {
+            "frame": { "x": 30, "y": 30, "w": 462, "h": 156 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 462, "h": 156 },
+            "sourceSize": { "w": 462, "h": 156 }
+        },
+        "bg_pop_up.png": {
+            "frame": { "x": 500, "y": 30, "w": 1200, "h": 936 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 1200, "h": 936 },
+            "sourceSize": { "w": 1200, "h": 936 }
+        },
+        "btn_buy_bonus_active.png": {
+            "frame": { "x": 30, "y": 974, "w": 408, "h": 186 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 408, "h": 186 },
+            "sourceSize": { "w": 408, "h": 186 }
+        },
+        "btn_buy_bonus_normal.png": {
+            "frame": { "x": 446, "y": 974, "w": 408, "h": 186 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 408, "h": 186 },
+            "sourceSize": { "w": 408, "h": 186 }
+        },
+        "btn_double_chance_active.png": {
+            "frame": { "x": 862, "y": 974, "w": 408, "h": 186 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 408, "h": 186 },
+            "sourceSize": { "w": 408, "h": 186 }
+        },
+        "btn_double_chance_normal.png": {
+            "frame": { "x": 1278, "y": 974, "w": 408, "h": 186 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 408, "h": 186 },
+            "sourceSize": { "w": 408, "h": 186 }
+        },
+        "minus_active.png": {
+            "frame": { "x": 1694, "y": 974, "w": 114, "h": 114 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 114, "h": 114 },
+            "sourceSize": { "w": 114, "h": 114 }
+        },
+        "minus_inactive.png": {
+            "frame": { "x": 1816, "y": 974, "w": 114, "h": 114 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 114, "h": 114 },
+            "sourceSize": { "w": 114, "h": 114 }
+        },
+        "no.png": {
+            "frame": { "x": 30, "y": 1168, "w": 300, "h": 156 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 156 },
+            "sourceSize": { "w": 300, "h": 156 }
+        },
+        "plus_active.png": {
+            "frame": { "x": 338, "y": 1168, "w": 114, "h": 114 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 114, "h": 114 },
+            "sourceSize": { "w": 114, "h": 114 }
+        },
+        "plus_inactive.png": {
+            "frame": { "x": 460, "y": 1168, "w": 114, "h": 114 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 114, "h": 114 },
+            "sourceSize": { "w": 114, "h": 114 }
+        },
+        "yes.png": {
+            "frame": { "x": 582, "y": 1168, "w": 300, "h": 156 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 156 },
+            "sourceSize": { "w": 300, "h": 156 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.1",
+        "image": "buyBonusHiRes.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:52f064c1346c8473dccd16cd49033fdb:ebe7f5c8aa1c71d9ded2f12961a31d4f:e84d43505b1c8bb1ffd6e2edbab628ac$"
+    }
+}

@@ -1,0 +1,3793 @@
+{
+  "skeleton": {
+    "hash": "c6Mj3KDELUpL4SxkcB7JcLxCGr8",
+    "spine": "3.8.99",
+    "x": -810,
+    "y": -1439.62,
+    "width": 1620,
+    "height": 2880,
+    "images": "./imagesExport/",
+    "audio": "C:/Workfiles/Kemet's Treasures/11_BuyBonus"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1.125,
+      "scaleY": 1.125
+    },
+    {
+      "name": "mainBone",
+      "parent": "root"
+    },
+    {
+      "name": "rays",
+      "parent": "root",
+      "y": 105.13,
+      "scaleX": 0.7104,
+      "scaleY": 0.7104
+    },
+    {
+      "name": "buyBonusTitle",
+      "parent": "mainBone"
+    },
+    {
+      "name": "black",
+      "parent": "root"
+    },
+    {
+      "name": "buttons",
+      "parent": "mainBone"
+    },
+    {
+      "name": "betCurrency",
+      "parent": "mainBone",
+      "y": 31.9
+    },
+    {
+      "name": "betLabel",
+      "parent": "mainBone",
+      "y": -28.16
+    },
+    {
+      "name": "betMoney",
+      "parent": "mainBone",
+      "y": 3.75
+    },
+    {
+      "name": "bonusPrizeMoney",
+      "parent": "mainBone",
+      "y": 91.09
+    },
+    {
+      "name": "bone",
+      "parent": "rays",
+      "rotation": 90
+    },
+    {
+      "name": "hitFrame",
+      "parent": "mainBone",
+      "y": 0.5,
+      "scaleX": 4,
+      "scaleY": 4
+    },
+    {
+      "name": "numfield",
+      "parent": "mainBone"
+    },
+    {
+      "name": "buttonsFreeBuyBonus",
+      "parent": "mainBone"
+    },
+    {
+      "name": "freeBuyBonusTitle",
+      "parent": "mainBone"
+    },
+    {
+      "name": "freeBuyBonusCounter",
+      "parent": "mainBone"
+    }
+  ],
+  "slots": [
+    {
+      "name": "hitFrame",
+      "bone": "hitFrame",
+      "attachment": "empty"
+    },
+    {
+      "name": "black",
+      "bone": "black",
+      "attachment": "black"
+    },
+    {
+      "name": "rays",
+      "bone": "rays",
+      "attachment": "rays/rays",
+      "blend": "additive"
+    },
+    {
+      "name": "rays4",
+      "bone": "bone",
+      "attachment": "rays/rays",
+      "blend": "additive"
+    },
+    {
+      "name": "rays2",
+      "bone": "rays",
+      "attachment": "rays/rays",
+      "blend": "additive"
+    },
+    {
+      "name": "rays3",
+      "bone": "bone",
+      "attachment": "rays/rays",
+      "blend": "additive"
+    },
+    {
+      "name": "frame",
+      "bone": "mainBone",
+      "attachment": "frame"
+    },
+    {
+      "name": "numfield",
+      "bone": "numfield",
+      "attachment": "numfield"
+    },
+    {
+      "name": "bonusPrizeMoney",
+      "bone": "bonusPrizeMoney",
+      "attachment": "empty"
+    },
+    {
+      "name": "betCurrency",
+      "bone": "betCurrency",
+      "attachment": "empty"
+    },
+    {
+      "name": "betMoney",
+      "bone": "betMoney",
+      "attachment": "empty"
+    },
+    {
+      "name": "betLabel",
+      "bone": "betLabel",
+      "attachment": "empty"
+    },
+    {
+      "name": "buyBonusTitle",
+      "bone": "buyBonusTitle",
+      "attachment": "empty"
+    },
+    {
+      "name": "freeBuyBonusTitle",
+      "bone": "freeBuyBonusTitle",
+      "attachment": "empty"
+    },
+    {
+      "name": "freeBuyBonusCounter",
+      "bone": "freeBuyBonusCounter",
+      "attachment": "empty"
+    },
+    {
+      "name": "acceptHitArea",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "declineHitArea",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "minusHitArea",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "plusHitArea",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "plusButton",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "minusButton",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "acceptButton",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "declineButton",
+      "bone": "buttons",
+      "attachment": "empty"
+    },
+    {
+      "name": "acceptDownFreeBuyBonus",
+      "bone": "buttonsFreeBuyBonus",
+      "color": "ffffff00",
+      "attachment": "empty"
+    },
+    {
+      "name": "acceptHitAreaFreeBuyBonus",
+      "bone": "buttonsFreeBuyBonus",
+      "color": "ffffff00",
+      "attachment": "empty"
+    },
+    {
+      "name": "acceptHoverFreeBuyBonus",
+      "bone": "buttonsFreeBuyBonus",
+      "color": "ffffff00",
+      "attachment": "empty"
+    },
+    {
+      "name": "acceptIdleFreeBuyBonus",
+      "bone": "buttonsFreeBuyBonus",
+      "color": "ffffff00",
+      "attachment": "empty"
+    },
+    {
+      "name": "acceptInactiveFreeBuyBonus",
+      "bone": "buttonsFreeBuyBonus",
+      "color": "ffffff00",
+      "attachment": "empty"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "acceptButton": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "acceptDownFreeBuyBonus": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "acceptHitArea": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "acceptHitAreaFreeBuyBonus": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "acceptHoverFreeBuyBonus": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "acceptIdleFreeBuyBonus": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "acceptInactiveFreeBuyBonus": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "betCurrency": {
+          "empty": {
+            "y": -31.9,
+            "width": 540,
+            "height": 960
+          }
+        },
+        "betLabel": {
+          "empty": {
+            "y": 28.16,
+            "width": 540,
+            "height": 960
+          }
+        },
+        "betMoney": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "black": {
+          "black": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "bonusPrizeMoney": {
+          "empty": {
+            "y": -91.09,
+            "width": 540,
+            "height": 960
+          }
+        },
+        "buyBonusTitle": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "declineButton": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "declineHitArea": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "frame": {
+          "frame": {
+            "width": 542,
+            "height": 962
+          }
+        },
+        "freeBuyBonusCounter": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "freeBuyBonusTitle": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "hitFrame": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "minusButton": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "minusHitArea": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "numfield": {
+          "numfield": {
+            "width": 542,
+            "height": 962
+          }
+        },
+        "plusButton": {
+          "empty": {
+            "width": 540,
+            "height": 960
+          }
+        },
+        "plusHitArea": {
+          "empty": {
+            "y": 3.14,
+            "width": 540,
+            "height": 960
+          }
+        },
+        "rays": {
+          "rays/rays": {
+            "x": 0.5,
+            "y": -186.91,
+            "scaleY": 1.5531,
+            "width": 509,
+            "height": 339
+          }
+        },
+        "rays2": {
+          "rays/rays": {
+            "x": 0.5,
+            "y": 191.25,
+            "scaleX": -1,
+            "scaleY": 1.6002,
+            "rotation": 180,
+            "width": 509,
+            "height": 339
+          }
+        },
+        "rays3": {
+          "rays/rays": {
+            "x": 0.5,
+            "y": 138.01,
+            "scaleX": -1,
+            "scaleY": 1.4407,
+            "rotation": 180,
+            "width": 509,
+            "height": 339
+          }
+        },
+        "rays4": {
+          "rays/rays": {
+            "x": 0.5,
+            "y": -199.57,
+            "scaleY": 1.4103,
+            "width": 509,
+            "height": 339
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "idle": {
+      "slots": {
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffff69",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3333,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {
+              "y": -86.3
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {},
+            {
+              "time": 4.6667,
+              "angle": 90
+            },
+            {
+              "time": 9,
+              "angle": 180
+            },
+            {
+              "time": 13.6667,
+              "angle": -90
+            },
+            {
+              "time": 18.3333
+            }
+          ],
+          "translate": [
+            {
+              "x": -16.94,
+              "y": -125.19
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "offsets": [
+            {
+              "slot": "rays",
+              "offset": 3
+            }
+          ]
+        }
+      ]
+    },
+    "idleFreeBuyBonus": {
+      "slots": {
+        "acceptDownFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHitAreaFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHoverFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptIdleFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptInactiveFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffff69",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3333,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {
+              "y": -86.3
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {},
+            {
+              "time": 4.6667,
+              "angle": 90
+            },
+            {
+              "time": 9,
+              "angle": 180
+            },
+            {
+              "time": 13.6667,
+              "angle": -90
+            },
+            {
+              "time": 18.3333
+            }
+          ],
+          "translate": [
+            {
+              "x": -16.94,
+              "y": -125.19
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "offsets": [
+            {
+              "slot": "rays",
+              "offset": 3
+            }
+          ]
+        }
+      ]
+    },
+    "idleFreeBuyBonusPortrait": {
+      "slots": {
+        "acceptDownFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHitAreaFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHoverFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptIdleFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptInactiveFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3333,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {},
+            {
+              "time": 4.6667,
+              "angle": 90
+            },
+            {
+              "time": 9,
+              "angle": 180
+            },
+            {
+              "time": 13.6667,
+              "angle": -90
+            },
+            {
+              "time": 18.3333
+            }
+          ],
+          "translate": [
+            {
+              "y": -40.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "offsets": [
+            {
+              "slot": "rays",
+              "offset": 3
+            }
+          ]
+        }
+      ]
+    },
+    "idlePortrait": {
+      "slots": {
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3333,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {},
+            {
+              "time": 4.6667,
+              "angle": 90
+            },
+            {
+              "time": 9,
+              "angle": 180
+            },
+            {
+              "time": 13.6667,
+              "angle": -90
+            },
+            {
+              "time": 18.3333
+            }
+          ],
+          "translate": [
+            {
+              "y": -40.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "offsets": [
+            {
+              "slot": "rays",
+              "offset": 3
+            }
+          ]
+        }
+      ]
+    },
+    "intro": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {
+              "y": -86.3
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": 0.179,
+              "c2": 0.15,
+              "c3": 0.436,
+              "c4": 0.95
+            },
+            {
+              "time": 0.2333,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.4333,
+              "x": 0.969,
+              "y": 0.969,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.5333
+            }
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {
+              "angle": -15
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "x": -16.94,
+              "y": -125.19
+            },
+            {
+              "time": 0.5333,
+              "x": -4.84,
+              "y": -98.57
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.3333,
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      }
+    },
+    "introFreeBuyBonus": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptDownFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHitAreaFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHoverFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptIdleFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptInactiveFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {
+              "y": -86.3
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2333,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.4333,
+              "x": 0.969,
+              "y": 0.969,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.5333
+            }
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {
+              "angle": -15
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "x": -16.94,
+              "y": -125.19
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.3333,
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      }
+    },
+    "introFreeBuyBonusPortrait": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptDownFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHitAreaFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHoverFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptIdleFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptInactiveFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2333,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.4333,
+              "x": 0.969,
+              "y": 0.969,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.5333
+            }
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {
+              "angle": -15
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "y": -40.83
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.3333,
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      }
+    },
+    "introPortrait": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff68"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": 0.25,
+              "c3": 0.209
+            },
+            {
+              "time": 0.2333,
+              "x": 1.1,
+              "y": 1.1
+            },
+            {
+              "time": 0.4333,
+              "x": 0.969,
+              "y": 0.969
+            },
+            {
+              "time": 0.5333
+            }
+          ]
+        },
+        "rays": {
+          "rotate": [
+            {
+              "angle": -15
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "y": -40.83
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.3333,
+              "x": 2.93,
+              "y": 2.93
+            }
+          ]
+        }
+      }
+    },
+    "outro": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {
+              "y": -86.3
+            }
+          ],
+          "scale": [
+            {
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.6667,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "rays": {
+          "translate": [
+            {
+              "x": -16.94,
+              "y": -125.19
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            },
+            {
+              "time": 0.2,
+              "x": 4.037,
+              "y": 4.037
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        }
+      }
+    },
+    "outroFreeBuyBonus": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "acceptDownFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHitAreaFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHoverFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptIdleFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptInactiveFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "translate": [
+            {
+              "y": -86.3
+            }
+          ],
+          "scale": [
+            {
+              "curve": 0.25,
+              "c3": 0.222
+            },
+            {
+              "time": 0.2,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.6667,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "rays": {
+          "translate": [
+            {
+              "x": -16.94,
+              "y": -125.19
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            },
+            {
+              "time": 0.2,
+              "x": 4.037,
+              "y": 4.037
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        }
+      }
+    },
+    "outroFreeBuyBonusPortrait": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "acceptDownFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHitAreaFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptHoverFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptIdleFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "acceptInactiveFreeBuyBonus": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "scale": [
+            {
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.6667,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "rays": {
+          "translate": [
+            {
+              "y": -40.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            },
+            {
+              "time": 0.2,
+              "x": 4.037,
+              "y": 4.037
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        }
+      }
+    },
+    "outroPortrait": {
+      "slots": {
+        "acceptButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betCurrency": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betLabel": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "betMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "black": {
+          "color": [
+            {
+              "color": "ffffff68"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "bonusPrizeMoney": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "buyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "declineButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "frame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusCounter": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "freeBuyBonusTitle": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "hitFrame": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "minusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "numfield": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "plusButton": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays2": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays3": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "rays4": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "black": {
+          "scale": [
+            {
+              "x": 6.343,
+              "y": 2.575
+            }
+          ]
+        },
+        "mainBone": {
+          "scale": [
+            {
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.2,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.6667,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "rays": {
+          "translate": [
+            {
+              "y": -40.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.93,
+              "y": 2.93
+            },
+            {
+              "time": 0.2,
+              "x": 4.037,
+              "y": 4.037
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        }
+      }
+    }
+  }
+}

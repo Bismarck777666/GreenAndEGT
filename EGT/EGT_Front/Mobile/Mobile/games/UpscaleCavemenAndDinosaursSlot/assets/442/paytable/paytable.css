@@ -1,0 +1,270 @@
+#PaytableContent {
+    padding: 0 112px 0 112px;
+    overflow: overlay;
+    font: bold 20px arial, sans-serif;
+    text-align: center;
+    /* -webkit-text-size-adjust: 100% !important; */
+}
+
+#PaytableContent p {
+    font: bold 20px arial, sans-serif;
+    line-height: 31px;
+    color: #a3d3ea;
+    padding: 0 50px;
+}
+
+#PaytableContent .flex-container {
+    display: flex;
+    flex-flow: wrap;
+    justify-content: space-between;
+}
+
+#PaytableContent .images-container {
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    /*gap: 51px;*/
+    margin-right: 115px;
+}
+
+#PaytableContent .flex {
+    display: flex;
+    width: 98%;
+}
+
+#PaytableContent .paytable-line-container {
+    display: flex;
+    /*flex: 1;*/
+    width: 300px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#PaytableContent .paytable-line {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /*flex: 1;*/
+    width: 250px;
+}
+
+#PaytableContent .line-bullet-container {
+    display: flex;
+    flex-direction: column;
+}
+
+#PaytableContent .line-bullet-container > div::after {
+    content: '';
+    font-size: 16px;
+    position: absolute;
+    width: 5px;
+    top: 14px;
+    left: 27px;
+    height: 5px;
+    background: #e47500;
+    /*border: 1px solid #6a0101;*/
+}
+
+#PaytableContent .line-bullet {
+    color: #e47500;
+    font: bold 32px arial, sans-serif;
+    position: relative;
+    /*text-shadow: 0px 0px 3px #6a0101, 0px 0px 3px #6a0101, 0px 0px 3px #6a0101, 0px 0px 3px #6a0101;*/
+}
+
+#PaytableContent .line-bullet.line-coef {
+    color: #ffffff;
+    text-shadow: none;
+}
+
+#PaytableContent .title {
+    background-image: url('../Mobile/games/UpscaleCavemenAndDinosaursSlot/assets/442/paytable/title.png');
+    width: 412px;
+    height: 111px;
+    margin: 0 auto 5px auto;
+}
+
+#PaytableContent .panel {
+    background: #3f3935;
+    border: 3px solid #698998;
+    margin-bottom: 14px;
+    padding: 5px 5px 5px 5px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    float: left;
+    width: 100%;
+}
+
+#PaytableContent .paylines {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 3px;
+    height: 200px;
+}
+
+#PaytableContent .half {
+    width: 49.4%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#PaytableContent .arrow {
+    background-image: url('../Mobile/games/UpscaleCavemenAndDinosaursSlot/assets/442/paytable/arrow.png');
+    width: 296px;
+    height: 101px;
+    position: absolute;
+    top: 549px;
+    left: 621px;
+}
+
+#PaytableContent .sprite {
+    background-image: url('../Mobile/games/UpscaleCavemenAndDinosaursSlot/assets/442/paytable/sprite.jpg');
+    display: inline-flex;
+    float: none;
+    width: 174px;
+    height: 174px;
+}
+
+#PaytableContent .sprite.jackpotTitle {
+    background-position: -7px -388px;
+    width: 604px;
+    height: 67px;
+    margin: 10px auto 15px auto;
+}
+
+#PaytableContent .sprite.jackpotSJ {
+    background-position: -20px 103px;
+    width: 300px;
+    height: 85px;
+    margin: 10px auto 15px auto;
+}
+
+#PaytableContent .sprite.paylines-and-rules {
+    background-position: -9px -480px;
+    width: 991px;
+    height: 341px;
+    margin: 10px auto 20px auto;
+}
+
+#PaytableContent .sprite.image-11 {
+    background-position: -201px -3px;
+    width: 185px;
+    height: 193px;
+}
+#PaytableContent .sprite.image-11-small {
+    background-position: -1032px -314px;
+    width: 66px;
+    height: 64px;
+    display: inline-flex;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+#PaytableContent .sprite.image-11-fs {
+    background-position: -1029px -52px;
+    display: inline-block;
+    position: relative;
+    float: left;
+    margin: -20px 10px 0px 20px;
+    width: 143px;
+    height: 139px;
+}
+#PaytableContent .sprite.image-10 {
+    background-position: -5px -3px;
+    width: 185px;
+    height: 193px;
+}
+#PaytableContent .sprite.image-09 {
+    background-position: -403px -8px;
+    width: 180px;
+    height: 181px;
+}
+#PaytableContent .sprite.image-08 {
+    background-position: -602px -8px;
+    width: 180px;
+    height: 181px;
+}
+#PaytableContent .sprite.image-07 {
+    background-position: -9px -199px;
+    width: 180px;
+    height: 181px;
+}
+#PaytableContent .sprite.image-06 {
+    background-position: -208px -199px;
+    width: 180px;
+    height: 181px;
+}
+#PaytableContent .sprite.image-05 {
+    background-position: -407px -200px;
+}
+#PaytableContent .sprite.image-04 {
+    background-position: -603px -200px;
+}
+#PaytableContent .sprite.image-02-03 {
+    background-position: -787px -204px;
+    width: 231px;
+}
+#PaytableContent .sprite.image-00-01 {
+    background-position: -792px -14px;
+    width: 237px;
+}
+
+#PaytableContent h1 {
+    font: 800 40px arial, sans-serif;
+    color: #e47500;
+    text-align: center;
+    /*text-shadow: 0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903,*/
+    /*    0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903;*/
+    margin: 7px auto;
+}
+
+#PaytableContent .currency {
+    font-size: 50%;
+}
+
+#PaytableContent .jackpotGambleCurrency {
+    font-size: 50%;
+    margin-left: 0px;
+    top: 0px;
+}
+
+#PaytableContent .jackpotLabel {
+    color: #f3f007;
+    font-weight: bold;
+}
+#PaytableContent .cardsLabel {
+    color: #c82424;
+    font-weight: bold;
+}
+
+#PaytableContent .scarabLabelJackpot {
+    color: #f3f007;
+}
+#PaytableContent .scarabLabelScarab {
+    color: #04bbed;
+}
+
+#PaytableContent .qBets {
+    position: relative;
+}
+
+#PaytableContent .qBetsSJ {
+    position: relative;
+}
+
+#PaytableContent .jsValue {
+    font: bold 22px arial, sans-serif;
+    margin-left: 10px;
+    color: #ffffff;
+    /*text-shadow: 0px 1px 5px #000000;*/
+}
+
+#PaytableContent .no-padding {
+    padding: 0;
+}

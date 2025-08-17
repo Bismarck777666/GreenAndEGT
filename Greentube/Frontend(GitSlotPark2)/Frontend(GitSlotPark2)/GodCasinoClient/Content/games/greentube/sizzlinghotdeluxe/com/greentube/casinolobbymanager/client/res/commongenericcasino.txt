@@ -1,0 +1,19 @@
+
+
+
+--------------------------------------------------------------------------------
+
+// used by ant to insert the build time
+buildtime = 2023-11-22_133122
+branchname = master
+revision = ab0219015d6a319769a1bca18357ae17c655d7e7
+sdkdir = 1.99.1
+projectdependencies = novosdk.sdk:NovoSDK_Client:1.99.1
+
+changelogversion = 1.95.0
+
+swfobfuscated = true 
+developerbuild = false
+technology = h5d
+partner = greentube
+gametitleid = sizzlinghotdeluxe

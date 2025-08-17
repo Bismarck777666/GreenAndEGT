@@ -1,0 +1,97 @@
+{
+    "children": [
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "button",
+                    "picID": "button.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "button"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "button_click",
+                    "picID": "button_click.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "button_click"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "Text",
+                    "picID": "Text.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "Text"
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "introContainer",
+            "movable": true,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "introContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "retriggerText",
+                    "picID": "Retrigger.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "retriggerText"
+                }
+            ],
+            "type": "rectangle",
+            "x": 10,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "retriggerContainer",
+            "movable": true,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "retriggerContainer"
+        }
+    ],
+    "resources": ["splash_ENG.json"],
+    "fontNames": [],
+    "videos": [],
+    "bitmapFonts": [],
+    "fontStyles": []
+}

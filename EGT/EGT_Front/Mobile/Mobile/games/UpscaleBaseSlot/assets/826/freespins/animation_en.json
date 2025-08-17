@@ -1,0 +1,117 @@
+{
+    "children": [
+        {
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "name": "fsBackground",
+            "picID": "background.jpg",
+            "movable": false,
+            "visible": true,
+            "scale": 1,
+            "id": "fsBackground"
+        },
+        {
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "name": "introContainer",
+            "picID": "intro.jpg",
+            "movable": false,
+            "visible": false,
+            "scale": 1,
+            "id": "introContainer"
+        },
+        {
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "name": "retriggerContainer",
+            "picID": "retrigger.jpg",
+            "movable": false,
+            "visible": false,
+            "scale": 1,
+            "id": "retriggerContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "BText",
+                    "x": 358,
+                    "y": 280,
+                    "fontSize": 80,
+                    "name": "winAmount",
+                    "scale": 1,
+                    "text": "101.22",
+                    "id": "winAmount",
+                    "fontFamily": "numbers",
+                    "align": "left",
+                    "movable": false,
+                    "visible": true
+                },
+                {
+                    "type": "BText",
+                    "x": 782,
+                    "y": 413,
+                    "fontSize": 32,
+                    "name": "winCurrency",
+                    "scale": 1,
+                    "text": "EUR",
+                    "id": "winCurrency",
+                    "fontFamily": "numbers",
+                    "align": "left",
+                    "movable": true,
+                    "visible": true
+                }
+            ],
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "name": "outroContainer",
+            "picID": "outro.jpg",
+            "movable": false,
+            "visible": false,
+            "scale": 1,
+            "id": "outroContainer"
+        },
+        {
+            "type": "image",
+            "x": 300,
+            "y": 185,
+            "width": 470,
+            "height": 200,
+            "name": "pressStartOff",
+            "picID": "pressStartOff.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "pressStartOff"
+        },
+        {
+            "type": "image",
+            "x": 300,
+            "y": 185,
+            "width": 470,
+            "height": 200,
+            "name": "pressStartOn",
+            "picID": "pressStartOn.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "pressStartOn"
+        }
+    ],
+    "resources": ["freespinResources_en-0.json", "freespinResources_en-1.json", "pressStart_en.json"],
+    "fontNames": [],
+    "videos": [],
+    "bitmapFonts": ["numbers"],
+    "fontStyles": []
+}

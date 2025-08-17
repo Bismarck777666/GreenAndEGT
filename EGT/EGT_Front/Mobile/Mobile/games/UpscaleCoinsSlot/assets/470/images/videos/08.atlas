@@ -1,0 +1,246 @@
+08.png
+	size: 2048, 2048
+	filter: Linear, Linear
+idle/08idle_000
+	bounds: 815, 802, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_001
+	bounds: 1097, 983, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_002
+	bounds: 1257, 983, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_003
+	bounds: 1417, 983, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_004
+	bounds: 1577, 983, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_005
+	bounds: 1737, 983, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_006
+	bounds: 975, 802, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_007
+	bounds: 1135, 823, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_008
+	bounds: 1295, 823, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_009
+	bounds: 1455, 823, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_010
+	bounds: 1615, 823, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_011
+	bounds: 1775, 823, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_012
+	bounds: 789, 635, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_013
+	bounds: 949, 642, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_014
+	bounds: 789, 475, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_015
+	bounds: 949, 482, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_016
+	bounds: 785, 315, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_017
+	bounds: 781, 155, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_018
+	bounds: 1109, 642, 158, 158
+	offsets: 28, 2, 213, 166
+idle/08idle_019
+	bounds: 1109, 482, 158, 158
+	offsets: 28, 2, 213, 166
+land/08land_000
+	bounds: 228, 90, 180, 175
+	offsets: 22, 43, 246, 246
+land/08land_001
+	bounds: 479, 1851, 216, 195
+	offsets: 0, 43, 246, 246
+land/08land_002
+	bounds: 2, 1830, 238, 216
+	offsets: 0, 30, 246, 246
+land/08land_003
+	bounds: 2, 1613, 237, 215
+	offsets: 0, 31, 246, 246
+land/08land_004
+	bounds: 242, 1833, 235, 213
+	offsets: 0, 33, 246, 246
+land/08land_005
+	bounds: 2, 1397, 230, 214
+	offsets: 0, 32, 246, 246
+land/08land_006
+	bounds: 410, 80, 188, 188
+	offsets: 29, 28, 246, 246
+land/08land_007
+	bounds: 590, 400, 193, 193
+	offsets: 27, 26, 246, 246
+land/08land_008
+	bounds: 590, 595, 197, 198
+	offsets: 25, 23, 246, 246
+land/08land_009
+	bounds: 1269, 504, 158, 157
+	offsets: 44, 43, 246, 246
+win/08_000
+	bounds: 1269, 663, 158, 158
+	offsets: 33, 9, 224, 179
+win/08_001
+	bounds: 1677, 1143, 158, 179
+	offsets: 33, 0, 224, 179
+win/08_002
+	bounds: 1349, 1143, 165, 179
+	offsets: 26, 0, 224, 179
+win/08_003
+	bounds: 816, 1143, 187, 179
+	offsets: 12, 0, 224, 179
+win/08_004
+	bounds: 1827, 1686, 214, 179
+	offsets: 0, 0, 224, 179
+win/08_005
+	bounds: 590, 976, 223, 179
+	offsets: 0, 0, 224, 179
+win/08_006
+	bounds: 2, 1216, 224, 179
+win/08_007
+	bounds: 697, 1867, 224, 179
+win/08_008
+	bounds: 2, 1035, 224, 179
+win/08_009
+	bounds: 923, 1867, 224, 179
+win/08_010
+	bounds: 2, 854, 224, 179
+win/08_011
+	bounds: 1149, 1867, 224, 179
+win/08_012
+	bounds: 2, 673, 224, 179
+win/08_013
+	bounds: 1375, 1867, 224, 179
+win/08_014
+	bounds: 2, 492, 224, 179
+win/08_015
+	bounds: 697, 1693, 224, 172
+	offsets: 0, 7, 224, 179
+win/08_016
+	bounds: 1601, 1867, 224, 179
+win/08_017
+	bounds: 2, 311, 224, 179
+win/08_018
+	bounds: 2, 130, 224, 179
+win/08_019
+	bounds: 923, 1686, 224, 179
+win/08_020
+	bounds: 1149, 1686, 224, 179
+win/08_021
+	bounds: 1375, 1686, 224, 179
+win/08_022
+	bounds: 1601, 1686, 224, 179
+win/08_023
+	bounds: 228, 1171, 224, 179
+	rotate: 90
+win/08_024
+	bounds: 228, 945, 224, 179
+	rotate: 90
+win/08_025
+	bounds: 228, 719, 224, 179
+	rotate: 90
+win/08_026
+	bounds: 228, 493, 224, 179
+	rotate: 90
+win/08_027
+	bounds: 468, 1489, 201, 179
+	offsets: 7, 0, 224, 179
+win/08_028
+	bounds: 1179, 1143, 168, 179
+	offsets: 25, 0, 224, 179
+win/08_029
+	bounds: 815, 962, 140, 179
+	offsets: 36, 0, 224, 179
+win/08_030
+	bounds: 957, 962, 138, 179
+	offsets: 38, 0, 224, 179
+win/08_031
+	bounds: 590, 271, 127, 179
+	offsets: 41, 0, 224, 179
+	rotate: 90
+win/08_032
+	bounds: 409, 270, 148, 179
+	offsets: 30, 0, 224, 179
+	rotate: 90
+win/08_033
+	bounds: 1005, 1143, 172, 179
+	offsets: 17, 0, 224, 179
+win/08_034
+	bounds: 479, 1670, 202, 179
+	offsets: 5, 0, 224, 179
+win/08_035
+	bounds: 1827, 1867, 219, 179
+	offsets: 0, 0, 224, 179
+win/08_036
+	bounds: 228, 267, 224, 179
+	rotate: 90
+win/08_037
+	bounds: 242, 1652, 224, 179
+win/08_038
+	bounds: 241, 1471, 224, 179
+win/08_039
+	bounds: 683, 1512, 224, 179
+win/08_040
+	bounds: 909, 1505, 224, 179
+win/08_041
+	bounds: 1135, 1505, 224, 179
+win/08_042
+	bounds: 1361, 1505, 224, 179
+win/08_043
+	bounds: 1587, 1505, 224, 179
+win/08_044
+	bounds: 1813, 1505, 224, 179
+win/08_045
+	bounds: 671, 1338, 224, 172
+	offsets: 0, 7, 224, 179
+win/08_046
+	bounds: 897, 1324, 224, 179
+win/08_047
+	bounds: 1123, 1324, 224, 179
+win/08_048
+	bounds: 1349, 1324, 224, 179
+win/08_049
+	bounds: 1575, 1324, 224, 179
+win/08_050
+	bounds: 1801, 1324, 224, 179
+win/08_051
+	bounds: 409, 1098, 224, 179
+	rotate: 90
+win/08_052
+	bounds: 409, 872, 224, 179
+	rotate: 90
+win/08_053
+	bounds: 409, 646, 224, 179
+	rotate: 90
+win/08_054
+	bounds: 409, 420, 224, 179
+	rotate: 90
+win/08_055
+	bounds: 590, 1157, 224, 179
+win/08_056
+	bounds: 590, 795, 223, 179
+	offsets: 0, 0, 224, 179
+win/08_057
+	bounds: 600, 78, 191, 179
+	offsets: 13, 0, 224, 179
+	rotate: 90
+win/08_058
+	bounds: 1516, 1143, 159, 179
+	offsets: 32, 0, 224, 179
+win/08_059
+	bounds: 1837, 1143, 158, 179
+	offsets: 33, 0, 224, 179

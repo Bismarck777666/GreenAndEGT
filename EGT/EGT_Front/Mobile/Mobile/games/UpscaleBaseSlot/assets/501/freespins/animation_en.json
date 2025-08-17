@@ -1,0 +1,183 @@
+{
+    "children": [
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "background",
+                    "picID": "background.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": ""
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "intro",
+                    "picID": "intro_en.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "intro"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "pressStart",
+                    "picID": "pressStartTxt_en.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "pressStart"
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "startContainer",
+            "movable": true,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "startContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "background",
+                    "picID": "background.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": ""
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "retrigger",
+                    "picID": "retrigger_en.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "retrigger"
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "retriggerContainer",
+            "movable": true,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "retriggerContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "background",
+                    "picID": "background.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": ""
+                },
+                {
+                    "type": "image",
+                    "x": 3,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "outro",
+                    "picID": "outro_en.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "outro"
+                },
+                {
+                    "type": "BText",
+                    "x": 350,
+                    "y": 330,
+                    "fontSize": 60,
+                    "name": "winAmount",
+                    "scale": 1,
+                    "text": "8.20",
+                    "id": "winAmount",
+                    "fontFamily": "total",
+                    "align": "left",
+                    "movable": true,
+                    "visible": true
+                },
+                {
+                    "type": "BText",
+                    "x": 525,
+                    "y": 330,
+                    "fontSize": 60,
+                    "name": "winAmountCurrency",
+                    "scale": 1,
+                    "text": "EUR",
+                    "id": "winAmountCurrency",
+                    "fontFamily": "total",
+                    "align": "left",
+                    "movable": true,
+                    "visible": true
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "outroContainer",
+            "movable": true,
+            "visible": true,
+            "graphicsAlpha": 0,
+            "id": "outroContainer"
+        }
+    ],
+    "resources": ["background.json", "freespinResources_en.json"],
+    "fontNames": [],
+    "videos": [],
+    "videoAlternative": [],
+    "bitmapFonts": ["total"],
+    "fontStyles": []
+}

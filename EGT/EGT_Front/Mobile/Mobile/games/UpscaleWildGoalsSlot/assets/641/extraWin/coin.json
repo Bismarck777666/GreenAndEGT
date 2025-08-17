@@ -1,0 +1,305 @@
+{
+    "frames": {
+        "coin_000.png": {
+            "frame": { "x": 879, "y": 1367, "w": 265, "h": 264 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 79, "y": 77, "w": 265, "h": 264 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_001.png": {
+            "frame": { "x": 623, "y": 1100, "w": 261, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 77, "y": 77, "w": 261, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_002.png": {
+            "frame": { "x": 755, "y": 538, "w": 251, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 77, "y": 78, "w": 251, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_003.png": {
+            "frame": { "x": 592, "y": 1662, "w": 236, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 80, "y": 78, "w": 236, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_004.png": {
+            "frame": { "x": 397, "y": 277, "w": 215, "h": 267 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 87, "y": 78, "w": 215, "h": 267 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_005.png": {
+            "frame": { "x": 157, "y": 1703, "w": 188, "h": 271 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 100, "y": 77, "w": 188, "h": 271 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_006.png": {
+            "frame": { "x": 237, "y": 285, "w": 158, "h": 276 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 117, "y": 74, "w": 158, "h": 276 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_007.png": {
+            "frame": { "x": 1, "y": 864, "w": 130, "h": 280 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 136, "y": 71, "w": 130, "h": 280 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_008.png": {
+            "frame": { "x": 1, "y": 290, "w": 118, "h": 286 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 149, "y": 66, "w": 118, "h": 286 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_009.png": {
+            "frame": { "x": 123, "y": 1, "w": 116, "h": 282 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 157, "y": 67, "w": 116, "h": 282 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_010.png": {
+            "frame": { "x": 133, "y": 864, "w": 133, "h": 279 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 155, "y": 68, "w": 133, "h": 279 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_011.png": {
+            "frame": { "x": 1, "y": 1427, "w": 160, "h": 274 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 144, "y": 70, "w": 160, "h": 274 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_012.png": {
+            "frame": { "x": 167, "y": 1145, "w": 186, "h": 269 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 132, "y": 73, "w": 186, "h": 269 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_013.png": {
+            "frame": { "x": 830, "y": 1634, "w": 209, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 120, "y": 75, "w": 209, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_014.png": {
+            "frame": { "x": 647, "y": 1367, "w": 230, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 108, "y": 75, "w": 230, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_015.png": {
+            "frame": { "x": 871, "y": 269, "w": 245, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 97, "y": 75, "w": 245, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_016.png": {
+            "frame": { "x": 497, "y": 546, "w": 256, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 87, "y": 75, "w": 256, "h": 266 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_017.png": {
+            "frame": { "x": 451, "y": 832, "w": 263, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 80, "y": 76, "w": 263, "h": 266 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_018.png": {
+            "frame": { "x": 355, "y": 1127, "w": 266, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 76, "y": 76, "w": 266, "h": 266 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_019.png": {
+            "frame": { "x": 383, "y": 1395, "w": 262, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 74, "y": 77, "w": 262, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_020.png": {
+            "frame": { "x": 614, "y": 270, "w": 255, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 74, "y": 77, "w": 255, "h": 266 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_021.png": {
+            "frame": { "x": 347, "y": 1699, "w": 243, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 76, "y": 77, "w": 243, "h": 266 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_022.png": {
+            "frame": { "x": 269, "y": 563, "w": 226, "h": 267 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 82, "y": 77, "w": 226, "h": 267 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_023.png": {
+            "frame": { "x": 436, "y": 1, "w": 205, "h": 267 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 91, "y": 77, "w": 205, "h": 267 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_024.png": {
+            "frame": { "x": 268, "y": 856, "w": 181, "h": 269 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 103, "y": 77, "w": 181, "h": 269 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_025.png": {
+            "frame": { "x": 1, "y": 1703, "w": 154, "h": 274 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 119, "y": 74, "w": 154, "h": 274 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_026.png": {
+            "frame": { "x": 138, "y": 575, "w": 129, "h": 279 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 136, "y": 71, "w": 129, "h": 279 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_027.png": {
+            "frame": { "x": 121, "y": 290, "w": 114, "h": 283 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 150, "y": 68, "w": 114, "h": 283 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_028.png": {
+            "frame": { "x": 1, "y": 1, "w": 120, "h": 287 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 155, "y": 65, "w": 120, "h": 287 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_029.png": {
+            "frame": { "x": 1, "y": 578, "w": 135, "h": 284 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 155, "y": 65, "w": 135, "h": 284 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_030.png": {
+            "frame": { "x": 1, "y": 1146, "w": 164, "h": 279 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 145, "y": 67, "w": 164, "h": 279 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_031.png": {
+            "frame": { "x": 241, "y": 1, "w": 193, "h": 274 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 132, "y": 70, "w": 193, "h": 274 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_032.png": {
+            "frame": { "x": 163, "y": 1427, "w": 218, "h": 270 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 119, "y": 72, "w": 218, "h": 270 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_033.png": {
+            "frame": { "x": 897, "y": 1, "w": 238, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 105, "y": 75, "w": 238, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_034.png": {
+            "frame": { "x": 643, "y": 1, "w": 252, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 94, "y": 75, "w": 252, "h": 266 },
+            "sourceSize": { "w": 420, "h": 420 }
+        },
+        "coin_035.png": {
+            "frame": { "x": 716, "y": 814, "w": 261, "h": 265 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 85, "y": 76, "w": 261, "h": 265 },
+            "sourceSize": { "w": 420, "h": 420 }
+        }
+    },
+    "animations": {
+        "coin": [
+            "coin_000.png",
+            "coin_001.png",
+            "coin_002.png",
+            "coin_003.png",
+            "coin_004.png",
+            "coin_005.png",
+            "coin_006.png",
+            "coin_007.png",
+            "coin_008.png",
+            "coin_009.png",
+            "coin_010.png",
+            "coin_011.png",
+            "coin_012.png",
+            "coin_013.png",
+            "coin_014.png",
+            "coin_015.png",
+            "coin_016.png",
+            "coin_017.png",
+            "coin_018.png",
+            "coin_019.png",
+            "coin_020.png",
+            "coin_021.png",
+            "coin_022.png",
+            "coin_023.png",
+            "coin_024.png",
+            "coin_025.png",
+            "coin_026.png",
+            "coin_027.png",
+            "coin_028.png",
+            "coin_029.png",
+            "coin_030.png",
+            "coin_031.png",
+            "coin_032.png",
+            "coin_033.png",
+            "coin_034.png",
+            "coin_035.png"
+        ]
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "coin.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:68dc9ff25a86cfbe1bfbf008ba40e76b:52a48868d4942ec6bec747e5d9151528:37dcde439de7f7292f96409a4c62c08e$"
+    }
+}

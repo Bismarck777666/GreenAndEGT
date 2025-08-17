@@ -1,0 +1,44 @@
+{
+    "frames": {
+        "03_000.png": {
+            "frame": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "03_001.png": {
+            "frame": { "x": 198, "y": 0, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "03_002.png": {
+            "frame": { "x": 0, "y": 198, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        },
+        "03_003.png": {
+            "frame": { "x": 198, "y": 198, "w": 198, "h": 198 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 198 },
+            "sourceSize": { "w": 198, "h": 198 }
+        }
+    },
+    "animations": {
+        "03": ["03_000.png", "03_001.png", "03_002.png", "03_003.png"]
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "03-0.jpg",
+        "format": "RGBA8888",
+        "size": { "w": 512, "h": 512 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:fc3b938e8b600fee383826ade35ffe41:7bcb52e91a2d962a3a9fcc2d3402a4f0:a501b8a371b978260d2ebcf5a56246d2$"
+    }
+}

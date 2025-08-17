@@ -1,0 +1,333 @@
+#PaytableContent {
+    padding: 0 112px 0 112px;
+    overflow: overlay;
+}
+
+#PaytableContent .title {
+    background-image: url('../Mobile/games/MegawinsSlot/assets/407/paytable/title.png');
+    width: 469px;
+    height: 95px;
+    margin: 10px auto;
+}
+
+#PaytableContent .panel {
+    background: #192f8c;
+    border: 3px solid #ffff00;
+    margin-bottom: 14px;
+    padding: 5px 5px 5px 5px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    float: left;
+    width: 100%;
+}
+#PaytableContent .currency,
+#PaytableContent {
+    font-size: 50%;
+}
+
+#PaytableContent .jackpotGambleCurrency {
+    font-size: 15px;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+#PaytableContent .panel.first > .sectionTitle {
+    font: 900 40px arial, sans-serif;
+    color: #93ebec;
+    text-align: center;
+    margin: 7px auto;
+}
+#PaytableContent .panel.first.right > .sectionTitle {
+    font: 900 40px arial, sans-serif;
+    color: #00570a;
+    text-align: center;
+    margin: 7px auto 9px;
+}
+#PaytableContent .sectionTitle {
+    font: bold 40px arial, sans-serif;
+    color: #ff2f3c;
+    text-align: center;
+    margin: 7px auto;
+}
+
+#PaytableContent .panel.right {
+    float: right;
+    background: #49a70e;
+}
+
+#PaytableContent .panel.half {
+    width: 49.5%;
+    height: 200px;
+    display: flex;
+    padding: 0 30px;
+    background: #49a70e;
+    align-items: center;
+}
+
+#PaytableContent .panel.first {
+    width: 49.5%;
+    height: 456px;
+}
+
+/* flex: */
+/* flex: */
+/* flex: */
+
+#PaytableContent .paytable-line-container {
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#PaytableContent .flex.scatter > .paytable-line-container {
+    margin-top: 29px;
+}
+
+#PaytableContent .paytable-line {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+#PaytableContent .line-bullet-container {
+    display: flex;
+    flex-direction: column;
+}
+
+#PaytableContent .line-bullet-container > div::after {
+    content: '';
+    font-size: 16px;
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    top: 16px;
+    left: 27px;
+    background: #00570a;
+}
+
+#PaytableContent .line-bullet {
+    color: #00570a;
+    font: bold 32px arial, sans-serif;
+    position: relative;
+}
+
+#PaytableContent .line-bullet.line-coef {
+    color: #ffffff;
+}
+
+#PaytableContent .flex {
+    display: flex;
+}
+/* flex; */
+/* flex: */
+/* flex: */
+#PaytableContent .panel.ko > p,div {
+    word-break: keep-all;
+}
+
+#PaytableContent .panel.jackpot {
+    width: 100%;
+    overflow: hidden;
+    padding: 5px 8px 5px 8px;
+}
+
+#PaytableContent .panel.gamble {
+    width: 100%;
+    overflow: hidden;
+}
+
+#PaytableContent .panel.linesAndRules {
+    width: 100%;
+    overflow: hidden;
+}
+
+#PaytableContent .singleImage {
+    background-image: url('../Mobile/games/MegawinsSlot/assets/407/paytable/sprite.jpg');
+    /* float: left; */
+    width: 143px;
+    height: 140px;
+    margin-right: 41px;
+}
+
+#PaytableContent .singleImage.bar {
+    background-position: -187px -55px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.bell {
+    background-position: -373px -44px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.raspberry {
+    background-position: -530px -43px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.strawberry {
+    background-position: -706px -45px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.blueberry {
+    background-position: -858px -44px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.watermelon {
+    background-position: -1025px -45px;
+    width: 137px;
+    margin-right: 24px;
+}
+#PaytableContent .singleImage.plum {
+    background-position: -35px -223px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.orange {
+    background-position: -196px -225px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.cherry {
+    background-position: -374px -221px;
+    margin-right: 18px;
+}
+#PaytableContent .singleImage.lemon {
+    background-position: -540px -222px;
+    margin-right: 18px;
+}
+
+#PaytableContent .singleImage.smallScatter {
+    background-position: -1418px -98px;
+    width: 66px;
+    height: 70px;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 3px 0 5px;
+}
+#PaytableContent .singleImage.smallScatter.ka {
+    margin: 5px 3px 0 5px;
+}
+#PaytableContent .singleImage.scatter {
+    background-position: -24px -27px;
+    width: 138px;
+    height: 142px;
+    margin: 0 56px 0 15px;
+}
+#PaytableContent .singleImage.wild {
+    background-position: -1250px -29px;
+    width: 134px;
+    height: 139px;
+    margin: 11px auto 21px auto;
+}
+
+#PaytableContent .singleImage.smallImage {
+    margin-top: 0px;
+    background-size: 832px;
+    display: inline-block;
+    float: none;
+}
+
+#PaytableContent .singleImage.jackpotTitle {
+    background-position: -927px -253px;
+    width: 600px;
+    height: 67px;
+    float: none;
+    margin: 10px auto 20px auto;
+}
+
+#PaytableContent .textLine {
+    font: bold 22px arial, sans-serif;
+    margin-left: 10px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 0px 1px 5px #000000;
+}
+
+#PaytableContent .textLine.scatterText {
+    font-size: 46px;
+    width: 100%;
+    text-shadow: 3px 3px 1px #000000;
+}
+
+#PaytableContent .paytableText {
+    font: bold 20px arial, sans-serif;
+    color: #93ebec;
+    text-align: center;
+    line-height: 31px;
+    padding: 0px 26px;
+    margin-bottom: 6px;
+}
+
+#PaytableContent .paytableText.el {
+    padding: 0px 0px;
+}
+#PaytableContent .paytableText.ka {
+    padding: 0 14px;
+}
+#PaytableContent .paytableText.ru {
+    padding: 0px 15px;
+}
+#PaytableContent .paytableText.tr {
+    padding: 0 23px;
+}
+#PaytableContent .first > .paytableText {
+    font: bold 26px arial, sans-serif;
+}
+#PaytableContent .first > .paytableText.ka {
+    font-size: 21px;
+}
+#PaytableContent .first > .paytableText.uk {
+    font: bold 25px arial, sans-serif;
+}
+
+#PaytableContent .first > .paytableText.es {
+    font: bold 24px arial, sans-serif;
+}
+
+#PaytableContent .paytableText.scatter {
+    font: bold 26px arial, sans-serif;
+    padding: 85px 0 18px 0;
+    color: #00570a;
+}
+#PaytableContent .paytableText.scatter.fr{
+    font-size: 23px;
+}
+#PaytableContent .paytableText.scatter.uk {
+    font: bold 25px arial, sans-serif;
+}
+
+#PaytableContent .jackpotLabel {
+    color: #f0de2e;
+}
+#PaytableContent .cardsLabel {
+    color: #cf3838;
+}
+
+/* Scarab addon css - start */
+#PaytableContent .jackpotSJ .singleImage {
+    background-position: -8px -426px;
+    margin: 2px auto 0;
+    float: none;
+    width: 330px;
+    height: 76px;
+}
+#PaytableContent .jackpotSJ .scarabLabelScarab {
+    color: #04bbed;
+}
+#PaytableContent .jackpotSJ .scarabLabelJackpot {
+    color: #f3f007;
+}
+#PaytableContent .jackpotSJ .textLine {
+    color: #fff;
+    font-size: 22px;
+}
+/* Scarab addon css - end */
+
+#PaytableContent {
+    -webkit-text-size-adjust: 100% !important;
+}
+
+#PaytableContent .maxWinAmountReached {
+    color: #ff0000 !important;
+}

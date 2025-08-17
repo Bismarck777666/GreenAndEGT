@@ -1,0 +1,847 @@
+{
+  "skeleton": {
+    "hash": "3tJV3swmahQ",
+    "spine": "4.1.23",
+    "x": -280.5,
+    "y": -256.5,
+    "width": 561,
+    "height": 513,
+    "images": "./images/",
+    "audio": "K:/Games/00_Single Code/20 Golden Coins_UpScale/03 Videos/workingFiles/06 wild seven"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.75,
+      "scaleY": 0.75
+    },
+    {
+      "name": "ROOT 02",
+      "parent": "root"
+    },
+    {
+      "name": "WILD",
+      "parent": "ROOT 02",
+      "x": -17.25,
+      "y": -279.28
+    },
+    {
+      "name": "TOP",
+      "parent": "ROOT 02"
+    },
+    {
+      "name": "Extrude",
+      "parent": "TOP"
+    },
+    {
+      "name": "FILL",
+      "parent": "TOP"
+    },
+    {
+      "name": "NEON",
+      "parent": "TOP"
+    },
+    {
+      "name": "BG",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "extrude",
+      "bone": "Extrude",
+      "attachment": "extrude"
+    },
+    {
+      "name": "fill",
+      "bone": "FILL",
+      "attachment": "fill"
+    },
+    {
+      "name": "neon",
+      "bone": "NEON",
+      "attachment": "neon"
+    },
+    {
+      "name": "Top",
+      "bone": "TOP",
+      "attachment": "Top"
+    },
+    {
+      "name": "WILD",
+      "bone": "WILD",
+      "attachment": "WILD"
+    },
+    {
+      "name": "MG_Desktop_FullHD",
+      "bone": "BG"
+    },
+    {
+      "name": "reff old animation/OLD A_000",
+      "bone": "root"
+    },
+    {
+      "name": "effect/effect_",
+      "bone": "root",
+      "attachment": "effect/effect_",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "effect/effect_": {
+          "effect/effect_": {
+            "width": 400,
+            "height": 400,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "extrude": {
+          "extrude": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              561,
+              -513,
+              -561,
+              -513,
+              -561,
+              513,
+              561,
+              513
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6
+            ],
+            "width": 561,
+            "height": 513
+          }
+        },
+        "fill": {
+          "fill": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              561,
+              -513,
+              -561,
+              -513,
+              -561,
+              513,
+              561,
+              513
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6
+            ],
+            "width": 561,
+            "height": 513
+          }
+        },
+        "neon": {
+          "neon": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              561,
+              -513,
+              -561,
+              -513,
+              -561,
+              513,
+              561,
+              513
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6
+            ],
+            "width": 561,
+            "height": 513
+          }
+        },
+        "Top": {
+          "Top": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              561,
+              -513,
+              -561,
+              -513,
+              -561,
+              513,
+              561,
+              513
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6
+            ],
+            "width": 561,
+            "height": 513
+          }
+        },
+        "WILD": {
+          "WILD": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              578.25,
+              -233.72,
+              -543.75,
+              -233.72,
+              -543.75,
+              792.28,
+              578.25,
+              792.28
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6
+            ],
+            "width": 561,
+            "height": 513
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "static": {
+      "slots": {
+        "effect/effect_": {
+          "attachment": [
+            {}
+          ]
+        },
+        "fill": {
+          "attachment": [
+            {
+              "time": 1.7667,
+              "name": "fill"
+            }
+          ]
+        },
+        "MG_Desktop_FullHD": {
+          "rgba": [
+            {
+              "color": "ffffff81"
+            }
+          ],
+          "attachment": [
+            {}
+          ]
+        },
+        "reff old animation/OLD A_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "BG": {
+          "translate": [
+            {
+              "x": 282.12,
+              "y": -27.85
+            }
+          ]
+        },
+        "ROOT 02": {
+          "scale": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "effect/effect_": {
+            "effect/effect_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "win": {
+      "slots": {
+        "MG_Desktop_FullHD": {
+          "rgba": [
+            {
+              "color": "ffffff81"
+            }
+          ],
+          "attachment": [
+            {}
+          ]
+        },
+        "reff old animation/OLD A_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "WILD": {
+          "scale": [
+            {
+              "curve": [
+                0.45,
+                1,
+                0.55,
+                1.2,
+                0.45,
+                1,
+                0.55,
+                1.2
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.2,
+              "y": 1.2,
+              "curve": [
+                1.45,
+                1.2,
+                1.55,
+                1,
+                1.45,
+                1.2,
+                1.55,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "TOP": {
+          "scale": [
+            {
+              "curve": [
+                0.345,
+                1,
+                0.588,
+                1.1,
+                0.345,
+                1,
+                0.588,
+                1.1
+              ]
+            },
+            {
+              "time": 0.9333,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": [
+                1.111,
+                1.1,
+                1.655,
+                1,
+                1.111,
+                1.1,
+                1.655,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "Extrude": {
+          "translate": [
+            {
+              "curve": [
+                0.247,
+                0,
+                0.42,
+                28.46,
+                0.247,
+                0,
+                0.42,
+                7.12
+              ]
+            },
+            {
+              "time": 0.6667,
+              "x": 28.46,
+              "y": 7.12,
+              "curve": [
+                0.915,
+                28.46,
+                1.126,
+                14.43,
+                0.915,
+                7.12,
+                1.126,
+                5.35
+              ]
+            },
+            {
+              "time": 1.3333,
+              "x": 7.27,
+              "y": 3.56,
+              "curve": [
+                1.546,
+                0.2,
+                1.755,
+                0,
+                1.546,
+                1.79,
+                1.755,
+                0
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "NEON": {
+          "translate": [
+            {
+              "curve": [
+                0.3,
+                0,
+                0.367,
+                16.6,
+                0.222,
+                0,
+                0.444,
+                3.22
+              ]
+            },
+            {
+              "time": 0.6667,
+              "x": 16.6,
+              "y": 3.22,
+              "curve": [
+                0.98,
+                16.6,
+                1.124,
+                -25.62,
+                0.889,
+                3.22,
+                1.111,
+                9.85
+              ]
+            },
+            {
+              "time": 1.3333,
+              "x": -28.88,
+              "y": 11.26,
+              "curve": [
+                1.518,
+                -31.72,
+                1.727,
+                0,
+                1.556,
+                12.66,
+                1.778,
+                0
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "BG": {
+          "translate": [
+            {
+              "x": 282.12,
+              "y": -27.85
+            }
+          ]
+        },
+        "ROOT 02": {
+          "scale": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "effect/effect_": {
+            "effect/effect_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "extrude": {
+            "extrude": {
+              "deform": [
+                {
+                  "curve": [
+                    0.247,
+                    0,
+                    0.489,
+                    1.48
+                  ]
+                },
+                {
+                  "time": 0.6667,
+                  "offset": 1,
+                  "vertices": [
+                    -116.20404,
+                    -0.00005,
+                    -43.93402,
+                    -0.00002,
+                    31.01227,
+                    0,
+                    71.14532
+                  ],
+                  "curve": [
+                    0.913,
+                    0,
+                    1.087,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.3333,
+                  "vertices": [
+                    -55.82878,
+                    2.37175,
+                    -35.52722,
+                    -60.90417,
+                    -48.21593,
+                    131.95923,
+                    -45.67813,
+                    33.46525
+                  ],
+                  "curve": [
+                    1.58,
+                    0,
+                    1.753,
+                    1
+                  ]
+                },
+                {
+                  "time": 2
+                }
+              ]
+            }
+          },
+          "fill": {
+            "fill": {
+              "deform": [
+                {
+                  "curve": [
+                    0.247,
+                    0,
+                    0.489,
+                    1.48
+                  ]
+                },
+                {
+                  "time": 0.6667,
+                  "offset": 1,
+                  "vertices": [
+                    -97.23178,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    42.68726
+                  ],
+                  "curve": [
+                    0.913,
+                    0,
+                    1.087,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.3333,
+                  "offset": 1,
+                  "vertices": [
+                    -14.89603,
+                    0,
+                    -58.36646,
+                    0,
+                    78.66791,
+                    0,
+                    1.1283
+                  ],
+                  "curve": [
+                    1.58,
+                    0,
+                    1.753,
+                    1
+                  ]
+                },
+                {
+                  "time": 2
+                }
+              ]
+            }
+          },
+          "neon": {
+            "neon": {
+              "deform": [
+                {
+                  "curve": [
+                    0.247,
+                    0,
+                    0.489,
+                    1.48
+                  ]
+                },
+                {
+                  "time": 0.6667,
+                  "offset": 1,
+                  "vertices": [
+                    -101.97491,
+                    0.00003,
+                    -59.44027,
+                    0.00002,
+                    -1.41602,
+                    0,
+                    54.54468
+                  ],
+                  "curve": [
+                    0.913,
+                    0,
+                    1.087,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.3333,
+                  "offset": 1,
+                  "vertices": [
+                    -53.13945,
+                    0.00004,
+                    -94.75473,
+                    0.00002,
+                    74.28101,
+                    0.00007,
+                    -14.36359
+                  ],
+                  "curve": [
+                    1.58,
+                    0,
+                    1.753,
+                    1
+                  ]
+                },
+                {
+                  "time": 2
+                }
+              ]
+            }
+          },
+          "Top": {
+            "Top": {
+              "deform": [
+                {
+                  "curve": [
+                    0.247,
+                    0,
+                    0.489,
+                    1.48
+                  ]
+                },
+                {
+                  "time": 0.6667,
+                  "offset": 1,
+                  "vertices": [
+                    -132.8045,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    80.63129
+                  ],
+                  "curve": [
+                    0.913,
+                    0,
+                    1.087,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.3333,
+                  "offset": 1,
+                  "vertices": [
+                    -23.2618,
+                    0,
+                    -104.04449,
+                    0,
+                    93.89392,
+                    0,
+                    32.70293
+                  ],
+                  "curve": [
+                    1.58,
+                    0,
+                    1.753,
+                    1
+                  ]
+                },
+                {
+                  "time": 2
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

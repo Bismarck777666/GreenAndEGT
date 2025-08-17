@@ -1,0 +1,252 @@
+09.png
+	size: 2048, 2048
+	filter: Linear, Linear
+09/PIG LAND EFFECT ADD/09-land_effect_000
+	bounds: 356, 511, 219, 160
+	offsets: 68, 105, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_001
+	bounds: 2, 576, 244, 182
+	offsets: 56, 94, 356, 370
+	rotate: 90
+09/PIG LAND EFFECT ADD/09-land_effect_002
+	bounds: 2, 1836, 268, 210
+	offsets: 44, 80, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_003
+	bounds: 2, 1076, 247, 189
+	offsets: 56, 90, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_004
+	bounds: 1065, 1864, 252, 182
+	offsets: 53, 93, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_005
+	bounds: 539, 1858, 261, 188
+	offsets: 49, 90, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_006
+	bounds: 2, 1645, 265, 189
+	offsets: 45, 90, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_007
+	bounds: 2, 822, 252, 181
+	offsets: 53, 93, 356, 370
+	rotate: 90
+09/PIG LAND EFFECT ADD/09-land_effect_008
+	bounds: 2, 1267, 261, 188
+	offsets: 49, 90, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_009
+	bounds: 272, 1857, 265, 189
+	offsets: 45, 90, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_010
+	bounds: 1319, 1865, 252, 181
+	offsets: 53, 93, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_011
+	bounds: 802, 1858, 261, 188
+	offsets: 49, 90, 356, 370
+09/PIG LAND EFFECT ADD/09-land_effect_012
+	bounds: 2, 1457, 265, 186
+	offsets: 45, 91, 356, 370
+09/PIG/09_000
+	bounds: 515, 1219, 220, 174
+	offsets: 64, 97, 356, 370
+	rotate: 90
+09/PIG/09_001
+	bounds: 1821, 1872, 225, 174
+	offsets: 62, 97, 356, 370
+09/PIG/09_002
+	bounds: 351, 335, 226, 174
+	offsets: 62, 97, 356, 370
+09/PIG/09_003
+	bounds: 1817, 1696, 228, 174
+	offsets: 62, 97, 356, 370
+09/PIG/09_004
+	bounds: 1319, 1689, 228, 174
+	offsets: 62, 97, 356, 370
+09/PIG/09_005
+	bounds: 1619, 1472, 225, 174
+	offsets: 65, 97, 356, 370
+	rotate: 90
+09/PIG/09_006
+	bounds: 1797, 1000, 219, 171
+	offsets: 71, 99, 356, 370
+09/PIG/09_007
+	bounds: 929, 1039, 219, 171
+	offsets: 71, 100, 356, 370
+09/PIG/09_008
+	bounds: 1150, 999, 218, 168
+	offsets: 71, 101, 356, 370
+	rotate: 90
+09/PIG/09_009
+	bounds: 1629, 1032, 215, 166
+	offsets: 70, 102, 356, 370
+	rotate: 90
+09/PIG/09_010
+	bounds: 1145, 831, 217, 166
+	offsets: 69, 102, 356, 370
+09/PIG/09_011
+	bounds: 1320, 1003, 219, 166
+	offsets: 68, 102, 356, 370
+	rotate: 90
+09/PIG/09_012
+	bounds: 1629, 1249, 221, 166
+	offsets: 67, 102, 356, 370
+	rotate: 90
+09/PIG/09_013
+	bounds: 526, 763, 225, 154
+	offsets: 65, 107, 356, 370
+	rotate: 90
+09/PIG/09_014
+	bounds: 526, 990, 227, 158
+	offsets: 63, 105, 356, 370
+	rotate: 90
+09/PIG/09_015
+	bounds: 1452, 1457, 230, 165
+	offsets: 61, 102, 356, 370
+	rotate: 90
+09/PIG/09_016
+	bounds: 682, 640, 233, 168
+	offsets: 60, 100, 356, 370
+09/PIG/09_017
+	bounds: 1104, 1454, 233, 171
+	offsets: 60, 99, 356, 370
+	rotate: 90
+09/PIG/09_018
+	bounds: 929, 1447, 234, 173
+	offsets: 60, 98, 356, 370
+	rotate: 90
+09/PIG/09_019
+	bounds: 691, 1334, 236, 172
+	offsets: 59, 99, 356, 370
+09/PIG/09_020
+	bounds: 691, 1160, 236, 172
+	offsets: 59, 99, 356, 370
+09/PIG/09_021
+	bounds: 777, 1683, 241, 173
+	offsets: 57, 98, 356, 370
+09/PIG/09_022
+	bounds: 1573, 1699, 242, 172
+	offsets: 56, 98, 356, 370
+09/PIG/09_023
+	bounds: 527, 90, 243, 171
+	offsets: 56, 98, 356, 370
+	rotate: 90
+09/PIG/09_024
+	bounds: 269, 1336, 244, 171
+	offsets: 55, 98, 356, 370
+09/PIG/09_025
+	bounds: 355, 919, 244, 169
+	offsets: 55, 99, 356, 370
+	rotate: 90
+09/PIG/09_026
+	bounds: 356, 673, 244, 168
+	offsets: 55, 100, 356, 370
+	rotate: 90
+09/PIG/09_027
+	bounds: 265, 1165, 245, 169
+	offsets: 55, 99, 356, 370
+09/PIG/09_028
+	bounds: 185, 828, 246, 168
+	offsets: 54, 100, 356, 370
+	rotate: 90
+09/PIG/09_029
+	bounds: 186, 580, 246, 168
+	offsets: 54, 100, 356, 370
+	rotate: 90
+09/PIG/09_030
+	bounds: 272, 1685, 246, 170
+	offsets: 54, 99, 356, 370
+09/PIG/09_031
+	bounds: 1573, 1873, 246, 173
+	offsets: 54, 98, 356, 370
+09/PIG/09_032
+	bounds: 2, 328, 246, 172
+	offsets: 54, 98, 356, 370
+	rotate: 90
+09/PIG/09_033
+	bounds: 2, 81, 245, 173
+	offsets: 55, 98, 356, 370
+	rotate: 90
+09/PIG/09_034
+	bounds: 176, 330, 244, 173
+	offsets: 55, 98, 356, 370
+	rotate: 90
+09/PIG/09_035
+	bounds: 269, 1509, 244, 174
+	offsets: 55, 98, 356, 370
+09/PIG/09_036
+	bounds: 177, 84, 244, 174
+	offsets: 55, 98, 356, 370
+	rotate: 90
+09/PIG/09_037
+	bounds: 353, 89, 244, 172
+	offsets: 55, 100, 356, 370
+	rotate: 90
+09/PIG/09_038
+	bounds: 1065, 1689, 242, 173
+	offsets: 56, 99, 356, 370
+09/PIG/09_039
+	bounds: 515, 1441, 242, 174
+	offsets: 56, 98, 356, 370
+	rotate: 90
+09/PIG/09_040
+	bounds: 691, 1508, 236, 173
+	offsets: 59, 98, 356, 370
+09/PIG/09_041
+	bounds: 539, 1685, 236, 171
+	offsets: 59, 99, 356, 370
+09/PIG/09_042
+	bounds: 686, 986, 236, 172
+	offsets: 59, 99, 356, 370
+09/PIG/09_043
+	bounds: 1104, 1219, 233, 171
+	offsets: 60, 100, 356, 370
+	rotate: 90
+09/PIG/09_044
+	bounds: 929, 1212, 233, 173
+	offsets: 60, 99, 356, 370
+	rotate: 90
+09/PIG/09_045
+	bounds: 682, 810, 234, 174
+	offsets: 59, 98, 356, 370
+09/PIG/09_046
+	bounds: 1277, 1224, 230, 174
+	offsets: 61, 99, 356, 370
+	rotate: 90
+09/PIG/09_047
+	bounds: 1277, 1456, 231, 173
+	offsets: 62, 100, 356, 370
+	rotate: 90
+09/PIG/09_048
+	bounds: 1453, 1230, 225, 174
+	offsets: 67, 98, 356, 370
+	rotate: 90
+09/PIG/09_049
+	bounds: 1795, 1520, 224, 174
+	offsets: 67, 98, 356, 370
+09/PIG/09_050
+	bounds: 1797, 1173, 220, 171
+	offsets: 69, 100, 356, 370
+09/PIG/09_051
+	bounds: 1797, 1346, 220, 172
+	offsets: 70, 99, 356, 370
+09/PIG/09_052
+	bounds: 924, 866, 219, 171
+	offsets: 71, 100, 356, 370
+09/PIG/09_053
+	bounds: 1364, 787, 214, 168
+	offsets: 70, 102, 356, 370
+	rotate: 90
+09/PIG/09_054
+	bounds: 918, 694, 216, 170
+	offsets: 68, 100, 356, 370
+09/PIG/09_055
+	bounds: 1136, 660, 212, 169
+	offsets: 71, 100, 356, 370
+09/PIG/09_056
+	bounds: 1350, 618, 212, 167
+	offsets: 71, 102, 356, 370
+09/PIG/09_057
+	bounds: 917, 525, 212, 167
+	offsets: 71, 102, 356, 370
+09/PIG/09_058
+	bounds: 1131, 492, 212, 166
+	offsets: 71, 102, 356, 370
+09/PIG/09_059
+	bounds: 1345, 449, 212, 167
+	offsets: 71, 101, 356, 370

@@ -1,0 +1,57 @@
+leadElement.png
+size:2048,2048
+filter:Linear,Linear
+BODY
+bounds:1220,584,705,688
+FUR
+bounds:2,453,1216,819
+FUR BACK
+bounds:2,1274,1262,661
+Face
+bounds:2,199,335,360
+HAIR FRONT
+bounds:319,71,315,238
+HairBack
+bounds:1220,169,673,464
+LEFT ARM
+bounds:793,58,429,487
+offsets:9,0,438,487
+LEFT HAND copy
+bounds:2,1038,196,234
+offsets:32,0,228,234
+LeftEyeball
+bounds:199,1165,51,51
+LeftIris
+bounds:19,1258,15,14
+offsets:1,1,17,16
+Neck
+bounds:1266,1453,669,482
+Paletz
+bounds:735,1164,92,108
+offsets:0,0,105,108
+RightEyeball
+bounds:252,1167,49,49
+offsets:1,1,51,51
+RightIris
+bounds:2,1258,15,14
+offsets:1,1,17,16
+bottomTeeth
+bounds:595,1218,138,54
+hornBig
+bounds:910,1066,313,206
+offsets:1,1,315,208
+hornSmall
+bounds:1266,1340,209,111
+offsets:1,1,211,113
+upperTeeth
+bounds:199,1218,165,54
+
+leadElement_2.png
+size:2048,2048
+filter:Linear,Linear
+ARM
+bounds:133,303,539,1180
+offsets:0,0,582,1180
+SPEAR
+bounds:2,2,129,1481
+offsets:0,0,162,1481

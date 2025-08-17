@@ -1,0 +1,132 @@
+{"frames": {
+
+"expandVideo_04_000.png":
+{
+	"frame": {"x":1,"y":1,"w":80,"h":134},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":102,"y":261,"w":80,"h":134},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_001.png":
+{
+	"frame": {"x":83,"y":1,"w":106,"h":174},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":88,"y":240,"w":106,"h":174},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_002.png":
+{
+	"frame": {"x":191,"y":1,"w":135,"h":221},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":75,"y":218,"w":135,"h":221},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_003.png":
+{
+	"frame": {"x":328,"y":1,"w":177,"h":306},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":52,"y":175,"w":177,"h":306},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_004.png":
+{
+	"frame": {"x":507,"y":1,"w":193,"h":346},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":40,"y":157,"w":193,"h":346},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_005.png":
+{
+	"frame": {"x":702,"y":1,"w":200,"h":481},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":33,"y":90,"w":200,"h":481},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_006.png":
+{
+	"frame": {"x":904,"y":1,"w":200,"h":527},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":33,"y":64,"w":200,"h":527},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_007.png":
+{
+	"frame": {"x":1106,"y":1,"w":201,"h":595},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":38,"w":201,"h":595},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_008.png":
+{
+	"frame": {"x":1309,"y":1,"w":201,"h":603},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":38,"w":201,"h":603},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_009.png":
+{
+	"frame": {"x":1512,"y":1,"w":201,"h":603},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":38,"w":201,"h":603},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_010.png":
+{
+	"frame": {"x":1715,"y":1,"w":201,"h":605},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":36,"w":201,"h":605},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_011.png":
+{
+	"frame": {"x":1,"y":224,"w":206,"h":605},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":36,"w":206,"h":605},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_012.png":
+{
+	"frame": {"x":209,"y":309,"w":237,"h":660},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":2,"w":237,"h":660},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_013.png":
+{
+	"frame": {"x":448,"y":349,"w":237,"h":661},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":0,"w":237,"h":661},
+	"sourceSize": {"w":266,"h":678}
+},
+"expandVideo_04_014.png":
+{
+	"frame": {"x":687,"y":530,"w":238,"h":662},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":0,"w":238,"h":662},
+	"sourceSize": {"w":266,"h":678}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "expandVideo_04-0.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:47d87b2698aa3eac614108252c5d37ac:7b138a13ac78981ea7b0a2db624871ea:ac5ababc7b3869fcc1b344a6a0cbf009$"
+}
+}

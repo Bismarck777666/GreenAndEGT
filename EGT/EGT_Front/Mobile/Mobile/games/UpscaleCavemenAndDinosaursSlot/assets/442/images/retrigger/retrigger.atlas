@@ -1,0 +1,244 @@
+
+retrigger.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/Holder
+  rotate: false
+  xy: 229, 1402
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+images/Smoke/101
+  rotate: false
+  xy: 291, 1031
+  size: 30, 33
+  orig: 1280, 720
+  offset: 625, 341
+  index: -1
+images/Smoke/102
+  rotate: false
+  xy: 611, 1108
+  size: 50, 66
+  orig: 1280, 720
+  offset: 615, 326
+  index: -1
+images/Smoke/103
+  rotate: false
+  xy: 534, 1078
+  size: 75, 96
+  orig: 1280, 720
+  offset: 603, 312
+  index: -1
+images/Smoke/104
+  rotate: false
+  xy: 430, 1048
+  size: 102, 120
+  orig: 1280, 720
+  offset: 588, 300
+  index: -1
+images/Smoke/105
+  rotate: false
+  xy: 165, 1024
+  size: 124, 144
+  orig: 1280, 720
+  offset: 578, 288
+  index: -1
+images/Smoke/106
+  rotate: true
+  xy: 2, 1025
+  size: 145, 161
+  orig: 1280, 720
+  offset: 568, 278
+  index: -1
+images/Smoke/107
+  rotate: true
+  xy: 1042, 1024
+  size: 162, 175
+  orig: 1280, 720
+  offset: 561, 271
+  index: -1
+images/Smoke/108
+  rotate: true
+  xy: 1254, 1018
+  size: 177, 183
+  orig: 1280, 720
+  offset: 555, 266
+  index: -1
+images/Smoke/109
+  rotate: false
+  xy: 1663, 1021
+  size: 189, 181
+  orig: 1280, 720
+  offset: 549, 268
+  index: -1
+images/Smoke/110
+  rotate: false
+  xy: 1464, 1052
+  size: 197, 187
+  orig: 1280, 720
+  offset: 545, 268
+  index: -1
+images/Smoke/111
+  rotate: true
+  xy: 1721, 1204
+  size: 204, 197
+  orig: 1280, 720
+  offset: 541, 266
+  index: -1
+images/Smoke/112
+  rotate: false
+  xy: 1254, 1197
+  size: 208, 207
+  orig: 1280, 720
+  offset: 538, 262
+  index: -1
+images/Smoke/113
+  rotate: false
+  xy: 1042, 1188
+  size: 210, 216
+  orig: 1280, 720
+  offset: 536, 258
+  index: -1
+images/Smoke/114
+  rotate: false
+  xy: 497, 1176
+  size: 216, 225
+  orig: 1280, 720
+  offset: 533, 254
+  index: -1
+images/Smoke/115
+  rotate: false
+  xy: 2, 1172
+  size: 225, 231
+  orig: 1280, 720
+  offset: 528, 251
+  index: -1
+images/Smoke/116
+  rotate: false
+  xy: 261, 1170
+  size: 234, 236
+  orig: 1280, 720
+  offset: 523, 248
+  index: -1
+images/Smoke/117
+  rotate: false
+  xy: 799, 1169
+  size: 241, 240
+  orig: 1280, 720
+  offset: 519, 246
+  index: -1
+images/Smoke/118
+  rotate: false
+  xy: 799, 1411
+  size: 247, 244
+  orig: 1280, 720
+  offset: 515, 244
+  index: -1
+images/Smoke/119
+  rotate: false
+  xy: 261, 1408
+  size: 253, 246
+  orig: 1280, 720
+  offset: 511, 243
+  index: -1
+images/Smoke/120
+  rotate: false
+  xy: 2, 1405
+  size: 257, 249
+  orig: 1280, 720
+  offset: 508, 241
+  index: -1
+images/Smoke/121
+  rotate: false
+  xy: 1085, 1406
+  size: 262, 251
+  orig: 1280, 720
+  offset: 505, 240
+  index: -1
+images/Smoke/122
+  rotate: false
+  xy: 1626, 1410
+  size: 265, 252
+  orig: 1280, 720
+  offset: 502, 240
+  index: -1
+images/Smoke/123
+  rotate: false
+  xy: 1356, 1410
+  size: 268, 253
+  orig: 1280, 720
+  offset: 500, 240
+  index: -1
+images/Smoke/124
+  rotate: false
+  xy: 1630, 1664
+  size: 269, 254
+  orig: 1280, 720
+  offset: 499, 239
+  index: -1
+images/Smoke/125
+  rotate: false
+  xy: 1085, 1659
+  size: 269, 259
+  orig: 1280, 720
+  offset: 499, 236
+  index: -1
+images/Smoke/126
+  rotate: false
+  xy: 543, 1657
+  size: 269, 261
+  orig: 1280, 720
+  offset: 499, 235
+  index: -1
+images/Smoke/127
+  rotate: false
+  xy: 273, 1656
+  size: 268, 262
+  orig: 1280, 720
+  offset: 500, 235
+  index: -1
+images/Smoke/128
+  rotate: false
+  xy: 2, 1656
+  size: 269, 262
+  orig: 1280, 720
+  offset: 501, 235
+  index: -1
+images/Smoke/129
+  rotate: false
+  xy: 814, 1657
+  size: 269, 261
+  orig: 1280, 720
+  offset: 503, 237
+  index: -1
+images/Smoke/130
+  rotate: false
+  xy: 1356, 1665
+  size: 272, 253
+  orig: 1280, 720
+  offset: 502, 239
+  index: -1
+images/Smoke/131
+  rotate: false
+  xy: 543, 1403
+  size: 254, 252
+  orig: 1280, 720
+  offset: 521, 240
+  index: -1
+images/Smoke/132
+  rotate: false
+  xy: 1464, 1241
+  size: 255, 167
+  orig: 1280, 720
+  offset: 521, 259
+  index: -1
+images/Smoke/133
+  rotate: false
+  xy: 291, 1066
+  size: 137, 102
+  orig: 1280, 720
+  offset: 525, 294
+  index: -1

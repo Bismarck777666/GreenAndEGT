@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- <meta  http-equiv="Content-Security-Policy"  content="upgrade-insecure-requests" /> -->
+    <title>Game</title>
+
+    <script src="/libraries/jquery.min.js"></script>
+    <!-- <script src="/games/greentube/sizzlinghotdeluxe/jsout.js"></script> -->
+    <!-- <script src="/games/greentube/bookofradeluxe/jsout.js"></script> -->
+
+    <link rel="stylesheet" href="/assets/wp-content/themes/greentube/style.css" type="text/css" media="all">
+
+    <style>
+        .acceptance-overlay {
+            position: fixed;
+            z-index: 9999;
+            top: 0;
+            left: 0;
+            width: 100% !important;
+            height: 100% !important;
+            background: rgba(0, 0, 0, 0.8);
+            overflow: auto;
+            display: grid;
+            place-items: center;
+        }
+
+        .acceptance-overlay__content {
+            background: black;
+            padding: 5px;
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .overlay__content-inner {
+            padding: 10px 5px;
+            border: 1px solid #67d811;
+        }
+
+        .acceptance-overlay__title {
+            text-transform: uppercase;
+            color: #67d811;
+        }
+
+        .acceptance-overlay__text {
+            padding-bottom: 10px;
+        }
+
+        .acceptance-overlay__title {
+            font-size: 20px;
+        }
+
+        @media all and (max-width: 767.98px) {
+            .button {
+                padding: 5px 8px;
+                width: auto;
+                margin: 10px 5px 0 5px !important;
+                font-size: 15px !important;
+            }
+            .acceptance-overlay__text {
+                font-size: 14px;
+            }
+        }
+
+        @media all and (min-width: 768px) {
+            .overlay__content-inner {
+                padding: 65px;
+                padding-bottom: 40px;
+            }
+            .acceptance-overlay__content {
+                padding: 10px;
+            }
+            .acceptance-overlay__text {
+                padding: 20px 0 50px 0;
+            }
+            .button-exit {
+                margin-top: 20px !important;
+            }
+            .acceptance-overlay__title {
+                font-size: 40px;
+            }
+        }
+    </style>
+
+    <style>
+        body {
+            height: 9999px !important;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script>
+        jQuery(document).ready(function($) {
+            $('.acceptance-overlay__button--accept').on('click', function() {
+                $('.acceptance-overlay').hide(200);
+
+                if (window.parent) {
+                    window.parent.postMessage('acceptClicked', '*');
+                }
+            });
+
+            $('.acceptance-overlay__button--decline').on('click', function() {
+                if (window.parent && window.parent.jQuery && window.parent.jQuery.fancybox) {
+                    window.parent.jQuery.fancybox.close();
+                }
+            });
+        });
+    </script>
+
+    <script>
+        function randomIntFromInterval(min, max) {
+            return 70003;
+            //return Math.floor(Math.random() * (max - min + 1) + min);
+        }
+
+        const gamesymbols = {
+            7001 : "sizzlinghotdeluxe",
+            7002 : "bookofradeluxe",
+            7003 : "katana",
+            7004 : "bookoframagic",
+            7005 : "fairyqueen",
+            7006 : "roaringforties",
+            7007 : "lordoftheoceanmagic",
+            7008 : "justjewelsdeluxe",
+            7009 : "faust",
+            7010 : "bookofradeluxe6",
+            7011 : "fullmoon",
+            7012 : "powerstars",
+            7013 : "alwayshotdeluxe",
+            7014 : "columbusdeluxe",
+            7015 : "captainventure",
+            7016 : "megajoker",
+            7017 : "sizzlinghot6extragold",
+            7018 : "chilibomba",
+            7019 : "eyeofthedragon",
+            7020 : "bookofraclassic",
+            7021 : "luckyladyscharmdeluxe",
+            7022 : "dolphinspearldeluxe",
+            7023 : "luckyladyscharmdeluxe10",
+            7024 : "gorilla",
+            7025 : "xtrahot",
+            7026 : "mysticsecrets",
+            7027 : "luckyladyscharmdeluxe6",
+            7028 : "plentyontwenty",
+            7029 : "rumpelwildspins",
+            7030 : "diamondlinkmightybuffalolinkedv2",
+            7031 : "gryphonsgolddeluxe",
+            7032 : "hotchance",
+            7033 : "ultrahotdeluxe",
+            7034 : "queencleopatra",/////////////////
+            7035 : "shootingstars",
+            7036 : "bookofstars",
+            7037 : "pharaohsring",
+            7038 : "queenofheartsdeluxe",
+            7039 : "summerqueen",
+            7040 : "springqueen",
+            7041 : "africansimba",
+            7042 : "dolphinspearlclassic",
+            7043 : "empireofdead",
+            7044 : "starsinferno",
+            7045 : "sizzlinghotdeluxe10winways",
+            7046 : "piggyprizeswandofrichesbuybonus",
+            7047 : "dynamitefortunes",
+            7048 : "moneymaker",
+            7049 : "cashconnectioncharminglady",
+            7050 : "supercherry2000",
+            7051 : "fiftyredhot7cloverlink",
+            7052 : "cashconnectionbookofralinked",
+            7053 : "supercherrylocknwinlinked",
+            7054 : "winterqueen",
+            7055 : "bookofradeluxe10winways",
+            7056 : "diamondlinkoasisricheslinkedv2",
+            7057 : "diamondlinkalmightykrakenlinkedv2",////
+            7058 : "redhotburningcc50",
+            7059 : "fiftyextremehot",
+            7060 : "topothemoneywildpots",
+            7061 : "diamondlinkcopsandrobberslinkedv2",
+            7062 : "autumnqueen",
+            7063 : "goldenark",
+            7064 : "greatfortune",
+            7065 : "diamondlinkmightysantalinkedv2",
+            7066 : "fruitiliciousdeluxe",
+            7067 : "haulofhades",
+            7068 : "feelinfruitywinwaysbuybonus",
+            7069 : "hotcherrydeluxe",
+            7070 : "almightyjackpotsgardenofpersephone",
+            7071 : "apollogodofthesun",
+            7072 : "lonestarjackpots",
+            7073 : "starlightjackpotsathenagoddessofwar",
+            7074 : "greatamericanwilds",
+            7075 : "diamondlinkmightysevenslinkedv2",
+            7076 : "smashingsevens",
+            7077 : "charmingladysboom",
+            7078 : "cashconnectiondolphinspearllinked",
+            7079 : "prizeofthenile",
+            7080 : "megablaze",
+            7081 : "wishuponastar",
+            7082 : "dragonblitz",
+            7083 : "welcomefortune",
+            7084 : "thegreatgambinistreetmagic",
+            7085 : "juicyriches",
+            7086 : "diamondlinkmightyelephantlinkedv2",
+            7087 : "achristmasfullofwilds",
+            7088 : "manicpotions",
+            7089 : "cyberwildz",
+            7090 : "cashconnectiongoldenbookofralinked",
+            7091 : "fortysupremefruits",
+            7092 : "lotusflower",
+            7093 : "smokinghotsevens",
+            7094 : "risingjoker",
+            7095 : "captainventuretreasuresofthesea",
+            7096 : "medusagold",
+            7097 : "arcticrace",
+            7098 : "diamondtalestheemperorsnewclothes",
+            7099 : "caribbeanholidays",
+            7100 : "starsupreme",
+            7101 : "goldstar",
+            7102 : "tenimperialcrown",
+            7103 : "amazonfury",
+            7104 : "twentyfiveredhot7cloverlink",
+            7105 : "romeoandjulietsealedwithakiss",
+            7106 : "redhotburningcc25",
+            7107 : "clashoflegendsbattlelinesantebetbuybonus",
+            7108 : "richesofbabylon",
+            7109 : "electricflamingo",
+            7110 : "fuzanglongwildfire",
+            7111 : "irishcoins",
+            7112 : "jokerparty6",
+            7113 : "goddessofegypt",
+            7114 : "silvertrail",
+            7115 : "supercircus",
+            7116 : "burningwild",
+            7117 : "chillieltoro",
+            7118 : "starcandy"
+        }
+
+        const params = new URLSearchParams(window.location.search);
+
+        var roomId = params.get('gameid');
+        var gamesymbol = gamesymbols[roomId];
+        const script = document.createElement("script");
+        script.src = `/games/greentube/${gamesymbol}/jsout.js`;
+        script.async = false;
+        script.onload = function() {
+            console.log("script loaindg finished");
+        };
+        console.log("######################", gamesymbol);
+        const playerId = params.get('userid');
+
+        //var hostName = 'gtat-gs13.greentube.com';
+        var hostName = '192.168.88.35:18089';
+        var hostPort = '40035';
+
+        // var playerId = randomIntFromInterval(70000, 249999).toString();
+        //var playerId = 80003;
+
+        // var gameUrl = 'http://localhost:2001/games/greentube/sizzlinghotdeluxe/';
+        var gameUrl = 'http://192.168.88.42:8800/games/greentube/' + gamesymbol + '/';
+        // var gameUrl = 'https://greentube-cdn-games.gt-cdn.net/greentube/sizzlinghotdeluxe/2023-11-22_133122_1.95.0_html5-desktop/';
+        var gameId = '123';
+        var gameTitle = 'Greentube Slot Game';
+    </script>
+
+    <script>
+        var showFreeSpinsFinishSummaryUrl = "";
+
+        (function(params) {
+            window.top.postMessage("TITLE:" + gameTitle, "*");
+            params.html5 = '1';
+            params.basedir = gameUrl;
+            if (params.closeUrl) {
+                params.closeurl = params.closeUrl;
+            }
+            if (params.helpUrl) {
+                params.helpurl = params.helpUrl;
+            }
+
+            $.getScript(gameUrl + "jsout.js", function(data, textStatus, jqxhr) {
+                if (SLOT) {
+                    SLOT.start({
+                            container: {
+                                container: 'game',
+                                cheat_container: 'cheat',
+                                audio_container: 'audio',
+                                fullscreen: 'test',
+                            },
+                        },
+                        params);
+                } else {
+                    console.error("Game JS library failed.");
+                }
+            });
+
+        })({
+            "hostname": hostName,
+            "port": hostPort,
+            "roomid": roomId,
+            "playerid": playerId,
+            "password": "123123123",
+            "skin": "english,notopbuttons",
+            "showrealitycheckbeforeleaving": "0",
+            "crypto": "1",
+            "debug": "0",
+            "hasreplay": "0",
+            "html5": "1",
+            "isspainversion": "0",
+            "nolobby": "1",
+            "realitycheckintervalminutes": "0",
+            "realitycheckintervalrounds": "0",
+            "showsessiontime": "0",
+            "showsessionsummary": "0",
+            "ukgc.realitycheck.enabled": "0",
+            "button.exit.show": "1",
+            "button.topup.show": "1",
+            "button.fullscreen.show": "0",
+            "gamename": gameTitle,
+            "autopayin": "1",
+            "h265video": "1",
+            "dummydb.json": '{"currencyIso":"USD","chapterduration":"daily","sessionStart":{"DEFAULTBET":"100"}}',
+        });
+    </script>
+
+    <iframe src="nrgs-assets/gi_silence.mp3" allow="autoplay" id="silenceAudio" style="display:none"></iframe>
+    <audio id="audio" preload="auto"></audio>
+    <div id="game" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" oallowfullscreen="true" msallowfullscreen="true" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></div>
+</body>
+
+</html>
+
+
+
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/
+
+Page Caching using Disk: Enhanced (Requested URI contains query) 
+Content Delivery Network via b2b-assets.greentube.com
+Minified using Disk
+
+Served from: www.greentube.com @ 2025-04-11 16:14:07 by W3 Total Cache
+-->

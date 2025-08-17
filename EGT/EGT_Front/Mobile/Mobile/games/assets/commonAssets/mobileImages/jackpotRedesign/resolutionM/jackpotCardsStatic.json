@@ -1,0 +1,104 @@
+{
+    "frames": {
+        "clubsPicked.png": {
+            "frame": { "x": 0, "y": 228, "w": 79, "h": 85 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 79, "h": 85 },
+            "sourceSize": { "w": 79, "h": 85 }
+        },
+        "diamondsPicked.png": {
+            "frame": { "x": 0, "y": 132, "w": 86, "h": 93 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 86, "h": 93 },
+            "sourceSize": { "w": 86, "h": 93 }
+        },
+        "heartsPicked.png": {
+            "frame": { "x": 0, "y": 316, "w": 79, "h": 85 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 79, "h": 85 },
+            "sourceSize": { "w": 79, "h": 85 }
+        },
+        "jackpotLogo.png": {
+            "frame": { "x": 0, "y": 0, "w": 477, "h": 101 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 477, "h": 101 },
+            "sourceSize": { "w": 477, "h": 101 }
+        },
+        "smallClubsEmpty.png": {
+            "frame": { "x": 480, "y": 0, "w": 24, "h": 30 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 30 },
+            "sourceSize": { "w": 24, "h": 30 }
+        },
+        "smallClubsFull.png": {
+            "frame": { "x": 480, "y": 33, "w": 24, "h": 30 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 30 },
+            "sourceSize": { "w": 24, "h": 30 }
+        },
+        "smallDiamondsEmpty.png": {
+            "frame": { "x": 82, "y": 228, "w": 22, "h": 30 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 30 },
+            "sourceSize": { "w": 22, "h": 30 }
+        },
+        "smallDiamondsFull.png": {
+            "frame": { "x": 89, "y": 132, "w": 22, "h": 30 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 30 },
+            "sourceSize": { "w": 22, "h": 30 }
+        },
+        "smallHeartsEmpty.png": {
+            "frame": { "x": 480, "y": 66, "w": 24, "h": 30 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 30 },
+            "sourceSize": { "w": 24, "h": 30 }
+        },
+        "smallHeartsFull.png": {
+            "frame": { "x": 480, "y": 99, "w": 24, "h": 30 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 24, "h": 30 },
+            "sourceSize": { "w": 24, "h": 30 }
+        },
+        "smallSpadesEmpty.png": {
+            "frame": { "x": 89, "y": 165, "w": 22, "h": 29 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 29 },
+            "sourceSize": { "w": 22, "h": 29 }
+        },
+        "smallSpadesFull.png": {
+            "frame": { "x": 82, "y": 261, "w": 22, "h": 29 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 29 },
+            "sourceSize": { "w": 22, "h": 29 }
+        },
+        "spadesPicked.png": {
+            "frame": { "x": 0, "y": 404, "w": 79, "h": 84 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 79, "h": 84 },
+            "sourceSize": { "w": 79, "h": 84 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "jackpotCardsStatic.png",
+        "format": "RGBA8888",
+        "size": { "w": 512, "h": 512 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:a27f3a92193533fb0bb76d80eb121fa7:544b05b88b346b943680201e4296c801:ed13bd006500136b0812d66c73cab768$"
+    }
+}

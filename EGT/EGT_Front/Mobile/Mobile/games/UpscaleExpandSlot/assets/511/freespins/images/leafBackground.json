@@ -1,0 +1,21 @@
+{"frames": {
+
+"LeafBackground.jpg":
+{
+	"frame": {"x":1,"y":1,"w":960,"h":540},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1280,"h":720},
+	"sourceSize": {"w":1280,"h":720},
+	"pivot": {"x":0.5,"y":0.5}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "leafBackground.jpg",
+	"format": "RGB8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:5d989025a471278e137a684a3d553c85:67c7fa83d9c2e6663ee88512591b0d19:80ec737443bf781afd90671216f3dcc4$"
+}
+}

@@ -1,0 +1,76 @@
+{"frames": {
+
+"3.png":
+{
+	"frame": {"x":762,"y":156,"w":76,"h":110},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":149,"y":299,"w":76,"h":110},
+	"sourceSize": {"w":540,"h":960}
+},
+"buttonInactive.png":
+{
+	"frame": {"x":455,"y":1,"w":180,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":180,"y":490,"w":180,"h":153},
+	"sourceSize": {"w":540,"h":960}
+},
+"buttonClicked.png":
+{
+	"frame": {"x":819,"y":1,"w":179,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":180,"y":490,"w":179,"h":153},
+	"sourceSize": {"w":540,"h":960}
+},
+"buttonHitArea.png":
+{
+	"frame": {"x":635,"y":156,"w":125,"h":97},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":207,"y":518,"w":125,"h":97},
+	"sourceSize": {"w":540,"h":960}
+},
+"buttonHover.png":
+{
+	"frame": {"x":455,"y":156,"w":178,"h":151},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":181,"y":491,"w":178,"h":151},
+	"sourceSize": {"w":540,"h":960}
+},
+"buttonIdle.png":
+{
+	"frame": {"x":637,"y":1,"w":180,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":180,"y":490,"w":180,"h":153},
+	"sourceSize": {"w":540,"h":960}
+},
+"text.png":
+{
+	"frame": {"x":1,"y":1,"w":452,"h":276},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":206,"w":452,"h":276},
+	"sourceSize": {"w":540,"h":960}
+},
+"textPlural.png":
+{
+	"frame": {"x":1,"y":1,"w":452,"h":276},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":206,"w":452,"h":276},
+	"sourceSize": {"w":540,"h":960}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "buttonsFreeSpinsSplash_en.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:37589dd287abc7b5c5fdbc63c109a6ef:f9093c2c313cadb8c3c71b8c381b33da:c7e569993d4bf75f6182ce8a7478d2f4$"
+}
+}

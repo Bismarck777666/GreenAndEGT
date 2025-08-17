@@ -1,0 +1,1128 @@
+{
+"skeleton": {
+	"hash": "EfJfM9LqTjqDVCRQLtGrwg3ZWoQ",
+	"spine": "3.8.99",
+	"x": -640,
+	"y": -480,
+	"width": 1280,
+	"height": 960,
+	"images": "./images/",
+	"audio": "R:/Games/00_Single Code/Kemet's Treasures/11_BuyBonus/Anim"
+},
+"bones": [
+	{ "name": "root", "scaleX": 1.125, "scaleY": 1.125 },
+	{ "name": "content", "parent": "root", "y": 100, "color": "27ff21ff" },
+	{ "name": "buyBonusTitle", "parent": "content", "y": -242, "color": "ffb81fff" },
+	{ "name": "black", "parent": "root" },
+	{ "name": "buttons", "parent": "content", "y": -70.28 },
+	{ "name": "screen", "parent": "content", "y": -16, "color": "4366ffff" },
+	{ "name": "betCurrency", "parent": "screen", "y": -84 },
+	{ "name": "betLabel", "parent": "screen", "y": -84 },
+	{ "name": "betMoney", "parent": "screen", "y": -84 },
+	{ "name": "bonusPrizeMoney", "parent": "content", "y": 93.17 },
+	{ "name": "frame", "parent": "root", "y": 100, "color": "43f0ffff" },
+	{ "name": "leftFlares", "parent": "frame", "y": -100, "color": "4343ffff" },
+	{ "name": "flareBigSide4", "parent": "leftFlares", "rotation": -15.53, "x": -277.09, "y": 218.75, "color": "00b7ffff" },
+	{ "name": "glowUp", "parent": "frame", "y": -18.1, "scaleX": 0.3101, "scaleY": 1.6786, "color": "fff166ff" },
+	{ "name": "flareCenter2", "parent": "leftFlares", "rotation": -42.01, "x": -130.06, "y": 114.7, "color": "00b7ffff" },
+	{
+		"name": "flareCenter3",
+		"parent": "leftFlares",
+		"rotation": 119.56,
+		"x": -196.95,
+		"y": 143.51,
+		"scaleX": 0.9167,
+		"scaleY": 0.9167,
+		"color": "00b7ffff"
+	},
+	{ "name": "rightFlares", "parent": "frame", "y": -100, "scaleX": -1, "color": "4343ffff" },
+	{ "name": "flareBigSide5", "parent": "rightFlares", "rotation": -15.53, "x": -277.09, "y": 218.75, "color": "00b7ffff" },
+	{ "name": "flareCenter4", "parent": "rightFlares", "rotation": -42.01, "x": -130.06, "y": 114.7, "color": "00b7ffff" },
+	{
+		"name": "flareCenter5",
+		"parent": "rightFlares",
+		"rotation": 119.56,
+		"x": -196.95,
+		"y": 143.51,
+		"scaleX": 0.9167,
+		"scaleY": 0.9167,
+		"color": "00b7ffff"
+	}
+],
+"slots": [
+	{ "name": "black", "bone": "black", "attachment": "black" },
+	{ "name": "frame", "bone": "frame", "attachment": "frame" },
+	{ "name": "Mask", "bone": "frame", "attachment": "Mask" },
+	{ "name": "flareBigSide4", "bone": "flareBigSide4", "attachment": "flareBigSide4", "blend": "screen" },
+	{ "name": "flareBigSide5", "bone": "flareBigSide5", "attachment": "flareBigSide4", "blend": "screen" },
+	{ "name": "flareCenter2", "bone": "flareCenter2", "attachment": "flareCenter2", "blend": "screen" },
+	{ "name": "flareCenter4", "bone": "flareCenter4", "attachment": "flareCenter2", "blend": "screen" },
+	{ "name": "flareCenter3", "bone": "flareCenter3", "attachment": "flareCenter2", "blend": "screen" },
+	{ "name": "flareCenter5", "bone": "flareCenter5", "attachment": "flareCenter2", "blend": "screen" },
+	{ "name": "glowUp", "bone": "glowUp", "attachment": "glowUp", "blend": "additive" },
+	{ "name": "bonusPrizeMoney", "bone": "bonusPrizeMoney", "attachment": "empty" },
+	{ "name": "eur", "bone": "bonusPrizeMoney", "attachment": "empty" },
+	{ "name": "betCurrency", "bone": "betCurrency", "attachment": "empty" },
+	{ "name": "betMoney", "bone": "betMoney", "attachment": "empty" },
+	{ "name": "betLabel", "bone": "betLabel", "attachment": "empty" },
+	{ "name": "buyBonusTitle", "bone": "buyBonusTitle", "attachment": "empty" },
+	{ "name": "acceptHitArea", "bone": "buttons", "attachment": "empty" },
+	{ "name": "declineHitArea", "bone": "buttons", "attachment": "empty" },
+	{ "name": "minusHitArea", "bone": "buttons", "attachment": "empty" },
+	{ "name": "plusHitArea", "bone": "buttons", "attachment": "empty" },
+	{ "name": "plusButton", "bone": "buttons", "attachment": "empty" },
+	{ "name": "minusButton", "bone": "buttons", "attachment": "empty" },
+	{ "name": "acceptButton", "bone": "buttons", "attachment": "empty" },
+	{ "name": "declineButton", "bone": "buttons", "attachment": "empty" },
+	{ "name": "StoichkovBuyBonusDesktop", "bone": "root", "color": "ffffff81" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Mask": {
+				"Mask": {
+					"type": "clipping",
+					"end": "glowUp",
+					"vertexCount": 4,
+					"vertices": [ -266.08, 257.29, 265.93, 257.37, 266.09, -258.6, -266.4, -258.52 ],
+					"color": "ce3a3aff"
+				}
+			},
+			"acceptButton": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			},
+			"acceptHitArea": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			},
+			"betCurrency": {
+				"empty": { "width": 1280, "height": 720 }
+			},
+			"betLabel": {
+				"empty": { "width": 1280, "height": 720 }
+			},
+			"betMoney": {
+				"empty": { "width": 1280, "height": 720 }
+			},
+			"black": {
+				"black": { "width": 540, "height": 960 }
+			},
+			"bonusPrizeMoney": {
+				"empty": { "y": -193.17, "width": 1280, "height": 720 }
+			},
+			"buyBonusTitle": {
+				"empty": { "y": 142, "width": 1280, "height": 720 }
+			},
+			"declineButton": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			},
+			"declineHitArea": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			},
+			"eur": {
+				"empty": { "y": -193.17, "width": 1280, "height": 720 }
+			},
+			"flareBigSide4": {
+				"flareBigSide4": { "width": 1280, "height": 720 }
+			},
+			"flareBigSide5": {
+				"flareBigSide4": { "width": 1280, "height": 720 }
+			},
+			"flareCenter2": {
+				"flareCenter2": { "y": -109.71, "width": 1280, "height": 720 }
+			},
+			"flareCenter3": {
+				"flareCenter2": { "y": -109.71, "width": 1280, "height": 720 }
+			},
+			"flareCenter4": {
+				"flareCenter2": { "y": -109.71, "width": 1280, "height": 720 }
+			},
+			"flareCenter5": {
+				"flareCenter2": { "y": -109.71, "width": 1280, "height": 720 }
+			},
+			"frame": {
+				"frame": { "y": -100, "width": 550, "height": 960 }
+			},
+			"glowUp": {
+				"glowUp": { "y": -271.44, "width": 1280, "height": 720 }
+			},
+			"minusButton": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			},
+			"minusHitArea": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			},
+			"plusButton": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			},
+			"plusHitArea": {
+				"empty": { "y": -29.72, "width": 1280, "height": 720 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"black": {
+				"color": [
+					{ "color": "ffffff90" }
+				]
+			},
+			"flareBigSide4": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3667, "color": "ffffffd1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffffb4" }
+				]
+			},
+			"flareBigSide5": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "color": "ffffffd1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffffb4" }
+				]
+			},
+			"flareCenter2": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7333, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff64" }
+				]
+			},
+			"flareCenter3": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7667, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff32" }
+				]
+			},
+			"flareCenter4": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5667, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.8, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff64" }
+				]
+			},
+			"flareCenter5": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4667, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7333, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff32" }
+				]
+			},
+			"glowUp": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "color": "ffffff9a", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"content": {
+				"translate": [
+					{ "y": -120.98 }
+				]
+			},
+			"black": {
+				"scale": [
+					{ "x": 2.37, "y": 0.75 }
+				]
+			},
+			"frame": {
+				"translate": [
+					{ "y": -122.76 }
+				]
+			},
+			"flareBigSide4": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3667, "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "x": 0.9, "y": 0.9 }
+				]
+			},
+			"flareBigSide5": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "x": 0.9, "y": 0.9 }
+				]
+			}
+		}
+	},
+	"idlePortrait": {
+		"slots": {
+			"black": {
+				"color": [
+					{ "color": "ffffff90" }
+				]
+			},
+			"flareBigSide4": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3667, "color": "ffffffd1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffffb4" }
+				]
+			},
+			"flareBigSide5": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "color": "ffffffd1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffffb4" }
+				]
+			},
+			"flareCenter2": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7333, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff64" }
+				]
+			},
+			"flareCenter3": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7667, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff32" }
+				]
+			},
+			"flareCenter4": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5667, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.8, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff64" }
+				]
+			},
+			"flareCenter5": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4667, "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7333, "color": "ffffffaa", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff32" }
+				]
+			},
+			"glowUp": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "color": "ffffff9a", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"content": {
+				"translate": [
+					{ "y": 1.78 }
+				]
+			},
+			"flareBigSide4": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3667, "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "x": 0.9, "y": 0.9 }
+				]
+			},
+			"flareBigSide5": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "x": 0.9, "y": 0.9 }
+				]
+			}
+		}
+	},
+	"intro": {
+		"slots": {
+			"acceptButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"betCurrency": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"betLabel": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"betMoney": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"black": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffff90" }
+				]
+			},
+			"bonusPrizeMoney": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"buyBonusTitle": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"declineButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"eur": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"flareBigSide4": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "color": "fffffff3", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffffb4" }
+				]
+			},
+			"flareBigSide5": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "color": "fffffff5", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffffb4" }
+				]
+			},
+			"flareCenter2": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.3, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff64" }
+				]
+			},
+			"flareCenter3": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff32" }
+				]
+			},
+			"flareCenter4": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.3, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff64" }
+				]
+			},
+			"flareCenter5": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff32" }
+				]
+			},
+			"frame": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"glowUp": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffffe6", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff00" }
+				]
+			},
+			"minusButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"plusButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"content": {
+				"translate": [
+					{ "y": -120.98 }
+				],
+				"scale": [
+					{ "x": 0.1, "y": 0.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.1, "y": 1.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "x": 0.969, "y": 0.969, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"buyBonusTitle": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "x": 1.02, "y": 1.01, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4 }
+				]
+			},
+			"black": {
+				"scale": [
+					{ "x": 2.37, "y": 0.75 }
+				]
+			},
+			"buttons": {
+				"scale": [
+					{ "x": 0.9, "y": 0.95, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.05, "y": 1.035, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "x": 0.975, "y": 0.975, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"bonusPrizeMoney": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "x": 1.07, "y": 1.07, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4 }
+				]
+			},
+			"frame": {
+				"translate": [
+					{ "y": -122.76 }
+				],
+				"scale": [
+					{ "x": 0.1, "y": 0.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.1, "y": 1.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "x": 0.969, "y": 0.969, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"screen": {
+				"scale": [
+					{ "x": 0.7, "y": 0.7, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "x": 1.15, "y": 1.15, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3667, "x": 0.985, "y": 0.985, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"flareBigSide4": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.06, "y": 1.06, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "x": 0.9, "y": 0.9 }
+				]
+			},
+			"flareBigSide5": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.082, "y": 1.082, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "x": 0.9, "y": 0.9 }
+				]
+			}
+		}
+	},
+	"introPortrait": {
+		"slots": {
+			"acceptButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"betCurrency": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"betLabel": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"betMoney": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"black": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffff90" }
+				]
+			},
+			"bonusPrizeMoney": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"buyBonusTitle": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"declineButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"eur": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"flareBigSide4": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "color": "fffffff3", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffffb4" }
+				]
+			},
+			"flareBigSide5": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "color": "fffffff5", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffffb4" }
+				]
+			},
+			"flareCenter2": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.3, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff64" }
+				]
+			},
+			"flareCenter3": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff32" }
+				]
+			},
+			"flareCenter4": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.3, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff64" }
+				]
+			},
+			"flareCenter5": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff32" }
+				]
+			},
+			"frame": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"glowUp": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffffe6", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff00" }
+				]
+			},
+			"minusButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			},
+			"plusButton": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"content": {
+				"translate": [
+					{ "y": 1.78 }
+				],
+				"scale": [
+					{ "x": 0.1, "y": 0.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.1, "y": 1.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "x": 0.969, "y": 0.969, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"buyBonusTitle": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "x": 1.02, "y": 1.01, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4 }
+				]
+			},
+			"buttons": {
+				"scale": [
+					{ "x": 0.9, "y": 0.95, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.05, "y": 1.035, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "x": 0.975, "y": 0.975, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"bonusPrizeMoney": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "x": 1.07, "y": 1.07, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4 }
+				]
+			},
+			"frame": {
+				"scale": [
+					{ "x": 0.1, "y": 0.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.1, "y": 1.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "x": 0.969, "y": 0.969, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"screen": {
+				"scale": [
+					{ "x": 0.7, "y": 0.7, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "x": 1.15, "y": 1.15, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.3667, "x": 0.985, "y": 0.985, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333 }
+				]
+			},
+			"flareBigSide4": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.06, "y": 1.06, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "x": 0.9, "y": 0.9 }
+				]
+			},
+			"flareBigSide5": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.882, "c2": 0.03, "c3": 0.75 },
+					{ "time": 0.2333, "x": 1.082, "y": 1.082, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "x": 0.9, "y": 0.9 }
+				]
+			}
+		}
+	},
+	"outro": {
+		"slots": {
+			"acceptButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"betCurrency": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"betLabel": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"betMoney": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"black": {
+				"color": [
+					{ "color": "ffffff90", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"bonusPrizeMoney": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"buyBonusTitle": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"declineButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"eur": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"flareBigSide4": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "color": "fffffff3", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5667, "color": "ffffff00" }
+				]
+			},
+			"flareBigSide5": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "color": "fffffff5", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5667, "color": "ffffff00" }
+				]
+			},
+			"flareCenter2": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "color": "ffffff00" }
+				]
+			},
+			"flareCenter3": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "color": "ffffff00" }
+				]
+			},
+			"flareCenter4": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "color": "ffffff00" }
+				]
+			},
+			"flareCenter5": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "color": "ffffff00" }
+				]
+			},
+			"frame": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"glowUp": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "color": "ffffffe6", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffff00" }
+				]
+			},
+			"minusButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"plusButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"content": {
+				"translate": [
+					{ "y": -120.98 }
+				],
+				"scale": [
+					{ "curve": 0.214, "c2": 0.36, "c3": 0.198, "c4": 1.89 },
+					{ "time": 0.2, "x": 1.12, "y": 1.12, "curve": 0.252, "c3": 0.639, "c4": 0.91 },
+					{ "time": 0.6667, "x": 0.1, "y": 0.1 }
+				]
+			},
+			"buyBonusTitle": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.521, "c4": 1.82 },
+					{ "time": 0.2, "x": 1.015, "y": 1.015, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				]
+			},
+			"black": {
+				"scale": [
+					{ "x": 2.37, "y": 0.75 }
+				]
+			},
+			"buttons": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.45, "c4": 2.11 },
+					{ "time": 0.2, "x": 1.06, "y": 1.035, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				]
+			},
+			"bonusPrizeMoney": {
+				"translate": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.1333, "y": 4.42, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				],
+				"scale": [
+					{ "curve": 0.25, "c3": 0.489, "c4": 1.83 },
+					{ "time": 0.2, "x": 1.1, "y": 1.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				]
+			},
+			"frame": {
+				"translate": [
+					{ "y": -122.76 }
+				],
+				"scale": [
+					{ "curve": 0.214, "c2": 0.36, "c3": 0.198, "c4": 1.89 },
+					{ "time": 0.2, "x": 1.1, "y": 1.1, "curve": 0.252, "c3": 0.639, "c4": 0.91 },
+					{ "time": 0.6667, "x": 0.1, "y": 0.1 }
+				]
+			},
+			"screen": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.311, "c4": 1.94 },
+					{ "time": 0.1667, "x": 1.07, "y": 1.07, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "x": 0.8, "y": 0.8 }
+				]
+			},
+			"flareBigSide4": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "x": 0.9, "y": 0.9 }
+				]
+			},
+			"flareBigSide5": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "x": 0.9, "y": 0.9 }
+				]
+			}
+		}
+	},
+	"outroPortrait": {
+		"slots": {
+			"acceptButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"betCurrency": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"betLabel": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"betMoney": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"black": {
+				"color": [
+					{ "color": "ffffff90", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"bonusPrizeMoney": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"buyBonusTitle": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"declineButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"eur": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"flareBigSide4": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "color": "fffffff3", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5667, "color": "ffffff00" }
+				]
+			},
+			"flareBigSide5": {
+				"color": [
+					{ "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "color": "fffffff5", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5667, "color": "ffffff00" }
+				]
+			},
+			"flareCenter2": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "color": "ffffff00" }
+				]
+			},
+			"flareCenter3": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "color": "ffffff00" }
+				]
+			},
+			"flareCenter4": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "color": "ffffff00" }
+				]
+			},
+			"flareCenter5": {
+				"color": [
+					{ "color": "ffffff32", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "color": "ffffffb1", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "color": "ffffff00" }
+				]
+			},
+			"frame": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"glowUp": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "color": "ffffffe6", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffff00" }
+				]
+			},
+			"minusButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"plusButton": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"content": {
+				"translate": [
+					{ "y": 1.78 }
+				],
+				"scale": [
+					{ "curve": 0.214, "c2": 0.36, "c3": 0.198, "c4": 1.89 },
+					{ "time": 0.2, "x": 1.12, "y": 1.12, "curve": 0.252, "c3": 0.639, "c4": 0.91 },
+					{ "time": 0.6667, "x": 0.1, "y": 0.1 }
+				]
+			},
+			"buyBonusTitle": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.521, "c4": 1.82 },
+					{ "time": 0.2, "x": 1.015, "y": 1.015, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				]
+			},
+			"buttons": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.45, "c4": 2.11 },
+					{ "time": 0.2, "x": 1.06, "y": 1.035, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				]
+			},
+			"bonusPrizeMoney": {
+				"translate": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.1333, "y": 4.42, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				],
+				"scale": [
+					{ "curve": 0.25, "c3": 0.489, "c4": 1.83 },
+					{ "time": 0.2, "x": 1.1, "y": 1.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667 }
+				]
+			},
+			"frame": {
+				"scale": [
+					{ "curve": 0.214, "c2": 0.36, "c3": 0.198, "c4": 1.89 },
+					{ "time": 0.2, "x": 1.1, "y": 1.1, "curve": 0.252, "c3": 0.639, "c4": 0.91 },
+					{ "time": 0.6667, "x": 0.1, "y": 0.1 }
+				]
+			},
+			"screen": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.311, "c4": 1.94 },
+					{ "time": 0.1667, "x": 1.07, "y": 1.07, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6667, "x": 0.8, "y": 0.8 }
+				]
+			},
+			"flareBigSide4": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "x": 0.9, "y": 0.9 }
+				]
+			},
+			"flareBigSide5": {
+				"scale": [
+					{ "x": 0.9, "y": 0.9, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2333, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6333, "x": 0.9, "y": 0.9 }
+				]
+			}
+		}
+	}
+}
+}

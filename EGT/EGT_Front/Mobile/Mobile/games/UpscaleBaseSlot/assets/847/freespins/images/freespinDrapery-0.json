@@ -1,0 +1,44 @@
+{"frames": {
+
+"100C_sp_10.png":
+{
+	"frame": {"x":1,"y":1,"w":229,"h":160},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":22,"y":46,"w":229,"h":160},
+	"sourceSize": {"w":252,"h":250}
+},
+"100C_sp_bgr_frame-00.png":
+{
+	"frame": {"x":232,"y":1,"w":624,"h":540},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":624,"h":540},
+	"sourceSize": {"w":960,"h":540}
+},
+"100C_sp_bgr_frame-01.png":
+{
+	"frame": {"x":858,"y":1,"w":678,"h":540},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":678,"h":540},
+	"sourceSize": {"w":960,"h":540}
+},
+"100C_sp_bgr_frame-02.png":
+{
+	"frame": {"x":1,"y":543,"w":718,"h":540},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":718,"h":540},
+	"sourceSize": {"w":960,"h":540}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "freespinDrapery-0.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:185d8f17b95eb7760e7c4299fcfaabd3:1a4bcf5a33a01e1b8fc2c6a75ce3d593:34b340dd3c7e21ed8b45becd31c3ed7b$"
+}
+}

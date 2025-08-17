@@ -1,0 +1,306 @@
+{
+    "skeleton": {
+        "hash": "kCV0Ae0Btsg",
+        "spine": "4.1.19",
+        "x": -268.29,
+        "y": -269.99,
+        "width": 512,
+        "height": 512,
+        "images": "",
+        "audio": "K:/Games/00_Single Code/Shining Crystals/03_Videos/01/Spine"
+    },
+    "bones": [
+        { "name": "root", "scaleX": 0.75, "scaleY": 0.75 },
+        { "name": "Scaler", "parent": "root", "scaleX": 0.25, "scaleY": 0.25 },
+        { "name": "Main", "parent": "Scaler" },
+        { "name": "Gem1", "parent": "Main", "x": -12.03, "scaleX": 1.98, "scaleY": 1.85, "color": "0018ffff" },
+        { "name": "Gem1_R", "parent": "Gem1", "x": 249.9, "y": 7.71, "color": "ff0303ff" },
+        { "name": "Gem1_L", "parent": "Gem1", "x": -232.63, "y": 4.06, "color": "00ff03ff" },
+        {
+            "name": "Gem2",
+            "parent": "Main",
+            "x": -473.04,
+            "y": -67,
+            "scaleX": 1.5,
+            "scaleY": 1.38,
+            "color": "0018ffff"
+        },
+        { "name": "Gem1_R2", "parent": "Gem2", "x": 249.9, "y": 7.71, "color": "ff0303ff" },
+        { "name": "Gem1_L2", "parent": "Gem2", "x": -232.63, "y": 4.06, "color": "00ff03ff" },
+        {
+            "name": "Gem3",
+            "parent": "Main",
+            "x": 444.66,
+            "y": -67,
+            "scaleX": 1.5,
+            "scaleY": 1.38,
+            "color": "0018ffff"
+        },
+        { "name": "Gem1_R3", "parent": "Gem3", "x": 249.9, "y": 7.71, "color": "ff0303ff" },
+        { "name": "Gem1_L3", "parent": "Gem3", "x": -232.63, "y": 4.06, "color": "00ff03ff" },
+        { "name": "Effects", "parent": "Scaler", "x": -98.28, "y": -111.89, "scaleX": 8, "scaleY": 8 }
+    ],
+    "slots": [
+        { "name": "Images/Shadow2", "bone": "Gem2", "attachment": "Images/Shadow" },
+        { "name": "Images/Shadow3", "bone": "Gem3", "attachment": "Images/Shadow" },
+        { "name": "Images/01_Base2", "bone": "Gem2", "attachment": "Images/01_Base" },
+        { "name": "Images/01_Base3", "bone": "Gem3", "attachment": "Images/01_Base" },
+        { "name": "Images/Shadow", "bone": "Gem1", "attachment": "Images/Shadow" },
+        { "name": "Images/01_Base", "bone": "Gem1", "attachment": "Images/01_Base" },
+        { "name": "Images/Effect/00", "bone": "Effects", "attachment": "Images/Effect/", "blend": "additive" }
+    ],
+    "transform": [
+        {
+            "name": "Gem1_R",
+            "bones": ["Gem1_L"],
+            "target": "Gem1_R",
+            "x": -482.53,
+            "y": -3.65,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": 0,
+            "mixShearY": 0
+        }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "Images/01_Base": {
+                    "Images/01_Base": {
+                        "type": "mesh",
+                        "uvs": [
+                            0.51186, 1, 0.10442, 0.54675, 0.51413, 1.0e-5, 0.91999, 0.54599, 0.29777, 0.43993, 0.73331,
+                            0.44281
+                        ],
+                        "triangles": [4, 1, 2, 1, 4, 0, 2, 3, 5, 4, 2, 5, 0, 4, 5, 0, 5, 3],
+                        "vertices": [
+                            2, 4, -243.97, -257.71, 0.5, 5, 238.56, -254.06, 0.5, 1, 5, 34.84, -27.43, 1, 2, 4, -242.84,
+                            242.28, 0.5, 5, 239.69, 245.93, 0.5, 1, 4, -39.9, -30.7, 1, 2, 5, 131.51, 25.97, 0.6, 3,
+                            -101.12, 30.03, 0.4, 2, 4, -133.25, 20.88, 0.6, 3, 116.66, 28.59, 0.4
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6, 4, 8, 8, 2, 8, 0, 0, 10, 8, 10, 4, 10, 10, 6],
+                        "width": 500,
+                        "height": 500
+                    }
+                },
+                "Images/01_Base2": {
+                    "Images/01_Base": {
+                        "type": "mesh",
+                        "uvs": [
+                            0.51186, 1, 0.10442, 0.54675, 0.51413, 1.0e-5, 0.91999, 0.54599, 0.29777, 0.43993, 0.73331,
+                            0.44281
+                        ],
+                        "triangles": [4, 1, 2, 1, 4, 0, 2, 3, 5, 4, 2, 5, 0, 4, 5, 0, 5, 3],
+                        "vertices": [
+                            2, 7, -243.97, -257.71, 0.5, 8, 238.56, -254.06, 0.5, 1, 8, 34.84, -27.43, 1, 2, 7, -242.84,
+                            242.28, 0.5, 8, 239.69, 245.93, 0.5, 1, 7, -39.9, -30.7, 1, 2, 8, 131.51, 25.97, 0.6, 6,
+                            -101.12, 30.03, 0.4, 2, 7, -133.25, 20.88, 0.6, 6, 116.66, 28.59, 0.4
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6, 4, 8, 8, 2, 8, 0, 0, 10, 8, 10, 4, 10, 10, 6],
+                        "width": 500,
+                        "height": 500
+                    }
+                },
+                "Images/01_Base3": {
+                    "Images/01_Base": {
+                        "type": "mesh",
+                        "uvs": [
+                            0.51186, 1, 0.10442, 0.54675, 0.51413, 1.0e-5, 0.91999, 0.54599, 0.29777, 0.43993, 0.73331,
+                            0.44281
+                        ],
+                        "triangles": [4, 1, 2, 1, 4, 0, 2, 3, 5, 4, 2, 5, 0, 4, 5, 0, 5, 3],
+                        "vertices": [
+                            2, 10, -243.97, -257.71, 0.5, 11, 238.56, -254.06, 0.5, 1, 11, 34.84, -27.43, 1, 2, 10,
+                            -242.84, 242.28, 0.5, 11, 239.69, 245.93, 0.5, 1, 10, -39.9, -30.7, 1, 2, 11, 131.51, 25.97,
+                            0.6, 9, -101.12, 30.03, 0.4, 2, 10, -133.25, 20.88, 0.6, 9, 116.66, 28.59, 0.4
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6, 4, 8, 8, 2, 8, 0, 0, 10, 8, 10, 4, 10, 10, 6],
+                        "width": 500,
+                        "height": 500
+                    }
+                },
+                "Images/Effect/00": {
+                    "Images/Effect/": {
+                        "width": 512,
+                        "height": 512,
+                        "sequence": { "count": 45, "start": 0, "digits": 2 }
+                    }
+                },
+                "Images/Shadow": {
+                    "Images/Shadow": { "color": "ffffffec", "scaleX": 1.9, "scaleY": 1.99, "width": 462, "height": 263 }
+                },
+                "Images/Shadow2": {
+                    "Images/Shadow": {
+                        "color": "ffffffd2",
+                        "x": 10.65,
+                        "y": -0.7,
+                        "scaleX": 1.9,
+                        "scaleY": 1.99,
+                        "width": 462,
+                        "height": 263
+                    }
+                },
+                "Images/Shadow3": {
+                    "Images/Shadow": {
+                        "color": "ffffffd2",
+                        "x": -1.92,
+                        "y": -0.7,
+                        "scaleX": 1.9,
+                        "scaleY": 1.99,
+                        "width": 462,
+                        "height": 263
+                    }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "static": {
+            "slots": {
+                "Images/Effect/00": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "Gem2": {
+                    "translate": [{ "x": -11.6 }]
+                },
+                "Gem1": {
+                    "translate": [{ "x": -11.6 }]
+                },
+                "Gem3": {
+                    "translate": [{ "x": -11.6 }]
+                }
+            }
+        },
+        "win": {
+            "slots": {
+                "Images/Effect/00": {
+                    "rgba": [
+                        { "color": "ffffff00" },
+                        { "time": 0.1667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 1.4, "color": "ffffffff" },
+                        { "time": 1.5, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "Gem1": {
+                    "translate": [
+                        {
+                            "x": -11.6,
+                            "curve": [0.25, -11.6, 0.75, -33.19, 0.25, 0, 0.75, 0]
+                        },
+                        {
+                            "time": 1,
+                            "x": -33.19,
+                            "curve": [1.125, -33.19, 1.375, -11.6, 1.125, 0, 1.375, 0]
+                        },
+                        { "time": 1.5, "x": -11.6 }
+                    ],
+                    "scale": [
+                        {
+                            "curve": [0.143, 1, 0.2, 0.971, 0.143, 1, 0.2, 0.971]
+                        },
+                        { "time": 0.2667, "x": 0.971, "y": 0.971 },
+                        {
+                            "time": 0.5,
+                            "x": 1.086,
+                            "y": 1.086,
+                            "curve": [0.687, 1.106, 0.853, 1.125, 0.687, 1.106, 0.853, 1.125]
+                        },
+                        {
+                            "time": 1,
+                            "x": 1.143,
+                            "y": 1.143,
+                            "curve": [1.125, 1.143, 1.375, 1, 1.125, 1.143, 1.375, 1]
+                        },
+                        { "time": 1.5 }
+                    ]
+                },
+                "Gem2": {
+                    "translate": [
+                        {
+                            "x": -11.6,
+                            "curve": [0.2, -11.6, 0.6, -16.23, 0.2, 0, 0.6, 0]
+                        },
+                        {
+                            "time": 0.8,
+                            "x": -16.23,
+                            "curve": [0.975, -16.23, 1.325, -11.6, 0.975, 0, 1.325, 0]
+                        },
+                        { "time": 1.5, "x": -11.6 }
+                    ],
+                    "scale": [
+                        {
+                            "curve": [0.161, 1, 0.225, 0.971, 0.161, 1, 0.225, 0.971]
+                        },
+                        { "time": 0.3, "x": 0.971, "y": 0.971 },
+                        {
+                            "time": 0.5333,
+                            "x": 1.086,
+                            "y": 1.086,
+                            "curve": [0.708, 1.106, 0.863, 1.125, 0.708, 1.106, 0.863, 1.125]
+                        },
+                        {
+                            "time": 1,
+                            "x": 1.143,
+                            "y": 1.143,
+                            "curve": [1.125, 1.143, 1.375, 1, 1.125, 1.143, 1.375, 1]
+                        },
+                        { "time": 1.5 }
+                    ]
+                },
+                "Gem3": {
+                    "translate": [
+                        {
+                            "x": -11.6,
+                            "curve": [0.25, -11.6, 0.75, -23.87, 0.25, 0, 0.75, 0]
+                        },
+                        {
+                            "time": 1,
+                            "x": -23.87,
+                            "curve": [1.125, -23.87, 1.375, -11.6, 1.125, 0, 1.375, 0]
+                        },
+                        { "time": 1.5, "x": -11.6 }
+                    ],
+                    "scale": [
+                        {
+                            "curve": [0.161, 1, 0.225, 0.971, 0.161, 1, 0.225, 0.971]
+                        },
+                        { "time": 0.3, "x": 0.971, "y": 0.971 },
+                        {
+                            "time": 0.5333,
+                            "x": 1.086,
+                            "y": 1.086,
+                            "curve": [0.708, 1.106, 0.863, 1.125, 0.708, 1.106, 0.863, 1.125]
+                        },
+                        {
+                            "time": 1,
+                            "x": 1.143,
+                            "y": 1.143,
+                            "curve": [1.125, 1.143, 1.375, 1, 1.125, 1.143, 1.375, 1]
+                        },
+                        { "time": 1.5 }
+                    ]
+                },
+                "Effects": {
+                    "translate": [{ "x": -12 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Images/Effect/00": {
+                        "Images/Effect/": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,889 @@
+{
+  "skeleton": {
+    "hash": "AKz3jjSKJuE",
+    "spine": "4.1.23",
+    "x": -28,
+    "y": -42,
+    "width": 56.5,
+    "height": 144.29,
+    "images": "./images/",
+    "audio": "C:/KAGPID/Amusnet/67th Coin Gobbler/07 Bonus Feature"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "coin 01",
+      "parent": "root",
+      "x": -1.06,
+      "y": -57.02
+    },
+    {
+      "name": "coin 02",
+      "parent": "root",
+      "x": -1.06,
+      "y": -17.17
+    },
+    {
+      "name": "coin 03",
+      "parent": "root",
+      "x": -1.06,
+      "y": 23.82
+    },
+    {
+      "name": "coin 04",
+      "parent": "root",
+      "x": -1.06,
+      "y": 63.56
+    }
+  ],
+  "slots": [
+    {
+      "name": "coin_indicator",
+      "bone": "root",
+      "attachment": "coin_indicator"
+    },
+    {
+      "name": "coin_indicator-02",
+      "bone": "coin 01",
+      "attachment": "coin_indicator-02"
+    },
+    {
+      "name": "coin_indicator-03",
+      "bone": "coin 02",
+      "attachment": "coin_indicator-02"
+    },
+    {
+      "name": "coin_indicator-04",
+      "bone": "coin 03",
+      "attachment": "coin_indicator-02"
+    },
+    {
+      "name": "coin_indicator-05",
+      "bone": "coin 04",
+      "attachment": "coin_indicator-02"
+    },
+    {
+      "name": "coin_indicator-fill",
+      "bone": "root",
+      "attachment": "coin_indicator-fill",
+      "blend": "multiply"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "coin_indicator": {
+          "coin_indicator": {
+            "x": 0.5,
+            "width": 113,
+            "height": 168
+          }
+        },
+        "coin_indicator-02": {
+          "coin_indicator-02": {
+            "x": 1.56,
+            "y": 57.02,
+            "width": 113,
+            "height": 168
+          }
+        },
+        "coin_indicator-03": {
+          "coin_indicator-02": {
+            "x": 1.56,
+            "y": 57.02,
+            "width": 113,
+            "height": 168
+          }
+        },
+        "coin_indicator-04": {
+          "coin_indicator-02": {
+            "x": 1.56,
+            "y": 57.02,
+            "width": 113,
+            "height": 168
+          }
+        },
+        "coin_indicator-05": {
+          "coin_indicator-02": {
+            "x": 1.56,
+            "y": 57.02,
+            "width": 113,
+            "height": 168
+          }
+        },
+        "coin_indicator-fill": {
+          "coin_indicator-fill": {
+            "x": 0.5,
+            "width": 113,
+            "height": 168
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "ALL/bar 00": {
+      "slots": {
+        "coin_indicator": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "coin_indicator-02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 00 outro": {
+      "slots": {
+        "coin_indicator": {
+          "rgba": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 00 static": {
+      "slots": {
+        "coin_indicator-02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 01": {
+      "slots": {
+        "coin_indicator-02": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "coin_indicator-03": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-04": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "coin 01": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.1,
+              "y": 1.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        },
+        "coin 02": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.1,
+              "y": 1.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        },
+        "coin 03": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.1,
+              "y": 1.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        },
+        "coin 04": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.1,
+              "y": 1.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 01 outro": {
+      "slots": {
+        "coin_indicator": {
+          "rgba": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-02": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff88"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 01 static": {
+      "slots": {
+        "coin_indicator-03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 02": {
+      "slots": {
+        "coin_indicator-03": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "coin 02": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.1,
+              "y": 1.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 02 outro": {
+      "slots": {
+        "coin_indicator": {
+          "rgba": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-02": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff88"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-03": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff89"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 02 static": {
+      "slots": {
+        "coin_indicator-04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 03": {
+      "slots": {
+        "coin_indicator-04": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "coin 03": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 03 outro": {
+      "slots": {
+        "coin_indicator": {
+          "rgba": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-02": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff88"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-03": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff89"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-04": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff89"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-05": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff89"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 03 static": {
+      "slots": {
+        "coin_indicator-05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator-fill": {
+          "attachment": [
+            {}
+          ]
+        }
+      }
+    },
+    "ALL/bar 04": {
+      "slots": {
+        "coin_indicator-05": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "coin_indicator-fill": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "coin 04": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.1,
+              "y": 1.1
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 04 outro": {
+      "slots": {
+        "coin_indicator": {
+          "rgba": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-02": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff88"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-03": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff89"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-04": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff89"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-05": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff89"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "coin_indicator-fill": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      }
+    },
+    "ALL/bar 04 static": {
+      "slots": {
+        "coin_indicator-fill": {
+          "attachment": [
+            {}
+          ]
+        }
+      }
+    }
+  }
+}

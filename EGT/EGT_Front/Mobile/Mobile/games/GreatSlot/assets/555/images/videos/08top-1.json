@@ -1,0 +1,85 @@
+{"frames": {
+
+"08top_038.png":
+{
+	"frame": {"x":1,"y":1,"w":1021,"h":487},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":92,"w":1021,"h":487},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_039.png":
+{
+	"frame": {"x":1024,"y":1,"w":1021,"h":526},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":53,"w":1021,"h":526},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_040.png":
+{
+	"frame": {"x":1024,"y":1,"w":1021,"h":526},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":53,"w":1021,"h":526},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_041.png":
+{
+	"frame": {"x":1,"y":529,"w":1021,"h":579},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":1021,"h":579},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_042.png":
+{
+	"frame": {"x":1024,"y":529,"w":1021,"h":579},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":1021,"h":579},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_043.png":
+{
+	"frame": {"x":1024,"y":529,"w":1021,"h":579},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":1021,"h":579},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_044.png":
+{
+	"frame": {"x":1,"y":1110,"w":1021,"h":579},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":1021,"h":579},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_045.png":
+{
+	"frame": {"x":1024,"y":1110,"w":1021,"h":579},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":1021,"h":579},
+	"sourceSize": {"w":1690,"h":936}
+},
+"08top_046.png":
+{
+	"frame": {"x":1024,"y":1110,"w":1021,"h":579},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":1021,"h":579},
+	"sourceSize": {"w":1690,"h":936}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "08top-1.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"related_multi_packs": [ "08top-0.json", "08top-2.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:d02b3ecf2037b560578321a7813366e1:fec0bb221f2d1fc001977faf408eadd4:a5e174a024b4fa070e13187e451188ac$"
+}
+}

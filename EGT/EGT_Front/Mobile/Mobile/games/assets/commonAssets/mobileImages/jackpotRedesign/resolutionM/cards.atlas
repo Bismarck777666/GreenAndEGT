@@ -1,0 +1,164 @@
+cards.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.56
+Cards/ace-clubs
+	bounds: 2, 474, 171, 255
+Cards/ace-diamonds
+	bounds: 2, 731, 171, 255
+Cards/ace-hearts
+	bounds: 2, 988, 171, 255
+Cards/ace-spades
+	bounds: 2, 1245, 171, 255
+Cards/card-back
+	bounds: 2, 1502, 171, 255
+Cards/clubsGlow
+	bounds: 409, 2, 110, 122
+	offsets: 4, 2, 118, 126
+	rotate: 90
+Cards/clubsPicked
+	bounds: 175, 1544, 188, 213
+	offsets: 24, 20, 236, 253
+Cards/diamondsGlow
+	bounds: 462, 1453, 101, 132
+	offsets: 14, 3, 129, 138
+Cards/diamondsPicked
+	bounds: 2, 18, 173, 237
+	offsets: 31, 8, 236, 253
+Cards/heartsGlow
+	bounds: 422, 1915, 112, 123
+	offsets: 5, 3, 118, 126
+Cards/heartsPicked
+	bounds: 2, 257, 191, 215
+	offsets: 26, 21, 236, 253
+Cards/shadow
+	bounds: 2, 1759, 186, 279
+Cards/spadesGlow
+	bounds: 481, 1787, 100, 126
+	offsets: 9, 0, 118, 126
+Cards/spadesPicked
+	bounds: 175, 1322, 169, 220
+	offsets: 33, 17, 236, 253
+cardGlow
+	bounds: 523, 1211, 58, 76
+	offsets: 2, 4, 62, 84
+pickEffect/pickEffectAdd_000
+	bounds: 476, 269, 46, 64
+	offsets: 5, 10, 56, 84
+pickEffect/pickEffectAdd_001
+	bounds: 427, 267, 47, 66
+	offsets: 5, 9, 56, 84
+pickEffect/pickEffectAdd_002
+	bounds: 523, 911, 49, 68
+	offsets: 4, 8, 56, 84
+pickEffect/pickEffectAdd_003
+	bounds: 523, 981, 50, 70
+	offsets: 3, 7, 56, 84
+pickEffect/pickEffectAdd_004
+	bounds: 523, 1053, 52, 74
+	offsets: 2, 5, 56, 84
+pickEffect/pickEffectAdd_005
+	bounds: 523, 1129, 54, 80
+	offsets: 1, 2, 56, 84
+pickEffect/pickEffectAdd_006
+	bounds: 481, 1701, 56, 84
+pickEffect/pickEffectAdd_007
+	bounds: 523, 1289, 56, 80
+	offsets: 0, 2, 56, 84
+pickEffect/pickEffectAdd_008
+	bounds: 523, 1371, 56, 80
+	offsets: 0, 2, 56, 84
+pickEffect/pickEffectAdd_009
+	bounds: 481, 1618, 56, 81
+	offsets: 0, 1, 56, 84
+saberRotate/saber_000
+	bounds: 190, 1772, 114, 150
+	offsets: 5, 9, 123, 168
+	rotate: 90
+saberRotate/saber_001
+	bounds: 195, 258, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_002
+	bounds: 427, 487, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_003
+	bounds: 409, 114, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_004
+	bounds: 407, 638, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_005
+	bounds: 407, 789, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_006
+	bounds: 407, 940, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_007
+	bounds: 195, 410, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_008
+	bounds: 407, 1091, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_009
+	bounds: 190, 1888, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_010
+	bounds: 407, 1242, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_011
+	bounds: 177, 105, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_012
+	bounds: 175, 562, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_013
+	bounds: 365, 1587, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_014
+	bounds: 365, 1738, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_015
+	bounds: 427, 335, 113, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_016
+	bounds: 175, 714, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_017
+	bounds: 346, 1393, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_018
+	bounds: 311, 265, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_019
+	bounds: 311, 416, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_020
+	bounds: 306, 1889, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_021
+	bounds: 293, 107, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_022
+	bounds: 291, 567, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_023
+	bounds: 175, 866, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_024
+	bounds: 291, 718, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_025
+	bounds: 291, 869, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_026
+	bounds: 291, 1020, 114, 149
+	offsets: 5, 9, 123, 168
+saberRotate/saber_027
+	bounds: 175, 1018, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_028
+	bounds: 175, 1170, 114, 150
+	offsets: 5, 9, 123, 168
+saberRotate/saber_029
+	bounds: 291, 1171, 114, 149
+	offsets: 5, 9, 123, 168

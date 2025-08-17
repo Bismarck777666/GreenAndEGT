@@ -1,0 +1,188 @@
+{"frames": {
+
+"logo_idle_000.png":
+{
+	"frame": {"x":1,"y":1,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_001.png":
+{
+	"frame": {"x":365,"y":1,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_002.png":
+{
+	"frame": {"x":729,"y":1,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_003.png":
+{
+	"frame": {"x":791,"y":1,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_004.png":
+{
+	"frame": {"x":853,"y":1,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_005.png":
+{
+	"frame": {"x":915,"y":1,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_006.png":
+{
+	"frame": {"x":1,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_007.png":
+{
+	"frame": {"x":1,"y":729,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_008.png":
+{
+	"frame": {"x":63,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_009.png":
+{
+	"frame": {"x":125,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_010.png":
+{
+	"frame": {"x":187,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_011.png":
+{
+	"frame": {"x":249,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_012.png":
+{
+	"frame": {"x":311,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_013.png":
+{
+	"frame": {"x":1,"y":791,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_014.png":
+{
+	"frame": {"x":1,"y":853,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_015.png":
+{
+	"frame": {"x":1,"y":915,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_016.png":
+{
+	"frame": {"x":365,"y":729,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_017.png":
+{
+	"frame": {"x":373,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_018.png":
+{
+	"frame": {"x":435,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_019.png":
+{
+	"frame": {"x":497,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_020.png":
+{
+	"frame": {"x":559,"y":365,"w":362,"h":60},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+},
+"logo_idle_021.png":
+{
+	"frame": {"x":1,"y":1,"w":362,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":362,"h":60},
+	"sourceSize": {"w":362,"h":60}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "logo.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:6ad3c9098defdb608bac9854c8af9743:4697fea410a340b2b6503f95d70b89f5:6364ef14a8fbfea741f45122167fa6a7$"
+}
+}

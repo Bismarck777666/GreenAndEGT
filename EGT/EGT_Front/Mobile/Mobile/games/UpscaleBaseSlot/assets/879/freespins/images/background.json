@@ -1,0 +1,20 @@
+{"frames": {
+
+"50H_sp_bgr.png":
+{
+	"frame": {"x":1,"y":1,"w":612,"h":311},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":173,"y":86,"w":612,"h":311},
+	"sourceSize": {"w":960,"h":540}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "background.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:60bbf28d95a117efc011ee9a27c7992e:13905ea3357bf0a2884880a8873c79ca:2ba65c328dea799e4d80739630892abf$"
+}
+}

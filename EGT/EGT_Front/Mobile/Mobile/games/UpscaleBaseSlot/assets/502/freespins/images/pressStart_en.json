@@ -1,0 +1,27 @@
+{
+    "frames": {
+        "pressStartOff.png": {
+            "frame": { "x": 1, "y": 1, "w": 362, "h": 143 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 362, "h": 143 },
+            "sourceSize": { "w": 362, "h": 143 }
+        },
+        "pressStartOn.png": {
+            "frame": { "x": 1, "y": 146, "w": 362, "h": 143 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 362, "h": 143 },
+            "sourceSize": { "w": 362, "h": 143 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "pressStart_en.png",
+        "format": "RGBA8888",
+        "size": { "w": 512, "h": 512 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:cac7fc4d98bda06df80173c897a91fde:eecd3f4ea5ef6df9f4b91be7a8588148:68216b2cdf5868d9d6c38aeae54ae2d5$"
+    }
+}

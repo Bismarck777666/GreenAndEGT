@@ -1,0 +1,44 @@
+{"frames": {
+
+"buttonClicked.png":
+{
+	"frame": {"x":1,"y":1,"w":138,"h":93},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":572,"y":547,"w":138,"h":93},
+	"sourceSize": {"w":1280,"h":720}
+},
+"buttonHover.png":
+{
+	"frame": {"x":141,"y":1,"w":146,"h":98},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":568,"y":543,"w":146,"h":98},
+	"sourceSize": {"w":1280,"h":720}
+},
+"buttonIdle.png":
+{
+	"frame": {"x":289,"y":1,"w":138,"h":93},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":572,"y":547,"w":138,"h":93},
+	"sourceSize": {"w":1280,"h":720}
+},
+"text.png":
+{
+	"frame": {"x":429,"y":1,"w":576,"h":398},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":353,"y":138,"w":576,"h":398},
+	"sourceSize": {"w":1280,"h":720}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "buttonsFreeSpinsSplash_en.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:9d37dcdb966201c3fb4670a6f42e3ee9:729d78577d1fa3308382767481e02caa:7afe6377373587ba67aac99eacafd475$"
+}
+}

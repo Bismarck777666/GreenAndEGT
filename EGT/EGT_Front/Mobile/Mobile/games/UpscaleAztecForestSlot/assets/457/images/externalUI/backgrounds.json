@@ -1,0 +1,28 @@
+{"frames": {
+
+"portraitBackground.png":
+{
+	"frame": {"x":1,"y":1,"w":810,"h":1440},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":810,"h":1440},
+	"sourceSize": {"w":810,"h":1440}
+},
+"portraitBackgroundFS.png":
+{
+	"frame": {"x":813,"y":1,"w":810,"h":1440},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":810,"h":1440},
+	"sourceSize": {"w":810,"h":1440}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "backgrounds.jpg",
+	"format": "RGB888",
+	"size": {"w":1624,"h":1442},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:fe922a661157ccb501465b79c0a2d57b:7d2eadbc2ff170e4d1bca73bbf1d158c:fb0a1ddd2397a14c452a2aa96771a815$"
+}
+}

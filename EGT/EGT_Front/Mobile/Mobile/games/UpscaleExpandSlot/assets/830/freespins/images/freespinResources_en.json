@@ -1,0 +1,108 @@
+{"frames": {
+
+"intro_en_01.png":
+{
+	"frame": {"x":1,"y":1,"w":196,"h":156},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":98,"y":50,"w":196,"h":156},
+	"sourceSize": {"w":960,"h":540}
+},
+"intro_en_02.png":
+{
+	"frame": {"x":199,"y":1,"w":570,"h":166},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":286,"y":88,"w":570,"h":166},
+	"sourceSize": {"w":960,"h":540}
+},
+"intro_en_03.png":
+{
+	"frame": {"x":1,"y":169,"w":440,"h":232},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":100,"y":267,"w":440,"h":232},
+	"sourceSize": {"w":960,"h":540}
+},
+"intro_en_04.png":
+{
+	"frame": {"x":443,"y":169,"w":324,"h":24},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":314,"y":505,"w":324,"h":24},
+	"sourceSize": {"w":960,"h":540}
+},
+"outro_en_01.png":
+{
+	"frame": {"x":1,"y":403,"w":563,"h":134},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":199,"y":68,"w":563,"h":134},
+	"sourceSize": {"w":960,"h":540}
+},
+"outro_en_02.png":
+{
+	"frame": {"x":566,"y":403,"w":302,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":329,"y":206,"w":302,"h":113},
+	"sourceSize": {"w":960,"h":540}
+},
+"retrigger_en_01.png":
+{
+	"frame": {"x":1,"y":539,"w":833,"h":83},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":62,"y":35,"w":833,"h":83},
+	"sourceSize": {"w":960,"h":540}
+},
+"retrigger_en_02.png":
+{
+	"frame": {"x":1,"y":624,"w":835,"h":59},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":60,"y":128,"w":835,"h":59},
+	"sourceSize": {"w":960,"h":540}
+},
+"retrigger_en_03.png":
+{
+	"frame": {"x":1,"y":685,"w":197,"h":156},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":91,"y":184,"w":197,"h":156},
+	"sourceSize": {"w":960,"h":540}
+},
+"retrigger_en_04.png":
+{
+	"frame": {"x":200,"y":685,"w":569,"h":86},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":300,"y":218,"w":569,"h":86},
+	"sourceSize": {"w":960,"h":540}
+},
+"retrigger_en_05.png":
+{
+	"frame": {"x":1,"y":843,"w":481,"h":85},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":238,"y":342,"w":481,"h":85},
+	"sourceSize": {"w":960,"h":540}
+},
+"retrigger_en_06.png":
+{
+	"frame": {"x":484,"y":843,"w":403,"h":62},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":277,"y":440,"w":403,"h":62},
+	"sourceSize": {"w":960,"h":540}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "freespinResources_en.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:8c98ba7be912eccf5b4122f297f1bd33:71c63b0d79c975a31dd924564f91acdf:1d51a0827cd49459b50dacfe874af6e2$"
+}
+}

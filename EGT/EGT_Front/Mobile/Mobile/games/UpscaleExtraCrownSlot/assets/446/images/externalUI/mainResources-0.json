@@ -1,0 +1,101 @@
+{"frames": {
+
+"background_Portrait.png":
+{
+	"frame": {"x":0,"y":0,"w":810,"h":1440},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":810,"h":1440},
+	"sourceSize": {"w":810,"h":1440}
+},
+"BlueGem.png":
+{
+	"frame": {"x":1612,"y":1193,"w":76,"h":85},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":76,"h":85},
+	"sourceSize": {"w":76,"h":85}
+},
+"gameName.png":
+{
+	"frame": {"x":810,"y":1667,"w":379,"h":64},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":379,"h":64},
+	"sourceSize": {"w":379,"h":64}
+},
+"gameName_Portrait.png":
+{
+	"frame": {"x":0,"y":1943,"w":625,"h":65},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":625,"h":65},
+	"sourceSize": {"w":625,"h":65}
+},
+"GreenGem.png":
+{
+	"frame": {"x":915,"y":1731,"w":101,"h":113},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":101,"h":113},
+	"sourceSize": {"w":101,"h":113}
+},
+"linesIndicator.png":
+{
+	"frame": {"x":811,"y":1731,"w":105,"h":173},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":105,"h":173},
+	"sourceSize": {"w":105,"h":173}
+},
+"PurpleGem.png":
+{
+	"frame": {"x":1016,"y":1731,"w":85,"h":98},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":85,"h":98},
+	"sourceSize": {"w":85,"h":98}
+},
+"reelBackground.png":
+{
+	"frame": {"x":810,"y":617,"w":972,"h":576},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":972,"h":576},
+	"sourceSize": {"w":972,"h":576}
+},
+"reelBackground_Portrait.png":
+{
+	"frame": {"x":810,"y":1193,"w":802,"h":474},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":802,"h":474},
+	"sourceSize": {"w":802,"h":474}
+},
+"reelBorder.png":
+{
+	"frame": {"x":811,"y":0,"w":1042,"h":615},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1042,"h":615},
+	"sourceSize": {"w":1042,"h":615}
+},
+"reelBorder_Portrait.png":
+{
+	"frame": {"x":0,"y":1440,"w":810,"h":503},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":810,"h":503},
+	"sourceSize": {"w":810,"h":503}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "mainResources-0.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"related_multi_packs": [ "mainResources-1.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:37a28d79c0e7d0d6ac812bdb421ce3b5:500306f55aab8a94390353d06f4daeaa:dafddb722ce051e701a6253852b9848b$"
+}
+}

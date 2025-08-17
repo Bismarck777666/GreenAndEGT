@@ -1,0 +1,51 @@
+{
+    "skeleton": {
+        "hash": "X6WC5JJtEQA",
+        "spine": "4.1.24",
+        "x": -160,
+        "y": -150,
+        "width": 320,
+        "height": 300,
+        "images": "",
+        "audio": "C:/WorkWork/20 Pirate Bombs/03_Videos/Cascade/Spine"
+    },
+    "bones": [{ "name": "root" }, { "name": "symbol_slot", "parent": "root" }],
+    "slots": [
+        { "name": "symbol_slot", "bone": "symbol_slot", "attachment": "images/empty" },
+        { "name": "images/explode_00", "bone": "root", "attachment": "images/explode_" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "images/explode_00": {
+                    "images/explode_": {
+                        "width": 320,
+                        "height": 300,
+                        "sequence": { "count": 25, "start": 0, "digits": 2 }
+                    }
+                },
+                "symbol_slot": { "images/empty": { "width": 10, "height": 10 } }
+            }
+        }
+    ],
+    "animations": {
+        "cascade": {
+            "slots": {
+                "images/explode_00": { "attachment": [{ "time": 0.8333 }] },
+                "symbol_slot": {
+                    "rgba": [
+                        { "time": 0.0667, "color": "ffffffff" },
+                        { "time": 0.2, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": { "symbol_slot": { "scale": [{}, { "time": 0, "y": 0 }] } },
+            "attachments": {
+                "default": {
+                    "images/explode_00": { "images/explode_": { "sequence": [{ "mode": "once", "delay": 0.0333 }] } }
+                }
+            }
+        }
+    }
+}

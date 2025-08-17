@@ -1,0 +1,540 @@
+#PaytableContent {
+    padding: 0 112px;
+    display: flex;
+    flex-direction: column;
+    overflow: overlay;
+}
+
+#PaytableContent .row {
+    display: flex;
+    flex-direction: row;
+}
+
+#PaytableContent .align-items-center {
+    align-items: center;
+}
+
+#PaytableContent .col {
+    display: flex;
+    flex-direction: column;
+}
+
+#PaytableContent .title {
+    background-image: url('../Mobile/games/UpscaleBaseSlot/assets/546/paytable/title.png');
+    width: 357px;
+    height: 58px;
+    background-repeat: no-repeat;
+    margin: 5px auto 10px auto;
+}
+
+#PaytableContent .panel-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#PaytableContent .panel {
+    margin-bottom: 15px;
+    border-radius: 11px;
+    background: #00048e;
+    border: 3px solid #ad6324;
+    width: 520px;
+    padding: 20px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+#PaytableContent .panel.white {
+    padding: 20px 5px 20px 5px;
+}
+
+#PaytableContent .panel.panel-no-image {
+    padding: 20px 32px;
+}
+
+#PaytableContent .image-container {
+    background-image: url('../Mobile/games/UpscaleBaseSlot/assets/546/paytable/sprite.jpg');
+    width: 205px;
+    height: 205px;
+}
+
+#PaytableContent .image-container.wild {
+    background-position: 0 0;
+    width: 272px;
+    height: 228px;
+    margin: 6px 0px;
+}
+#PaytableContent .image-container.image-09 {
+    background-position: -272px 0px;
+    margin-top: 15px;
+}
+#PaytableContent .image-container.image-07 {
+    background-position: -1102px 0px;
+    width: 195px;
+}
+#PaytableContent .image-container.image-06 {
+    background-position: -487px 0px;
+    width: 195px;
+}
+#PaytableContent .image-container.image-05 {
+    background-position: -897px 0px;
+    width: 195px;
+}
+#PaytableContent .image-container.image-04 {
+    background-position: -692px 0px;
+    width: 195px;
+}
+#PaytableContent .image-container.image-03 {
+    background-position: -1097px -440px;
+    height: 235px;
+    width: 195px;
+}
+#PaytableContent .image-container.image-02 {
+    background-position: -1095px -205px;
+    height: 235px;
+    width: 195px;
+}
+#PaytableContent .image-container.small-scatter-image {
+    background-position: -972px -228px;
+    width: 67px;
+    height: 85px;
+    margin: 5px 12px 0 15px;
+}
+#PaytableContent .image-container.small-scatter-image.ka {
+    display: inline-block;
+    margin: 0;
+    vertical-align: middle;
+}
+#PaytableContent .image-container.small-scatter-image.uk {
+    margin: 5px 12px 0 8px;
+}
+
+#PaytableContent .panel-8,
+#PaytableContent .panel-7 {
+    flex-direction: column;
+    align-items: center;
+}
+
+#PaytableContent .paytable-line-container.goblet-panel {
+    margin-left: 50px;
+    justify-content: center;
+}
+
+#PaytableContent .paytable-line-container.goblet-panel > div:nth-child(1) {
+    margin-right: 85px;
+}
+
+#PaytableContent .paytable-line-container.scatter-paylines {
+    justify-content: space-evenly;
+}
+
+#PaytableContent .wild-text {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font: bold 30px arial, sans-serif;
+    color: #00fffc;
+    text-align: center;
+    line-height: 48px;
+    text-shadow: 0px 0px 2px #000000, 0px 0px 2px #000000, 0px 0px 2px #000000, 0px 0px 2px #000000;
+}
+#PaytableContent .wild-text.ka {
+    display: block;
+    font-size: 25px;
+}
+/* #PaytableContent .text.f20 {
+    padding-top: 20px;
+} */
+
+#PaytableContent .text {
+    /* font-size: 27px; */
+    color: #ffffff;
+    text-shadow: 0px 2px 4px #000000;
+    font: bold 20px arial, sans-serif;
+    text-align: center;
+    line-height: 31px;
+}
+#PaytableContent .text.bold.sk {
+    padding: 0 60px
+}
+#PaytableContent .first-sentence {
+    margin-bottom: -34px;
+}
+
+#PaytableContent .paytable-line-container {
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+#PaytableContent .line-bullet-container {
+    display: flex;
+    flex-direction: column;
+    color: #fbe324;
+}
+#PaytableContent .line-bullet {
+    margin-bottom: 15px;
+    font: bold 32px arial, sans-serif;
+    color: #ff7200;
+    text-shadow: 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000,
+        0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000;
+}
+
+#PaytableContent .line-bullet:last-child {
+    margin-bottom: 0px;
+}
+#PaytableContent .line-bullet.line-coef {
+    color: #000ee1;
+    text-shadow: 0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff,
+        0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff;
+}
+
+#PaytableContent .paytable-line {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#PaytableContent .panel-x {
+    justify-content: space-evenly;
+}
+
+#PaytableContent .line-bullet {
+    position: relative;
+}
+#PaytableContent .line-bullet-container > div::after {
+    content: '';
+    font-size: 16px;
+    position: absolute;
+    width: 5px;
+    top: 13px;
+    left: 27px;
+    border-radius: 5px;
+    height: 5px;
+    background: #ff7200;
+    border: 1px solid #000000;
+}
+
+#PaytableContent .scatter-paylines .line-bullet-container > div::after {
+    background: #fcff00;
+}
+
+#PaytableContent .section-title {
+    font: bold 40px arial, sans-serif;
+    color: #ff0000;
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 0px 0px 3px #100000, 0px 0px 3px #100000, 0px 0px 3px #100000, 0px 0px 3px #100000, 0px 0px 3px #100000,
+        0px 0px 3px #100000;
+    margin-bottom: 7px;
+}
+
+#PaytableContent .panel.freespins .singleImage {
+    margin: 10px 0 10px 7px;
+}
+
+#PaytableContent .singleImage.reelSet {
+    background-position: -1020px -200px;
+    width: 280px;
+    height: 159px;
+}
+#PaytableContent .image-container.jackpot {
+    background-position: 0px -656px;
+    width: 600px;
+    height: 67px;
+}
+#PaytableContent .singleImage.lines {
+    background-position: 0px -224px;
+    width: 928px;
+    height: 432px;
+}
+
+#PaytableContent .image-container.jackpotSJTitle {
+    background-position: -682px -690px;
+    width: 358px;
+    height: 73px;
+    float: none;
+    margin: 10px auto 0px auto;
+}
+
+#PaytableContent .textLine.lineContent {
+    color: #000ee1;
+    line-height: 40px;
+    overflow: hidden;
+    text-shadow: 0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff,
+        0px 0px 2px #ffffff, 0px 0px 2px #ffffff, 0px 0px 2px #ffffff;
+}
+#PaytableContent .panel.rightSmall .textLine.lineContent {
+    color: #ffde00;
+}
+#PaytableContent .textLine.lineContent.wild {
+    color: #f9a810;
+}
+#PaytableContent .currency {
+    font-size: 50%;
+}
+#PaytableContent .textLine.lineContent.iOS {
+    margin-top: 5px;
+}
+#PaytableContent .textLine.reward {
+    color: #fcff00;
+    font-size: 22px;
+    margin-left: 10px;
+}
+
+#PaytableContent .textLine.reward.yellow {
+    color: #fcff00;
+}
+#PaytableContent .jackpotGambleCurrency {
+    font-size: 50%;
+    margin-left: 0px;
+    top: 0px;
+}
+#PaytableContent .textLine.scatterText {
+    font-size: 46px;
+    width: 100%;
+    text-shadow: 3px 3px 1px #000000;
+}
+#PaytableContent .paytableText {
+    font: 20px arial, sans-serif;
+    color: #f33601;
+    text-align: center;
+    line-height: 31px;
+}
+
+#PaytableContent .panel.jackpot .paytableText {
+    margin-top: 22px;
+}
+
+#PaytableContent .panel.freespins .paytableText {
+    color: #f33601;
+    margin-top: 73px;
+    margin-left: 5px;
+    font: bold 30px arial, sans-serif;
+    padding: 10px 20px;
+}
+
+#PaytableContent .jackpotLabel {
+    color: #f0de2e;
+    font-weight: bold;
+}
+#PaytableContent .cardsLabel {
+    color: #cf3838;
+    font-weight: bold;
+}
+
+#PaytableContent .scarabLabelJackpot {
+    color: #f3f007;
+}
+#PaytableContent .scarabLabelScarab {
+    color: #04bbed;
+}
+
+#PaytableContent .qBets {
+    position: relative;
+    /* left: -70px; */
+}
+
+#PaytableContent .qBetsSJ {
+    position: relative;
+    /* left: -70px; */
+}
+
+#PaytableContent .gambleFirstLine {
+    position: relative;
+    left: -40px;
+}
+#PaytableContent .sectionTitle {
+    font: bold 40px arial, sans-serif;
+    color: #2b8bb3;
+    text-align: center;
+}
+#PaytableContent .panel.wild .sectionTitle {
+    padding: 10px 0 0 0;
+    font-size: 30px;
+}
+#PaytableContent .panel.scatter .sectionTitle {
+    padding: 10px 0 0 0;
+    font-size: 30px;
+}
+
+.oneLineText {
+    clear: both;
+    width: 100%;
+    text-align: center;
+}
+#PaytableContent .oneLineImage {
+    float: none !important;
+    margin: 10px auto 20px auto;
+}
+
+#PaytableContent .panel-full-size {
+    /* flex: 1; */
+    width: 100%;
+}
+/* HELPER CLASSES */
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.lowercase {
+    text-transform: lowercase;
+}
+
+.clearfix {
+    *zoom: 1;
+}
+.clearfix:before,
+.clearfix:after {
+    display: table;
+    content: '';
+    line-height: 0;
+}
+.clearfix:after {
+    clear: both;
+}
+
+.bold {
+    font-weight: bold !important;
+}
+
+.big {
+    font-size: 24px;
+}
+
+#PaytableContent .blue {
+    color: #3143e4;
+}
+
+#PaytableContent .green {
+    color: #228e03;
+}
+
+#PaytableContent .line-bullet.line-coef.red {
+    color: #ffffff;
+    text-shadow: 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000,
+        0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000;
+}
+
+#PaytableContent .red {
+    color: #ff0000;
+}
+
+#PaytableContent .yellow {
+    color: #fcff00;
+}
+
+#PaytableContent .white {
+    background: #e9e9e9;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+#PaytableContent .scatter-bullet {
+    color: #fbed43;
+    text-shadow: 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000,
+        0px 0px 2px #100000, 0px 0px 2px #100000, 0px 0px 2px #100000;
+}
+
+#PaytableContent .panel-blue {
+    background: #000847;
+}
+
+#PaytableContent .no-padding {
+    padding: 20px 0;
+}
+
+#PaytableContent .p-top-20 {
+    padding-top: 20px;
+}
+
+#PaytableContent .m-0 {
+    margin: 0px !important;
+}
+
+#PaytableContent .border-bottom {
+    border-bottom: 1px solid #ff6400;
+}
+
+#PaytableContent .f55 {
+    font-size: 55px;
+}
+
+#PaytableContent .f50 {
+    font-size: 50px;
+}
+
+#PaytableContent .f25 {
+    font-size: 25px;
+}
+
+#PaytableContent .f21 {
+    font-size: 21px;
+}
+
+#PaytableContent .f20 {
+    font-size: 20px;
+}
+
+#PaytableContent .f19 {
+    font-size: 19px;
+}
+
+#PaytableContent .f18 {
+    font-size: 18px;
+}
+
+#PaytableContent .f16 {
+    font-size: 16px;
+}
+
+#PaytableContent .f14 {
+    font-size: 14px;
+}
+
+#PaytableContent .f12 {
+    font-size: 12px;
+}
+
+#PaytableContent .f11 {
+    font-size: 11px;
+}
+
+#PaytableContent .m-t-10 {
+    margin-top: 20px;
+}
+/* -------- */
+
+/* Scarab addon css - start */
+#PaytableContent .jackpotSJ .singleImage {
+    background-position: -20px 103px;
+    margin: 2px auto 0;
+    float: none;
+    width: 300px;
+    height: 85px;
+}
+#PaytableContent .jackpotSJ .scarabLabelScarab {
+    color: #04bbed;
+}
+#PaytableContent .jackpotSJ .scarabLabelJackpot {
+    color: #f3f007;
+}
+#PaytableContent .jackpotSJ .textLine {
+    color: #17edee;
+    font-size: 22px;
+}
+/* Scarab addon css - end */
+
+#PaytableContent {
+    -webkit-text-size-adjust: 100% !important;
+}

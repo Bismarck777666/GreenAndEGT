@@ -1,0 +1,454 @@
+{
+    "frames": {
+        "coin_00.png": {
+            "frame": { "x": 220, "y": 467, "w": 107, "h": 107 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 107 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_01.png": {
+            "frame": { "x": 1, "y": 467, "w": 107, "h": 106 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 106 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_02.png": {
+            "frame": { "x": 548, "y": 360, "w": 107, "h": 104 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 104 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_03.png": {
+            "frame": { "x": 110, "y": 360, "w": 107, "h": 102 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 102 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_04.png": {
+            "frame": { "x": 877, "y": 258, "w": 107, "h": 100 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 100 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_05.png": {
+            "frame": { "x": 439, "y": 258, "w": 107, "h": 97 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 97 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_06.png": {
+            "frame": { "x": 1, "y": 258, "w": 107, "h": 92 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 2, "w": 107, "h": 92 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_07.png": {
+            "frame": { "x": 548, "y": 170, "w": 107, "h": 86 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 4, "w": 107, "h": 86 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_08.png": {
+            "frame": { "x": 110, "y": 170, "w": 107, "h": 80 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 7, "w": 107, "h": 80 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_09.png": {
+            "frame": { "x": 657, "y": 96, "w": 107, "h": 72 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 11, "w": 107, "h": 72 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_10.png": {
+            "frame": { "x": 219, "y": 96, "w": 107, "h": 64 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 15, "w": 107, "h": 64 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_11.png": {
+            "frame": { "x": 1, "y": 96, "w": 107, "h": 56 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 19, "w": 107, "h": 56 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_12.png": {
+            "frame": { "x": 551, "y": 39, "w": 107, "h": 47 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 24, "w": 107, "h": 47 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_13.png": {
+            "frame": { "x": 111, "y": 39, "w": 108, "h": 37 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 29, "w": 108, "h": 37 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_14.png": {
+            "frame": { "x": 661, "y": 1, "w": 108, "h": 27 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 35, "w": 108, "h": 27 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_15.png": {
+            "frame": { "x": 221, "y": 1, "w": 108, "h": 17 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 41, "w": 108, "h": 17 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_16.png": {
+            "frame": { "x": 1, "y": 1, "w": 108, "h": 15 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 44, "w": 108, "h": 15 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_17.png": {
+            "frame": { "x": 441, "y": 1, "w": 108, "h": 25 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 40, "w": 108, "h": 25 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_18.png": {
+            "frame": { "x": 881, "y": 1, "w": 108, "h": 36 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 35, "w": 108, "h": 36 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_19.png": {
+            "frame": { "x": 331, "y": 39, "w": 108, "h": 45 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 31, "w": 108, "h": 45 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_20.png": {
+            "frame": { "x": 769, "y": 39, "w": 108, "h": 55 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 27, "w": 108, "h": 55 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_21.png": {
+            "frame": { "x": 328, "y": 96, "w": 108, "h": 64 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 23, "w": 108, "h": 64 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_22.png": {
+            "frame": { "x": 766, "y": 96, "w": 108, "h": 72 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 20, "w": 108, "h": 72 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_23.png": {
+            "frame": { "x": 219, "y": 170, "w": 108, "h": 80 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 16, "w": 108, "h": 80 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_24.png": {
+            "frame": { "x": 657, "y": 170, "w": 108, "h": 86 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 13, "w": 108, "h": 86 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_25.png": {
+            "frame": { "x": 110, "y": 258, "w": 108, "h": 92 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 10, "w": 108, "h": 92 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_26.png": {
+            "frame": { "x": 548, "y": 258, "w": 108, "h": 97 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 7, "w": 108, "h": 97 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_27.png": {
+            "frame": { "x": 219, "y": 360, "w": 108, "h": 102 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 4, "w": 108, "h": 102 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_28.png": {
+            "frame": { "x": 657, "y": 360, "w": 108, "h": 105 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 2, "w": 108, "h": 105 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_29.png": {
+            "frame": { "x": 329, "y": 467, "w": 108, "h": 107 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 1, "w": 108, "h": 107 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_30.png": {
+            "frame": { "x": 767, "y": 467, "w": 108, "h": 108 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 108, "h": 108 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_31.png": {
+            "frame": { "x": 877, "y": 467, "w": 108, "h": 108 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 108, "h": 108 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_32.png": {
+            "frame": { "x": 439, "y": 467, "w": 108, "h": 107 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 108, "h": 107 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_33.png": {
+            "frame": { "x": 110, "y": 467, "w": 108, "h": 106 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 108, "h": 106 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_34.png": {
+            "frame": { "x": 767, "y": 360, "w": 108, "h": 105 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 108, "h": 105 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_35.png": {
+            "frame": { "x": 329, "y": 360, "w": 108, "h": 102 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 1, "w": 108, "h": 102 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_36.png": {
+            "frame": { "x": 658, "y": 258, "w": 108, "h": 97 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 3, "w": 108, "h": 97 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_37.png": {
+            "frame": { "x": 220, "y": 258, "w": 108, "h": 92 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 5, "w": 108, "h": 92 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_38.png": {
+            "frame": { "x": 767, "y": 170, "w": 108, "h": 86 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 8, "w": 108, "h": 86 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_39.png": {
+            "frame": { "x": 329, "y": 170, "w": 108, "h": 80 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 11, "w": 108, "h": 80 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_40.png": {
+            "frame": { "x": 876, "y": 96, "w": 108, "h": 72 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 15, "w": 108, "h": 72 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_41.png": {
+            "frame": { "x": 438, "y": 96, "w": 108, "h": 64 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 20, "w": 108, "h": 64 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_42.png": {
+            "frame": { "x": 879, "y": 39, "w": 108, "h": 55 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 25, "w": 108, "h": 55 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_43.png": {
+            "frame": { "x": 441, "y": 39, "w": 108, "h": 45 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 31, "w": 108, "h": 45 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_44.png": {
+            "frame": { "x": 1, "y": 39, "w": 108, "h": 36 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 36, "w": 108, "h": 36 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_45.png": {
+            "frame": { "x": 551, "y": 1, "w": 108, "h": 25 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 42, "w": 108, "h": 25 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_46.png": {
+            "frame": { "x": 111, "y": 1, "w": 108, "h": 15 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 48, "w": 108, "h": 15 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_47.png": {
+            "frame": { "x": 331, "y": 1, "w": 108, "h": 17 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 49, "w": 108, "h": 17 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_48.png": {
+            "frame": { "x": 771, "y": 1, "w": 108, "h": 27 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 45, "w": 108, "h": 27 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_49.png": {
+            "frame": { "x": 221, "y": 39, "w": 108, "h": 37 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 41, "w": 108, "h": 37 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_50.png": {
+            "frame": { "x": 660, "y": 39, "w": 107, "h": 47 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 36, "w": 107, "h": 47 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_51.png": {
+            "frame": { "x": 110, "y": 96, "w": 107, "h": 56 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 32, "w": 107, "h": 56 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_52.png": {
+            "frame": { "x": 548, "y": 96, "w": 107, "h": 64 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 28, "w": 107, "h": 64 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_53.png": {
+            "frame": { "x": 1, "y": 170, "w": 107, "h": 72 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 24, "w": 107, "h": 72 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_54.png": {
+            "frame": { "x": 439, "y": 170, "w": 107, "h": 80 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 20, "w": 107, "h": 80 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_55.png": {
+            "frame": { "x": 877, "y": 170, "w": 107, "h": 86 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 17, "w": 107, "h": 86 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_56.png": {
+            "frame": { "x": 330, "y": 258, "w": 107, "h": 92 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 13, "w": 107, "h": 92 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_57.png": {
+            "frame": { "x": 768, "y": 258, "w": 107, "h": 97 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 10, "w": 107, "h": 97 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_58.png": {
+            "frame": { "x": 1, "y": 360, "w": 107, "h": 101 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 7, "w": 107, "h": 101 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_59.png": {
+            "frame": { "x": 439, "y": 360, "w": 107, "h": 103 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 5, "w": 107, "h": 103 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_60.png": {
+            "frame": { "x": 877, "y": 360, "w": 107, "h": 105 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 3, "w": 107, "h": 105 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_61.png": {
+            "frame": { "x": 549, "y": 467, "w": 107, "h": 107 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 1, "w": 107, "h": 107 },
+            "sourceSize": { "w": 108, "h": 108 }
+        },
+        "coin_62.png": {
+            "frame": { "x": 658, "y": 467, "w": 107, "h": 107 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 107, "h": 107 },
+            "sourceSize": { "w": 108, "h": 108 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "coin.png",
+        "format": "RGBA8888",
+        "size": { "w": 1024, "h": 1024 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:bf74c3fcb42897903b3782d58c279775:3ca6ad297d8c3096162b23e2cbe92ea8:37dcde439de7f7292f96409a4c62c08e$"
+    }
+}

@@ -1,0 +1,88 @@
+{"frames": {
+
+"specialExpand_013.png":
+{
+	"frame": {"x":1328,"y":501,"w":583,"h":543},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":58,"y":85,"w":583,"h":543},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_014.png":
+{
+	"frame": {"x":1,"y":1046,"w":592,"h":577},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":51,"y":53,"w":592,"h":577},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_021.png":
+{
+	"frame": {"x":1268,"y":1046,"w":661,"h":598},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":26,"y":18,"w":661,"h":598},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_022.png":
+{
+	"frame": {"x":595,"y":1046,"w":671,"h":580},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":22,"y":11,"w":671,"h":580},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_023.png":
+{
+	"frame": {"x":1,"y":501,"w":656,"h":523},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":50,"y":1,"w":656,"h":523},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_024.png":
+{
+	"frame": {"x":659,"y":501,"w":667,"h":533},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":45,"y":0,"w":667,"h":533},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_025.png":
+{
+	"frame": {"x":622,"y":1,"w":633,"h":498},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":41,"y":0,"w":633,"h":498},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_026.png":
+{
+	"frame": {"x":1,"y":1,"w":619,"h":492},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":36,"y":0,"w":619,"h":492},
+	"sourceSize": {"w":720,"h":631}
+},
+"specialExpand_032.png":
+{
+	"frame": {"x":1257,"y":1,"w":344,"h":498},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":105,"y":0,"w":344,"h":498},
+	"sourceSize": {"w":720,"h":631}
+}},
+"animations": {
+	"specialExpand": ["specialExpand_013.png","specialExpand_014.png","specialExpand_021.png","specialExpand_022.png","specialExpand_023.png","specialExpand_024.png","specialExpand_025.png","specialExpand_026.png","specialExpand_032.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "specialExpand-1.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"related_multi_packs": [ "specialExpand-0.json", "specialExpand-2.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:004a372fda93afd3ec85228c83a4ed4f:65e46c33ac2062f24bdda3ea668efbf1:92aa4279cf4877613050683446695ef5$"
+}
+}

@@ -1,0 +1,251 @@
+{
+    "frames": {
+        "candyBoom_000.png": {
+            "frame": { "x": 1, "y": 1, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_001.png": {
+            "frame": { "x": 303, "y": 1, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_002.png": {
+            "frame": { "x": 605, "y": 1, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_003.png": {
+            "frame": { "x": 907, "y": 1, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_004.png": {
+            "frame": { "x": 1209, "y": 1, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_005.png": {
+            "frame": { "x": 1511, "y": 1, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_006.png": {
+            "frame": { "x": 1, "y": 303, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_007.png": {
+            "frame": { "x": 303, "y": 303, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_008.png": {
+            "frame": { "x": 605, "y": 303, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_009.png": {
+            "frame": { "x": 907, "y": 303, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_010.png": {
+            "frame": { "x": 1209, "y": 303, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_011.png": {
+            "frame": { "x": 1511, "y": 303, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_012.png": {
+            "frame": { "x": 1, "y": 605, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_013.png": {
+            "frame": { "x": 303, "y": 605, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_014.png": {
+            "frame": { "x": 605, "y": 605, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_015.png": {
+            "frame": { "x": 907, "y": 605, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_016.png": {
+            "frame": { "x": 1209, "y": 605, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_017.png": {
+            "frame": { "x": 1511, "y": 605, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_018.png": {
+            "frame": { "x": 1, "y": 907, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_019.png": {
+            "frame": { "x": 303, "y": 907, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_020.png": {
+            "frame": { "x": 605, "y": 907, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_021.png": {
+            "frame": { "x": 907, "y": 907, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_022.png": {
+            "frame": { "x": 1209, "y": 907, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_023.png": {
+            "frame": { "x": 1511, "y": 907, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_024.png": {
+            "frame": { "x": 1, "y": 1209, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_025.png": {
+            "frame": { "x": 303, "y": 1209, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_026.png": {
+            "frame": { "x": 605, "y": 1209, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_027.png": {
+            "frame": { "x": 907, "y": 1209, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_028.png": {
+            "frame": { "x": 1209, "y": 1209, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_029.png": {
+            "frame": { "x": 1511, "y": 1209, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_030.png": {
+            "frame": { "x": 1, "y": 1511, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_031.png": {
+            "frame": { "x": 303, "y": 1511, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_032.png": {
+            "frame": { "x": 605, "y": 1511, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        },
+        "candyBoom_033.png": {
+            "frame": { "x": 907, "y": 1511, "w": 300, "h": 300 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 300, "h": 300 },
+            "sourceSize": { "w": 300, "h": 300 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "candy_boom.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:983ce63b44bd5bf2451adf233cdfdbbe:616d4063c8d0727dc611dcfdd71b11db:6c9a2a037a6aae7ed9aacd12f14b192f$"
+    }
+}

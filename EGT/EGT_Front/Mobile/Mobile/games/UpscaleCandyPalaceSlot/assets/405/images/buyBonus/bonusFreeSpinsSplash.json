@@ -1,0 +1,136 @@
+{
+    "skeleton": {
+        "hash": "H90oE0XHpeU",
+        "spine": "3.8-from-4.0-from-4.1.23",
+        "x": -560.73,
+        "y": -297,
+        "width": 1088.73,
+        "height": 594,
+        "images": "./images/",
+        "audio": "Y:/Gamedesign/Games/00_Single Code/Candy Palace/09 Buy Bonus/spine"
+    },
+    "bones": [
+        { "name": "root", "scaleX": 1.125, "scaleY": 1.125 },
+        { "name": "master", "parent": "root" },
+        { "name": "black_fade", "parent": "root", "scaleX": 1.1, "scaleY": 1.1 },
+        { "name": "bg", "parent": "master" },
+        { "name": "text", "parent": "master" },
+        { "name": "numberSpins", "parent": "master", "x": -107.64, "y": 35.08 },
+        { "name": "free", "parent": "master" },
+        { "name": "buyBonusText", "parent": "master" },
+        { "name": "buttonIdle", "parent": "master" },
+        { "name": "buttonHover", "parent": "master" },
+        { "name": "buttonClicked", "parent": "master" }
+    ],
+    "slots": [
+        { "name": "black_fade", "bone": "black_fade", "attachment": "black_fade" },
+        { "name": "bg", "bone": "bg", "attachment": "bg" },
+        { "name": "buttonClicked", "bone": "buttonClicked", "attachment": "empty" },
+        { "name": "buttonHover", "bone": "buttonHover", "attachment": "empty" },
+        { "name": "buttonIdle", "bone": "buttonIdle", "attachment": "empty" },
+        { "name": "numberSpins", "bone": "numberSpins", "attachment": "empty" },
+        { "name": "text", "bone": "text", "attachment": "empty" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "bg": {
+                    "bg": { "width": 1280, "height": 720 }
+                },
+                "black_fade": {
+                    "black_fade": { "width": 1280, "height": 720 }
+                },
+                "buttonClicked": {
+                    "empty": { "width": 1280, "height": 720 }
+                },
+                "buttonHover": {
+                    "empty": { "width": 1280, "height": 720 }
+                },
+                "buttonIdle": {
+                    "empty": { "width": 1280, "height": 720 }
+                },
+                "numberSpins": {
+                    "empty": { "width": 1280, "height": 720 }
+                },
+                "text": {
+                    "empty": { "width": 1280, "height": 720 }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "idle": {},
+        "idlePortrait": {
+            "bones": {
+                "master": {
+                    "translate": [{ "y": 120 }]
+                },
+                "black_fade": {
+                    "scale": [{ "x": 0.427, "y": 1.333 }]
+                }
+            }
+        },
+        "intro": {
+            "slots": {
+                "black_fade": {
+                    "color": [{ "color": "ffffff00" }, { "time": 0.1667, "color": "ffffffff" }]
+                }
+            },
+            "bones": {
+                "master": {
+                    "scale": [
+                        { "x": 0, "y": 0 },
+                        { "time": 0.1333 },
+                        { "time": 0.2, "x": 1.1, "y": 1.2 },
+                        { "time": 0.5 }
+                    ]
+                }
+            }
+        },
+        "introPortrait": {
+            "slots": {
+                "black_fade": {
+                    "color": [{ "color": "ffffff00" }, { "time": 0.1667, "color": "ffffffff" }]
+                }
+            },
+            "bones": {
+                "master": {
+                    "translate": [{ "y": 120 }],
+                    "scale": [{ "x": 0, "y": 0 }, { "time": 0.1333 }, { "time": 0.2, "y": 1.1 }, { "time": 0.5 }]
+                },
+                "black_fade": {
+                    "scale": [{ "x": 0.427, "y": 1.333 }]
+                }
+            }
+        },
+        "outro": {
+            "slots": {
+                "black_fade": {
+                    "color": [{ "color": "ffffffff" }, { "time": 0.3, "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "master": {
+                    "scale": [{}, { "time": 0.1667, "x": 1.1, "y": 1.2 }, { "time": 0.3667, "x": 0, "y": 0 }]
+                }
+            }
+        },
+        "outroPortrait": {
+            "slots": {
+                "black_fade": {
+                    "color": [{ "color": "ffffffff" }, { "time": 0.3, "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "master": {
+                    "translate": [{ "y": 120 }],
+                    "scale": [{}, { "time": 0.1667, "y": 1.1 }, { "time": 0.3667, "x": 0, "y": 0 }]
+                },
+                "black_fade": {
+                    "scale": [{ "x": 0.427, "y": 1.333 }]
+                }
+            }
+        }
+    }
+}

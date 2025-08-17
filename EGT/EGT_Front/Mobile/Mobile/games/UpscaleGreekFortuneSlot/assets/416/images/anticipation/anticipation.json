@@ -1,0 +1,3197 @@
+{
+    "skeleton": {
+        "hash": "UdePC2q34Yw3Z5/M8u7EnZghK7I",
+        "spine": "3.8.99",
+        "x": -97.5,
+        "y": -220.5,
+        "width": 197.29,
+        "height": 441,
+        "images": "./images/",
+        "audio": "K:/Games/00_Single Code/Greek Fortune (ROR)/09 Anticipation"
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 1.125,
+            "scaleY": 1.125
+        },
+        {
+            "name": "all",
+            "parent": "root"
+        },
+        {
+            "name": "back_Light",
+            "parent": "all",
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "ffe60cff"
+        },
+        {
+            "name": "orange_Solid",
+            "parent": "all",
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "e95f06ff"
+        },
+        {
+            "name": "glint_01",
+            "parent": "all",
+            "color": "1cffffff"
+        },
+        {
+            "name": "lines",
+            "parent": "all",
+            "scaleX": 1.65,
+            "scaleY": 1.85,
+            "color": "ff0101ff"
+        },
+        {
+            "name": "sabers",
+            "parent": "all",
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "ff00fcff"
+        },
+        {
+            "name": "glint_02",
+            "parent": "all",
+            "color": "1cffffff"
+        },
+        {
+            "name": "glint_011",
+            "parent": "glint_02",
+            "color": "1cffffff"
+        },
+        {
+            "name": "glint_03",
+            "parent": "all",
+            "color": "1cffffff"
+        },
+        {
+            "name": "glint_0111",
+            "parent": "glint_03",
+            "color": "1cffffff"
+        },
+        {
+            "name": "glint_04",
+            "parent": "all",
+            "color": "1cffffff"
+        },
+        {
+            "name": "glint_01111",
+            "parent": "glint_04",
+            "color": "1cffffff"
+        },
+        {
+            "name": "saber_Left",
+            "parent": "sabers",
+            "color": "ff00fcff"
+        },
+        {
+            "name": "saber_Right",
+            "parent": "sabers",
+            "scaleX": -1,
+            "color": "ff00fcff"
+        },
+        {
+            "name": "lightnings",
+            "parent": "all",
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "00c1ffff"
+        },
+        {
+            "name": "lightnings2",
+            "parent": "all",
+            "x": 3.05,
+            "scaleX": -2,
+            "scaleY": 2,
+            "color": "00c1ffff"
+        }
+    ],
+    "slots": [
+        {
+            "name": "slot_Ref",
+            "bone": "all"
+        },
+        {
+            "name": "orange_Solid",
+            "bone": "orange_Solid",
+            "attachment": "orange_solid_00103",
+            "blend": "additive"
+        },
+        {
+            "name": "back_Light",
+            "bone": "back_Light",
+            "attachment": "back/back_00105",
+            "blend": "additive"
+        },
+        {
+            "name": "symbols_Ref",
+            "bone": "all"
+        },
+        {
+            "name": "lightnings",
+            "bone": "lightnings",
+            "attachment": "lightnings/lightnings_00138",
+            "blend": "additive"
+        },
+        {
+            "name": "lightnings2",
+            "bone": "lightnings2",
+            "attachment": "lightnings/lightnings_00138",
+            "blend": "additive"
+        },
+        {
+            "name": "saber_Left",
+            "bone": "saber_Left",
+            "blend": "additive"
+        },
+        {
+            "name": "saber_Right",
+            "bone": "saber_Right",
+            "blend": "additive"
+        },
+        {
+            "name": "glint_01",
+            "bone": "glint_01",
+            "attachment": "glint/glint_00009",
+            "blend": "screen"
+        },
+        {
+            "name": "glint_011",
+            "bone": "glint_011",
+            "attachment": "glint/glint_00009",
+            "blend": "screen"
+        },
+        {
+            "name": "glint_0111",
+            "bone": "glint_0111",
+            "attachment": "glint/glint_00009",
+            "blend": "screen"
+        },
+        {
+            "name": "glint_01111",
+            "bone": "glint_01111",
+            "attachment": "glint/glint_00009",
+            "blend": "screen"
+        },
+        {
+            "name": "lines",
+            "bone": "lines",
+            "attachment": "lines/lines_00105",
+            "blend": "additive"
+        }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "back_Light": {
+                    "back/back_00091": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00092": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00093": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00094": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00095": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00096": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00097": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00098": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00099": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00100": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00101": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00102": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00103": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00104": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "back/back_00105": {
+                        "width": 130,
+                        "height": 294
+                    }
+                },
+                "glint_01": {
+                    "glint/glint_00000": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00001": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00002": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00003": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00004": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00005": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00006": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00007": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00008": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00009": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    }
+                },
+                "glint_011": {
+                    "glint/glint_00000": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00001": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00002": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00003": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00004": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00005": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00006": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00007": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00008": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00009": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    }
+                },
+                "glint_0111": {
+                    "glint/glint_00000": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00001": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00002": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00003": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00004": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00005": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00006": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00007": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00008": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00009": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    }
+                },
+                "glint_01111": {
+                    "glint/glint_00000": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00001": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00002": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00003": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00004": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00005": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00006": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00007": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00008": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    },
+                    "glint/glint_00009": {
+                        "y": 23,
+                        "width": 100,
+                        "height": 100
+                    }
+                },
+                "lightnings": {
+                    "lightnings/lightnings_00128": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00129": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00130": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00131": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00132": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00133": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00134": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00135": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00136": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00137": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00138": {
+                        "width": 130,
+                        "height": 294
+                    }
+                },
+                "lightnings2": {
+                    "lightnings/lightnings_00128": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00129": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00130": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00131": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00132": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00133": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00134": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00135": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00136": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00137": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lightnings/lightnings_00138": {
+                        "width": 130,
+                        "height": 294
+                    }
+                },
+                "lines": {
+                    "lines/lines_00091": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00092": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00093": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00094": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00095": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00096": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00097": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00098": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00099": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00100": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00101": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00102": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00103": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00104": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "lines/lines_00105": {
+                        "width": 130,
+                        "height": 294
+                    }
+                },
+                "orange_Solid": {
+                    "orange_solid_00103": {
+                        "width": 130,
+                        "height": 294
+                    }
+                },
+                "saber_Left": {
+                    "saber/saber_00091": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00092": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00093": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00094": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00095": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00096": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00097": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00098": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00099": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00100": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00101": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00102": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00103": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00104": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00105": {
+                        "width": 130,
+                        "height": 294
+                    }
+                },
+                "saber_Right": {
+                    "saber/saber_00091": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00092": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00093": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00094": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00095": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00096": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00097": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00098": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00099": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00100": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00101": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00102": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00103": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00104": {
+                        "width": 130,
+                        "height": 294
+                    },
+                    "saber/saber_00105": {
+                        "width": 130,
+                        "height": 294
+                    }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "1.anticipation": {
+            "slots": {
+                "back_Light": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "glint_01": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.1333,
+                            "color": "ffffff8e",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 0.2,
+                            "color": "ffffff8e"
+                        },
+                        {
+                            "time": 0.3667,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00002"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00002"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00006"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00007"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "color": [
+                        {
+                            "color": "ffffffff",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 0.1,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.2333,
+                            "color": "ffffff8e",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 0.3,
+                            "color": "ffffff8e"
+                        },
+                        {
+                            "time": 0.4667,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "color": [
+                        {
+                            "color": "ffffff8f",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 0.1,
+                            "color": "ffffff8f"
+                        },
+                        {
+                            "time": 0.3,
+                            "color": "ffffffff",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 0.3667,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5,
+                            "color": "ffffff8f"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "color": [
+                        {
+                            "color": "ffffff8f"
+                        },
+                        {
+                            "time": 0.2,
+                            "color": "ffffffff",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 0.2667,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.4333,
+                            "color": "ffffff8f"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "lightnings": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "lightnings2": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "lines": {
+                    "color": [
+                        {
+                            "color": "ffffffc7"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "lines/lines_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "lines/lines_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "lines/lines_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "lines/lines_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "lines/lines_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "lines/lines_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "lines/lines_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "lines/lines_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "lines/lines_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "lines/lines_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "lines/lines_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "lines/lines_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "lines/lines_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "lines/lines_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "lines/lines_00105"
+                        }
+                    ]
+                },
+                "orange_Solid": {
+                    "color": [
+                        {
+                            "color": "ffffff7d"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "saber_Left": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "saber/saber_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "saber/saber_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "saber/saber_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "saber/saber_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "saber/saber_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "saber/saber_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "saber/saber_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "saber/saber_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "saber/saber_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "saber/saber_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "saber/saber_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "saber/saber_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "saber/saber_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "saber/saber_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "saber/saber_00105"
+                        }
+                    ]
+                },
+                "saber_Right": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "saber/saber_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "saber/saber_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "saber/saber_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "saber/saber_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "saber/saber_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "saber/saber_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "saber/saber_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "saber/saber_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "saber/saber_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "saber/saber_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "saber/saber_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "saber/saber_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "saber/saber_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "saber/saber_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "saber/saber_00105"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "glint_01": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.404,
+                            "y": 0.581
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.35,
+                            "y": 0.5
+                        }
+                    ]
+                },
+                "glint_02": {
+                    "translate": [
+                        {
+                            "x": 4.22
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "rotate": [
+                        {
+                            "angle": -62.34
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -88.3,
+                            "y": -245.21
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.242,
+                            "y": 0.438
+                        }
+                    ]
+                },
+                "glint_03": {
+                    "translate": [
+                        {
+                            "x": 4.22,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1,
+                            "y": -1
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "rotate": [
+                        {
+                            "angle": -75.43
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -242.8
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.248,
+                            "y": 0.652
+                        }
+                    ]
+                },
+                "glint_04": {
+                    "translate": [
+                        {
+                            "x": -3.55,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "y": -1
+                        }
+                    ]
+                },
+                "sabers": {
+                    "scale": [{}]
+                }
+            }
+        },
+        "2.anticipation": {
+            "slots": {
+                "back_Light": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "glint_01": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00002"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00002"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00006"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00007"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "lightnings": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "lightnings/lightnings_00128"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "lightnings/lightnings_00128"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "lightnings/lightnings_00129"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "lightnings/lightnings_00129"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "lightnings/lightnings_00130"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "lightnings/lightnings_00130"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "lightnings/lightnings_00137"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "lightnings/lightnings_00132"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "lightnings/lightnings_00132"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": null
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": null
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "lightnings/lightnings_00128"
+                        }
+                    ]
+                },
+                "lightnings2": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "lightnings/lightnings_00132"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "lightnings/lightnings_00132"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "lightnings/lightnings_00137"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "lightnings/lightnings_00137"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "lightnings/lightnings_00138"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "lightnings/lightnings_00138"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "lightnings/lightnings_00138"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "lightnings/lightnings_00138"
+                        }
+                    ]
+                },
+                "lines": {
+                    "attachment": [
+                        {
+                            "name": "lines/lines_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "lines/lines_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "lines/lines_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "lines/lines_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "lines/lines_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "lines/lines_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "lines/lines_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "lines/lines_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "lines/lines_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "lines/lines_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "lines/lines_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "lines/lines_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "lines/lines_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "lines/lines_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "lines/lines_00105"
+                        }
+                    ]
+                },
+                "orange_Solid": {
+                    "color": [
+                        {
+                            "color": "ffffff7d"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "saber_Left": {
+                    "color": [
+                        {
+                            "color": "ffffff95"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "saber/saber_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "saber/saber_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "saber/saber_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "saber/saber_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "saber/saber_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "saber/saber_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "saber/saber_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "saber/saber_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "saber/saber_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "saber/saber_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "saber/saber_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "saber/saber_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "saber/saber_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "saber/saber_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "saber/saber_00105"
+                        }
+                    ]
+                },
+                "saber_Right": {
+                    "color": [
+                        {
+                            "color": "ffffff95"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "saber/saber_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "saber/saber_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "saber/saber_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "saber/saber_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "saber/saber_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "saber/saber_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "saber/saber_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "saber/saber_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "saber/saber_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "saber/saber_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "saber/saber_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "saber/saber_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "saber/saber_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "saber/saber_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "saber/saber_00105"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "glint_01": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 1.126,
+                            "y": 1.54
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.875,
+                            "y": 1.434
+                        }
+                    ]
+                },
+                "glint_02": {
+                    "translate": [
+                        {
+                            "x": 4.22
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "rotate": [
+                        {
+                            "angle": -90.54
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -90.35,
+                            "y": -237.83
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.894,
+                            "y": 1.615
+                        }
+                    ]
+                },
+                "glint_03": {
+                    "translate": [
+                        {
+                            "x": 4.22,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1,
+                            "y": -1
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "rotate": [
+                        {
+                            "angle": -75.43
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.97,
+                            "y": 1.65
+                        }
+                    ]
+                },
+                "glint_04": {
+                    "translate": [
+                        {
+                            "x": -3.55,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "y": -1
+                        }
+                    ]
+                },
+                "sabers": {
+                    "scale": [{}]
+                }
+            }
+        },
+        "3.anticipation.Over": {
+            "slots": {
+                "back_Light": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "glint_01": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00002"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00002"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00006"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00007"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "attachment": [
+                        {
+                            "name": "glint/glint_00004"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "glint/glint_00005"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "glint/glint_00003"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "glint/glint_00001"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "glint/glint_00008"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "glint/glint_00009"
+                        }
+                    ]
+                },
+                "lightnings": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "lightnings/lightnings_00128"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "lightnings/lightnings_00128"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "lightnings/lightnings_00129"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "lightnings/lightnings_00129"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "lightnings/lightnings_00130"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "lightnings/lightnings_00130"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "lightnings/lightnings_00137"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "lightnings/lightnings_00132"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "lightnings/lightnings_00132"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": null
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": null
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "lightnings/lightnings_00128"
+                        }
+                    ]
+                },
+                "lightnings2": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "lightnings/lightnings_00138"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "lightnings/lightnings_00138"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "lightnings/lightnings_00137"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "lightnings/lightnings_00137"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "lightnings/lightnings_00136"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": null
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": null
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "lightnings/lightnings_00134"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "lightnings/lightnings_00138"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "lightnings/lightnings_00128"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "lightnings/lightnings_00128"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "lightnings/lightnings_00129"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "lightnings/lightnings_00128"
+                        }
+                    ]
+                },
+                "lines": {
+                    "attachment": [
+                        {
+                            "name": "lines/lines_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "lines/lines_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "lines/lines_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "lines/lines_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "lines/lines_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "lines/lines_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "lines/lines_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "lines/lines_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "lines/lines_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "lines/lines_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "lines/lines_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "lines/lines_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "lines/lines_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "lines/lines_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "lines/lines_00105"
+                        }
+                    ]
+                },
+                "orange_Solid": {
+                    "color": [
+                        {
+                            "color": "ffffff7d"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "saber_Left": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "saber/saber_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "saber/saber_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "saber/saber_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "saber/saber_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "saber/saber_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "saber/saber_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "saber/saber_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "saber/saber_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "saber/saber_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "saber/saber_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "saber/saber_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "saber/saber_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "saber/saber_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "saber/saber_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "saber/saber_00105"
+                        }
+                    ]
+                },
+                "saber_Right": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": "saber/saber_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "saber/saber_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "saber/saber_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "saber/saber_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "saber/saber_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "saber/saber_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "saber/saber_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "saber/saber_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "saber/saber_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "saber/saber_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "saber/saber_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "saber/saber_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "saber/saber_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "saber/saber_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "saber/saber_00105"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "glint_01": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 1.126,
+                            "y": 1.54
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.875,
+                            "y": 1.434
+                        }
+                    ]
+                },
+                "glint_02": {
+                    "translate": [
+                        {
+                            "x": 4.22
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "rotate": [
+                        {
+                            "angle": -90.54
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -90.35,
+                            "y": -237.83
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.894,
+                            "y": 1.615
+                        }
+                    ]
+                },
+                "glint_03": {
+                    "translate": [
+                        {
+                            "x": 4.22,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1,
+                            "y": -1
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "rotate": [
+                        {
+                            "angle": -75.43
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.97,
+                            "y": 1.65
+                        }
+                    ]
+                },
+                "glint_04": {
+                    "translate": [
+                        {
+                            "x": -3.55,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "y": -1
+                        }
+                    ]
+                },
+                "sabers": {
+                    "scale": [{}]
+                }
+            }
+        },
+        "3.anticipation.Under": {
+            "slots": {
+                "back_Light": {
+                    "attachment": [
+                        {
+                            "name": "back/back_00091"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "back/back_00092"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "back/back_00093"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "back/back_00094"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "back/back_00095"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "back/back_00096"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "back/back_00097"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "back/back_00098"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "back/back_00099"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "back/back_00100"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "back/back_00101"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "back/back_00102"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "back/back_00103"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "back/back_00104"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "back/back_00105"
+                        }
+                    ]
+                },
+                "glint_01": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "lightnings": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "lightnings2": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "lines": {
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "orange_Solid": {
+                    "color": [
+                        {
+                            "color": "ffffff7d"
+                        }
+                    ]
+                },
+                "saber_Left": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                },
+                "saber_Right": {
+                    "color": [
+                        {
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "glint_01": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ]
+                },
+                "glint_011": {
+                    "rotate": [
+                        {
+                            "angle": -60.09
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.875,
+                            "y": 1.434
+                        }
+                    ]
+                },
+                "glint_02": {
+                    "translate": [
+                        {
+                            "x": 4.22
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1
+                        }
+                    ]
+                },
+                "glint_0111": {
+                    "rotate": [
+                        {
+                            "angle": -90.54
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -90.35,
+                            "y": -237.83
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.894,
+                            "y": 1.615
+                        }
+                    ]
+                },
+                "glint_03": {
+                    "translate": [
+                        {
+                            "x": 4.22,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": -1,
+                            "y": -1
+                        }
+                    ]
+                },
+                "glint_01111": {
+                    "rotate": [
+                        {
+                            "angle": -75.43
+                        }
+                    ],
+                    "translate": [
+                        {
+                            "x": -87.3,
+                            "y": -239.36
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "x": 0.97,
+                            "y": 1.65
+                        }
+                    ]
+                },
+                "glint_04": {
+                    "translate": [
+                        {
+                            "x": -3.55,
+                            "y": 15.01
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "y": -1
+                        }
+                    ]
+                },
+                "sabers": {
+                    "scale": [{}]
+                }
+            }
+        }
+    }
+}

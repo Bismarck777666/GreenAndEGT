@@ -1,0 +1,92 @@
+{"frames": {
+
+"00.png":
+{
+	"frame": {"x":1,"y":1,"w":211,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":153},
+	"sourceSize": {"w":211,"h":153}
+},
+"01.png":
+{
+	"frame": {"x":214,"y":1,"w":211,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":153},
+	"sourceSize": {"w":211,"h":153}
+},
+"02.png":
+{
+	"frame": {"x":427,"y":1,"w":211,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":153},
+	"sourceSize": {"w":211,"h":153}
+},
+"03.png":
+{
+	"frame": {"x":640,"y":1,"w":211,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":153},
+	"sourceSize": {"w":211,"h":153}
+},
+"04.png":
+{
+	"frame": {"x":1,"y":156,"w":211,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":153},
+	"sourceSize": {"w":211,"h":153}
+},
+"05.png":
+{
+	"frame": {"x":214,"y":156,"w":211,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":153},
+	"sourceSize": {"w":211,"h":153}
+},
+"06.png":
+{
+	"frame": {"x":427,"y":156,"w":211,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":153},
+	"sourceSize": {"w":211,"h":153}
+},
+"07.png":
+{
+	"frame": {"x":640,"y":156,"w":211,"h":182},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":182},
+	"sourceSize": {"w":211,"h":182}
+},
+"08.png":
+{
+	"frame": {"x":1,"y":340,"w":245,"h":283},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":245,"h":283},
+	"sourceSize": {"w":245,"h":283}
+},
+"09.png":
+{
+	"frame": {"x":248,"y":340,"w":211,"h":207},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":211,"h":207},
+	"sourceSize": {"w":211,"h":207}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "reelImages.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:738850ff2f2866e863d6aa8e464ac57f:6c2117951906ad043a286eb668946379:0fe7ca86fe258be62b2cd08d8ea27311$"
+}
+}

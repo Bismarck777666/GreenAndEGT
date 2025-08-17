@@ -1,0 +1,184 @@
+{
+  "videos" : {
+    "/com/greentube/gameconsole/res/neon/coins/coin_1_anim" : {
+      "atlases" : 1,
+      "format" : "png",
+      "fps" : 30,
+      "frames" : 30,
+      "height" : 120,
+      "preferred_format" : "default",
+      "width" : 120
+    },
+    "/com/greentube/gameconsole/res/neon/coins/coin_2_anim" : {
+      "atlases" : 1,
+      "format" : "png",
+      "fps" : 30,
+      "frames" : 30,
+      "height" : 120,
+      "preferred_format" : "default",
+      "width" : 120
+    },
+    "/com/greentube/gameconsole/res/neon/coins/coin_3_anim" : {
+      "atlases" : 1,
+      "format" : "png",
+      "fps" : 30,
+      "frames" : 30,
+      "height" : 120,
+      "preferred_format" : "default",
+      "width" : 120
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/game/blurredreel" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 3,
+      "height" : 666,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/cherry1_0e9e2cca1a9a0c00" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/cherry2_1734e1bb39f5f4e8" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/grapes1_3ecdb66d166aa9dc" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/grapes2_019f1bdcfdf7436c" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/lemon1_7ebd9d0f65311873" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/lemon2_16294ccd4566e10a" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/melon1_519807911945448f" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/melon2_54b8082540ef9d0c" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/orange1_038ed2d369484638" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/orange2_0001d131a2bb35cd" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/plum1_011b08b9ffe56237" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/plum2_3a8b94bd63a5ddd8" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/seven1_56a32c9614958284" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/seven2_062e5b86206b1ee0" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/star1_7bd2152e5385f00f" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    },
+    "/com/greentube/slot/client/sizzlinghotdeluxe/res/symbols/star2_0e71168c66a8106d" : {
+      "atlases" : 1,
+      "format" : "jpg",
+      "fps" : 12,
+      "frames" : 14,
+      "height" : 222,
+      "preferred_format" : "default",
+      "width" : 222
+    }
+  }
+}

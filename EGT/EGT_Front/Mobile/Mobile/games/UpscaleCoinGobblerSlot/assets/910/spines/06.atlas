@@ -1,0 +1,362 @@
+06.png
+size:2048,2048
+filter:Linear,Linear
+effect/efx_000
+bounds:229,925,1,1
+effect/efx_001
+bounds:229,925,1,1
+effect/efx_002
+bounds:229,925,1,1
+effect/efx_003
+bounds:229,925,1,1
+effect/efx_004
+bounds:229,925,1,1
+effect/efx_005
+bounds:229,925,1,1
+effect/efx_006
+bounds:229,925,1,1
+effect/efx_007
+bounds:229,925,1,1
+effect/efx_008
+bounds:229,925,1,1
+effect/efx_009
+bounds:229,925,1,1
+effect/efx_010
+bounds:229,925,1,1
+effect/efx_039
+bounds:229,925,1,1
+effect/efx_040
+bounds:229,925,1,1
+effect/efx_041
+bounds:229,925,1,1
+effect/efx_042
+bounds:229,925,1,1
+effect/efx_043
+bounds:229,925,1,1
+effect/efx_044
+bounds:229,925,1,1
+effect/efx_045
+bounds:229,925,1,1
+effect/efx_046
+bounds:229,925,1,1
+effect/efx_047
+bounds:229,925,1,1
+effect/efx_048
+bounds:229,925,1,1
+effect/efx_049
+bounds:229,925,1,1
+effect/efx_050
+bounds:229,925,1,1
+effect/efx_051
+bounds:229,925,1,1
+effect/efx_052
+bounds:229,925,1,1
+effect/efx_053
+bounds:229,925,1,1
+effect/efx_054
+bounds:229,925,1,1
+effect/efx_055
+bounds:229,925,1,1
+effect/efx_056
+bounds:229,925,1,1
+effect/efx_057
+bounds:229,925,1,1
+effect/efx_058
+bounds:229,925,1,1
+effect/efx_059
+bounds:229,925,1,1
+effect/efx_011
+bounds:1005,1019,124,147
+offsets:237,173,500,500
+effect/efx_012
+bounds:366,880,131,163
+offsets:235,162,500,500
+rotate:90
+effect/efx_013
+bounds:1679,1474,137,167
+offsets:235,156,500,500
+effect/efx_014
+bounds:531,846,151,165
+offsets:221,151,500,500
+effect/efx_015
+bounds:684,847,164,153
+offsets:208,147,500,500
+rotate:90
+effect/efx_016
+bounds:229,928,221,135
+offsets:151,145,500,500
+rotate:90
+effect/efx_017
+bounds:2,1151,232,218
+offsets:136,133,500,500
+effect/efx_018
+bounds:2,925,225,224
+offsets:134,131,500,500
+effect/efx_019
+bounds:2,697,223,226
+offsets:134,131,500,500
+effect/efx_020
+bounds:2,238,218,226
+offsets:134,131,500,500
+effect/efx_021
+bounds:2,11,216,225
+offsets:135,131,500,500
+effect/efx_022
+bounds:2,466,229,220
+offsets:132,131,500,500
+rotate:90
+effect/efx_023
+bounds:502,1828,243,208
+offsets:126,131,500,500
+effect/efx_024
+bounds:252,1821,248,215
+offsets:124,131,500,500
+effect/efx_025
+bounds:2,1814,248,222
+offsets:124,131,500,500
+effect/efx_026
+bounds:2,1589,246,223
+offsets:126,135,500,500
+effect/efx_027
+bounds:2,1371,240,216
+offsets:132,144,500,500
+effect/efx_028
+bounds:747,1832,232,204
+offsets:140,153,500,500
+effect/efx_029
+bounds:981,1828,228,208
+offsets:144,146,500,500
+effect/efx_030
+bounds:1211,1819,218,217
+offsets:153,142,500,500
+effect/efx_031
+bounds:1431,1819,202,217
+offsets:164,145,500,500
+effect/efx_032
+bounds:1635,1825,159,211
+offsets:200,152,500,500
+effect/efx_033
+bounds:1796,1835,166,201
+offsets:184,162,500,500
+effect/efx_034
+bounds:236,1181,154,188
+offsets:185,174,500,500
+effect/efx_035
+bounds:680,1652,142,174
+offsets:185,187,500,500
+effect/efx_036
+bounds:1025,1168,114,157
+offsets:186,202,500,500
+effect/efx_037
+bounds:871,1368,107,148
+offsets:187,206,500,500
+effect/efx_038
+bounds:1964,1998,31,38
+offsets:255,213,500,500
+test render/Star_000
+bounds:252,1668,167,151
+offsets:167,173,500,500
+test render/Star_001
+bounds:527,1013,163,150
+offsets:170,172,500,500
+rotate:90
+test render/Star_002
+bounds:366,731,160,147
+offsets:172,172,500,500
+test render/Star_003
+bounds:528,698,156,146
+offsets:174,171,500,500
+test render/Star_004
+bounds:560,1178,152,144
+offsets:177,170,500,500
+rotate:90
+test render/Star_005
+bounds:380,436,150,143
+offsets:178,170,500,500
+rotate:90
+test render/Star_006
+bounds:380,588,146,141
+offsets:180,170,500,500
+test render/Star_007
+bounds:1158,861,143,140
+offsets:182,169,500,500
+rotate:90
+test render/Star_008
+bounds:1316,1328,141,139
+offsets:183,169,500,500
+rotate:90
+test render/Star_009
+bounds:1594,1334,138,138
+offsets:184,169,500,500
+test render/Star_010
+bounds:227,642,136,138
+offsets:185,169,500,500
+test render/Star_011
+bounds:1734,1334,136,138
+offsets:185,169,500,500
+test render/Star_012
+bounds:1457,1332,135,139
+offsets:185,169,500,500
+test render/Star_013
+bounds:1872,1349,135,139
+offsets:185,170,500,500
+test render/Star_014
+bounds:227,782,137,141
+offsets:183,170,500,500
+test render/Star_015
+bounds:996,408,142,143
+offsets:180,171,500,500
+test render/Star_016
+bounds:244,1371,145,148
+offsets:178,169,500,500
+rotate:90
+test render/Star_017
+bounds:250,1518,148,152
+offsets:176,167,500,500
+rotate:90
+test render/Star_018
+bounds:824,1518,150,155
+offsets:175,166,500,500
+rotate:90
+test render/Star_019
+bounds:824,1670,155,160
+offsets:173,164,500,500
+test render/Star_020
+bounds:366,1013,159,163
+offsets:172,162,500,500
+test render/Star_021
+bounds:573,1488,162,166
+offsets:171,161,500,500
+rotate:90
+test render/Star_022
+bounds:1864,1490,166,170
+offsets:170,159,500,500
+rotate:90
+test render/Star_023
+bounds:1332,1473,168,172
+offsets:170,158,500,500
+rotate:90
+test render/Star_024
+bounds:1157,1471,170,173
+offsets:169,157,500,500
+rotate:90
+test render/Star_025
+bounds:1515,1643,171,174
+offsets:169,157,500,500
+test render/Star_026
+bounds:502,1652,174,176
+offsets:168,156,500,500
+rotate:90
+test render/Star_027
+bounds:981,1652,174,176
+offsets:168,156,500,500
+rotate:90
+test render/Star_028
+bounds:1159,1643,174,176
+offsets:168,156,500,500
+rotate:90
+test render/Star_029
+bounds:1337,1643,174,176
+offsets:168,156,500,500
+rotate:90
+test render/Star_030
+bounds:1688,1647,174,176
+offsets:168,156,500,500
+test render/Star_031
+bounds:1864,1658,172,175
+offsets:169,156,500,500
+test render/Star_032
+bounds:981,1480,170,174
+offsets:169,157,500,500
+rotate:90
+test render/Star_033
+bounds:1506,1474,167,171
+offsets:170,158,500,500
+rotate:90
+test render/Star_034
+bounds:404,1486,164,167
+offsets:170,161,500,500
+rotate:90
+test render/Star_035
+bounds:679,1013,158,163
+offsets:172,163,500,500
+test render/Star_036
+bounds:686,687,153,158
+offsets:173,166,500,500
+test render/Star_037
+bounds:562,1332,152,153
+offsets:174,169,500,500
+rotate:90
+test render/Star_038
+bounds:843,401,151,150
+offsets:175,170,500,500
+test render/Star_039
+bounds:1005,854,150,151
+offsets:176,169,500,500
+rotate:90
+test render/Star_040
+bounds:706,1178,150,152
+offsets:176,168,500,500
+test render/Star_041
+bounds:525,392,149,152
+offsets:177,167,500,500
+rotate:90
+test render/Star_042
+bounds:679,382,148,152
+offsets:178,167,500,500
+rotate:90
+test render/Star_043
+bounds:1003,705,147,151
+offsets:179,167,500,500
+rotate:90
+test render/Star_044
+bounds:997,553,150,151
+offsets:178,167,500,500
+rotate:90
+test render/Star_045
+bounds:843,553,152,152
+offsets:177,167,500,500
+test render/Star_046
+bounds:717,1332,154,152
+offsets:176,167,500,500
+rotate:90
+test render/Star_047
+bounds:686,532,155,153
+offsets:175,167,500,500
+test render/Star_048
+bounds:528,543,156,153
+offsets:175,168,500,500
+test render/Star_049
+bounds:224,482,158,154
+offsets:174,168,500,500
+rotate:90
+test render/Star_050
+bounds:841,707,160,154
+offsets:173,168,500,500
+test render/Star_051
+bounds:1131,1006,161,154
+offsets:172,169,500,500
+test render/Star_052
+bounds:1141,1162,162,154
+offsets:171,169,500,500
+test render/Star_053
+bounds:839,1018,164,153
+offsets:170,170,500,500
+test render/Star_054
+bounds:839,863,164,153
+offsets:170,171,500,500
+test render/Star_055
+bounds:858,1173,165,152
+offsets:169,172,500,500
+test render/Star_056
+bounds:394,1332,166,152
+offsets:168,172,500,500
+test render/Star_057
+bounds:392,1178,166,152
+offsets:168,172,500,500
+test render/Star_058
+bounds:980,1327,166,151
+offsets:168,173,500,500
+test render/Star_059
+bounds:1148,1318,166,151
+offsets:168,173,500,500

@@ -1,0 +1,42 @@
+{
+    "frames": {
+
+        "intro.png": {
+            "frame": { "x": 1, "y": 1, "w": 519, "h": 69 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 221, "y": 173, "w": 519, "h": 69 },
+            "sourceSize": { "w": 960, "h": 540 }
+        },
+        "retrigger.png": {
+            "frame": { "x": 1, "y": 72, "w": 521, "h": 150 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 220, "y": 147, "w": 521, "h": 150 },
+            "sourceSize": { "w": 960, "h": 540 }
+        },
+        "start.png": {
+            "frame": { "x": 524, "y": 72, "w": 190, "h": 35 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 386, "y": 270, "w": 190, "h": 35 },
+            "sourceSize": { "w": 960, "h": 540 }
+        },
+        "outro.png": {
+            "frame": { "x": 716, "y": 72, "w": 303, "h": 147 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 329, "y": 112, "w": 303, "h": 147 },
+            "sourceSize": { "w": 960, "h": 540 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "freespinResources_en.png",
+        "format": "RGBA8888",
+        "size": { "w": 1024, "h": 1024 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:f4ee7acd598c9b3afe79d9352c1214da:7c5a1dd854ae572e58482ae72f9b2973:1d51a0827cd49459b50dacfe874af6e2$"
+    }
+}

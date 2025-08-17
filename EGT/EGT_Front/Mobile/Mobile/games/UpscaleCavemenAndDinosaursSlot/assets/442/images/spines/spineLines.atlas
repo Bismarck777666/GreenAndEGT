@@ -1,0 +1,222 @@
+
+spineLines.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Lava/Lava_000
+  rotate: false
+  xy: 2, 1892
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_001
+  rotate: false
+  xy: 2, 1892
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_029
+  rotate: false
+  xy: 2, 1892
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_002
+  rotate: false
+  xy: 2, 1740
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_003
+  rotate: false
+  xy: 2, 1588
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_004
+  rotate: false
+  xy: 2, 1436
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_005
+  rotate: false
+  xy: 2, 1284
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_006
+  rotate: false
+  xy: 2, 1132
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_007
+  rotate: false
+  xy: 2, 980
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_008
+  rotate: false
+  xy: 2, 828
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_009
+  rotate: false
+  xy: 2, 676
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_010
+  rotate: false
+  xy: 2, 524
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_011
+  rotate: false
+  xy: 2, 372
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_012
+  rotate: false
+  xy: 2, 220
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_013
+  rotate: false
+  xy: 2, 68
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_014
+  rotate: true
+  xy: 1284, 762
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_015
+  rotate: true
+  xy: 1436, 336
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_016
+  rotate: true
+  xy: 1588, 240
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_017
+  rotate: true
+  xy: 1740, 145
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_018
+  rotate: true
+  xy: 1892, 71
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+
+spineLines2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Lava/Lava_019
+  rotate: false
+  xy: 2, 1370
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_020
+  rotate: false
+  xy: 2, 1218
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_021
+  rotate: false
+  xy: 2, 1066
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_022
+  rotate: false
+  xy: 2, 914
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_023
+  rotate: false
+  xy: 2, 762
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_024
+  rotate: false
+  xy: 2, 610
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_025
+  rotate: false
+  xy: 2, 458
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_026
+  rotate: false
+  xy: 2, 306
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_027
+  rotate: false
+  xy: 2, 154
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1
+Lava/Lava_028
+  rotate: false
+  xy: 2, 2
+  size: 1280, 150
+  orig: 1280, 300
+  offset: 0, 75
+  index: -1

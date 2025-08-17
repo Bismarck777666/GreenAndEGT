@@ -1,0 +1,97 @@
+{
+    "frames": {
+        "land_02_000.png": {
+            "frame": { "x": 1, "y": 1, "w": 109, "h": 100 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 46, "y": 51, "w": 109, "h": 100 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_001.png": {
+            "frame": { "x": 112, "y": 1, "w": 113, "h": 97 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 44, "y": 59, "w": 113, "h": 97 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_002.png": {
+            "frame": { "x": 227, "y": 1, "w": 115, "h": 95 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 43, "y": 67, "w": 115, "h": 95 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_003.png": {
+            "frame": { "x": 344, "y": 1, "w": 113, "h": 97 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 44, "y": 63, "w": 113, "h": 97 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_004.png": {
+            "frame": { "x": 1, "y": 103, "w": 111, "h": 102 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 45, "y": 54, "w": 111, "h": 102 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_005.png": {
+            "frame": { "x": 114, "y": 103, "w": 109, "h": 104 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 46, "y": 47, "w": 109, "h": 104 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_006.png": {
+            "frame": { "x": 114, "y": 103, "w": 109, "h": 104 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 46, "y": 47, "w": 109, "h": 104 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_007.png": {
+            "frame": { "x": 225, "y": 103, "w": 112, "h": 99 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 44, "y": 52, "w": 112, "h": 99 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_008.png": {
+            "frame": { "x": 339, "y": 103, "w": 115, "h": 95 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 43, "y": 56, "w": 115, "h": 95 },
+            "sourceSize": { "w": 200, "h": 200 }
+        },
+        "land_02_009.png": {
+            "frame": { "x": 1, "y": 209, "w": 112, "h": 97 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 44, "y": 54, "w": 112, "h": 97 },
+            "sourceSize": { "w": 200, "h": 200 }
+        }
+    },
+    "animations": {
+        "land_02": [
+            "land_02_000.png",
+            "land_02_001.png",
+            "land_02_002.png",
+            "land_02_003.png",
+            "land_02_004.png",
+            "land_02_005.png",
+            "land_02_006.png",
+            "land_02_007.png",
+            "land_02_008.png",
+            "land_02_009.png"
+        ]
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.1",
+        "image": "02_land.png",
+        "format": "RGBA8888",
+        "size": { "w": 512, "h": 512 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:53390a6b5811517aae3c858f770cf194:b811ea7268ceb2a46e275714b00237a6:d2c6c91177d0d5203f514708a31aa113$"
+    }
+}

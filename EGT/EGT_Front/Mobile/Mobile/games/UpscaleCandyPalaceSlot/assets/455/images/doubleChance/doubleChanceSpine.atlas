@@ -1,0 +1,11 @@
+doubleChanceSpine.png
+size:2048,2048
+filter:Linear,Linear
+black
+bounds:2,106,810,1440
+empty
+bounds:814,918,1,1
+frame
+bounds:814,106,810,732
+offsets:0,511,810,1440
+rotate:90

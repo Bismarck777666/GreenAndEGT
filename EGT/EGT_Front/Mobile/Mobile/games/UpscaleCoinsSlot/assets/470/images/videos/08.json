@@ -1,0 +1,153 @@
+{
+"skeleton": { "hash": "CUeZhqOW+XU", "spine": "4.1.24", "x": -123, "y": -123, "width": 246, "height": 246 },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "08_idle", "bone": "root", "attachment": "idle/08idle_" },
+	{ "name": "08_win", "bone": "root", "attachment": "win/08_" },
+	{ "name": "08_land", "bone": "root", "attachment": "land/08land_" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"08_idle": {
+				"idle/08idle_": {
+					"x": 0.5,
+					"width": 213,
+					"height": 166,
+					"sequence": { "count": 20, "start": 0, "digits": 3 }
+				}
+			},
+			"08_land": {
+				"land/08land_": {
+					"width": 246,
+					"height": 246,
+					"sequence": { "count": 10, "start": 0, "digits": 3 }
+				}
+			},
+			"08_win": {
+				"win/08_": {
+					"y": 0.5,
+					"width": 224,
+					"height": 179,
+					"sequence": { "count": 60, "start": 0, "digits": 3 }
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"08_land": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"08_win": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"shear": [
+					{ "time": 0.6333 }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"08_idle": {
+					"idle/08idle_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	},
+	"land": {
+		"slots": {
+			"08_idle": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"08_win": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"shear": [
+					{ "time": 0.3333 }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"08_land": {
+					"land/08land_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	},
+	"static": {
+		"slots": {
+			"08_idle": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"08_land": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		}
+	},
+	"win": {
+		"slots": {
+			"08_idle": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"08_land": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"shear": [
+					{ "time": 1.9667 }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"08_win": {
+					"win/08_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,90 @@
+{
+    "frames": {
+        "acceptDown.png": {
+            "frame": { "x": 206, "y": 1, "w": 165, "h": 149 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 433, "y": 743, "w": 165, "h": 149 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "acceptHitArea.png": {
+            "frame": { "x": 373, "y": 152, "w": 164, "h": 148 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 433, "y": 743, "w": 164, "h": 148 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "acceptHover.png": {
+            "frame": { "x": 373, "y": 1, "w": 165, "h": 149 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 433, "y": 743, "w": 165, "h": 149 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "acceptIdle.png": {
+            "frame": { "x": 540, "y": 1, "w": 165, "h": 149 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 433, "y": 743, "w": 165, "h": 149 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "acceptInactive.png": {
+            "frame": { "x": 539, "y": 152, "w": 164, "h": 148 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 433, "y": 743, "w": 164, "h": 148 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "declineDown.png": {
+            "frame": { "x": 707, "y": 1, "w": 165, "h": 149 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 203, "y": 744, "w": 165, "h": 149 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "declineHitArea.png": {
+            "frame": { "x": 705, "y": 152, "w": 164, "h": 148 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 203, "y": 744, "w": 164, "h": 148 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "declineHover.png": {
+            "frame": { "x": 206, "y": 152, "w": 165, "h": 149 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 203, "y": 744, "w": 165, "h": 149 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "declineIdle.png": {
+            "frame": { "x": 1, "y": 187, "w": 165, "h": 149 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 203, "y": 744, "w": 165, "h": 149 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "declineInactive.png": {
+            "frame": { "x": 373, "y": 302, "w": 164, "h": 148 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 203, "y": 744, "w": 164, "h": 148 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "hitPortrait.png": {
+            "frame": { "x": 1, "y": 1, "w": 203, "h": 184 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 203, "h": 184 },
+            "sourceSize": { "w": 203, "h": 184 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "boutBonusButtons.png",
+        "format": "RGBA8888",
+        "size": { "w": 1024, "h": 1024 },
+        "scale": "1.5",
+        "smartupdate": "$TexturePacker:SmartUpdate:7134ac1dff3e81420d6f91bb693e7adc:6edbf2071957988b6bec23050a837074:d7c69261e859d6ec26963e8045e1b60a$"
+    }
+}

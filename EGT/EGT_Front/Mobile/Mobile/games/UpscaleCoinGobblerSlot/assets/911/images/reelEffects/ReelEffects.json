@@ -1,0 +1,913 @@
+{
+  "skeleton": {
+    "hash": "ncarXy8loJg",
+    "spine": "4.1.23",
+    "x": -480,
+    "y": -480,
+    "width": 960,
+    "height": 960,
+    "images": "",
+    "audio": "C:/WorkWork/CoinGobbler_67th/Character/Reel_Effects/Spine"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "backReel",
+      "parent": "root"
+    },
+    {
+      "name": "backreel_01",
+      "parent": "backReel",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "backreel_02",
+      "parent": "backReel",
+      "scaleX": -2,
+      "scaleY": 2
+    },
+    {
+      "name": "frameEff",
+      "parent": "root",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "dividersEff",
+      "parent": "root"
+    },
+    {
+      "name": "divide1",
+      "parent": "dividersEff",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "divide2",
+      "parent": "dividersEff",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "divide3",
+      "parent": "dividersEff",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "divide4",
+      "parent": "dividersEff",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "divide5",
+      "parent": "dividersEff",
+      "scaleX": 2,
+      "scaleY": 2
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/Coin_Gobbler_desktop_NEW",
+      "bone": "root"
+    },
+    {
+      "name": "images/Coin_Gobbler_mbl_NEW",
+      "bone": "root"
+    },
+    {
+      "name": "images/BackReelEff/backreel_eff_000",
+      "bone": "backreel_01",
+      "attachment": "images/BackReelEff/backreel_eff_"
+    },
+    {
+      "name": "images/BackReelEff/backreel_eff_001",
+      "bone": "backreel_02",
+      "attachment": "images/BackReelEff/backreel_eff_"
+    },
+    {
+      "name": "dividersEff",
+      "bone": "dividersEff",
+      "attachment": "dividersEff"
+    },
+    {
+      "name": "images/DividerEff/divider_eff_000",
+      "bone": "divide1",
+      "attachment": "images/DividerEff/divider_eff_"
+    },
+    {
+      "name": "images/DividerEff/divider_eff_001",
+      "bone": "divide2",
+      "attachment": "images/DividerEff/divider_eff_"
+    },
+    {
+      "name": "images/DividerEff/divider_eff_003",
+      "bone": "divide4",
+      "attachment": "images/DividerEff/divider_eff_"
+    },
+    {
+      "name": "images/DividerEff/divider_eff_004",
+      "bone": "divide5",
+      "attachment": "images/DividerEff/divider_eff_"
+    },
+    {
+      "name": "images/DividerEff/divider_eff_002",
+      "bone": "divide3",
+      "attachment": "images/DividerEff/divider_eff_"
+    },
+    {
+      "name": "images/frame_eff",
+      "bone": "frameEff",
+      "attachment": "images/frame_eff"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "dividersEff": {
+          "dividersEff": {
+            "type": "clipping",
+            "end": "images/DividerEff/divider_eff_002",
+            "vertexCount": 4,
+            "vertices": [
+              -404.46,
+              422.22,
+              406.29,
+              422.74,
+              405.02,
+              -469.59,
+              -404.77,
+              -467.95
+            ],
+            "color": "ce3a3aff"
+          }
+        },
+        "images/BackReelEff/backreel_eff_000": {
+          "images/BackReelEff/backreel_eff_": {
+            "x": 151.5,
+            "width": 303,
+            "height": 356,
+            "sequence": {
+              "count": 24,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/BackReelEff/backreel_eff_001": {
+          "images/BackReelEff/backreel_eff_": {
+            "x": 151.5,
+            "width": 303,
+            "height": 356,
+            "sequence": {
+              "count": 24,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/DividerEff/divider_eff_000": {
+          "images/DividerEff/divider_eff_": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 135,
+            "height": 462,
+            "sequence": {
+              "count": 26,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/DividerEff/divider_eff_001": {
+          "images/DividerEff/divider_eff_": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 135,
+            "height": 462,
+            "sequence": {
+              "count": 26,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/DividerEff/divider_eff_002": {
+          "images/DividerEff/divider_eff_": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 135,
+            "height": 462,
+            "sequence": {
+              "count": 26,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/DividerEff/divider_eff_003": {
+          "images/DividerEff/divider_eff_": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 135,
+            "height": 462,
+            "sequence": {
+              "count": 26,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/DividerEff/divider_eff_004": {
+          "images/DividerEff/divider_eff_": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 135,
+            "height": 462,
+            "sequence": {
+              "count": 26,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/frame_eff": {
+          "images/frame_eff": {
+            "width": 960,
+            "height": 540
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "backreel": {
+      "slots": {
+        "images/BackReelEff/backreel_eff_000": {
+          "attachment": [
+            {
+              "time": 1
+            }
+          ]
+        },
+        "images/BackReelEff/backreel_eff_001": {
+          "attachment": [
+            {
+              "time": 1
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_001": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_002": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_003": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_004": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/frame_eff": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "backReel": {
+          "translate": [
+            {
+              "x": -0.68,
+              "y": 112.19
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.665,
+              "y": 0.889
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "images/BackReelEff/backreel_eff_000": {
+            "images/BackReelEff/backreel_eff_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/BackReelEff/backreel_eff_001": {
+            "images/BackReelEff/backreel_eff_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "backreelPortrait": {
+      "slots": {
+        "images/BackReelEff/backreel_eff_000": {
+          "attachment": [
+            {
+              "time": 1
+            }
+          ]
+        },
+        "images/BackReelEff/backreel_eff_001": {
+          "attachment": [
+            {
+              "time": 1
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_001": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_002": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_003": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_004": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/frame_eff": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "backReel": {
+          "translate": [
+            {
+              "y": 27.71
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.884,
+              "y": -1.09
+            }
+          ]
+        },
+        "dividersEff": {
+          "translate": [
+            {
+              "x": -76.43,
+              "y": 360.81
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.9,
+              "y": -0.9
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "dividersEff": {
+            "dividersEff": {
+              "deform": [
+                {
+                  "vertices": [
+                    -109.57235,
+                    366.4493,
+                    278.81232,
+                    366.4493,
+                    278.81335,
+                    -197.18036,
+                    -109.57166,
+                    -197.18036
+                  ]
+                }
+              ]
+            }
+          },
+          "images/BackReelEff/backreel_eff_000": {
+            "images/BackReelEff/backreel_eff_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/BackReelEff/backreel_eff_001": {
+            "images/BackReelEff/backreel_eff_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "frontreel": {
+      "slots": {
+        "images/BackReelEff/backreel_eff_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/BackReelEff/backreel_eff_001": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_000": {
+          "attachment": [
+            {
+              "time": 0.9
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_001": {
+          "attachment": [
+            {},
+            {
+              "time": 0.0667,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_002": {
+          "attachment": [
+            {},
+            {
+              "time": 0.0667,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_003": {
+          "attachment": [
+            {},
+            {
+              "time": 0.1333,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_004": {
+          "attachment": [
+            {},
+            {
+              "time": 0.1333,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/frame_eff": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.9667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "divide1": {
+          "translate": [
+            {
+              "x": 2,
+              "y": -10.73
+            }
+          ]
+        },
+        "divide2": {
+          "translate": [
+            {
+              "x": -130.91,
+              "y": -10.73
+            }
+          ]
+        },
+        "divide3": {
+          "translate": [
+            {
+              "x": 134.99,
+              "y": -10.73
+            }
+          ]
+        },
+        "divide4": {
+          "translate": [
+            {
+              "x": -264.06,
+              "y": -10.73
+            }
+          ]
+        },
+        "divide5": {
+          "translate": [
+            {
+              "x": 267.82,
+              "y": -10.73
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "images/DividerEff/divider_eff_000": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_001": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.0667,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_002": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.0667,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_003": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.1333,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_004": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.1333,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "frontreelPortrait": {
+      "slots": {
+        "images/BackReelEff/backreel_eff_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/BackReelEff/backreel_eff_001": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/DividerEff/divider_eff_000": {
+          "attachment": [
+            {
+              "time": 0.9
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_001": {
+          "attachment": [
+            {},
+            {
+              "time": 0.0667,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_002": {
+          "attachment": [
+            {},
+            {
+              "time": 0.0667,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_003": {
+          "attachment": [
+            {},
+            {
+              "time": 0.1333,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/DividerEff/divider_eff_004": {
+          "attachment": [
+            {},
+            {
+              "time": 0.1333,
+              "name": "images/DividerEff/divider_eff_"
+            },
+            {
+              "time": 0.9667
+            }
+          ]
+        },
+        "images/frame_eff": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.9667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "divide1": {
+          "translate": [
+            {
+              "x": 86.93,
+              "y": 147.46
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.252,
+              "y": 1.491
+            }
+          ]
+        },
+        "divide2": {
+          "translate": [
+            {
+              "x": -106.99,
+              "y": 147.46
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.252,
+              "y": 1.491
+            }
+          ]
+        },
+        "divide3": {
+          "translate": [
+            {
+              "x": 285.18,
+              "y": 147.46
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.252,
+              "y": 1.491
+            }
+          ]
+        },
+        "divide4": {
+          "translate": [
+            {
+              "x": -303,
+              "y": 147.46
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.252,
+              "y": 1.491
+            }
+          ]
+        },
+        "divide5": {
+          "translate": [
+            {
+              "x": 481.16,
+              "y": 147.46
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.252,
+              "y": 1.491
+            }
+          ]
+        },
+        "dividersEff": {
+          "translate": [
+            {
+              "x": -76.43,
+              "y": 360.81
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.9,
+              "y": -0.9
+            }
+          ]
+        },
+        "frameEff": {
+          "translate": [
+            {
+              "x": -2.85,
+              "y": 139.97
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.335,
+              "y": 1.335
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "dividersEff": {
+            "dividersEff": {
+              "deform": [
+                {
+                  "vertices": [
+                    -109.57269,
+                    369.92508,
+                    278.81232,
+                    369.92508,
+                    278.81335,
+                    -197.18036,
+                    -109.57166,
+                    -197.18036
+                  ]
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_000": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_001": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.0667,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_002": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.0667,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_003": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.1333,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/DividerEff/divider_eff_004": {
+            "images/DividerEff/divider_eff_": {
+              "sequence": [
+                {
+                  "time": 0.1333,
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

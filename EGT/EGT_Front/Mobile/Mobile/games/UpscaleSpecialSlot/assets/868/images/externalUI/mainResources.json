@@ -1,0 +1,62 @@
+{
+    "frames": {
+        "gameName.png": {
+            "frame": { "x": 1491, "y": 883, "w": 321, "h": 67 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 321, "h": 67 },
+            "sourceSize": { "w": 321, "h": 67 }
+        },
+        "gameName_Portrait.png": {
+            "frame": { "x": 1089, "y": 883, "w": 400, "h": 83 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 400, "h": 83 },
+            "sourceSize": { "w": 400, "h": 83 }
+        },
+        "linesIndicator.png": {
+            "frame": { "x": 1917, "y": 1, "w": 108, "h": 116 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 108, "h": 116 },
+            "sourceSize": { "w": 108, "h": 116 }
+        },
+        "reelBackground.png": {
+            "frame": { "x": 1, "y": 617, "w": 1086, "h": 594 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 1086, "h": 594 },
+            "sourceSize": { "w": 1086, "h": 594 }
+        },
+        "reelBackground_Portrait.png": {
+            "frame": { "x": 1109, "y": 449, "w": 792, "h": 432 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 792, "h": 432 },
+            "sourceSize": { "w": 792, "h": 432 }
+        },
+        "reelBorder.png": {
+            "frame": { "x": 1, "y": 1, "w": 1106, "h": 614 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 1106, "h": 614 },
+            "sourceSize": { "w": 1106, "h": 614 }
+        },
+        "reelBorder_Portrait.png": {
+            "frame": { "x": 1109, "y": 1, "w": 806, "h": 446 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 806, "h": 446 },
+            "sourceSize": { "w": 806, "h": 446 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "mainResources.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:3c7f98733678a63b0d5abb40bf990635:280579c174e67be4a3ecdc54f6039896:7d5d1343b619bb663b2898c3a4911c1c$"
+    }
+}

@@ -1,0 +1,83 @@
+{
+"skeleton": { "hash": "PV4x8/HJdYE", "spine": "4.1.24", "x": -178, "y": -185, "width": 356, "height": 370 },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "09_win", "bone": "root", "attachment": "09/PIG/09_" },
+	{ "name": "09_land", "bone": "root", "attachment": "09/PIG LAND EFFECT ADD/09-land_effect_" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"09_land": {
+				"09/PIG LAND EFFECT ADD/09-land_effect_": {
+					"width": 356,
+					"height": 370,
+					"sequence": { "count": 13, "start": 0, "digits": 3 }
+				}
+			},
+			"09_win": {
+				"09/PIG/09_": {
+					"width": 356,
+					"height": 370,
+					"sequence": { "count": 60, "start": 0, "digits": 3 }
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"static": {
+		"slots": {
+			"09_land": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		}
+	},
+	"stop": {
+		"slots": {
+			"09_land": {
+				"rgba": [
+					{ "time": 0.4333, "color": "ffffffff" }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"09_land": {
+					"09/PIG LAND EFFECT ADD/09-land_effect_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	},
+	"win": {
+		"slots": {
+			"09_land": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2, "color": "ffffff00" }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"09_win": {
+					"09/PIG/09_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	}
+}
+}

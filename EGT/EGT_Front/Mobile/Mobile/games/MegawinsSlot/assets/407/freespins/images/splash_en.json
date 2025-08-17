@@ -1,0 +1,28 @@
+{"frames": {
+
+"free_spins.png":
+{
+	"frame": {"x":1,"y":69,"w":376,"h":79},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":376,"h":79},
+	"sourceSize": {"w":376,"h":79}
+},
+"you_won.png":
+{
+	"frame": {"x":1,"y":1,"w":221,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":221,"h":66},
+	"sourceSize": {"w":221,"h":66}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "splash_en.png",
+	"format": "RGBA8888",
+	"size": {"w":378,"h":378},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:f9ccac94fec78f68cdfd971e197b65ff:82c41f4b475d244e424b233c2025ac6d:e1f1a5d510b148f62875b2e63b677777$"
+}
+}

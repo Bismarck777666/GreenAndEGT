@@ -1,0 +1,76 @@
+{
+    "frames": {
+        "stopVideo_07_000.png": {
+            "frame": { "x": 1, "y": 1, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_001.png": {
+            "frame": { "x": 201, "y": 1, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_002.png": {
+            "frame": { "x": 401, "y": 1, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_003.png": {
+            "frame": { "x": 601, "y": 1, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_004.png": {
+            "frame": { "x": 801, "y": 1, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_005.png": {
+            "frame": { "x": 1, "y": 153, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_006.png": {
+            "frame": { "x": 201, "y": 153, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_007.png": {
+            "frame": { "x": 401, "y": 153, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        },
+        "stopVideo_07_008.png": {
+            "frame": { "x": 601, "y": 153, "w": 198, "h": 150 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 198, "h": 150 },
+            "sourceSize": { "w": 198, "h": 150 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "stopVideo_07.png",
+        "format": "RGBA8888",
+        "size": { "w": 1024, "h": 1024 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:02c09f36777f6b1d6a7399b9bdfe009e:6db188764d92c42a338f152bd34e4093:c79bb8eb7bdaa50e1fea691e31ffec89$"
+    }
+}

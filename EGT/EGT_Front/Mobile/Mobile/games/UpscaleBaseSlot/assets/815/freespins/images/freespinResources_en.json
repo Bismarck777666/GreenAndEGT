@@ -1,0 +1,100 @@
+{"frames": {
+
+"WC_sp_intro-1.png":
+{
+	"frame": {"x":1,"y":1,"w":823,"h":120},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":69,"y":59,"w":823,"h":120},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_intro-2.png":
+{
+	"frame": {"x":1,"y":123,"w":292,"h":101},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":334,"y":143,"w":292,"h":101},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_intro-3.png":
+{
+	"frame": {"x":295,"y":123,"w":603,"h":135},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":164,"y":194,"w":603,"h":135},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_intro-4.png":
+{
+	"frame": {"x":1,"y":260,"w":130,"h":98},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":415,"y":296,"w":130,"h":98},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_intro-5.png":
+{
+	"frame": {"x":133,"y":260,"w":661,"h":146},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":150,"y":336,"w":661,"h":146},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_retr-1.png":
+{
+	"frame": {"x":1,"y":408,"w":823,"h":120},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":69,"y":50,"w":823,"h":120},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_retr-2.png":
+{
+	"frame": {"x":1,"y":530,"w":828,"h":83},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":66,"y":165,"w":828,"h":83},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_retr-3.png":
+{
+	"frame": {"x":1,"y":615,"w":371,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":295,"y":229,"w":371,"h":92},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_retr-4.png":
+{
+	"frame": {"x":374,"y":615,"w":607,"h":132},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":177,"y":291,"w":607,"h":132},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_retr-5.png":
+{
+	"frame": {"x":1,"y":749,"w":631,"h":110},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":165,"y":403,"w":631,"h":110},
+	"sourceSize": {"w":960,"h":540}
+},
+"WC_sp_total.png":
+{
+	"frame": {"x":1,"y":861,"w":588,"h":134},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":186,"y":163,"w":588,"h":134},
+	"sourceSize": {"w":960,"h":540}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "freespinResources_en.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:266a626060b27eec18f9e9d680fca437:c9b5f05282fbefa93ee18b894c41893f:1d51a0827cd49459b50dacfe874af6e2$"
+}
+}

@@ -1,0 +1,50 @@
+<font>
+	<info face="totalAlphabet" size="103" />
+	<common lineHeight="103" scaleW="512" scaleH="512" pages="1" />
+	<pages>
+		<page id="0" file="totalAlphabet.png" />
+	</pages>
+	<chars count="39">
+		<char id="49" x="154" y="0" width="69" height="96" xoffset="0" yoffset="8" xadvance="69" /><!-- 1 -->
+		<char id="50" x="77" y="323" width="74" height="99" xoffset="0" yoffset="8" xadvance="74" /><!-- 2 -->
+		<char id="51" x="0" y="105" width="76" height="105" xoffset="0" yoffset="9" xadvance="76" /><!-- 3 -->
+		<char id="52" x="77" y="212" width="75" height="109" xoffset="0" yoffset="4" xadvance="75" /><!-- 4 -->
+		<char id="53" x="153" y="323" width="72" height="105" xoffset="0" yoffset="9" xadvance="72" /><!-- 5 -->
+		<char id="54" x="0" y="322" width="75" height="103" xoffset="0" yoffset="0" xadvance="75" /><!-- 6 -->
+		<char id="55" x="78" y="0" width="74" height="110" xoffset="0" yoffset="7" xadvance="74" /><!-- 7 -->
+		<char id="56" x="0" y="0" width="76" height="103" xoffset="0" yoffset="1" xadvance="76" /><!-- 8 -->
+		<char id="57" x="0" y="212" width="75" height="108" xoffset="0" yoffset="8" xadvance="75" /><!-- 9 -->
+		<char id="48" x="78" y="112" width="74" height="94" xoffset="0" yoffset="9" xadvance="74" /><!-- 0 -->
+		<char id="46" x="337" y="268" width="44" height="54" xoffset="0" yoffset="49" xadvance="44" /><!-- . -->
+		<char id="65" x="130" y="430" width="57" height="65" xoffset="0" yoffset="38" xadvance="57" /><!-- A -->
+		<char id="66" x="284" y="268" width="51" height="65" xoffset="0" yoffset="38" xadvance="51" /><!-- B -->
+		<char id="67" x="269" y="201" width="52" height="65" xoffset="0" yoffset="38" xadvance="52" /><!-- C -->
+		<char id="68" x="247" y="366" width="55" height="65" xoffset="0" yoffset="38" xadvance="55" /><!-- D -->
+		<char id="69" x="323" y="201" width="51" height="65" xoffset="0" yoffset="38" xadvance="51" /><!-- E -->
+		<char id="70" x="325" y="67" width="50" height="65" xoffset="0" yoffset="38" xadvance="50" /><!-- F -->
+		<char id="71" x="212" y="232" width="55" height="65" xoffset="0" yoffset="38" xadvance="55" /><!-- G -->
+		<char id="72" x="227" y="299" width="55" height="65" xoffset="0" yoffset="38" xadvance="55" /><!-- H -->
+		<char id="73" x="376" y="201" width="38" height="65" xoffset="0" yoffset="38" xadvance="38" /><!-- I -->
+		<char id="74" x="335" y="0" width="49" height="65" xoffset="0" yoffset="38" xadvance="49" /><!-- J -->
+		<char id="75" x="189" y="430" width="56" height="65" xoffset="0" yoffset="38" xadvance="56" /><!-- K -->
+		<char id="76" x="304" y="335" width="48" height="65" xoffset="0" yoffset="38" xadvance="48" /><!-- L -->
+		<char id="77" x="69" y="430" width="59" height="65" xoffset="0" yoffset="38" xadvance="59" /><!-- M -->
+		<char id="78" x="154" y="98" width="56" height="65" xoffset="0" yoffset="38" xadvance="56" /><!-- N -->
+		<char id="79" x="212" y="165" width="55" height="65" xoffset="0" yoffset="38" xadvance="55" /><!-- O -->
+		<char id="80" x="324" y="134" width="51" height="65" xoffset="0" yoffset="38" xadvance="51" /><!-- P -->
+		<char id="81" x="247" y="433" width="54" height="75" xoffset="0" yoffset="38" xadvance="54" /><!-- Q -->
+		<char id="82" x="269" y="67" width="54" height="65" xoffset="0" yoffset="38" xadvance="54" /><!-- R -->
+		<char id="83" x="303" y="433" width="48" height="65" xoffset="0" yoffset="38" xadvance="48" /><!-- S -->
+		<char id="84" x="269" y="134" width="53" height="65" xoffset="0" yoffset="38" xadvance="53" /><!-- T -->
+		<char id="85" x="212" y="98" width="55" height="65" xoffset="0" yoffset="38" xadvance="55" /><!-- U -->
+		<char id="86" x="154" y="232" width="56" height="64" xoffset="0" yoffset="38" xadvance="56" /><!-- V -->
+		<char id="87" x="0" y="430" width="67" height="65" xoffset="0" yoffset="38" xadvance="67" /><!-- W -->
+		<char id="88" x="154" y="165" width="56" height="65" xoffset="0" yoffset="38" xadvance="56" /><!-- X -->
+		<char id="89" x="225" y="0" width="55" height="65" xoffset="0" yoffset="38" xadvance="55" /><!-- Y -->
+		<char id="90" x="282" y="0" width="51" height="65" xoffset="0" yoffset="38" xadvance="51" /><!-- Z -->
+		<char id="32" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="40" /><!--   -->
+		<char id="9" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="320" /><!-- 	 -->
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

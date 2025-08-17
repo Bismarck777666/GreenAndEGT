@@ -1,0 +1,20 @@
+{"frames": {
+
+"bgr_expanding.png":
+{
+	"frame": {"x":1,"y":1,"w":158,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":158,"h":158},
+	"sourceSize": {"w":158,"h":158}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "expandImagesFrame.png",
+	"format": "RGBA8888",
+	"size": {"w":256,"h":256},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:1deb78a995075ff46d0768898c7cf53f:a2c585633a4c9c2e86c29f2dd05cd88d:5fec1496680193c9be5d9c88943e5964$"
+}
+}

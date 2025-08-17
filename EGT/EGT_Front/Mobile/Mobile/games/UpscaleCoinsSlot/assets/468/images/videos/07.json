@@ -1,0 +1,105 @@
+{
+"skeleton": { "hash": "IIqKNGMargw", "spine": "4.1.23", "x": -198.53, "y": -196.31, "width": 394.53, "height": 392.31 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "07_win", "parent": "root", "x": -2.53, "y": -0.31 },
+	{ "name": "07_idle", "parent": "root" },
+	{ "name": "07/STAR 1st frame for reel image", "parent": "root", "x": -2.53, "y": -0.31 }
+],
+"slots": [
+	{ "name": "07_win", "bone": "07_win", "attachment": "07/STAR/07_" },
+	{ "name": "07_idle", "bone": "07_idle", "attachment": "07/idle/07-idle_" },
+	{ "name": "07/STAR 1st frame for reel image", "bone": "07/STAR 1st frame for reel image", "attachment": "07/STAR 1st frame for reel image" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"07/STAR 1st frame for reel image": {
+				"07/STAR 1st frame for reel image": { "width": 392, "height": 392 }
+			},
+			"07_idle": {
+				"07/idle/07-idle_": {
+					"width": 392,
+					"height": 392,
+					"sequence": { "count": 12, "start": 0, "digits": 3 }
+				}
+			},
+			"07_win": {
+				"07/STAR/07_": {
+					"width": 392,
+					"height": 392,
+					"sequence": { "count": 60, "start": 0, "digits": 3 }
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"07/STAR 1st frame for reel image": {
+				"rgba": [
+					{ "time": 0.4, "color": "ffffffff" }
+				]
+			},
+			"07_win": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"07_idle": {
+					"07/idle/07-idle_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	},
+	"static": {
+		"slots": {
+			"07_idle": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			},
+			"07_win": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		}
+	},
+	"win": {
+		"slots": {
+			"07/STAR 1st frame for reel image": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2, "color": "ffffff00" }
+				]
+			},
+			"07_idle": {
+				"rgba": [
+					{ "color": "ffffff00" }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"07_win": {
+					"07/STAR/07_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,679 @@
+extraWin.png
+size:2048,2048
+filter:Linear,Linear
+BW Krilo Frame Color L
+bounds:1178,45,130,137
+offsets:117,189,640,360
+rotate:90
+BW Krilo Frame L
+bounds:1338,477,584,483
+offsets:264,510,1920,1080
+BW Krilo pero 01 L
+bounds:1928,1602,91,60
+offsets:252,262,960,540
+rotate:90
+BW Krilo pero 02 L
+bounds:595,19,81,53
+offsets:252,303,960,540
+rotate:90
+BW Krilo pero 03 L
+bounds:223,32,65,75
+offsets:266,323,960,540
+BW Krilo pero 04 L
+bounds:1989,1954,52,90
+offsets:289,340,960,540
+BW Krilo small L
+bounds:1319,37,132,206
+offsets:622,566,1920,1080
+rotate:90
+BW Semi wing Bottom L
+bounds:1797,173,57,132
+offsets:344,182,960,540
+rotate:90
+BW Semi wing Middle L
+bounds:1926,791,169,118
+offsets:201,204,960,540
+rotate:90
+BW Semi wing Top L
+bounds:4,36,215,71
+offsets:145,238,960,540
+HW Krilo Frame L
+bounds:4,964,1920,1080
+HW Krilo pero 01 L
+bounds:1926,530,89,65
+offsets:267,237,960,540
+rotate:90
+HW Krilo pero 02 L
+bounds:1928,1507,91,60
+offsets:253,261,960,540
+rotate:90
+HW Krilo pero 03 L
+bounds:1928,1236,81,64
+offsets:252,292,960,540
+rotate:90
+HW Krilo pero 04 L
+bounds:1928,991,67,75
+offsets:266,323,960,540
+HW Krilo pero 05 L
+bounds:364,7,65,90
+offsets:277,340,960,540
+rotate:90
+HW Krilo small L
+bounds:1178,179,143,253
+offsets:620,516,1920,1080
+HW Semi wing Bottom L
+bounds:1928,1893,57,151
+offsets:341,147,960,540
+HW Semi wing Top L
+bounds:1797,234,239,130
+offsets:143,182,960,540
+rotate:90
+MW Krilo Frame Color L
+bounds:1529,32,137,194
+offsets:111,140,640,360
+rotate:90
+MW Krilo Frame L
+bounds:4,286,645,674
+offsets:260,356,1920,1080
+MW Krilo pero 01 L
+bounds:1928,1153,79,65
+offsets:292,221,960,540
+rotate:90
+MW Krilo pero 02 L
+bounds:1928,1412,91,60
+offsets:269,234,960,540
+rotate:90
+MW Krilo pero 03 L
+bounds:1928,1794,95,56
+offsets:254,248,960,540
+rotate:90
+MW Krilo pero 04 L
+bounds:1997,1857,93,47
+offsets:244,268,960,540
+rotate:90
+MW Krilo pero 05 L
+bounds:539,12,88,52
+offsets:243,292,960,540
+rotate:90
+MW Krilo pero 06 L
+bounds:458,11,77,61
+offsets:250,313,960,540
+MW Krilo pero 07 L
+bounds:1928,1070,66,79
+offsets:259,323,960,540
+MW Krilo pero 08 L
+bounds:1928,1321,61,87
+offsets:271,337,960,540
+MW Krilo pero 09 L
+bounds:1928,1697,58,93
+offsets:284,346,960,540
+MW Krilo small L
+bounds:4,111,171,284
+offsets:615,499,1920,1080
+rotate:90
+MW Semi wing Bottom L
+bounds:539,104,84,178
+offsets:361,116,960,540
+MW Semi wing Middle L
+bounds:292,76,206,243
+offsets:185,56,960,540
+rotate:90
+MW Semi wing Top L
+bounds:1727,27,191,142
+offsets:188,154,960,540
+Scr Horn L
+bounds:723,4,35,45
+offsets:439,449,960,540
+rotate:90
+Scr Leg L
+bounds:2008,744,29,43
+offsets:399,167,960,540
+Scr frame
+bounds:653,436,524,681
+offsets:692,273,1920,1080
+rotate:90
+Text Huge
+bounds:1338,173,455,300
+offsets:724,487,1920,1080
+Text Mega
+bounds:653,107,521,325
+offsets:699,476,1920,1080
+blick 02
+bounds:652,36,67,67
+offsets:511,517,1280,720
+blick 03
+bounds:292,4,68,68
+offsets:219,183,1280,720
+blick 04
+bounds:723,43,60,60
+offsets:368,55,1280,720
+blick 05
+bounds:1926,709,78,78
+offsets:512,223,1280,720
+blick 06
+bounds:1926,623,74,82
+offsets:343,261,1280,720
+blick 07
+bounds:787,44,59,59
+offsets:328,146,1280,720
+blick 08
+bounds:850,51,52,52
+offsets:189,148,1280,720
+
+extraWin_2.png
+size:1024,1024
+filter:Linear,Linear
+HW Krilo Frame Color L
+bounds:713,685,130,175
+offsets:117,151,640,360
+rotate:90
+HW Semi wing Middle L
+bounds:713,819,196,184
+offsets:194,124,960,540
+Text Big
+bounds:4,698,358,305
+offsets:779,482,1920,1080
+blick 01
+bounds:304,560,134,123
+offsets:384,0,1280,720
+rotate:90
+body blue
+bounds:4,351,296,343
+offsets:492,236,1280,720
+body green
+bounds:366,707,296,343
+offsets:492,236,1280,720
+rotate:90
+body red
+bounds:4,4,296,343
+offsets:492,236,1280,720
+
+extraWin_3.png
+size:2048,2048
+filter:Linear,Linear
+Glow effect Additive/Glow_000
+bounds:1274,945,1,1
+Glow effect Additive/Glow_001
+bounds:1274,945,1,1
+Glow effect Additive/Glow_002
+bounds:1274,945,1,1
+Glow effect Additive/Glow_003
+bounds:1274,945,1,1
+Glow effect Additive/Glow_004
+bounds:1274,945,1,1
+Glow effect Additive/Glow_005
+bounds:1274,945,1,1
+Glow effect Additive/Glow_029
+bounds:1274,945,1,1
+Glow effect Additive/Glow_030
+bounds:1274,945,1,1
+Glow effect Additive/Glow_031
+bounds:1274,945,1,1
+Glow effect Additive/Glow_032
+bounds:1274,945,1,1
+Glow effect Additive/Glow_033
+bounds:1274,945,1,1
+Glow effect Additive/Glow_034
+bounds:1274,945,1,1
+Glow effect Additive/Glow_035
+bounds:1274,945,1,1
+Glow effect Additive/Glow_036
+bounds:1274,945,1,1
+Glow effect Additive/Glow_037
+bounds:1274,945,1,1
+Glow effect Additive/Glow_038
+bounds:1274,945,1,1
+Glow effect Additive/Glow_039
+bounds:1274,945,1,1
+Glow effect Additive/Glow_040
+bounds:1274,945,1,1
+Glow effect Additive/Glow_041
+bounds:1274,945,1,1
+Glow effect Additive/Glow_042
+bounds:1274,945,1,1
+Glow effect Additive/Glow_043
+bounds:1274,945,1,1
+Glow effect Additive/Glow_044
+bounds:1274,945,1,1
+Glow effect Additive/Glow_045
+bounds:1274,945,1,1
+Glow effect Additive/Glow_046
+bounds:1274,945,1,1
+Glow effect Additive/Glow_047
+bounds:1274,945,1,1
+Glow effect Additive/Glow_048
+bounds:1274,945,1,1
+Glow effect Additive/Glow_049
+bounds:1274,945,1,1
+Glow effect Additive/Glow_050
+bounds:1274,945,1,1
+Glow effect Additive/Glow_051
+bounds:1274,945,1,1
+Glow effect Additive/Glow_052
+bounds:1274,945,1,1
+Glow effect Additive/Glow_053
+bounds:1274,945,1,1
+Glow effect Additive/Glow_054
+bounds:1274,945,1,1
+Glow effect Additive/Glow_055
+bounds:1274,945,1,1
+Glow effect Additive/Glow_056
+bounds:1274,945,1,1
+Glow effect Additive/Glow_057
+bounds:1274,945,1,1
+Glow effect Additive/Glow_058
+bounds:1274,945,1,1
+Glow effect Additive/Glow_059
+bounds:1274,945,1,1
+Glow effect Additive/Glow_060
+bounds:1274,945,1,1
+Glow effect Additive/Glow_061
+bounds:1274,945,1,1
+Glow effect Additive/Glow_062
+bounds:1274,945,1,1
+Glow effect Additive/Glow_063
+bounds:1274,945,1,1
+Glow effect Additive/Glow_064
+bounds:1274,945,1,1
+Glow effect Additive/Glow_090
+bounds:1274,945,1,1
+Glow effect Additive/Glow_091
+bounds:1274,945,1,1
+Glow effect Additive/Glow_092
+bounds:1274,945,1,1
+Glow effect Additive/Glow_093
+bounds:1274,945,1,1
+Glow effect Additive/Glow_094
+bounds:1274,945,1,1
+Glow effect Additive/Glow_095
+bounds:1274,945,1,1
+Glow effect Additive/Glow_096
+bounds:1274,945,1,1
+Glow effect Additive/Glow_097
+bounds:1274,945,1,1
+Glow effect Additive/Glow_098
+bounds:1274,945,1,1
+Glow effect Additive/Glow_099
+bounds:1274,945,1,1
+Glow effect Additive/Glow_100
+bounds:1274,945,1,1
+Glow effect Additive/Glow_101
+bounds:1274,945,1,1
+Glow effect Additive/Glow_102
+bounds:1274,945,1,1
+Glow effect Additive/Glow_103
+bounds:1274,945,1,1
+Glow effect Additive/Glow_104
+bounds:1274,945,1,1
+Glow effect Additive/Glow_105
+bounds:1274,945,1,1
+Glow effect Additive/Glow_106
+bounds:1274,945,1,1
+Glow effect Additive/Glow_107
+bounds:1274,945,1,1
+Glow effect Additive/Glow_108
+bounds:1274,945,1,1
+Glow effect Additive/Glow_109
+bounds:1274,945,1,1
+Glow effect Additive/Glow_110
+bounds:1274,945,1,1
+Glow effect Additive/Glow_111
+bounds:1274,945,1,1
+Glow effect Additive/Glow_112
+bounds:1274,945,1,1
+Glow effect Additive/Glow_113
+bounds:1274,945,1,1
+Glow effect Additive/Glow_114
+bounds:1274,945,1,1
+Glow effect Additive/Glow_115
+bounds:1274,945,1,1
+Glow effect Additive/Glow_116
+bounds:1274,945,1,1
+Glow effect Additive/Glow_117
+bounds:1274,945,1,1
+Glow effect Additive/Glow_118
+bounds:1274,945,1,1
+Glow effect Additive/Glow_119
+bounds:1274,945,1,1
+Glow effect Additive/Glow_120
+bounds:1274,945,1,1
+Glow effect Additive/Glow_121
+bounds:1274,945,1,1
+Glow effect Additive/Glow_122
+bounds:1274,945,1,1
+Glow effect Additive/Glow_123
+bounds:1274,945,1,1
+Glow effect Additive/Glow_124
+bounds:1274,945,1,1
+Glow effect Additive/Glow_125
+bounds:1274,945,1,1
+Glow effect Additive/Glow_150
+bounds:1274,945,1,1
+Glow effect Additive/Glow_151
+bounds:1274,945,1,1
+Glow effect Additive/Glow_152
+bounds:1274,945,1,1
+Glow effect Additive/Glow_153
+bounds:1274,945,1,1
+Glow effect Additive/Glow_154
+bounds:1274,945,1,1
+Glow effect Additive/Glow_155
+bounds:1274,945,1,1
+Glow effect Additive/Glow_156
+bounds:1274,945,1,1
+Glow effect Additive/Glow_157
+bounds:1274,945,1,1
+Glow effect Additive/Glow_158
+bounds:1274,945,1,1
+Glow effect Additive/Glow_159
+bounds:1274,945,1,1
+Glow effect Additive/Glow_160
+bounds:1274,945,1,1
+Glow effect Additive/Glow_161
+bounds:1274,945,1,1
+Glow effect Additive/Glow_162
+bounds:1274,945,1,1
+Glow effect Additive/Glow_163
+bounds:1274,945,1,1
+Glow effect Additive/Glow_164
+bounds:1274,945,1,1
+Glow effect Additive/Glow_165
+bounds:1274,945,1,1
+Glow effect Additive/Glow_166
+bounds:1274,945,1,1
+Glow effect Additive/Glow_167
+bounds:1274,945,1,1
+Glow effect Additive/Glow_168
+bounds:1274,945,1,1
+Glow effect Additive/Glow_169
+bounds:1274,945,1,1
+Glow effect Additive/Glow_170
+bounds:1274,945,1,1
+Glow effect Additive/Glow_171
+bounds:1274,945,1,1
+Glow effect Additive/Glow_172
+bounds:1274,945,1,1
+Glow effect Additive/Glow_173
+bounds:1274,945,1,1
+Glow effect Additive/Glow_174
+bounds:1274,945,1,1
+Glow effect Additive/Glow_175
+bounds:1274,945,1,1
+Glow effect Additive/Glow_176
+bounds:1274,945,1,1
+Glow effect Additive/Glow_177
+bounds:1274,945,1,1
+Glow effect Additive/Glow_178
+bounds:1274,945,1,1
+Glow effect Additive/Glow_179
+bounds:1274,945,1,1
+Glow effect Additive/Glow_006
+bounds:1936,2005,35,33
+offsets:302,186,640,360
+Glow effect Additive/Glow_023
+bounds:1292,97,617,256
+offsets:1,88,640,360
+Glow effect Additive/Glow_025
+bounds:1292,721,640,264
+offsets:0,96,640,360
+Glow effect Additive/Glow_028
+bounds:648,4,640,242
+offsets:0,114,640,360
+Glow effect Additive/Glow_068
+bounds:331,16,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_134
+bounds:331,16,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_083
+bounds:1292,989,640,335
+offsets:0,25,640,360
+Glow effect Additive/Glow_084
+bounds:648,250,640,332
+offsets:0,28,640,360
+Glow effect Additive/Glow_085
+bounds:1292,1328,640,346
+offsets:0,14,640,360
+Glow effect Additive/Glow_086
+bounds:4,239,640,343
+offsets:0,17,640,360
+Glow effect Additive/Glow_137
+bounds:4,28,323,207
+offsets:156,75,640,360
+Glow effect Additive/Glow_140
+bounds:1292,357,610,360
+offsets:16,0,640,360
+Glow effect Additive/Glow_141
+bounds:4,1678,640,360
+Glow effect Additive/Glow_142
+bounds:4,1314,640,360
+Glow effect Additive/Glow_143
+bounds:648,1678,640,360
+Glow effect Additive/Glow_144
+bounds:4,950,640,360
+Glow effect Additive/Glow_145
+bounds:648,1314,640,360
+Glow effect Additive/Glow_146
+bounds:1292,1678,640,360
+Glow effect Additive/Glow_147
+bounds:4,586,640,360
+Glow effect Additive/Glow_148
+bounds:648,950,640,360
+Glow effect Additive/Glow_149
+bounds:648,586,622,360
+offsets:11,0,640,360
+
+extraWin_4.png
+size:2048,2048
+filter:Linear,Linear
+Glow effect Additive/Glow_007
+bounds:555,8,140,160
+offsets:250,122,640,360
+rotate:90
+Glow effect Additive/Glow_008
+bounds:1576,373,172,230
+offsets:234,103,640,360
+Glow effect Additive/Glow_009
+bounds:1849,1528,187,240
+offsets:223,99,640,360
+Glow effect Additive/Glow_010
+bounds:1432,97,305,263
+offsets:159,97,640,360
+Glow effect Additive/Glow_011
+bounds:288,18,484,263
+offsets:53,97,640,360
+rotate:90
+Glow effect Additive/Glow_012
+bounds:1255,1170,600,263
+offsets:0,97,640,360
+Glow effect Additive/Glow_013
+bounds:594,670,576,263
+offsets:0,97,640,360
+Glow effect Additive/Glow_014
+bounds:555,152,483,263
+offsets:52,97,640,360
+Glow effect Additive/Glow_015
+bounds:1752,791,375,263
+offsets:119,97,640,360
+rotate:90
+Glow effect Additive/Glow_016
+bounds:1752,136,304,262
+offsets:165,98,640,360
+rotate:90
+Glow effect Additive/Glow_017
+bounds:1752,444,343,262
+offsets:146,98,640,360
+rotate:90
+Glow effect Additive/Glow_018
+bounds:1042,119,386,241
+offsets:123,99,640,360
+Glow effect Additive/Glow_019
+bounds:1094,364,478,239
+offsets:76,99,640,360
+Glow effect Additive/Glow_020
+bounds:1202,916,546,250
+offsets:41,89,640,360
+Glow effect Additive/Glow_021
+bounds:613,937,585,252
+offsets:15,87,640,360
+Glow effect Additive/Glow_022
+bounds:648,1193,603,249
+offsets:0,88,640,360
+Glow effect Additive/Glow_024
+bounds:4,447,632,264
+offsets:8,89,640,360
+rotate:90
+Glow effect Additive/Glow_026
+bounds:1269,1772,640,264
+offsets:0,96,640,360
+Glow effect Additive/Glow_027
+bounds:648,1446,640,252
+offsets:0,108,640,360
+Glow effect Additive/Glow_079
+bounds:1174,607,530,305
+offsets:58,55,640,360
+Glow effect Additive/Glow_080
+bounds:4,1083,605,306
+offsets:0,54,640,360
+Glow effect Additive/Glow_081
+bounds:1292,1437,553,331
+offsets:45,29,640,360
+Glow effect Additive/Glow_082
+bounds:648,1702,617,334
+offsets:0,26,640,360
+Glow effect Additive/Glow_087
+bounds:4,1711,640,325
+offsets:0,35,640,360
+Glow effect Additive/Glow_088
+bounds:4,1393,640,314
+offsets:0,46,640,360
+Glow effect Additive/Glow_089
+bounds:594,419,496,247
+offsets:72,87,640,360
+Glow effect Additive/Glow_138
+bounds:4,13,430,280
+offsets:110,18,640,360
+rotate:90
+Glow effect Additive/Glow_139
+bounds:272,506,573,318
+offsets:44,0,640,360
+rotate:90
+
+extraWin_5.png
+size:2048,2048
+filter:Linear,Linear
+Glow effect Additive/Glow_065
+bounds:4,4,274,207
+offsets:176,75,640,360
+Glow effect Additive/Glow_066
+bounds:4,862,278,213
+offsets:174,72,640,360
+Glow effect Additive/Glow_067
+bounds:1173,1805,278,213
+offsets:174,72,640,360
+Glow effect Additive/Glow_135
+bounds:1173,1805,278,213
+offsets:174,72,640,360
+Glow effect Additive/Glow_069
+bounds:4,1525,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_133
+bounds:4,1525,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_070
+bounds:309,1799,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_132
+bounds:309,1799,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_071
+bounds:4,1302,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_131
+bounds:4,1302,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_072
+bounds:597,1799,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_130
+bounds:597,1799,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_073
+bounds:4,1079,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_129
+bounds:4,1079,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_074
+bounds:885,1799,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_128
+bounds:885,1799,284,219
+offsets:171,69,640,360
+Glow effect Additive/Glow_075
+bounds:4,645,278,213
+offsets:174,72,640,360
+Glow effect Additive/Glow_076
+bounds:1737,1809,276,209
+offsets:175,74,640,360
+Glow effect Additive/Glow_077
+bounds:309,1597,243,198
+offsets:198,91,640,360
+Glow effect Additive/Glow_078
+bounds:4,1748,301,270
+offsets:171,73,640,360
+Glow effect Additive/Glow_126
+bounds:4,215,276,209
+offsets:175,74,640,360
+Glow effect Additive/Glow_127
+bounds:1455,1805,278,213
+offsets:174,72,640,360
+Glow effect Additive/Glow_136
+bounds:4,428,278,213
+offsets:174,72,640,360
+
+extraWin_6.png
+size:2048,2048
+filter:Linear,Linear
+no compress/01 lu4
+bounds:648,1107,494,169
+offsets:185,328,1282,722
+no compress/02 lu4
+bounds:77,4,725,69
+offsets:0,370,1282,722
+rotate:90
+no compress/02 lu4 blue
+bounds:4,4,725,69
+offsets:0,370,1282,722
+rotate:90
+no compress/03 lu4
+bounds:1293,1668,670,95
+offsets:0,340,1282,722
+no compress/04 lu4
+bounds:468,211,518,87
+offsets:152,361,1282,722
+rotate:90
+no compress/05 lu4
+bounds:1293,1767,642,199
+offsets:166,303,1282,722
+no compress/Pa6ticle 06
+bounds:308,119,610,156
+offsets:30,111,640,360
+rotate:90
+no compress/Particle 07
+bounds:4,733,620,336
+offsets:19,2,640,360
+no compress/Particle 08
+bounds:648,1280,582,359
+offsets:54,0,640,360
+no compress/Particle 09
+bounds:150,115,614,154
+offsets:26,103,640,360
+rotate:90
+no compress/Particle 10
+bounds:4,1073,640,360
+no compress/Particle 11
+bounds:4,1437,640,529
+no compress/all lu4i
+bounds:648,1643,641,323
+offsets:0,38,641,361

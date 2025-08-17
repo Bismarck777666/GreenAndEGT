@@ -1,0 +1,175 @@
+{
+	"config":{
+		"os":{
+			"default":{
+				"fingerprint":"",
+				"browserversion":"all",
+				"sound":{"audioformat":"mp3"},
+				"scrolltoy":"0",
+				"imagesuffix":"",
+				"touchinterval":"300",
+				"smartrepaint":"1",
+				"webglsmartrepaint":"1",
+				"webglpreservebuffer":"1",
+				"webgltransparentbg":"0",
+				"webgluploadsubarray":"0",
+				"webgluploadseparatearraybuffers":"0",
+				"webglavoidbuffersoffsetrendering":"0",
+				"webglforcestaticbuffersmode":"0",
+				"webgl":"1",
+				"webglflush":"0",
+				"webglensurecanvasrendercomplete":"0",
+				"clearbeforerender":"1",
+				"streamvideo":"mp4",
+				"browser":{
+					"msie":{
+						"fingerprint":"msie"
+					},
+					"edge":{
+						"fingerprint":"edge",
+                		"webp" : false
+					},
+					"chrome":{
+						"fingerprint":"chrome",
+						"streamvideo":"webm"
+					},
+					"chrome_version":{
+						"fingerprint":"chrome",
+						"browserversion":"68-69",
+						"webglensurecanvasrendercomplete":"1"
+					},
+					"mozilla":{
+						"fingerprint":"mozilla",
+						"streamvideo":"webm"
+					},
+					"opera" : {
+						"fingerprint":"opera",
+						"streamvideo":"webm"
+					},
+					"safari" : {
+						"fingerprint":"safari",
+						"webglavoidbuffersoffsetrendering":"1",
+						"webgluploadseparatearraybuffers":"1" 
+					}
+				}
+			},
+			"android":{
+				"fingerprint":"android",
+				"sound":{"audioformat":"m4a"},
+				"touchinterval":"600",
+				"streamvideo":"filmstrip",
+				"browser":{
+					"mozilla":{
+						"fingerprint":"mozilla",
+						"negfingerprint":"webkit",
+						"sound":{"audioformat":"ogg"},
+						"webglpreservebuffer":"0",
+						"clearbeforerender":"0",
+						"touchinterval":"300"
+					},
+					"chrome":{
+						"fingerprint":"chrome",
+						"sound":{"audioformat":"m4a"},
+						"touchinterval":"300",
+						"webglpreservebuffer":"2",
+						"device":{
+							"lenovoyoga10":{
+								"fingerprint":"B8000-F",
+								"sound":{"usingwebaudio":0}
+							},
+							"xperiago":{
+								"fingerprint":"ST27i",
+								"sound":{"usingwebaudio":0}
+							},
+							"note2":{
+								"fingerprint":"GT-N7100",
+								"webglflush": "1"
+							},
+							"galaxytab2":{
+								"fingerprint":"GT-P51[01]0",
+								"webgltransparentbg":"1"
+							},
+							"s5mini":{
+								"fingerprint":"SM-G800[AFHMRY]",
+								"webglflush": "1"
+							}
+						},
+						"gpu":{
+							"mali400":{
+								"fingerprint":"Mali-400",
+								"clearbeforerender":"0",
+								"webglsmartrepaint":"0",
+								"webgltransparentbg":"1"
+							},
+							"mali450":{
+								"fingerprint":"Mali-450",
+								"webgltransparentbg":"1"
+							}
+						}
+					},
+					"chrome_version":{
+						"fingerprint":"chrome",
+						"browserversion":"68-69",
+						"webglensurecanvasrendercomplete":"1"
+					},
+					"opera" : {
+						"sound":{"audioformat":"ogg"}
+					},
+					"stock":{
+						"fingerprint":"stock",
+						"clearbeforerender":"0",
+						"device":{
+							"galaxytab2": {
+								"fingerprint":"GT-P5110",
+								"premultiplyalpha" : true
+							},
+							"s3":{
+								"fingerprint":"GT-I9300",
+								"premultiplyalpha" : true
+							},
+							"htconem7":{
+								"fingerprint":"HTC_PN071 Build",
+								"webglpreservebuffer":"0"
+							}
+						}
+					}
+				}
+			},
+			"ios":{
+				"fingerprint":"iphone|ipad|ipod",
+				"sound":{"audioformat":"mp3"},
+				"scrolltoy":"1",
+				"webglpreservebuffer":"0",
+				"clearbeforerender":"0",
+				"streamvideo":"filmstrip",
+				"webglavoidbuffersoffsetrendering":"1",
+				"webgluploadseparatearraybuffers":"1",
+				"webglforcestaticbuffersmode":"1"
+			}
+		},
+		"device":{
+			"s2":{
+				"fingerprint":"GT-I9100"
+			},
+			"s4":{
+				"fingerprint":"GT-I9505"
+			},
+			"s6":{
+			  "fingerprint":"(?=.*SM-G920)(?=.*SamsungBrowser)",
+			  "fullscreen":true
+			},
+			"a1": {
+                "fingerprint":"A1-811",
+                "webp" : false
+            },
+			"lenovoyoga10": {
+                "fingerprint":"B8000-F",
+                "webp" : false
+            },
+            "ipadmini": {
+                "fingerprint":"ipadmini",
+                "webgl" : "0"
+            }
+		}
+	}
+}

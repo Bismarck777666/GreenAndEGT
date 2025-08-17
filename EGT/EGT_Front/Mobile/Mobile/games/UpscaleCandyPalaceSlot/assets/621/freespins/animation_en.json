@@ -1,0 +1,105 @@
+{
+    "children": [
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 480,
+                    "height": 540,
+                    "name": "intro",
+                    "picID": "intro_en.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "intro"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 480,
+                    "height": 540,
+                    "name": "retrigger",
+                    "picID": "retrigger_en.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "retrigger"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 480,
+                    "height": 540,
+                    "name": "6-intro",
+                    "picID": "6.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "6-intro"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 480,
+                    "height": 540,
+                    "name": "12-intro",
+                    "picID": "12.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "12-intro"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 480,
+                    "height": 540,
+                    "name": "6-retrigger",
+                    "picID": "6.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "6-retrigger"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 480,
+                    "height": 540,
+                    "name": "12-retrigger",
+                    "picID": "12.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "12-retrigger"
+                }
+            ],
+            "type": "rectangle",
+            "x": -620,
+            "y": 350,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "splashText",
+            "movable": false,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "splashText"
+        }
+    ],
+    "resources": ["../../extraWin/extraWin.json", "6.png", "12.png", "intro_en.png", "retrigger_en.png"],
+    "fontNames": [],
+    "videos": [],
+    "bitmapFonts": [],
+    "fontStyles": []
+}

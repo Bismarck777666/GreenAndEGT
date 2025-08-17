@@ -1,0 +1,20 @@
+{"frames": {
+
+"background.png":
+{
+	"frame": {"x":1,"y":1,"w":659,"h":349},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":151,"y":79,"w":659,"h":349},
+	"sourceSize": {"w":960,"h":540}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "freespinResources_bgr.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:4ff460451fa4c7b6aef7c650966aee19:c14c7435a2d68af925a9ca34bab16452:dac369f3925fa61e98c86444c0fe729e$"
+}
+}

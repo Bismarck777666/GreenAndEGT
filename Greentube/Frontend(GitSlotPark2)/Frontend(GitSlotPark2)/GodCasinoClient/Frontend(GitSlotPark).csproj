@@ -1,0 +1,596 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D46E1697-6189-429A-9824-7BC2ED062EB3}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GITIGamingWebsite</RootNamespace>
+    <AssemblyName>GITIGamingWebsite</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Crypto, Version=1.9.0.0, Culture=neutral, PublicKeyToken=0e99375e54769942, processorArchitecture=MSIL">
+      <HintPath>..\packages\Portable.BouncyCastle.1.9.0\lib\net40\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=2.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=f0ebd12fd5e55cc5, processorArchitecture=MSIL">
+      <HintPath>..\packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Common\AES.cs" />
+    <Compile Include="Common\RSAKeys.cs" />
+    <Compile Include="Controllers\GreentubeGameController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\assets\wp-content\plugins\column-shortcodes\assets\css\shortcodes.css" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\app.bundle.1700132104442.css" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\app.bundle.1700132104442.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\img\589dd205d090162c5d51213cdd1b2622.png" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\img\a28fda70106a2ceaa266475514a3d712.png" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\img\cf1e0ef14a3c6c7a2b55702438a1f66f.png" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\img\e47da8496e4cd8c6d226eabb3b4ddcf9.png" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\img\ea7c66fe6b162ecb15f6efcad42aefc2.png" />
+    <Content Include="Content\assets\wp-content\themes\greentube\jquery.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\libraries\bootstrap.bundle.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\libraries\Chart.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\libraries\jquery.fancybox.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\libraries\mustache.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\libraries\sorts\tablesort.number.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\libraries\tablesort.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\scripts.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\src\img\greentube-icon.svg" />
+    <Content Include="Content\assets\wp-content\themes\greentube\src\img\greentube-logo.svg" />
+    <Content Include="Content\assets\wp-content\themes\greentube\src\img\placeholder-16-9.png" />
+    <Content Include="Content\assets\wp-content\themes\greentube\style-bc0ab8a4afb2e8.css" />
+    <Content Include="Content\assets\wp-content\themes\greentube\style.css" />
+    <Content Include="Content\assets\wp-content\uploads\cropped-greentube-favicon-192x192.png" />
+    <Content Include="Content\assets\wp-content\uploads\cropped-greentube-favicon-32x32.png" />
+    <Content Include="Content\assets\wp-content\uploads\screenshot_sizzlinghotdeluxe.png" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\commongenericcasino.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\english.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\english.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\slottranslations\english.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\english.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\sounds\creditincrease.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\sounds\sfx_bonus_spin_end.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\sounds\wincountstop.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\autoplayforcedstop.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\bonusspin_sound.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\changemaxbet.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\creditincrease.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\english.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\gamble\gamblesuspense.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\gamble\gamblewintop.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\autoplaystart.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\autoplaystop.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\changebet.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\clou.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\decidegamble.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\gamblewin.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\oneadmi.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\reelrun.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\reelsilent.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\reelstop.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\threeadmi.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\triumph.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\twoadmi.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\win2.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\win20.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\win5.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\wincountstop.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\winring_10steps.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\overlayclose.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\overlayopen.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\sfx_bonus_spin_count_1.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\sfx_bonus_spin_count_2.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\sfx_bonus_spin_count_3.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\sfx_bonus_spin_count_4.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\sfx_bonus_spin_count_5.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\sfx_bonus_spin_count_6.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\sfx_bonus_spin_count_7.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\supergame\supergamewon.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\threeadmi.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\english.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\rulespage.txt" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\jsout.js" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\SilenceSounds\100ms_44100.mp3" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\slot_style.css" />
+    <Content Include="Content\GreentubeGame\index.html" />
+    <Content Include="Content\GreentubeGame\lastGameHistory.html" />
+    <Content Include="Content\icons\10imperialcrowndeluxe.png" />
+    <Content Include="Content\icons\25redhot7cloverlink.png" />
+    <Content Include="Content\icons\25redhotburningcloverlink.png" />
+    <Content Include="Content\icons\40supremefruits.png" />
+    <Content Include="Content\icons\50extremehot.png" />
+    <Content Include="Content\icons\50redhot7cloverlink.png" />
+    <Content Include="Content\icons\achristmasfullofwilds.png" />
+    <Content Include="Content\icons\africansimba.png" />
+    <Content Include="Content\icons\almightyjackpotsgardenofpersephone.png" />
+    <Content Include="Content\icons\alwayshotdeluxe.png" />
+    <Content Include="Content\icons\apollogodofthesun.png" />
+    <Content Include="Content\icons\arcticrace.png" />
+    <Content Include="Content\icons\autumnqueen.png" />
+    <Content Include="Content\icons\bingostaxxamazonfury.png" />
+    <Content Include="Content\icons\bookofraclassic.png" />
+    <Content Include="Content\icons\bookofradeluxe.png" />
+    <Content Include="Content\icons\bookofradeluxe10.png" />
+    <Content Include="Content\icons\bookofradeluxe10winways.png" />
+    <Content Include="Content\icons\bookofradeluxe6.png" />
+    <Content Include="Content\icons\bookofradeluxewinways.png" />
+    <Content Include="Content\icons\bookoframagic.png" />
+    <Content Include="Content\icons\bookofstars.png" />
+    <Content Include="Content\icons\burningwild.png" />
+    <Content Include="Content\icons\50redhotburningcloverlink.png" />
+    <Content Include="Content\icons\captainventure.png" />
+    <Content Include="Content\icons\captainventuretreasuresofthesea.png" />
+    <Content Include="Content\icons\caribbeanholidays.png" />
+    <Content Include="Content\icons\cashconnectionbookofra.png" />
+    <Content Include="Content\icons\cashconnectioncharminglady.png" />
+    <Content Include="Content\icons\cashconnectiondolphinspearl.png" />
+    <Content Include="Content\icons\cashconnectiongoldenbookofra.png" />
+    <Content Include="Content\icons\charmingladysboom.png" />
+    <Content Include="Content\icons\chilibomba.png" />
+    <Content Include="Content\icons\chillieltoro.png" />
+    <Content Include="Content\icons\clashoflegendsbattlelinesantebet.png" />
+    <Content Include="Content\icons\columbusdeluxe.png" />
+    <Content Include="Content\icons\cyberwildz.png" />
+    <Content Include="Content\icons\diamondlinkalmightykraken.png" />
+    <Content Include="Content\icons\diamondlinkcopsnrobbers.png" />
+    <Content Include="Content\icons\diamondlinkmightybuffalo.png" />
+    <Content Include="Content\icons\diamondlinkmightyelephant.png" />
+    <Content Include="Content\icons\diamondlinkmightysanta.png" />
+    <Content Include="Content\icons\diamondlinkmightysevens.png" />
+    <Content Include="Content\icons\diamondmysteryfruitiliciousdeluxe.png" />
+    <Content Include="Content\icons\diamondmysterymegablaze.png" />
+    <Content Include="Content\icons\diamondtalestheemperorsnewclothes.png" />
+    <Content Include="Content\icons\dolphinspearlclassic.png" />
+    <Content Include="Content\icons\dolphinspearldeluxe.png" />
+    <Content Include="Content\icons\dragonblitz.png" />
+    <Content Include="Content\icons\dynamitefortunes.png" />
+    <Content Include="Content\icons\electricflamingo.png" />
+    <Content Include="Content\icons\empireofdead.png" />
+    <Content Include="Content\icons\eyeofthedragon.png" />
+    <Content Include="Content\icons\fairyqueen.png" />
+    <Content Include="Content\icons\faust.png" />
+    <Content Include="Content\icons\feelinfruitywinways.png" />
+    <Content Include="Content\icons\talesofdarknessfullmoon.png" />
+    <Content Include="Content\icons\fuzanglongfirewilds.png" />
+    <Content Include="Content\icons\goddessofegypt.png" />
+    <Content Include="Content\icons\goldenark.png" />
+    <Content Include="Content\icons\goldstarfruits.png" />
+    <Content Include="Content\icons\gorilla.png" />
+    <Content Include="Content\icons\greatamericanwilds.png" />
+    <Content Include="Content\icons\greatfortune.png" />
+    <Content Include="Content\icons\gryphonsgolddeluxe.png" />
+    <Content Include="Content\icons\haulofhades.png" />
+    <Content Include="Content\icons\hotchance.png" />
+    <Content Include="Content\icons\hotcherry.png" />
+    <Content Include="Content\icons\irishcoins.png" />
+    <Content Include="Content\icons\jokerparty6.png" />
+    <Content Include="Content\icons\juicyriches.png" />
+    <Content Include="Content\icons\justjewelsdeluxe.png" />
+    <Content Include="Content\icons\katana.png" />
+    <Content Include="Content\icons\lonestarjackpot.png" />
+    <Content Include="Content\icons\lordoftheoceanmagic.png" />
+    <Content Include="Content\icons\lotusflower.png" />
+    <Content Include="Content\icons\luckyladyscharmdeluxe.png" />
+    <Content Include="Content\icons\luckyladyscharmdeluxe10.png" />
+    <Content Include="Content\icons\luckyladyscharmdeluxe6.png" />
+    <Content Include="Content\icons\manicpotions.png" />
+    <Content Include="Content\icons\megajoker.png" />
+    <Content Include="Content\icons\mysticsecrets.png" />
+    <Content Include="Content\icons\mythofmedusagold.png" />
+    <Content Include="Content\icons\diamondlinkoasisriches.png" />
+    <Content Include="Content\icons\pharaohsring.png" />
+    <Content Include="Content\icons\piggyprizeswandofriches.png" />
+    <Content Include="Content\icons\plentyontwenty.png" />
+    <Content Include="Content\icons\powerstars.png" />
+    <Content Include="Content\icons\prizeofthenile.png" />
+    <Content Include="Content\icons\queencleopatra.png" />
+    <Content Include="Content\icons\queenofheartsdeluxe.png" />
+    <Content Include="Content\icons\richesofbabylon.png" />
+    <Content Include="Content\icons\risingjoker.png" />
+    <Content Include="Content\icons\roaringforties.png" />
+    <Content Include="Content\icons\romeojulietsealedwithakiss.png" />
+    <Content Include="Content\icons\rumpelwildspins.png" />
+    <Content Include="Content\icons\shootingstars.png" />
+    <Content Include="Content\icons\silvertrails.png" />
+    <Content Include="Content\icons\sizzlinghot6extragold.png" />
+    <Content Include="Content\icons\sizzlinghotdeluxe.png" />
+    <Content Include="Content\icons\sizzlinghotdeluxe10.png" />
+    <Content Include="Content\icons\smashingsevenswinways.png" />
+    <Content Include="Content\icons\smokinghot7s.png" />
+    <Content Include="Content\icons\springqueen.png" />
+    <Content Include="Content\icons\starcandy.png" />
+    <Content Include="Content\icons\starlightjackpotsathenagoddessofwar.png" />
+    <Content Include="Content\icons\starsinferno.png" />
+    <Content Include="Content\icons\starsupreme.png" />
+    <Content Include="Content\icons\summerqueen.png" />
+    <Content Include="Content\icons\supercircus.png" />
+    <Content Include="Content\icons\thegreatgambinisnightmagic.png" />
+    <Content Include="Content\icons\topothemoneypotsofwealth.png" />
+    <Content Include="Content\icons\ultrahotdeluxe.png" />
+    <Content Include="Content\icons\welcomefortune.png" />
+    <Content Include="Content\icons\winterqueen.png" />
+    <Content Include="Content\icons\wishuponastar.png" />
+    <Content Include="Content\icons\xtrahot.png" />
+    <Content Include="Content\libraries\jquery.min.js" />
+    <Content Include="Content\GreentubeGame\notLoggedInPage.html" />
+    <Content Include="Content\GreentubeGame\notReady.html" />
+    <Content Include="Content\nrgs-assets\gi_silence.mp3" />
+    <Content Include="Content\GreentubeGame\openGame.asp" />
+    <Content Include="Content\GreentubeGame\openGameNew.asp" />
+    <Content Include="Content\GreentubeGame\openGameNew2.asp" />
+    <Content Include="Content\GreentubeGame\replayGame.html" />
+    <Content Include="Content\GreentubeGame\replayGameNew.html" />
+    <Content Include="Content\bootstrap-theme.css" />
+    <Content Include="Content\bootstrap-theme.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="favicon.ico" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Global.asax" />
+    <Content Include="Content\Site.css" />
+    <Content Include="js\bootstrap.js" />
+    <Content Include="js\bootstrap.min.js" />
+    <Content Include="js\jquery.min.js" />
+    <Content Include="js\owl.carousel.js" />
+    <Content Include="js\wow.min.js" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\fonts\4aba4477da99792ff376155d9ae34d64.woff2" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\fonts\5aa9642a3e46248b232d67d76baab5e2.woff2" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\img\4a00d4cf1fd4b54cd27dcdc5d3c23779.webp" />
+    <Content Include="Content\assets\wp-content\themes\greentube\dist\img\a0f011e418ad22b12d75430face1dd96.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\casino\player.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\loader\images\logo2021.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\close-icon.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\external_link_icon.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\rulespage_scroll_bar.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\rulespage_scroll_bg.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\UI_controlbar_exit.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\UI_controlbar_screenmode.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\casinolobbymanager\client\res\rulespage\UI_controlbar_sound.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\frameworkfonts\Font_arial.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\frameworkfonts\Font_arial_bold.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\frameworkfonts\Font_Roboto.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\frameworkfonts\Font_Roboto_bold.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\frameworkfonts\Font_Roboto_Light.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\frameworkfonts\Font_verdana_bold.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\frameworkfonts\Font_verdana_bolditalic.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\arc_red.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\arc_yellow.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\check-off.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\check-on.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\checkmark.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\clock.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\full_scr.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\home-icon.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\line-paging-back.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\line-paging-next.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\menu-deposit.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\menu-help.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\menu-home.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\menu-paytable.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\menu-replay.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\menu-settings.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\auto-off.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\auto-on.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\close-icon.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\fast.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\gamble-card.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\gamble-single.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\off-icon.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\on-icon.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\settings-sound-and-music.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\settings-sound-off.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\settings-sound-only.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\mobile\spin_small.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\norm_scr.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\novo-logo.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\payt-arrow-left.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\payt-arrow-right.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\neon\spinloader.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\replay\replay-back.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\replay\replay-close.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\replay\replay-fw.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\gameconsole\res\replay\replay-play.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_auto_minus.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_auto_plus.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_gamble.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_gamble_black.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_gamble_red.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_paytable.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_plus.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_skip.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\b_start.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\fieldbackground.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\fieldbackground2.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\info_highlight_freegames.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\info_highlight_supergame.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\infoback.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\infoback_small.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\gamblebutton_b.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\gamblebutton_r.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\novomatic.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\novo\winlines.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\keyboard_down_arrow.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\keyboard_escape.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\keyboard_left_arrow.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\keyboard_right_arrow.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\keyboard_space.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\keyboard_tab.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\keyboard_up_arrow.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_autoplay.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_extraspins_bet.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_extraspins_betbutton.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_extraspins_boughtspin.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_extraspins_collect.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_extraspins_extraspin.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_extraspins_multiplier.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_gamble.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_gambling_switch.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_info.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_interface_buttons.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_lines.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_maxBet.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_menu.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_paytable_buttons.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_replay.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_start.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_totalBet.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_turboplay.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\res\rulespage\UI_wins.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\border.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\gamble.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\gamble_card.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\game\logo_animation.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\game.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\logo.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\paytable.png.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\splashscreen.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\cherry.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\cherry_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\cherry1_0e9e2cca1a9a0c00.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\grapes.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\grapes_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\grapes1_3ecdb66d166aa9dc.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\lemon.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\lemon_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\lemon1_7ebd9d0f65311873.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\melon.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\melon_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\melon1_519807911945448f.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\orange.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\orange_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\orange1_038ed2d369484638.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\plum.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\plum_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\plum1_011b08b9ffe56237.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\seven.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\seven_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\star.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\star_b.jpg.webp" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\star1_7bd2152e5385f00f.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\com\greentube\slot\client\sizzlinghotdeluxe\res\symbols\star2_0e71168c66a8106d.bin" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\deviceconfig.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\images.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\JavascriptFonts\Font_arial.otf" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\JavascriptFonts\Font_arial_bold.otf" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\JavascriptFonts\Font_Roboto.otf" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\JavascriptFonts\Font_Roboto_bold.otf" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\JavascriptFonts\Font_Roboto_Light.otf" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\JavascriptFonts\Font_verdana_bold.otf" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\JavascriptFonts\Font_verdana_bolditalic.otf" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\sound_multiple.json" />
+    <Content Include="Content\games\greentube\sizzlinghotdeluxe\video.json" />
+    <Content Include="Content\GreentubeGame\web.config" />
+    <None Include="Properties\PublishProfiles\IISProfile.pubxml" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\GreentubeGame\OpenGame.cshtml" />
+    <Content Include="Views\GreentubeGame\ReplayGame.cshtml" />
+    <Content Include="Views\GreentubeGame\ReOpenGame.cshtml" />
+    <Content Include="Views\GreentubeGame\NotReadyPage.cshtml" />
+    <Content Include="Views\GreentubeGame\LastGameHistory.cshtml" />
+    <Content Include="Views\GreentubeGame\NotLoggedInPage.cshtml" />
+    <Content Include="GreentubeGame\index.html" />
+    <Content Include="GreentubeGame\lastGameHistory.html" />
+    <Content Include="GreentubeGame\notLoggedInPage.html" />
+    <Content Include="GreentubeGame\notReady.html" />
+    <Content Include="GreentubeGame\openGame.asp" />
+    <Content Include="GreentubeGame\openGameNew.asp" />
+    <Content Include="GreentubeGame\openGameNew2.asp" />
+    <Content Include="GreentubeGame\replayGame.html" />
+    <Content Include="GreentubeGame\replayGameNew.html" />
+    <Content Include="GreentubeGame\web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Models\" />
+    <Folder Include="Views\Home\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-theme.min.css.map" />
+    <Content Include="Content\bootstrap-theme.css.map" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>56180</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:56180/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

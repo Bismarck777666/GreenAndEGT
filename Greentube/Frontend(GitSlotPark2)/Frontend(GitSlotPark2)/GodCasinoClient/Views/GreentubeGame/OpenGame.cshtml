@@ -1,0 +1,45 @@
+﻿
+@{
+    ViewBag.Title = "OpenGame";
+}
+
+<section class="content">
+    <input type="hidden" id="error"   value="@ViewBag.error" />
+    <div style="display:none">
+        <form action="/GreentubeGame/openGame.asp" method="post" id="redirect-form" name="redirect-form">
+            <input type="hidden" name="token"         value="@ViewBag.token" />
+            <input type="hidden" name="symbol"          value="@ViewBag.symbol" />
+            <input type="hidden" name="userid"          value="@ViewBag.userid" />
+            <input type="hidden" name="lang"            value="@ViewBag.lang" />
+            <input type="hidden" name="currency"        value="@ViewBag.currency" />
+            <input type="hidden" name="lobbyurl"        value="@ViewBag.lobbyurl" />      
+            <input type="hidden" name="agentid"    value="@ViewBag.agentid" />
+        </form>
+    </div>
+</section>
+<script>
+    $(document).ready(function () {
+        var error = $('#error').val();
+        if (error != "")
+        {
+            alert(error);
+            return;
+        }
+
+        var symbol = "@ViewBag.symbol";
+        if (symbol == "vs20midas") {
+            $('#redirect-form').attr('action', '/GreentubeGame/openGameNew.asp');
+        }
+        else if (symbol == "vs5luckytig" || symbol == "vs10fortnhs" || symbol == "vs10forwildly" || symbol == "vs5luckytigly") {
+            $('#redirect-form').attr('action', '/GreentubeGame/openGameNew2.asp');
+        }
+        else {
+            $('#redirect-form').attr('action', '/GreentubeGame/openGame.asp');
+        }
+
+        
+        $("#redirect-form").submit();
+    })
+</script>
+
+

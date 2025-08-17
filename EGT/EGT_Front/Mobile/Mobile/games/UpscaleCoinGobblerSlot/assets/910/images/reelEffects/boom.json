@@ -1,0 +1,75 @@
+{
+  "skeleton": {
+    "hash": "MtxLBbasD1M",
+    "spine": "4.1.23",
+    "x": -180,
+    "y": -180,
+    "width": 360,
+    "height": 360,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "boom",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/Boom/PigExplode_022",
+      "bone": "boom",
+      "attachment": "images/Boom/PigExplode_"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/Boom/PigExplode_022": {
+          "images/Boom/PigExplode_": {
+            "width": 360,
+            "height": 360,
+            "sequence": {
+              "count": 8,
+              "start": 22,
+              "digits": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "boom": {
+      "slots": {
+        "images/Boom/PigExplode_022": {
+          "attachment": [
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "images/Boom/PigExplode_022": {
+            "images/Boom/PigExplode_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

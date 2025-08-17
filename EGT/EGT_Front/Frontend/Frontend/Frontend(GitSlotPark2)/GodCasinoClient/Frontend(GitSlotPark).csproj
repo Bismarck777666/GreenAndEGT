@@ -1,0 +1,773 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D46E1697-6189-429A-9824-7BC2ED062EB3}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GITIGamingWebsite</RootNamespace>
+    <AssemblyName>GITIGamingWebsite</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Crypto, Version=1.9.0.0, Culture=neutral, PublicKeyToken=0e99375e54769942, processorArchitecture=MSIL">
+      <HintPath>..\packages\Portable.BouncyCastle.1.9.0\lib\net40\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=2.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=f0ebd12fd5e55cc5, processorArchitecture=MSIL">
+      <HintPath>..\packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Common\AES.cs" />
+    <Compile Include="Common\RSAKeys.cs" />
+    <Compile Include="Controllers\EGTController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap-theme.css" />
+    <Content Include="Content\bootstrap-theme.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="EGTGame\egt-game\assets\cup-zdtzulKe.png" />
+    <Content Include="EGTGame\egt-game\assets\goldenCoinsLink-D5niEumJ.png" />
+    <Content Include="EGTGame\egt-game\assets\index-l-prZ6Iq.css" />
+    <Content Include="EGTGame\egt-game\assets\jackpotCards-C8l8rGB4.png" />
+    <Content Include="EGTGame\egt-game\assets\label-thumbnail-gc-888SOIDf.png" />
+    <Content Include="EGTGame\egt-game\assets\label-thumbnail-jc-NhbPp3Ql.png" />
+    <Content Include="EGTGame\egt-game\assets\logo-3d-tDEe2u0B.png" />
+    <Content Include="EGTGame\egt-game\assets\logo-CZ_xIPAw.mp4" />
+    <Content Include="EGTGame\egt-game\assets\logo-DQuAHcek.png" />
+    <Content Include="EGTGame\egt-game\assets\logo-simple-CylXndtB.png" />
+    <Content Include="EGTGame\egt-game\assets\logo-TvWmtP3w.gif" />
+    <Content Include="EGTGame\egt-game\assets\logo\amusnet.mp4" />
+    <Content Include="EGTGame\egt-game\assets\sounds\dummy.mp3" />
+    <Content Include="EGTGame\egt-game\assets\sounds\lobby_enter_game.mp3" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\commonResources.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\images\bonusSpinPopUp.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\images\coin.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\images\transitionPeriodJackpotPanelsHiRes.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\images\waitingInCascadeGames\loading.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\bonusSpinModeHiRes-001.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\coin %281%29.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\coin.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\gambleResources.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBitmap-scb.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold12-12Bitmap.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold17Bitmap.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold24Bitmap.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold26Bitmap.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold30-15Bitmap.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold30Bitmap-scb.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold35-14Bitmap.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\hiResFonts\ArialBold70-14Bitmap-scb.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\jcCounter.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\cards %281%29.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\cards.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\fireworks %281%29.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\fireworks.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\jackpotCards %281%29.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\jackpotCards.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\jackpotCardsStatic %281%29.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\jackpotCardsStatic.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\podium %281%29.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\resolutionM\podium.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\assets\commonAssets\mobileImages\jackpotRedesign\youWinEN.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\extraWin\extraWin.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\extraWin\fonts\counter-export.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\extraWin\videos\coin.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\freespins\images\EN.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\freespins\images\numbers.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\freespins\resources\hitFrame.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\freespins\resources\splash.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\buyBonus\buttonsFreeSpinsSplash_en.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\buyBonus\buyBonusExternalUI.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\buyBonus\buyBonusSpine.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\buyBonus\counterFreeBuyBonus.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\externalUI\backgrounds.jpg" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\externalUI\idle\idleBase.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\externalUI\idle\idleFS.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\externalUI\leadElement.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\externalUI\mainResources.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\reelImages.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\00.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\01.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\02.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\03.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\04.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\05.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\06.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\07-0.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\07-1.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\08.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\09-0.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\09-1.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\09land.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\10-0.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\10-1.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\10idle.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\anticipation.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\cascade.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\videos\dust.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleAztecForestSlot\assets\457\images\winLines\spineLines.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\extraWin\coin.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\extraWin\confetti_blue.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\extraWin\confetti_red.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\extraWin\counter.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\extraWin\extraWin.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\extraWin\extraWin2.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\extraWin\extraWin3.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\freespins\images\background.jpg" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\freespins\images\EN.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\freespins\resources\splash.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\freespins\resources\splash2.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idle.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idle2.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idle3.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idle4.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idleFS.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idleFS_2.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idleFS_3.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\idleFS_4.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\idle\logoReel.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\buyBonus\buttonsFreeBuyBonus_en.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\buyBonus\buyBonusExternalUI.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\buyBonus\freeBonusPrizeMoney.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\buyBonus\freeBuyBonus.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\externalUI\background.jpg" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\externalUI\backgroundFS.jpg" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\externalUI\leadElement.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\externalUI\mainResources.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\reelImages.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\00.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\01.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\02.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\03.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\04.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\05.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\06.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\07.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\08.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\08_2.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\08_3.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\08_4.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\08_5.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\images\videos\09.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\reels\anticipation\anticipation.png" />
+    <Content Include="EGTGame\egt-game\cdn-cgi\image\formatwebp,quality95\Mobile\games\UpscaleStoichkovSlot\assets\475\spines\winLines.png" />
+    <Content Include="EGTGame\egt-game\favicon.ico" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\button-buybonus-default-enabled-BMrdxPYY.svg" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\button-gambleblack-small-enabled-BAjb7n66.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\button-gamblered-small-enabled-xuna2wzq.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\index-Cw4t26LT copy.js" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\index-Cw4t26LT.js" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\index-CyJ4vtJr.css" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\jackpot-cards-logo-p-C3_NjK_l.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-clubs-l-Cz1uO1eh.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-clubs-p-_QGXb1kJ.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-diamonds-l-CUm0RBIO.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-diamonds-p-Dvk4gj1B.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-hearts-l-pGmFRubw.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-hearts-p-CTLakNeU.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-spades-l-F2OLS3lv.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\panel-spades-p-CuSzQVRt.png" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\side-button-2-BX8OJ8qg.svg" />
+    <Content Include="EGTGame\egt-game\game-ui\game-init.js" />
+    <Content Include="EGTGame\egt-game\game-ui\index.html" />
+    <Content Include="EGTGame\egt-game\game-ui\lib\v5\component-dynamic-list-base-clases-pixi5.min %281%29.js" />
+    <Content Include="EGTGame\egt-game\game-ui\lib\v5\component-dynamic-list-base-clases-pixi5.min.js" />
+    <Content Include="EGTGame\egt-game\game-ui\lib\v5\pixi-spine %281%29.js" />
+    <Content Include="EGTGame\egt-game\game-ui\lib\v5\pixi-spine.js" />
+    <Content Include="EGTGame\egt-game\game-ui\lib\v5\pixi3d %281%29.js" />
+    <Content Include="EGTGame\egt-game\game-ui\lib\v5\pixi3d.js" />
+    <Content Include="EGTGame\egt-game\init %281%29.js" />
+    <Content Include="EGTGame\egt-game\init.js" />
+    <Content Include="EGTGame\egt-game\lib\bottle.min %281%29.js" />
+    <Content Include="EGTGame\egt-game\lib\bottle.min.js" />
+    <Content Include="EGTGame\egt-game\lib\egt-library.min %281%29.js" />
+    <Content Include="EGTGame\egt-game\lib\egt-library.min.js" />
+    <Content Include="EGTGame\egt-game\lib\game-init.js" />
+    <Content Include="EGTGame\egt-game\lib\game-platform.js" />
+    <Content Include="EGTGame\egt-game\lib\IOSFullscreenHandler.js" />
+    <Content Include="EGTGame\egt-game\lib\jquery.min %281%29.js" />
+    <Content Include="EGTGame\egt-game\lib\jquery.min.js" />
+    <Content Include="EGTGame\egt-game\lib\pixi-layers %281%29.js" />
+    <Content Include="EGTGame\egt-game\lib\pixi-layers.js" />
+    <Content Include="EGTGame\egt-game\lib\pixi-spine %281%29.js" />
+    <Content Include="EGTGame\egt-game\lib\pixi-spine.js" />
+    <Content Include="EGTGame\egt-game\lib\pixi.min %281%29.js" />
+    <Content Include="EGTGame\egt-game\lib\pixi.min.js" />
+    <Content Include="EGTGame\egt-game\lib\sentry.min %281%29.js" />
+    <Content Include="EGTGame\egt-game\lib\sentry.min.js" />
+    <Content Include="EGTGame\egt-game\lib\sha1.min.js" />
+    <Content Include="EGTGame\egt-game\main.BiOZlt-W.js" />
+    <Content Include="EGTGame\egt-game\node_modules\%40gsap\react\src\index.js" />
+    <Content Include="EGTGame\egt-game\node_modules\clsx\dist\clsx.mjs" />
+    <Content Include="EGTGame\egt-game\node_modules\game-ui-types\dist\game-ui-types.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\all.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\CSSPlugin.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\Draggable.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\gsap-core.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\index.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\InertiaPlugin.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\MotionPathPlugin.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\utils\matrix.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\utils\paths.js" />
+    <Content Include="EGTGame\egt-game\node_modules\gsap\utils\VelocityTracker.js" />
+    <Content Include="EGTGame\egt-game\node_modules\react-dom\cjs\react-dom.production.min.js" />
+    <Content Include="EGTGame\egt-game\node_modules\react-dom\client.js" />
+    <Content Include="EGTGame\egt-game\node_modules\react-dom\index.js" />
+    <Content Include="EGTGame\egt-game\node_modules\react\cjs\react-jsx-runtime.production.min.js" />
+    <Content Include="EGTGame\egt-game\node_modules\react\cjs\react.production.min.js" />
+    <Content Include="EGTGame\egt-game\node_modules\react\index.js" />
+    <Content Include="EGTGame\egt-game\node_modules\react\jsx-runtime.js" />
+    <Content Include="EGTGame\egt-game\node_modules\scheduler\cjs\scheduler.production.min.js" />
+    <Content Include="EGTGame\egt-game\node_modules\scheduler\index.js" />
+    <Content Include="EGTGame\egt-game\node_modules\zustand\esm\react.mjs" />
+    <Content Include="EGTGame\egt-game\node_modules\zustand\esm\vanilla.mjs" />
+    <Content Include="EGTGame\egt-game\src\assets\bonus-system\icon-cancel.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\bonus-system\icon_InfoLine.png" />
+    <Content Include="EGTGame\egt-game\src\assets\bonus-system\Multi_Bonuses_image.png" />
+    <Content Include="EGTGame\egt-game\src\assets\bonus-system\Single_Bonus_image.png" />
+    <Content Include="EGTGame\egt-game\src\assets\btn-arrowRight-disabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\btn-arrowRight-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\btn-arrowRight-hover.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-betdefault-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-betdefault-red-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-betselected-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-betselected-red-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-collect-small-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-fullscreen-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-fullscreenexit-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-gamble-small-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-gambleblack-small-enabled.png" />
+    <Content Include="EGTGame\egt-game\src\assets\button-gamblered-small-enabled.png" />
+    <Content Include="EGTGame\egt-game\src\assets\button-musicoff-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\button-volumeoff-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\buy-bonus\button-buy-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\buy-bonus\button-buybonus-active-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\buy-bonus\button-buybonus-default-enabled-multi.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\buy-bonus\button-buybonus-default-enabled.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\buy-bonus\toggle-circle.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\close-button.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\background-landscape.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\game-logo-landscape.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\game-logo.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\gameplay-landscape.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\gameplay.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\portraitBackground.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\ultraTight-background-landscape.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\ultraTight-game-logo-landscape.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\ultraTight-game-logo.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\ultraTight-gameplay-landscape.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\ultraTight-gameplay.png" />
+    <Content Include="EGTGame\egt-game\src\assets\demo-preview\ultraTight-portraitBackground.png" />
+    <Content Include="EGTGame\egt-game\src\assets\double-chance.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\home-button.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\clubsPicked.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\diamondsPicked.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\dropdown-jpc.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\heartsPicked.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\jackpot-cards-logo-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\jackpot-cards-logo-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-clubs-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-clubs-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-diamonds-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-diamonds-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-hearts-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-hearts-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-spades-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\panel-spades-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-clubs-full.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-clubs.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-diamonds-full.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-diamonds.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-hearts-full.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-hearts.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-spades-full.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\small-suit-spades.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-cards\spadesPicked.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\dropdown-bronze.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\dropdown-gold.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\dropdown-platinum.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\dropdown-silver.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-bronze-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-bronze-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-gold-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-gold-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-platinum-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-platinum-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-shine-desktop.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-shine-gold-platinum-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-shine-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-shine-silver-bronze-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-silver-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-eq\panel-silver-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-glow.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\grand-hs-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\grand-hs-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\grand-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\grand-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\grand-panel-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\grand-panel-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\grand-stone.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\jackpot-link-logo-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\jackpot-link-logo-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\major-hs-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\major-hs-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\major-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\major-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\major-panel-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\major-panel-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\major-stone.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\mini-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\mini-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\mini-panel-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\mini-panel-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\minor-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\minor-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\minor-panel-l.png" />
+    <Content Include="EGTGame\egt-game\src\assets\jackpot-link\minor-panel-p.png" />
+    <Content Include="EGTGame\egt-game\src\assets\ladybug_1.png" />
+    <Content Include="EGTGame\egt-game\src\assets\menu-button.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\music-button.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\side-button-1.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\side-button-2.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\speed-button-0.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\speed-button-1.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\speed-button-2.svg" />
+    <Content Include="EGTGame\egt-game\src\assets\volume-button.svg" />
+    <Content Include="EGTGame\egt-game\style.css" />
+    <Content Include="EGTGame\egt-game\__vite-browser-external.html" />
+    <Content Include="EGTGame\openGame - Copy.asp" />
+    <Content Include="favicon.ico" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Global.asax" />
+    <Content Include="Content\Site.css" />
+    <Content Include="js\bootstrap.js" />
+    <Content Include="js\bootstrap.min.js" />
+    <Content Include="js\jquery.min.js" />
+    <Content Include="js\owl.carousel.js" />
+    <Content Include="js\wow.min.js" />
+    <Content Include="EGTGame\lastGameHistory.html" />
+    <Content Include="EGTGame\notLoggedInPage.html" />
+    <Content Include="EGTGame\notReady.html" />
+    <Content Include="EGTGame\openGameNew2.asp" />
+    <Content Include="EGTGame\openGameNew.asp" />
+    <Content Include="EGTGame\openGame.asp" />
+    <Content Include="EGTGame\replayGame.html" />
+    <Content Include="EGTGame\replayGameNew.html" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="ImageIcons\EGT\100burninghot.webp" />
+    <Content Include="ImageIcons\EGT\100cats.webp" />
+    <Content Include="ImageIcons\EGT\100dice.webp" />
+    <Content Include="ImageIcons\EGT\100superdice.webp" />
+    <Content Include="ImageIcons\EGT\100superhot.webp" />
+    <Content Include="ImageIcons\EGT\10burningheart.webp" />
+    <Content Include="ImageIcons\EGT\20burninghot.webp" />
+    <Content Include="ImageIcons\EGT\20dazzlinghot.webp" />
+    <Content Include="ImageIcons\EGT\20diamonds.webp" />
+    <Content Include="ImageIcons\EGT\20hotblast.webp" />
+    <Content Include="ImageIcons\EGT\20superdice.webp" />
+    <Content Include="ImageIcons\EGT\2dragons.webp" />
+    <Content Include="ImageIcons\EGT\40burningdice.webp" />
+    <Content Include="ImageIcons\EGT\40burninghot.webp" />
+    <Content Include="ImageIcons\EGT\40burninghot5.webp" />
+    <Content Include="ImageIcons\EGT\40luckyking.webp" />
+    <Content Include="ImageIcons\EGT\40megaclover.webp" />
+    <Content Include="ImageIcons\EGT\40superdice.webp" />
+    <Content Include="ImageIcons\EGT\50horses.webp" />
+    <Content Include="ImageIcons\EGT\5burningheart.webp" />
+    <Content Include="ImageIcons\EGT\5dazzlinghot.webp" />
+    <Content Include="ImageIcons\EGT\5hotdice.webp" />
+    <Content Include="ImageIcons\EGT\ageoftroy.webp" />
+    <Content Include="ImageIcons\EGT\amazingamazonia.webp" />
+    <Content Include="ImageIcons\EGT\aztecglory.webp" />
+    <Content Include="ImageIcons\EGT\blueheart.webp" />
+    <Content Include="ImageIcons\EGT\bookofmagic.webp" />
+    <Content Include="ImageIcons\EGT\burningdice.webp" />
+    <Content Include="ImageIcons\EGT\burninghot.webp" />
+    <Content Include="ImageIcons\EGT\casinomania.webp" />
+    <Content Include="ImageIcons\EGT\coralisland.webp" />
+    <Content Include="ImageIcons\EGT\diceandroll.webp" />
+    <Content Include="ImageIcons\EGT\diceofra.webp" />
+    <Content Include="ImageIcons\EGT\dragonreels.webp" />
+    <Content Include="ImageIcons\EGT\fastmoney.webp" />
+    <Content Include="ImageIcons\EGT\flamingdice.webp" />
+    <Content Include="ImageIcons\EGT\flaminghot.webp" />
+    <Content Include="ImageIcons\EGT\flaminghot6.webp" />
+    <Content Include="ImageIcons\EGT\fortunespells.webp" />
+    <Content Include="ImageIcons\EGT\fruitskingdom.webp" />
+    <Content Include="ImageIcons\EGT\gameofluck.webp" />
+    <Content Include="ImageIcons\EGT\graceofcleopatra.webp" />
+    <Content Include="ImageIcons\EGT\greekfortune.webp" />
+    <Content Include="ImageIcons\EGT\hotdeco.webp" />
+    <Content Include="ImageIcons\EGT\incagoldii.webp" />
+    <Content Include="ImageIcons\EGT\likeadiamond.webp" />
+    <Content Include="ImageIcons\EGT\luckyandwild.webp" />
+    <Content Include="ImageIcons\EGT\luckyhot.webp" />
+    <Content Include="ImageIcons\EGT\magellanplus.webp" />
+    <Content Include="ImageIcons\EGT\majesticforest.webp" />
+    <Content Include="ImageIcons\EGT\morediceandroll.webp" />
+    <Content Include="ImageIcons\EGT\morelikeadiamond.webp" />
+    <Content Include="ImageIcons\EGT\moreluckyandwild.webp" />
+    <Content Include="ImageIcons\EGT\neondice.webp" />
+    <Content Include="ImageIcons\EGT\oilcompanyii.webp" />
+    <Content Include="ImageIcons\EGT\olympusglory.webp" />
+    <Content Include="ImageIcons\EGT\retrostyle.webp" />
+    <Content Include="ImageIcons\EGT\riseofra.webp" />
+    <Content Include="ImageIcons\EGT\rollingdice.webp" />
+    <Content Include="ImageIcons\EGT\royalgardens.webp" />
+    <Content Include="ImageIcons\EGT\royalsecrets.webp" />
+    <Content Include="ImageIcons\EGT\shiningcrown.webp" />
+    <Content Include="ImageIcons\EGT\summerbliss.webp" />
+    <Content Include="ImageIcons\EGT\super20.webp" />
+    <Content Include="ImageIcons\EGT\superhot20.webp" />
+    <Content Include="ImageIcons\EGT\superhot40.webp" />
+    <Content Include="ImageIcons\EGT\supremedice.webp" />
+    <Content Include="ImageIcons\EGT\supremehot.webp" />
+    <Content Include="ImageIcons\EGT\thebigjourney.webp" />
+    <Content Include="ImageIcons\EGT\thegreategypt.webp" />
+    <Content Include="ImageIcons\EGT\thewhitewolf.webp" />
+    <Content Include="ImageIcons\EGT\ultimatehot.webp" />
+    <Content Include="ImageIcons\EGT\versaillesgold.webp" />
+    <Content Include="ImageIcons\EGT\witchescharm.webp" />
+    <Content Include="ImageIcons\EGT\zodiacwheel.webp" />
+    <Content Include="ImageIcons\EGT\diceofmagic.webp" />
+    <Content Include="EGTGame\egt-game\asset-manifest.json" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\index-Cw4t26LT.js.map" />
+    <Content Include="EGTGame\egt-game\game-ui\assets\index-Cw4t26LT.jssourcemap" />
+    <Content Include="EGTGame\egt-game\game-ui\game-init.js.map" />
+    <Content Include="EGTGame\egt-game\game-ui\lib\v5\component-dynamic-list-base-clases-pixi5.min.js.map" />
+    <Content Include="EGTGame\egt-game\lib\egt-library.min.js.map" />
+    <Content Include="EGTGame\egt-game\lib\games.config %281%29.json" />
+    <Content Include="EGTGame\egt-game\lib\games.config.json" />
+    <Content Include="EGTGame\egt-game\third-party-configured-games\3104\config.json" />
+    <Content Include="EGTGame\egt-game\third-party-configured-games\3150\config.json" />
+    <Content Include="EGTGame\egt-game\third-party-configured-games\3400\config.json" />
+    <None Include="Properties\PublishProfiles\IISProfile.pubxml" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\EGT\OpenGame.cshtml" />
+    <Content Include="Views\EGT\ReplayGame.cshtml" />
+    <Content Include="Views\EGT\ReOpenGame.cshtml" />
+    <Content Include="Views\EGT\NotReadyPage.cshtml" />
+    <Content Include="Views\EGT\LastGameHistory.cshtml" />
+    <Content Include="Views\EGT\NotLoggedInPage.cshtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Models\" />
+    <Folder Include="Views\Home\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-theme.min.css.map" />
+    <Content Include="Content\bootstrap-theme.css.map" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{4A0DDDB5-7A95-4FBF-97CC-616D07737A77}" />
+  </ItemGroup>
+  <ItemGroup>
+    <TypeScriptCompile Include="EGTGame\egt-game\src\App.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\ArrowButton\ArrowButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BetButton\BetButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BetSlider\BetSlider.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BetSlider\BetSliderButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BetSlider\config.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusModal\BonusModal.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusModal\BonusModalBody.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusModal\BonusModalFooter.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusModal\BonusModalHeader.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusModal\CloseButtonSVG.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusSystemCommon\BSModalButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusSystemCommon\BSModalTemplate.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusSystemCommon\content\BonusBundleTemplate.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusSystemCommon\content\DeclineTemplate.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusSystemCommon\content\ImageTemplate.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BonusSystemCommon\footer\DeclineButtonsTemplate.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BuyBonus\BuyBonus.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BuyBonus\BuyBonusButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\BuyBonus\BuyBonusModal.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\Compliance\Compliance.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\Compliance\ComplianceLabel.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\Compliance\ComplianceTimer.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\CustomResult\CustomResult.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\DoubleChanceButton\DoubleChanceButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\content\FBBDecline.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\content\FBBMultipleBonuses.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\content\FBBSingleBonus.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\footer\FBBDeclineButtons.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\footer\FBBFooter.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\footer\FBBMainButtons.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\FreeBuyBonusSystem.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeBuyBonus\InPlayNotification.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\content\FSDecline.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\content\FSEndBonus.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\content\FSMultipleBonuses.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\content\FSSingleBonus.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\footer\FSDeclineButtons.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\footer\FSEndButtons.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\footer\FSFooter.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\footer\FSMainButtons.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\FreeSpinsBonusSystem.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\FreeSpinsBonus\RemainingSpinsBanner.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\Game\Game.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\InfoLine\InfoLine.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\common\JackpotOdometer.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\common\JackpotStatistics.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\common\JackpotStatisticsItem.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotCards\config.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotCards\JackpotCardsSection.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotCards\JackpotCardsStatisticsItem.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotCards\JackpotCardsTooltip.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotCards\JackpotMovingSuit.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotEQ\config.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotEQ\JackpotEQSection.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotEQ\JackpotEQStatisticsItem.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotEQ\JackpotEQTooltip.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotEQ\JackpotStatisticsEQ.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotEQ\JackpotStatisticsEQShining.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotLink\config.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotLink\JackpotLinkSection.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotLink\JackpotLinkStatisticsItem.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotLink\mock.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\JackpotSection\JackpotSection.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\Navigation\NavButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\Navigation\Navigation.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\PlayerInfo\PlayerInfo.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\Preview\Preview.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\ScaledWrapper\ScaledWrapper.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\AutoplayButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\BetOptionButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\CollectButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\GambleButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\GambleSuitButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\SideButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\SpeedButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\Buttons\StopButton.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\SpinButtonSection.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\components\SpinButtonSection\SpinButtonSVG.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\configs\gameConfigurations.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\configs\slotConfigA.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\configs\slotConfigB.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\configs\slotConfigC.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\configs\slotConfigD.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\constants\animationTransitionTime.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\constants\betSlider.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\constants\bonusSystem.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\constants\buyBonus.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\EventInterceptor.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\useChangeTabVisibility.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\useCircleProgressAnimation.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\useLongPressAnimation.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\useOpacityToggle.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\usePerformanceMetrics.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\usePointerOver.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\useScaleToFit.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\hooks\useShrinkTextToFit.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\Main.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\main.tsx" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stage\Aspect.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stage\NonSlotStageOptions.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stage\Stage.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\betSliderStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\buyBonusStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\componentStatesStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\configurationStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\customResultStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\freeBuyBonusStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\freeSpinsBonusesStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\freespinsStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\infoLineStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\jackpotStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\navigationStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\playerInfoStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\slices\atlasSlice.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\slices\bonusesSlice.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\stores\spinButtonSectionStore.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\utils\buildAtlasImageStyles.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\utils\buildGradientBorderStyle.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\utils\buildGradientStyle.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\utils\getFBBDetails.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\utils\misc.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\utils\money.ts" />
+    <TypeScriptCompile Include="EGTGame\egt-game\src\utils\Slot.tsx" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>56180</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:56180/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

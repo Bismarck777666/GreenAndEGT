@@ -1,0 +1,440 @@
+
+07.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+frame_circle
+  rotate: false
+  xy: 2, 1684
+  size: 316, 318
+  orig: 356, 336
+  offset: 20, 12
+  index: -1
+inside
+  rotate: false
+  xy: 2, 1422
+  size: 265, 260
+  orig: 356, 336
+  offset: 43, 48
+  index: -1
+shield_glow/shield_glow_000
+  rotate: false
+  xy: 269, 1425
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+shield_glow/shield_glow_059
+  rotate: false
+  xy: 269, 1425
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+shield_glow/shield_glow_001
+  rotate: false
+  xy: 1231, 885
+  size: 158, 166
+  orig: 1280, 1280
+  offset: 559, 567
+  index: -1
+shield_glow/shield_glow_002
+  rotate: false
+  xy: 1204, 622
+  size: 159, 166
+  orig: 1280, 1280
+  offset: 560, 566
+  index: -1
+shield_glow/shield_glow_003
+  rotate: false
+  xy: 1257, 453
+  size: 153, 167
+  orig: 1280, 1280
+  offset: 562, 564
+  index: -1
+shield_glow/shield_glow_004
+  rotate: false
+  xy: 1233, 1438
+  size: 163, 174
+  orig: 1280, 1280
+  offset: 567, 563
+  index: -1
+shield_glow/shield_glow_005
+  rotate: false
+  xy: 1215, 1244
+  size: 177, 184
+  orig: 1280, 1280
+  offset: 555, 562
+  index: -1
+shield_glow/shield_glow_006
+  rotate: false
+  xy: 1036, 1607
+  size: 193, 190
+  orig: 1280, 1280
+  offset: 545, 562
+  index: -1
+shield_glow/shield_glow_007
+  rotate: false
+  xy: 837, 1581
+  size: 197, 192
+  orig: 1280, 1280
+  offset: 543, 561
+  index: -1
+shield_glow/shield_glow_008
+  rotate: false
+  xy: 1079, 1812
+  size: 193, 190
+  orig: 1280, 1280
+  offset: 543, 560
+  index: -1
+shield_glow/shield_glow_009
+  rotate: false
+  xy: 1274, 1818
+  size: 183, 184
+  orig: 1280, 1280
+  offset: 548, 560
+  index: -1
+shield_glow/shield_glow_010
+  rotate: false
+  xy: 1048, 790
+  size: 181, 180
+  orig: 1280, 1280
+  offset: 552, 559
+  index: -1
+shield_glow/shield_glow_011
+  rotate: false
+  xy: 1037, 1430
+  size: 194, 175
+  orig: 1280, 1280
+  offset: 546, 561
+  index: -1
+shield_glow/shield_glow_012
+  rotate: false
+  xy: 829, 1330
+  size: 206, 202
+  orig: 1280, 1280
+  offset: 540, 537
+  index: -1
+shield_glow/shield_glow_013
+  rotate: false
+  xy: 1038, 298
+  size: 217, 203
+  orig: 1280, 1280
+  offset: 536, 536
+  index: -1
+shield_glow/shield_glow_014
+  rotate: false
+  xy: 807, 289
+  size: 229, 212
+  orig: 1280, 1280
+  offset: 531, 535
+  index: -1
+shield_glow/shield_glow_015
+  rotate: false
+  xy: 807, 503
+  size: 239, 215
+  orig: 1280, 1280
+  offset: 527, 531
+  index: -1
+shield_glow/shield_glow_016
+  rotate: false
+  xy: 780, 45
+  size: 247, 211
+  orig: 1280, 1280
+  offset: 523, 536
+  index: -1
+shield_glow/shield_glow_017
+  rotate: false
+  xy: 281, 30
+  size: 249, 217
+  orig: 1280, 1280
+  offset: 523, 532
+  index: -1
+shield_glow/shield_glow_018
+  rotate: false
+  xy: 579, 1313
+  size: 248, 219
+  orig: 1280, 1280
+  offset: 524, 530
+  index: -1
+shield_glow/shield_glow_019
+  rotate: false
+  xy: 532, 28
+  size: 246, 219
+  orig: 1280, 1280
+  offset: 526, 529
+  index: -1
+shield_glow/shield_glow_020
+  rotate: false
+  xy: 567, 965
+  size: 251, 229
+  orig: 1280, 1280
+  offset: 522, 527
+  index: -1
+shield_glow/shield_glow_021
+  rotate: false
+  xy: 549, 479
+  size: 256, 232
+  orig: 1280, 1280
+  offset: 521, 524
+  index: -1
+shield_glow/shield_glow_022
+  rotate: false
+  xy: 284, 484
+  size: 263, 227
+  orig: 1280, 1280
+  offset: 519, 527
+  index: -1
+shield_glow/shield_glow_023
+  rotate: false
+  xy: 279, 249
+  size: 280, 228
+  orig: 1280, 1280
+  offset: 519, 527
+  index: -1
+shield_glow/shield_glow_024
+  rotate: false
+  xy: 2, 713
+  size: 285, 232
+  orig: 1280, 1280
+  offset: 516, 519
+  index: -1
+shield_glow/shield_glow_025
+  rotate: false
+  xy: 282, 952
+  size: 283, 233
+  orig: 1280, 1280
+  offset: 514, 516
+  index: -1
+shield_glow/shield_glow_026
+  rotate: false
+  xy: 610, 1775
+  size: 284, 227
+  orig: 1280, 1280
+  offset: 509, 515
+  index: -1
+shield_glow/shield_glow_027
+  rotate: false
+  xy: 320, 1772
+  size: 288, 230
+  orig: 1280, 1280
+  offset: 505, 514
+  index: -1
+shield_glow/shield_glow_028
+  rotate: false
+  xy: 2, 1187
+  size: 290, 233
+  orig: 1280, 1280
+  offset: 502, 511
+  index: -1
+shield_glow/shield_glow_029
+  rotate: false
+  xy: 269, 1447
+  size: 287, 235
+  orig: 1280, 1280
+  offset: 500, 510
+  index: -1
+shield_glow/shield_glow_030
+  rotate: false
+  xy: 294, 1196
+  size: 283, 232
+  orig: 1280, 1280
+  offset: 499, 510
+  index: -1
+shield_glow/shield_glow_031
+  rotate: false
+  xy: 2, 479
+  size: 280, 232
+  orig: 1280, 1280
+  offset: 499, 509
+  index: -1
+shield_glow/shield_glow_032
+  rotate: false
+  xy: 2, 5
+  size: 277, 234
+  orig: 1280, 1280
+  offset: 499, 508
+  index: -1
+shield_glow/shield_glow_033
+  rotate: false
+  xy: 558, 1534
+  size: 277, 236
+  orig: 1280, 1280
+  offset: 498, 509
+  index: -1
+shield_glow/shield_glow_034
+  rotate: false
+  xy: 2, 947
+  size: 278, 238
+  orig: 1280, 1280
+  offset: 496, 510
+  index: -1
+shield_glow/shield_glow_035
+  rotate: false
+  xy: 2, 241
+  size: 275, 236
+  orig: 1280, 1280
+  offset: 494, 511
+  index: -1
+shield_glow/shield_glow_036
+  rotate: false
+  xy: 289, 713
+  size: 266, 237
+  orig: 1280, 1280
+  offset: 497, 513
+  index: -1
+shield_glow/shield_glow_037
+  rotate: false
+  xy: 557, 720
+  size: 257, 230
+  orig: 1280, 1280
+  offset: 500, 516
+  index: -1
+shield_glow/shield_glow_038
+  rotate: false
+  xy: 561, 258
+  size: 244, 219
+  orig: 1280, 1280
+  offset: 507, 520
+  index: -1
+shield_glow/shield_glow_039
+  rotate: false
+  xy: 816, 746
+  size: 230, 217
+  orig: 1280, 1280
+  offset: 516, 524
+  index: -1
+shield_glow/shield_glow_040
+  rotate: false
+  xy: 1029, 72
+  size: 223, 215
+  orig: 1280, 1280
+  offset: 519, 526
+  index: -1
+shield_glow/shield_glow_041
+  rotate: false
+  xy: 1254, 83
+  size: 213, 213
+  orig: 1280, 1280
+  offset: 524, 529
+  index: -1
+shield_glow/shield_glow_042
+  rotate: false
+  xy: 820, 1100
+  size: 200, 211
+  orig: 1280, 1280
+  offset: 532, 530
+  index: -1
+shield_glow/shield_glow_043
+  rotate: false
+  xy: 1022, 1118
+  size: 191, 210
+  orig: 1280, 1280
+  offset: 535, 531
+  index: -1
+shield_glow/shield_glow_044
+  rotate: false
+  xy: 896, 1799
+  size: 181, 203
+  orig: 1280, 1280
+  offset: 540, 538
+  index: -1
+shield_glow/shield_glow_045
+  rotate: false
+  xy: 1231, 1614
+  size: 172, 196
+  orig: 1280, 1280
+  offset: 546, 544
+  index: -1
+shield_glow/shield_glow_046
+  rotate: false
+  xy: 1225, 1053
+  size: 164, 189
+  orig: 1280, 1280
+  offset: 551, 549
+  index: -1
+shield_glow/shield_glow_047
+  rotate: false
+  xy: 1048, 605
+  size: 154, 183
+  orig: 1280, 1280
+  offset: 556, 553
+  index: -1
+shield_glow/shield_glow_048
+  rotate: false
+  xy: 1365, 707
+  size: 143, 176
+  orig: 1280, 1280
+  offset: 563, 556
+  index: -1
+shield_glow/shield_glow_049
+  rotate: false
+  xy: 1412, 539
+  size: 138, 166
+  orig: 1280, 1280
+  offset: 566, 560
+  index: -1
+shield_glow/shield_glow_050
+  rotate: false
+  xy: 1469, 145
+  size: 133, 157
+  orig: 1280, 1280
+  offset: 568, 561
+  index: -1
+shield_glow/shield_glow_051
+  rotate: false
+  xy: 1257, 302
+  size: 133, 149
+  orig: 1280, 1280
+  offset: 566, 561
+  index: -1
+shield_glow/shield_glow_052
+  rotate: false
+  xy: 1392, 304
+  size: 130, 147
+  orig: 1280, 1280
+  offset: 568, 562
+  index: -1
+shield_glow/shield_glow_053
+  rotate: false
+  xy: 1092, 972
+  size: 131, 144
+  orig: 1280, 1280
+  offset: 569, 565
+  index: -1
+shield_glow/shield_glow_054
+  rotate: false
+  xy: 1469, 2
+  size: 130, 141
+  orig: 1280, 1280
+  offset: 571, 569
+  index: -1
+shield_glow/shield_glow_055
+  rotate: false
+  xy: 820, 966
+  size: 132, 132
+  orig: 1280, 1280
+  offset: 570, 578
+  index: -1
+shield_glow/shield_glow_056
+  rotate: false
+  xy: 954, 972
+  size: 136, 126
+  orig: 1280, 1280
+  offset: 568, 582
+  index: -1
+shield_glow/shield_glow_057
+  rotate: false
+  xy: 269, 1428
+  size: 17, 17
+  orig: 1280, 1280
+  offset: 622, 643
+  index: -1
+shield_glow/shield_glow_058
+  rotate: false
+  xy: 288, 1430
+  size: 16, 15
+  orig: 1280, 1280
+  offset: 623, 644
+  index: -1

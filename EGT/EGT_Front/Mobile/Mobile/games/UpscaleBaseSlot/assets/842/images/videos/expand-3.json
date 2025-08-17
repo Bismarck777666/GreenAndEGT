@@ -1,0 +1,45 @@
+{"frames": {
+
+"expand_008.png":
+{
+	"frame": {"x":661,"y":1,"w":218,"h":617},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":24,"w":218,"h":617},
+	"sourceSize": {"w":218,"h":654}
+},
+"expand_012.png":
+{
+	"frame": {"x":1,"y":1,"w":218,"h":650},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":218,"h":650},
+	"sourceSize": {"w":218,"h":654}
+},
+"expand_015.png":
+{
+	"frame": {"x":221,"y":1,"w":218,"h":650},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":218,"h":650},
+	"sourceSize": {"w":218,"h":654}
+},
+"expand_018.png":
+{
+	"frame": {"x":441,"y":1,"w":218,"h":648},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":218,"h":648},
+	"sourceSize": {"w":218,"h":654}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "expand-3.png",
+	"format": "RGBA8888",
+	"size": {"w":880,"h":652},
+	"scale": "1",
+	"related_multi_packs": [ "expand-0.json", "expand-1.json", "expand-2.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:efa63d217a1da9dc704fad7e8ad3f4eb:264e6fba7a299ed24985524ece5eacc4:6fa043cc65d0a1e63266cc1d5c6d5f9b$"
+}
+}

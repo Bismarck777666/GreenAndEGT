@@ -1,0 +1,228 @@
+01.png
+	size: 2048, 2048
+	filter: Linear, Linear
+compress/effect prerender/effect_005
+	bounds: 1806, 227, 248, 240
+	offsets: 24, 37, 320, 320
+	rotate: 90
+compress/effect prerender/effect_008
+	bounds: 1071, 465, 253, 251
+	offsets: 26, 32, 320, 320
+	rotate: 90
+compress/effect prerender/effect_009
+	bounds: 1582, 477, 253, 253
+	offsets: 28, 31, 320, 320
+compress/effect prerender/effect_010
+	bounds: 818, 980, 255, 256
+	offsets: 28, 29, 320, 320
+compress/effect prerender/effect_011
+	bounds: 1324, 468, 256, 257
+	offsets: 28, 29, 320, 320
+compress/effect prerender/effect_012
+	bounds: 1349, 1246, 255, 258
+	offsets: 29, 28, 320, 320
+compress/effect prerender/effect_013
+	bounds: 540, 160, 254, 258
+	offsets: 31, 28, 320, 320
+	rotate: 90
+compress/effect prerender/effect_014
+	bounds: 1324, 727, 250, 259
+	offsets: 34, 28, 320, 320
+compress/effect prerender/effect_015
+	bounds: 821, 1238, 252, 260
+	offsets: 34, 27, 320, 320
+compress/effect prerender/effect_016
+	bounds: 277, 163, 251, 261
+	offsets: 34, 27, 320, 320
+	rotate: 90
+compress/effect prerender/effect_017
+	bounds: 1055, 201, 251, 262
+	offsets: 34, 26, 320, 320
+compress/effect prerender/effect_018
+	bounds: 800, 201, 253, 262
+	offsets: 33, 26, 320, 320
+compress/effect prerender/effect_019
+	bounds: 1612, 991, 253, 264
+	offsets: 33, 25, 320, 320
+	rotate: 90
+compress/effect prerender/effect_020
+	bounds: 805, 465, 253, 264
+	offsets: 33, 25, 320, 320
+	rotate: 90
+compress/effect prerender/effect_021
+	bounds: 1345, 989, 255, 265
+	offsets: 32, 24, 320, 320
+	rotate: 90
+compress/effect prerender/effect_022
+	bounds: 1348, 1506, 255, 266
+	offsets: 33, 24, 320, 320
+compress/effect prerender/effect_023
+	bounds: 277, 689, 256, 267
+	offsets: 32, 24, 320, 320
+	rotate: 90
+compress/effect prerender/effect_024
+	bounds: 1075, 988, 256, 268
+	offsets: 32, 23, 320, 320
+	rotate: 90
+compress/effect prerender/effect_025
+	bounds: 547, 980, 256, 269
+	offsets: 32, 23, 320, 320
+	rotate: 90
+compress/effect prerender/effect_026
+	bounds: 546, 709, 257, 269
+	offsets: 31, 23, 320, 320
+compress/effect prerender/effect_027
+	bounds: 816, 1500, 257, 271
+	offsets: 32, 22, 320, 320
+compress/effect prerender/effect_028
+	bounds: 540, 416, 258, 271
+	offsets: 31, 22, 320, 320
+compress/effect prerender/effect_029
+	bounds: 1075, 1246, 258, 272
+	offsets: 31, 22, 320, 320
+	rotate: 90
+compress/effect prerender/effect_030
+	bounds: 548, 1238, 260, 271
+	offsets: 29, 22, 320, 320
+	rotate: 90
+compress/effect prerender/effect_031
+	bounds: 277, 416, 261, 271
+	offsets: 28, 22, 320, 320
+compress/effect prerender/effect_032
+	bounds: 1605, 1511, 263, 272
+	offsets: 26, 22, 320, 320
+	rotate: 90
+compress/effect prerender/effect_033
+	bounds: 548, 1500, 266, 271
+	offsets: 23, 23, 320, 320
+compress/effect prerender/effect_034
+	bounds: 277, 1222, 268, 272
+	offsets: 20, 23, 320, 320
+compress/effect prerender/effect_035
+	bounds: 2, 98, 272, 273
+	offsets: 17, 23, 320, 320
+compress/effect prerender/effect_036
+	bounds: 2, 373, 275, 273
+	offsets: 14, 23, 320, 320
+	rotate: 90
+compress/effect prerender/effect_037
+	bounds: 1124, 1774, 276, 272
+	offsets: 11, 24, 320, 320
+compress/effect prerender/effect_038
+	bounds: 564, 1773, 278, 273
+	offsets: 10, 24, 320, 320
+compress/effect prerender/effect_039
+	bounds: 2, 1772, 279, 274
+	offsets: 9, 24, 320, 320
+compress/effect prerender/effect_040
+	bounds: 2, 929, 278, 273
+	offsets: 9, 25, 320, 320
+	rotate: 90
+compress/effect prerender/effect_041
+	bounds: 283, 1773, 279, 273
+	offsets: 8, 25, 320, 320
+compress/effect prerender/effect_042
+	bounds: 2, 1490, 280, 273
+	offsets: 7, 26, 320, 320
+	rotate: 90
+compress/effect prerender/effect_043
+	bounds: 2, 1209, 279, 273
+	offsets: 7, 26, 320, 320
+	rotate: 90
+compress/effect prerender/effect_044
+	bounds: 844, 1774, 278, 272
+	offsets: 8, 27, 320, 320
+compress/effect prerender/effect_045
+	bounds: 2, 650, 277, 272
+	offsets: 8, 27, 320, 320
+	rotate: 90
+compress/effect prerender/effect_046
+	bounds: 1402, 1776, 277, 270
+	offsets: 8, 28, 320, 320
+compress/effect prerender/effect_047
+	bounds: 1681, 1776, 275, 270
+	offsets: 9, 28, 320, 320
+compress/effect prerender/effect_048
+	bounds: 277, 1496, 274, 269
+	offsets: 10, 28, 320, 320
+	rotate: 90
+compress/effect prerender/effect_049
+	bounds: 277, 947, 273, 267
+	offsets: 11, 29, 320, 320
+	rotate: 90
+compress/effect prerender/effect_050
+	bounds: 1075, 1506, 271, 266
+	offsets: 12, 29, 320, 320
+compress/effect prerender/effect_051
+	bounds: 1606, 1246, 269, 263
+	offsets: 12, 31, 320, 320
+compress/effect prerender/effect_052
+	bounds: 805, 720, 266, 258
+	offsets: 13, 32, 320, 320
+compress/effect prerender/effect_053
+	bounds: 1308, 202, 261, 253
+	offsets: 15, 34, 320, 320
+	rotate: 90
+compress/effect prerender/effect_054
+	bounds: 1073, 720, 258, 249
+	offsets: 16, 35, 320, 320
+	rotate: 90
+compress/effect prerender/effect_055
+	bounds: 1576, 732, 255, 244
+	offsets: 17, 37, 320, 320
+	rotate: 90
+compress/effect prerender/effect_056
+	bounds: 1563, 215, 251, 241
+	offsets: 18, 39, 320, 320
+	rotate: 90
+
+01_2.png
+	size: 1024, 1024
+	filter: Linear, Linear
+compress/effect prerender/effect_000
+	bounds: 234, 19, 245, 226
+	offsets: 22, 49, 320, 320
+	rotate: 90
+compress/effect prerender/effect_001
+	bounds: 254, 532, 245, 227
+	offsets: 22, 48, 320, 320
+compress/effect prerender/effect_002
+	bounds: 253, 302, 245, 228
+	offsets: 23, 47, 320, 320
+compress/effect prerender/effect_003
+	bounds: 505, 765, 245, 233
+	offsets: 23, 42, 320, 320
+compress/effect prerender/effect_004
+	bounds: 2, 266, 246, 237
+	offsets: 23, 39, 320, 320
+compress/effect prerender/effect_006
+	bounds: 2, 505, 249, 244
+	offsets: 25, 35, 320, 320
+compress/effect prerender/effect_007
+	bounds: 2, 751, 250, 247
+	offsets: 26, 34, 320, 320
+compress/effect prerender/effect_057
+	bounds: 254, 761, 249, 237
+	offsets: 19, 42, 320, 320
+compress/effect prerender/effect_058
+	bounds: 2, 16, 248, 230
+	offsets: 20, 47, 320, 320
+	rotate: 90
+compress/effect prerender/effect_059
+	bounds: 752, 770, 246, 228
+	offsets: 21, 48, 320, 320
+
+01_3.png
+	size: 1024, 1024
+	filter: Linear, Linear
+uncompress/LEAVES SHADOW
+	bounds: 311, 568, 188, 206
+uncompress/LOWER_LEAF
+	bounds: 2, 2, 168, 168
+uncompress/ORANGE_BODY
+	bounds: 2, 444, 307, 330
+uncompress/UPPER_LEAF
+	bounds: 501, 679, 237, 95
+uncompress/light_00
+	bounds: 2, 172, 304, 270
+	offsets: 18, 17, 338, 357

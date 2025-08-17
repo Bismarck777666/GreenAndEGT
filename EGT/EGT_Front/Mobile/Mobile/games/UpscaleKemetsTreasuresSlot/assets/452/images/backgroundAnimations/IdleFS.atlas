@@ -1,0 +1,211 @@
+IdleFS.png
+size:2048,2048
+filter:Linear,Linear
+BLICK
+bounds:4,1737,328,307
+offsets:9,239,1280,720
+columns 02/FRAME_000
+bounds:666,1768,160,235
+offsets:0,0,172,253
+columns 02/FRAME_001
+bounds:216,1498,160,235
+offsets:0,0,172,253
+columns 02/FRAME_002
+bounds:216,1259,160,235
+offsets:0,0,172,253
+columns 02/FRAME_003
+bounds:51,1498,161,235
+offsets:0,0,172,253
+columns 02/FRAME_004
+bounds:336,1768,161,235
+offsets:0,0,172,253
+columns 02/FRAME_005
+bounds:710,1529,160,235
+offsets:0,0,172,253
+columns 02/FRAME_006
+bounds:710,1290,160,235
+offsets:0,0,172,253
+columns 02/FRAME_007
+bounds:1204,1570,160,235
+offsets:0,0,172,253
+columns 02/FRAME_008
+bounds:1204,1331,160,235
+offsets:0,0,172,253
+columns 02/FRAME_009
+bounds:1368,1570,160,235
+offsets:0,0,172,253
+columns 02/FRAME_010
+bounds:1368,1331,160,235
+offsets:0,0,172,253
+columns 02/FRAME_011
+bounds:1532,1570,160,235
+offsets:0,0,172,253
+columns 02/FRAME_012
+bounds:51,1259,161,235
+offsets:0,0,172,253
+columns 02/FRAME_013
+bounds:501,1768,161,235
+offsets:0,0,172,253
+columns 02/FRAME_014
+bounds:830,1809,161,235
+offsets:0,0,172,253
+columns 02/FRAME_015
+bounds:995,1809,161,235
+offsets:0,0,172,253
+columns 02/FRAME_016
+bounds:1160,1809,161,235
+offsets:0,0,172,253
+columns 02/FRAME_017
+bounds:1325,1809,161,235
+offsets:0,0,172,253
+columns 02/FRAME_018
+bounds:1490,1809,161,235
+offsets:0,0,172,253
+columns 02/FRAME_019
+bounds:1655,1809,161,235
+offsets:0,0,172,253
+columns 02/FRAME_020
+bounds:380,1529,161,235
+offsets:0,0,172,253
+columns 02/FRAME_021
+bounds:1532,1331,160,235
+offsets:0,0,172,253
+columns 02/FRAME_022
+bounds:4,1013,160,235
+offsets:0,0,172,253
+columns 02/FRAME_023
+bounds:380,1290,161,235
+offsets:0,0,172,253
+columns 02/FRAME_024
+bounds:545,1529,161,235
+offsets:0,0,172,253
+columns 02/FRAME_025
+bounds:545,1290,161,235
+offsets:0,0,172,253
+columns 02/FRAME_026
+bounds:874,1570,161,235
+offsets:0,0,172,253
+columns 02/FRAME_027
+bounds:874,1331,161,235
+offsets:0,0,172,253
+columns 02/FRAME_028
+bounds:1039,1570,161,235
+offsets:0,0,172,253
+columns 02/FRAME_029
+bounds:1039,1331,161,235
+offsets:0,0,172,253
+columns 03/portrait columns_000
+bounds:168,1029,129,226
+offsets:0,15,172,253
+columns 03/portrait columns_001
+bounds:434,928,128,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_002
+bounds:1104,1198,129,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_003
+bounds:1333,1198,129,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_004
+bounds:663,928,128,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_005
+bounds:833,1065,129,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_006
+bounds:1062,1065,129,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_007
+bounds:301,1029,129,226
+offsets:0,15,172,253
+columns 03/portrait columns_008
+bounds:434,1060,129,226
+offsets:0,15,172,253
+columns 03/portrait columns_009
+bounds:4,319,128,228
+offsets:0,14,172,253
+columns 03/portrait columns_010
+bounds:4,88,129,227
+offsets:0,15,172,253
+columns 03/portrait columns_011
+bounds:4,551,130,227
+offsets:0,15,172,253
+columns 03/portrait columns_012
+bounds:4,782,131,227
+offsets:0,14,172,253
+columns 03/portrait columns_013
+bounds:567,1060,129,226
+offsets:0,15,172,253
+columns 03/portrait columns_014
+bounds:892,933,128,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_015
+bounds:1291,1065,129,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_016
+bounds:1562,1198,129,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_017
+bounds:139,785,127,224
+offsets:0,15,172,253
+columns 03/portrait columns_018
+bounds:1350,932,129,224
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_019
+bounds:403,796,128,224
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_020
+bounds:1578,932,129,224
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_021
+bounds:270,801,129,224
+offsets:0,15,172,253
+columns 03/portrait columns_022
+bounds:631,795,129,224
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_023
+bounds:1696,1552,129,224
+offsets:0,15,172,253
+columns 03/portrait columns_024
+bounds:1820,1914,130,224
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_025
+bounds:1820,1780,130,224
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_026
+bounds:1121,933,128,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_027
+bounds:1520,1065,129,225
+offsets:0,15,172,253
+rotate:90
+columns 03/portrait columns_028
+bounds:700,1060,129,226
+offsets:0,15,172,253
+columns 03/portrait columns_029
+bounds:874,1198,129,226
+offsets:0,15,172,253
+rotate:90
+ornaments
+bounds:4,1252,43,481
+offsets:35,29,102,546
+ornaments2
+bounds:336,2007,37,452
+offsets:14,35,67,511
+rotate:90

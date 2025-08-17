@@ -1,0 +1,50 @@
+{
+    "children": [
+        {
+            "type": "image",
+            "x": 1,
+            "y": 1,
+            "width": 549,
+            "height": 333,
+            "name": "intro",
+            "picID": "intro.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "intro"
+        },
+        {
+            "type": "image",
+            "x": 552,
+            "y": 1,
+            "width": 424,
+            "height": 333,
+            "name": "retrigger",
+            "picID": "retrigger.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "retrigger"
+        },
+        {
+            "type": "image",
+            "x": 1,
+            "y": 336,
+            "width": 147,
+            "height": 41,
+            "name": "start",
+            "picID": "start.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "start"
+        }
+    ],
+    "resources": [
+        "splash-en.json"
+    ],
+    "fontNames": [],
+    "videos": [],
+    "bitmapFonts": [],
+    "fontStyles": []
+}

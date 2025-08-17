@@ -1,0 +1,28 @@
+{"frames": {
+
+"bonus_text.png":
+{
+	"frame": {"x":1,"y":169,"w":566,"h":349},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":675,"y":414,"w":566,"h":349},
+	"sourceSize": {"w":1920,"h":1080}
+},
+"freeBuyBonusTitle.png":
+{
+	"frame": {"x":1,"y":1,"w":678,"h":166},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":678,"h":166},
+	"sourceSize": {"w":678,"h":166}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "buttonsFreeSpinsSplash_en.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:0d3ea09f083a4b4d62f408ea042f436d:c1db85c3ed6aa04cd5f141f11e381b7c:61465d231797d7621767de56229fcd2b$"
+}
+}

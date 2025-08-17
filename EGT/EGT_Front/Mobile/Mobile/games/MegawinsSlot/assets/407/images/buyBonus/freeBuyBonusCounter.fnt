@@ -1,0 +1,25 @@
+<font>
+	<info face="freeBuyBonusCounter" size="145" />
+	<common lineHeight="145" scaleW="512" scaleH="256" pages="1" />
+	<pages>
+		<page id="0" file="freeBuyBonusCounter.png" />
+	</pages>
+	<chars count="14">
+		<char id="48" x="333" y="96" width="82" height="96" xoffset="0" yoffset="52" xadvance="73" /><!-- 0 -->
+		<char id="49" x="84" y="0" width="83" height="95" xoffset="0" yoffset="50" xadvance="74" /><!-- 1 -->
+		<char id="50" x="333" y="0" width="82" height="95" xoffset="0" yoffset="50" xadvance="73" /><!-- 2 -->
+		<char id="51" x="250" y="97" width="82" height="99" xoffset="0" yoffset="48" xadvance="73" /><!-- 3 -->
+		<char id="52" x="250" y="0" width="82" height="96" xoffset="0" yoffset="50" xadvance="73" /><!-- 4 -->
+		<char id="53" x="416" y="0" width="82" height="96" xoffset="0" yoffset="49" xadvance="73" /><!-- 5 -->
+		<char id="54" x="0" y="0" width="83" height="96" xoffset="0" yoffset="49" xadvance="74" /><!-- 6 -->
+		<char id="55" x="84" y="96" width="82" height="96" xoffset="0" yoffset="49" xadvance="73" /><!-- 7 -->
+		<char id="56" x="0" y="97" width="83" height="95" xoffset="0" yoffset="50" xadvance="74" /><!-- 8 -->
+		<char id="57" x="167" y="96" width="82" height="95" xoffset="0" yoffset="50" xadvance="73" /><!-- 9 -->
+		<char id="46" x="0" y="193" width="82" height="43" xoffset="0" yoffset="85" xadvance="73" /><!-- . -->
+		<char id="44" x="83" y="193" width="82" height="55" xoffset="0" yoffset="85" xadvance="73" /><!-- , -->
+		<char id="32" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="30" /><!--   -->
+		<char id="9" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="240" /><!-- 	 -->
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

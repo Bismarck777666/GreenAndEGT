@@ -1,0 +1,48 @@
+{
+    "frames": {
+        "buttonClicked.png": {
+            "frame": { "x": 1, "y": 260, "w": 212, "h": 111 },
+            "rotated": true,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 534, "y": 459, "w": 212, "h": 111 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "buttonHover.png": {
+            "frame": { "x": 114, "y": 260, "w": 212, "h": 111 },
+            "rotated": true,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 534, "y": 459, "w": 212, "h": 111 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "buttonIdle.png": {
+            "frame": { "x": 227, "y": 260, "w": 212, "h": 111 },
+            "rotated": true,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 534, "y": 459, "w": 212, "h": 111 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "numberSpins.png": {
+            "frame": { "x": 340, "y": 260, "w": 57, "h": 66 },
+            "rotated": true,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 504, "y": 292, "w": 57, "h": 66 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "text.png": {
+            "frame": { "x": 1, "y": 1, "w": 488, "h": 257 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 397, "y": 176, "w": 488, "h": 257 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "buttonsFreeSpinsSplash_en.png",
+        "format": "RGBA8888",
+        "size": { "w": 512, "h": 512 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:70eac27810c78194c4ec8fd5940882d2:a09b15b79e12175ef1e1676a1670f96a:2fae794cf75981e1fc8bc4b0fc876a7a$"
+    }
+}

@@ -1,0 +1,76 @@
+{"frames": {
+
+"blue_streak.png":
+{
+	"frame": {"x":1,"y":1,"w":32,"h":587},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":587},
+	"sourceSize": {"w":32,"h":587}
+},
+"gameName.png":
+{
+	"frame": {"x":275,"y":1,"w":351,"h":59},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":351,"h":59},
+	"sourceSize": {"w":351,"h":59}
+},
+"gameName_Portrait.png":
+{
+	"frame": {"x":1104,"y":1,"w":494,"h":84},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":494,"h":84},
+	"sourceSize": {"w":494,"h":84}
+},
+"linesIndicator.png":
+{
+	"frame": {"x":627,"y":622,"w":1267,"h":534},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1267,"h":534},
+	"sourceSize": {"w":1267,"h":534}
+},
+"purple_streak.png":
+{
+	"frame": {"x":35,"y":1,"w":32,"h":587},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":587},
+	"sourceSize": {"w":32,"h":587}
+},
+"reel_mask.png":
+{
+	"frame": {"x":69,"y":1,"w":204,"h":619},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":204,"h":619},
+	"sourceSize": {"w":204,"h":619}
+},
+"reelBackground.png":
+{
+	"frame": {"x":1,"y":622,"w":624,"h":580},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":624,"h":580},
+	"sourceSize": {"w":624,"h":580}
+},
+"reelBackground_Portrait.png":
+{
+	"frame": {"x":628,"y":1,"w":474,"h":433},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":474,"h":433},
+	"sourceSize": {"w":474,"h":433}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "mainResources.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:924c08ea5a17a6447d19378ad030db60:a14daa97365b6ce58e089c32e5b2393f:7d5d1343b619bb663b2898c3a4911c1c$"
+}
+}

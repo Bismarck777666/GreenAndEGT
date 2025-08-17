@@ -1,0 +1,219 @@
+{
+"skeleton": {
+	"hash": "Ja7104+sMJw",
+	"spine": "4.1-from-4.2.39",
+	"x": -720,
+	"y": -720,
+	"width": 1440,
+	"height": 1440,
+	"images": "M:/Shared drives/Game Design - Kraken 2023 (Internal)/Kemet's Treasures/13_Logo/spine/",
+	"audio": "M:/Shared drives/Game Design - Kraken 2023 (Internal)/Kemet's Treasures/13_Logo/spine"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "main", "parent": "root" }
+],
+"slots": [
+	{ "name": "Kemet_Treasures_810_landscape", "bone": "root" },
+	{ "name": "Kemet_Treasures_810_portrait", "bone": "root" },
+	{ "name": "images-logo_idle_000", "bone": "main", "attachment": "images/logo_idle_044", "blend": "screen" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images-logo_idle_000": {
+				"images/logo_idle_000": { "width": 360, "height": 70 },
+				"images/logo_idle_001": { "width": 360, "height": 70 },
+				"images/logo_idle_002": { "width": 360, "height": 70 },
+				"images/logo_idle_003": { "width": 360, "height": 70 },
+				"images/logo_idle_004": { "width": 360, "height": 70 },
+				"images/logo_idle_005": { "width": 360, "height": 70 },
+				"images/logo_idle_006": { "width": 360, "height": 70 },
+				"images/logo_idle_007": { "width": 360, "height": 70 },
+				"images/logo_idle_008": { "width": 360, "height": 70 },
+				"images/logo_idle_009": { "width": 360, "height": 70 },
+				"images/logo_idle_010": { "width": 360, "height": 70 },
+				"images/logo_idle_011": { "width": 360, "height": 70 },
+				"images/logo_idle_012": { "width": 360, "height": 70 },
+				"images/logo_idle_013": { "width": 360, "height": 70 },
+				"images/logo_idle_014": { "width": 360, "height": 70 },
+				"images/logo_idle_015": { "width": 360, "height": 70 },
+				"images/logo_idle_016": { "width": 360, "height": 70 },
+				"images/logo_idle_017": { "width": 360, "height": 70 },
+				"images/logo_idle_018": { "width": 360, "height": 70 },
+				"images/logo_idle_019": { "width": 360, "height": 70 },
+				"images/logo_idle_020": { "width": 360, "height": 70 },
+				"images/logo_idle_021": { "width": 360, "height": 70 },
+				"images/logo_idle_022": { "width": 360, "height": 70 },
+				"images/logo_idle_023": { "width": 360, "height": 70 },
+				"images/logo_idle_024": { "width": 360, "height": 70 },
+				"images/logo_idle_025": { "width": 360, "height": 70 },
+				"images/logo_idle_026": { "width": 360, "height": 70 },
+				"images/logo_idle_027": { "width": 360, "height": 70 },
+				"images/logo_idle_028": { "width": 360, "height": 70 },
+				"images/logo_idle_029": { "width": 360, "height": 70 },
+				"images/logo_idle_030": { "width": 360, "height": 70 },
+				"images/logo_idle_031": { "width": 360, "height": 70 },
+				"images/logo_idle_032": { "width": 360, "height": 70 },
+				"images/logo_idle_033": { "width": 360, "height": 70 },
+				"images/logo_idle_034": { "width": 360, "height": 70 },
+				"images/logo_idle_035": { "width": 360, "height": 70 },
+				"images/logo_idle_036": { "width": 360, "height": 70 },
+				"images/logo_idle_037": { "width": 360, "height": 70 },
+				"images/logo_idle_038": { "width": 360, "height": 70 },
+				"images/logo_idle_039": { "width": 360, "height": 70 },
+				"images/logo_idle_040": { "width": 360, "height": 70 },
+				"images/logo_idle_041": { "width": 360, "height": 70 },
+				"images/logo_idle_042": { "width": 360, "height": 70 },
+				"images/logo_idle_043": { "width": 360, "height": 70 },
+				"images/logo_idle_044": { "width": 360, "height": 70 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"images-logo_idle_000": {
+				"attachment": [
+					{ "name": "images/logo_idle_000" },
+					{ "time": 0.0333, "name": "images/logo_idle_001" },
+					{ "time": 0.0667, "name": "images/logo_idle_002" },
+					{ "time": 0.1, "name": "images/logo_idle_003" },
+					{ "time": 0.1333, "name": "images/logo_idle_004" },
+					{ "time": 0.1667, "name": "images/logo_idle_005" },
+					{ "time": 0.2, "name": "images/logo_idle_006" },
+					{ "time": 0.2333, "name": "images/logo_idle_007" },
+					{ "time": 0.2667, "name": "images/logo_idle_008" },
+					{ "time": 0.3, "name": "images/logo_idle_009" },
+					{ "time": 0.3333, "name": "images/logo_idle_010" },
+					{ "time": 0.3667, "name": "images/logo_idle_011" },
+					{ "time": 0.4, "name": "images/logo_idle_012" },
+					{ "time": 0.4333, "name": "images/logo_idle_013" },
+					{ "time": 0.4667, "name": "images/logo_idle_014" },
+					{ "time": 0.5, "name": "images/logo_idle_015" },
+					{ "time": 0.5333, "name": "images/logo_idle_016" },
+					{ "time": 0.5667, "name": "images/logo_idle_017" },
+					{ "time": 0.6, "name": "images/logo_idle_018" },
+					{ "time": 0.6333, "name": "images/logo_idle_019" },
+					{ "time": 0.6667, "name": "images/logo_idle_020" },
+					{ "time": 0.7, "name": "images/logo_idle_021" },
+					{ "time": 0.7333, "name": "images/logo_idle_022" },
+					{ "time": 0.7667, "name": "images/logo_idle_023" },
+					{ "time": 0.8, "name": "images/logo_idle_024" },
+					{ "time": 0.8333, "name": "images/logo_idle_025" },
+					{ "time": 0.8667, "name": "images/logo_idle_026" },
+					{ "time": 0.9, "name": "images/logo_idle_027" },
+					{ "time": 0.9333, "name": "images/logo_idle_028" },
+					{ "time": 0.9667, "name": "images/logo_idle_029" },
+					{ "time": 1, "name": "images/logo_idle_030" },
+					{ "time": 1.0333, "name": "images/logo_idle_031" },
+					{ "time": 1.0667, "name": "images/logo_idle_032" },
+					{ "time": 1.1, "name": "images/logo_idle_033" },
+					{ "time": 1.1333, "name": "images/logo_idle_034" },
+					{ "time": 1.1667, "name": "images/logo_idle_035" },
+					{ "time": 1.2, "name": "images/logo_idle_036" },
+					{ "time": 1.2333, "name": "images/logo_idle_037" },
+					{ "time": 1.2667, "name": "images/logo_idle_038" },
+					{ "time": 1.3, "name": "images/logo_idle_039" },
+					{ "time": 1.3333, "name": "images/logo_idle_040" },
+					{ "time": 1.3667, "name": "images/logo_idle_041" },
+					{ "time": 1.4, "name": "images/logo_idle_042" },
+					{ "time": 1.4333, "name": "images/logo_idle_043" },
+					{ "time": 1.4667, "name": "images/logo_idle_044" },
+					{ "time": 1.5, "name": "images/logo_idle_000" }
+				]
+			},
+			"Kemet_Treasures_810_landscape": {
+				"attachment": [
+					{}
+				]
+			},
+			"Kemet_Treasures_810_portrait": {
+				"attachment": [
+					{}
+				]
+			}
+		},
+		"bones": {
+			"main": {
+				"scale": [
+					{ "x": 1.13, "y": 1.13 }
+				]
+			}
+		}
+	},
+	"idlePortrait": {
+		"slots": {
+			"images-logo_idle_000": {
+				"attachment": [
+					{ "name": "images/logo_idle_000" },
+					{ "time": 0.0333, "name": "images/logo_idle_001" },
+					{ "time": 0.0667, "name": "images/logo_idle_002" },
+					{ "time": 0.1, "name": "images/logo_idle_003" },
+					{ "time": 0.1333, "name": "images/logo_idle_004" },
+					{ "time": 0.1667, "name": "images/logo_idle_005" },
+					{ "time": 0.2, "name": "images/logo_idle_006" },
+					{ "time": 0.2333, "name": "images/logo_idle_007" },
+					{ "time": 0.2667, "name": "images/logo_idle_008" },
+					{ "time": 0.3, "name": "images/logo_idle_009" },
+					{ "time": 0.3333, "name": "images/logo_idle_010" },
+					{ "time": 0.3667, "name": "images/logo_idle_011" },
+					{ "time": 0.4, "name": "images/logo_idle_012" },
+					{ "time": 0.4333, "name": "images/logo_idle_013" },
+					{ "time": 0.4667, "name": "images/logo_idle_014" },
+					{ "time": 0.5, "name": "images/logo_idle_015" },
+					{ "time": 0.5333, "name": "images/logo_idle_016" },
+					{ "time": 0.5667, "name": "images/logo_idle_017" },
+					{ "time": 0.6, "name": "images/logo_idle_018" },
+					{ "time": 0.6333, "name": "images/logo_idle_019" },
+					{ "time": 0.6667, "name": "images/logo_idle_020" },
+					{ "time": 0.7, "name": "images/logo_idle_021" },
+					{ "time": 0.7333, "name": "images/logo_idle_022" },
+					{ "time": 0.7667, "name": "images/logo_idle_023" },
+					{ "time": 0.8, "name": "images/logo_idle_024" },
+					{ "time": 0.8333, "name": "images/logo_idle_025" },
+					{ "time": 0.8667, "name": "images/logo_idle_026" },
+					{ "time": 0.9, "name": "images/logo_idle_027" },
+					{ "time": 0.9333, "name": "images/logo_idle_028" },
+					{ "time": 0.9667, "name": "images/logo_idle_029" },
+					{ "time": 1, "name": "images/logo_idle_030" },
+					{ "time": 1.0333, "name": "images/logo_idle_031" },
+					{ "time": 1.0667, "name": "images/logo_idle_032" },
+					{ "time": 1.1, "name": "images/logo_idle_033" },
+					{ "time": 1.1333, "name": "images/logo_idle_034" },
+					{ "time": 1.1667, "name": "images/logo_idle_035" },
+					{ "time": 1.2, "name": "images/logo_idle_036" },
+					{ "time": 1.2333, "name": "images/logo_idle_037" },
+					{ "time": 1.2667, "name": "images/logo_idle_038" },
+					{ "time": 1.3, "name": "images/logo_idle_039" },
+					{ "time": 1.3333, "name": "images/logo_idle_040" },
+					{ "time": 1.3667, "name": "images/logo_idle_041" },
+					{ "time": 1.4, "name": "images/logo_idle_042" },
+					{ "time": 1.4333, "name": "images/logo_idle_043" },
+					{ "time": 1.4667, "name": "images/logo_idle_044" },
+					{ "time": 1.5, "name": "images/logo_idle_000" }
+				]
+			},
+			"Kemet_Treasures_810_landscape": {
+				"attachment": [
+					{}
+				]
+			},
+			"Kemet_Treasures_810_portrait": {
+				"attachment": [
+					{}
+				]
+			}
+		},
+		"bones": {
+			"main": {
+				"scale": [
+					{ "x": 1.23, "y": 1.23 }
+				]
+			}
+		}
+	}
+}
+}

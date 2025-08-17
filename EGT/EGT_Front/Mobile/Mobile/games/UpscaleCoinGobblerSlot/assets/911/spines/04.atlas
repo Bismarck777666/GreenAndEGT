@@ -1,0 +1,121 @@
+04.png
+size:1024,1024
+filter:Linear,Linear
+bottom
+bounds:260,12,99,58
+offsets:60,7,192,132
+rotate:90
+bottom eff
+bounds:832,374,99,58
+offsets:60,7,192,132
+rotate:270
+effects/Pre-comp 1_011
+bounds:693,23,139,126
+offsets:189,137,500,500
+effects/Pre-comp 1_012
+bounds:693,682,156,132
+offsets:177,132,500,500
+rotate:90
+effects/Pre-comp 1_013
+bounds:693,151,163,117
+offsets:169,130,500,500
+rotate:90
+effects/Pre-comp 1_014
+bounds:682,467,165,130
+offsets:162,130,500,500
+rotate:90
+effects/Pre-comp 1_015
+bounds:549,75,157,142
+offsets:157,131,500,500
+rotate:90
+effects/Pre-comp 1_016
+bounds:693,316,137,149
+offsets:153,136,500,500
+effects/Pre-comp 1_017
+bounds:374,816,150,208
+offsets:148,142,500,500
+rotate:90
+effects/Pre-comp 1_018
+bounds:359,610,157,203
+offsets:144,152,500,500
+effects/Pre-comp 1_019
+bounds:364,224,163,192
+offsets:143,164,500,500
+effects/Pre-comp 1_020
+bounds:518,634,173,179
+offsets:142,177,500,500
+effects/Pre-comp 1_021
+bounds:353,418,180,182
+offsets:142,171,500,500
+effects/Pre-comp 1_022
+bounds:188,815,184,193
+offsets:144,161,500,500
+effects/Pre-comp 1_023
+bounds:2,133,187,206
+offsets:145,153,500,500
+effects/Pre-comp 1_024
+bounds:2,567,187,216
+offsets:148,147,500,500
+effects/Pre-comp 1_025
+bounds:2,785,184,223
+offsets:151,141,500,500
+effects/Pre-comp 1_026
+bounds:2,341,178,224
+offsets:158,139,500,500
+effects/Pre-comp 1_027
+bounds:182,345,169,220
+offsets:165,139,500,500
+effects/Pre-comp 1_028
+bounds:191,602,166,211
+offsets:170,140,500,500
+effects/Pre-comp 1_029
+bounds:191,144,171,199
+offsets:171,141,500,500
+effects/Pre-comp 1_030
+bounds:364,52,170,183
+offsets:176,143,500,500
+rotate:90
+effects/Pre-comp 1_031
+bounds:529,234,162,182
+offsets:186,146,500,500
+effects/Pre-comp 1_032
+bounds:535,454,145,178
+offsets:203,151,500,500
+effects/Pre-comp 1_033
+bounds:584,840,132,168
+offsets:215,160,500,500
+effects/Pre-comp 1_034
+bounds:718,840,124,152
+offsets:223,174,500,500
+effects/Pre-comp 1_035
+bounds:812,182,129,132
+offsets:216,189,500,500
+effects/Pre-comp 1_036
+bounds:814,547,133,115
+offsets:209,199,500,500
+rotate:90
+effects/Pre-comp 1_037
+bounds:844,878,130,94
+offsets:205,211,500,500
+rotate:90
+effects/Pre-comp 1_038
+bounds:814,475,92,70
+offsets:203,225,500,500
+effects/Pre-comp 1_039
+bounds:374,993,23,15
+offsets:275,268,500,500
+effects/Pre-comp 1_040
+bounds:374,984,14,7
+offsets:285,263,500,500
+effects/Pre-comp 1_041
+bounds:374,981,1,1
+watermelon
+bounds:827,714,124,121
+offsets:38,8,192,132
+rotate:90
+watermelon slice
+bounds:157,13,138,129
+offsets:29,3,192,132
+watermelon slice eff
+bounds:2,2,138,129
+offsets:29,3,192,132

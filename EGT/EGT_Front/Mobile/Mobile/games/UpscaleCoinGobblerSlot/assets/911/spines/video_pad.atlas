@@ -1,0 +1,93 @@
+video_pad.png
+size:2048,2048
+filter:Linear,Linear
+images/video pad_000
+bounds:2,2,1,1
+images/video pad_001
+bounds:156,23,134,134
+offsets:195,195,524,524
+images/video pad_002
+bounds:1887,1895,149,148
+offsets:189,188,524,524
+images/video pad_003
+bounds:1862,1683,168,166
+offsets:178,179,524,524
+rotate:90
+images/video pad_004
+bounds:1680,1665,180,180
+offsets:173,172,524,524
+images/video pad_005
+bounds:1694,1853,191,190
+offsets:167,167,524,524
+images/video pad_006
+bounds:1496,1847,196,196
+offsets:165,164,524,524
+images/video pad_007
+bounds:2,551,204,204
+offsets:160,160,524,524
+images/video pad_008
+bounds:2,757,206,206
+offsets:160,159,524,524
+images/video pad_009
+bounds:2,965,210,210
+offsets:158,157,524,524
+images/video pad_010
+bounds:2,1177,212,212
+offsets:156,156,524,524
+images/video pad_011
+bounds:220,1395,212,212
+offsets:156,156,524,524
+images/video pad_012
+bounds:2,1827,216,216
+offsets:155,154,524,524
+images/video pad_013
+bounds:2,1609,216,216
+offsets:155,154,524,524
+images/video pad_014
+bounds:220,1827,216,216
+offsets:155,154,524,524
+images/video pad_016
+bounds:220,1827,216,216
+offsets:155,154,524,524
+images/video pad_015
+bounds:2,1391,216,216
+offsets:155,154,524,524
+images/video pad_017
+bounds:220,1609,216,216
+offsets:155,154,524,524
+images/video pad_018
+bounds:438,1827,216,216
+offsets:155,154,524,524
+images/video pad_019
+bounds:438,1613,212,212
+offsets:156,156,524,524
+images/video pad_020
+bounds:656,1831,212,212
+offsets:156,156,524,524
+images/video pad_021
+bounds:870,1833,210,210
+offsets:158,157,524,524
+images/video pad_022
+bounds:1082,1837,206,206
+offsets:160,159,524,524
+images/video pad_023
+bounds:1290,1839,204,204
+offsets:160,160,524,524
+images/video pad_024
+bounds:2,351,198,198
+offsets:164,163,524,524
+images/video pad_025
+bounds:2,159,192,190
+offsets:166,167,524,524
+images/video pad_026
+bounds:1496,1663,182,182
+offsets:172,171,524,524
+images/video pad_027
+bounds:1862,1515,168,166
+offsets:178,179,524,524
+images/video pad_028
+bounds:2,5,152,152
+offsets:187,186,524,524
+images/video pad_029
+bounds:202,415,134,134
+offsets:195,195,524,524

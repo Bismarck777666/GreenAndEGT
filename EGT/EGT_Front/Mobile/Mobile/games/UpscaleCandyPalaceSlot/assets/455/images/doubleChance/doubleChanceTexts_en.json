@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "bet.png": {
+            "frame": { "x": 546, "y": 161, "w": 160, "h": 61 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 325, "y": 537, "w": 160, "h": 61 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "doubleChanceToWin.png": {
+            "frame": { "x": 1, "y": 1, "w": 724, "h": 158 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 43, "y": 238, "w": 724, "h": 158 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        },
+        "freeSpins.png": {
+            "frame": { "x": 1, "y": 161, "w": 543, "h": 79 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 139, "y": 419, "w": 543, "h": 79 },
+            "sourceSize": { "w": 810, "h": 1440 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "doubleChanceTexts_en.png",
+        "format": "RGBA8888",
+        "size": { "w": 726, "h": 241 },
+        "scale": "1.5",
+        "smartupdate": "$TexturePacker:SmartUpdate:c72269177e5bb264dd0864274860a796:13fba2017e5bee38bc34220e28295d00:36215886bb337ca4ed851fc0249f51e7$"
+    }
+}

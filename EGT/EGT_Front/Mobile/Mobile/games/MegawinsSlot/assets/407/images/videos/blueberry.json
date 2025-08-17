@@ -1,0 +1,252 @@
+{"frames": {
+
+"blueberry_000.png":
+{
+	"frame": {"x":512,"y":1,"w":124,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":46,"w":124,"h":113},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_001.png":
+{
+	"frame": {"x":1,"y":1,"w":125,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":46,"w":125,"h":112},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_002.png":
+{
+	"frame": {"x":128,"y":1,"w":125,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":46,"w":125,"h":112},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_003.png":
+{
+	"frame": {"x":1,"y":115,"w":126,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":46,"w":126,"h":113},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_004.png":
+{
+	"frame": {"x":255,"y":1,"w":126,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":47,"w":126,"h":112},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_005.png":
+{
+	"frame": {"x":383,"y":1,"w":127,"h":112},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":47,"w":127,"h":112},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_006.png":
+{
+	"frame": {"x":129,"y":115,"w":127,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":47,"w":127,"h":113},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_007.png":
+{
+	"frame": {"x":256,"y":230,"w":130,"h":114},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":47,"w":130,"h":114},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_008.png":
+{
+	"frame": {"x":407,"y":348,"w":133,"h":122},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":39,"w":133,"h":122},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_009.png":
+{
+	"frame": {"x":402,"y":472,"w":134,"h":130},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":32,"w":134,"h":130},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_010.png":
+{
+	"frame": {"x":1,"y":463,"w":132,"h":126},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":37,"w":132,"h":126},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_011.png":
+{
+	"frame": {"x":542,"y":348,"w":129,"h":124},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":39,"w":129,"h":124},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_012.png":
+{
+	"frame": {"x":135,"y":465,"w":130,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":35,"w":130,"h":129},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_013.png":
+{
+	"frame": {"x":538,"y":474,"w":131,"h":132},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":32,"w":131,"h":132},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_014.png":
+{
+	"frame": {"x":135,"y":598,"w":132,"h":135},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":30,"w":132,"h":135},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_015.png":
+{
+	"frame": {"x":402,"y":604,"w":132,"h":136},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":29,"w":132,"h":136},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_016.png":
+{
+	"frame": {"x":536,"y":608,"w":132,"h":136},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":29,"w":132,"h":136},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_017.png":
+{
+	"frame": {"x":269,"y":598,"w":131,"h":135},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":31,"w":131,"h":135},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_018.png":
+{
+	"frame": {"x":1,"y":591,"w":132,"h":132},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":33,"w":132,"h":132},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_019.png":
+{
+	"frame": {"x":267,"y":467,"w":133,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":36,"w":133,"h":129},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_020.png":
+{
+	"frame": {"x":271,"y":347,"w":134,"h":118},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":47,"w":134,"h":118},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_021.png":
+{
+	"frame": {"x":135,"y":346,"w":134,"h":117},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":47,"w":134,"h":117},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_022.png":
+{
+	"frame": {"x":1,"y":345,"w":132,"h":116},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":47,"w":132,"h":116},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_023.png":
+{
+	"frame": {"x":519,"y":231,"w":131,"h":115},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":47,"w":131,"h":115},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_024.png":
+{
+	"frame": {"x":388,"y":231,"w":129,"h":114},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":47,"w":129,"h":114},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_025.png":
+{
+	"frame": {"x":258,"y":115,"w":128,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":47,"w":128,"h":113},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_026.png":
+{
+	"frame": {"x":388,"y":116,"w":128,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":47,"w":128,"h":113},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_027.png":
+{
+	"frame": {"x":518,"y":116,"w":127,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":46,"w":127,"h":113},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_028.png":
+{
+	"frame": {"x":1,"y":230,"w":126,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":46,"w":126,"h":113},
+	"sourceSize": {"w":160,"h":200}
+},
+"blueberry_029.png":
+{
+	"frame": {"x":129,"y":230,"w":125,"h":113},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":46,"w":125,"h":113},
+	"sourceSize": {"w":160,"h":200}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "blueberry.png",
+	"format": "RGBA8888",
+	"size": {"w":745,"h":745},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:9f066dd57b6d30386aeea3096876be3c:e71436e22c554703c3a6d11777f62eb1:3694f9d6c3fab9f48c7b23cf469f495d$"
+}
+}

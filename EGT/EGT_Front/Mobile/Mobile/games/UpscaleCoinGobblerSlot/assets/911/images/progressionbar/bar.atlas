@@ -1,0 +1,11 @@
+bar.png
+size:256,256
+filter:Linear,Linear
+scale:0.75
+coin_indicator
+bounds:89,48,85,126
+coin_indicator-02
+bounds:2,10,85,36
+offsets:0,0,85,126
+coin_indicator-fill
+bounds:2,48,85,126

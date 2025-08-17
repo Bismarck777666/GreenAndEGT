@@ -1,0 +1,766 @@
+{
+  "skeleton": {
+    "hash": "lR3sCuwm1rk",
+    "spine": "4.1.23",
+    "x": -129.38,
+    "y": -125.54,
+    "width": 254.84,
+    "height": 243.1,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.75,
+      "scaleY": 0.75
+    },
+    {
+      "name": "pig",
+      "parent": "root",
+      "y": 17.61
+    },
+    {
+      "name": "frame_anim1",
+      "parent": "root"
+    },
+    {
+      "name": "frame_anim2",
+      "parent": "root",
+      "rotation": 180
+    },
+    {
+      "name": "text",
+      "parent": "root",
+      "x": -1.11,
+      "y": -71.98
+    },
+    {
+      "name": "txt_shine",
+      "parent": "text",
+      "x": 1.11,
+      "y": -0.54,
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "land",
+      "parent": "root"
+    },
+    {
+      "name": "land2",
+      "parent": "land"
+    },
+    {
+      "name": "land3",
+      "parent": "land"
+    },
+    {
+      "name": "blik01",
+      "parent": "land",
+      "x": -128.6,
+      "y": 120.68
+    },
+    {
+      "name": "blik02",
+      "parent": "land",
+      "rotation": -87,
+      "x": 130.9,
+      "y": 120.72
+    },
+    {
+      "name": "blik03",
+      "parent": "land",
+      "rotation": 102.92,
+      "x": -128.6,
+      "y": -120.73
+    },
+    {
+      "name": "blik04",
+      "parent": "land",
+      "rotation": -173.75,
+      "x": 130.9,
+      "y": -120.68
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/FHD_09_Reff",
+      "bone": "root"
+    },
+    {
+      "name": "images/pig_frame",
+      "bone": "root",
+      "attachment": "images/pig_frame"
+    },
+    {
+      "name": "images/pig_neon_static",
+      "bone": "root",
+      "attachment": "images/pig_neon_static"
+    },
+    {
+      "name": "images/frame/frame_Seq_000",
+      "bone": "frame_anim1",
+      "attachment": "images/frame/frame_Seq_",
+      "blend": "additive"
+    },
+    {
+      "name": "images/frame/frame_Seq_001",
+      "bone": "frame_anim2",
+      "attachment": "images/frame/frame_Seq_",
+      "blend": "additive"
+    },
+    {
+      "name": "images/pig/pig_sequence_000",
+      "bone": "pig",
+      "attachment": "images/pig/pig_sequence_"
+    },
+    {
+      "name": "images/09_text",
+      "bone": "text",
+      "attachment": "images/09_text"
+    },
+    {
+      "name": "images/09_text_eff",
+      "bone": "text",
+      "attachment": "images/09_text_eff"
+    },
+    {
+      "name": "images/txt_shine/txt_shine_000",
+      "bone": "txt_shine",
+      "attachment": "images/txt_shine/txt_shine_",
+      "blend": "additive"
+    },
+    {
+      "name": "images/land_frame",
+      "bone": "land2",
+      "attachment": "images/land_frame",
+      "blend": "additive"
+    },
+    {
+      "name": "images/land_frame2",
+      "bone": "land3",
+      "attachment": "images/land_frame",
+      "blend": "additive"
+    },
+    {
+      "name": "images/blik01",
+      "bone": "blik01",
+      "attachment": "images/blik01",
+      "blend": "additive"
+    },
+    {
+      "name": "images/blik03",
+      "bone": "blik03",
+      "attachment": "images/blik01",
+      "blend": "additive"
+    },
+    {
+      "name": "images/blik02",
+      "bone": "blik02",
+      "attachment": "images/blik01",
+      "blend": "additive"
+    },
+    {
+      "name": "images/blik04",
+      "bone": "blik04",
+      "attachment": "images/blik01",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/09_text": {
+          "images/09_text": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 279,
+            "height": 75
+          }
+        },
+        "images/09_text_eff": {
+          "images/09_text_eff": {
+            "x": 1.43,
+            "y": 5.72,
+            "width": 300,
+            "height": 88
+          }
+        },
+        "images/blik01": {
+          "images/blik01": {
+            "x": 0.14,
+            "y": -2,
+            "rotation": 180,
+            "width": 218,
+            "height": 221
+          }
+        },
+        "images/blik02": {
+          "images/blik01": {
+            "x": 0.14,
+            "y": -2,
+            "rotation": 180,
+            "width": 218,
+            "height": 221
+          }
+        },
+        "images/blik03": {
+          "images/blik01": {
+            "x": 0.14,
+            "y": -2,
+            "rotation": 180,
+            "width": 218,
+            "height": 221
+          }
+        },
+        "images/blik04": {
+          "images/blik01": {
+            "x": 0.14,
+            "y": -2,
+            "rotation": 180,
+            "width": 218,
+            "height": 221
+          }
+        },
+        "images/frame/frame_Seq_000": {
+          "images/frame/frame_Seq_": {
+            "width": 300,
+            "height": 276,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/frame/frame_Seq_001": {
+          "images/frame/frame_Seq_": {
+            "width": 300,
+            "height": 276,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/land_frame": {
+          "images/land_frame": {
+            "width": 280,
+            "height": 256
+          }
+        },
+        "images/land_frame2": {
+          "images/land_frame": {
+            "width": 280,
+            "height": 256
+          }
+        },
+        "images/pig/pig_sequence_000": {
+          "images/pig/pig_sequence_": {
+            "width": 300,
+            "height": 250,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "images/pig_frame": {
+          "images/pig_frame": {
+            "width": 300,
+            "height": 276
+          }
+        },
+        "images/pig_neon_static": {
+          "images/pig_neon_static": {
+            "width": 300,
+            "height": 276
+          }
+        },
+        "images/txt_shine/txt_shine_000": {
+          "images/txt_shine/txt_shine_": {
+            "width": 150,
+            "height": 40,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "static": {
+      "slots": {
+        "images/09_text_eff": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik01": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/frame/frame_Seq_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/frame/frame_Seq_001": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/land_frame": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/land_frame2": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/txt_shine/txt_shine_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "images/pig/pig_sequence_000": {
+            "images/pig/pig_sequence_": {
+              "sequence": [
+                {
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "stop": {
+      "slots": {
+        "images/09_text_eff": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik01": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "images/blik02": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "images/blik03": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "images/blik04": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "images/frame/frame_Seq_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/frame/frame_Seq_001": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/land_frame": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "images/land_frame2": {
+          "rgba": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "images/txt_shine/txt_shine_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "land2": {
+          "scale": [
+            {},
+            {
+              "time": 0.2333,
+              "x": 1.2,
+              "y": 1.2
+            },
+            {
+              "time": 0.3667
+            }
+          ]
+        },
+        "land3": {
+          "scale": [
+            {
+              "time": 0.1333
+            },
+            {
+              "time": 0.3667,
+              "x": 1.2,
+              "y": 1.2
+            }
+          ]
+        },
+        "blik01": {
+          "scale": [
+            {
+              "x": 0.738,
+              "y": 0.738
+            },
+            {
+              "time": 0.0667,
+              "x": 1.25,
+              "y": 1.25
+            },
+            {
+              "time": 0.1667,
+              "x": 0.738,
+              "y": 0.738
+            }
+          ]
+        },
+        "blik02": {
+          "scale": [
+            {
+              "x": 0.738,
+              "y": 0.738
+            },
+            {
+              "time": 0.0667,
+              "x": 1.25,
+              "y": 1.25
+            },
+            {
+              "time": 0.1667,
+              "x": 0.738,
+              "y": 0.738
+            }
+          ]
+        },
+        "blik03": {
+          "scale": [
+            {
+              "x": 0.738,
+              "y": 0.738
+            },
+            {
+              "time": 0.0667,
+              "x": 1.25,
+              "y": 1.25
+            },
+            {
+              "time": 0.1667,
+              "x": 0.738,
+              "y": 0.738
+            }
+          ]
+        },
+        "blik04": {
+          "scale": [
+            {
+              "x": 0.738,
+              "y": 0.738
+            },
+            {
+              "time": 0.0667,
+              "x": 1.25,
+              "y": 1.25
+            },
+            {
+              "time": 0.1667,
+              "x": 0.738,
+              "y": 0.738
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "images/pig/pig_sequence_000": {
+            "images/pig/pig_sequence_": {
+              "sequence": [
+                {
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "win": {
+      "slots": {
+        "images/09_text_eff": {
+          "rgba": [
+            {
+              "color": "ffffff00",
+              "curve": [
+                0.333,
+                1,
+                0.667,
+                1,
+                0.333,
+                1,
+                0.667,
+                1,
+                0.333,
+                1,
+                0.667,
+                1,
+                0.333,
+                0,
+                0.667,
+                1
+              ]
+            },
+            {
+              "time": 1,
+              "color": "ffffffff",
+              "curve": [
+                1.333,
+                1,
+                1.667,
+                1,
+                1.333,
+                1,
+                1.667,
+                1,
+                1.333,
+                1,
+                1.667,
+                1,
+                1.333,
+                1,
+                1.667,
+                0
+              ]
+            },
+            {
+              "time": 2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "images/blik01": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/blik04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/land_frame": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/land_frame2": {
+          "attachment": [
+            {}
+          ]
+        },
+        "images/pig_neon_static": {
+          "rgba": [
+            {
+              "color": "ffffff7c"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "text": {
+          "scale": [
+            {
+              "curve": [
+                0.333,
+                1,
+                0.667,
+                1.1,
+                0.333,
+                1,
+                0.667,
+                1.1
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.1,
+              "y": 1.1,
+              "curve": [
+                1.333,
+                1.1,
+                1.667,
+                1,
+                1.333,
+                1.1,
+                1.667,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "images/frame/frame_Seq_000": {
+            "images/frame/frame_Seq_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/frame/frame_Seq_001": {
+            "images/frame/frame_Seq_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/pig/pig_sequence_000": {
+            "images/pig/pig_sequence_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "images/txt_shine/txt_shine_000": {
+            "images/txt_shine/txt_shine_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+    "skeleton": {
+        "hash": "LxBoi7dq9jA",
+        "spine": "4.1.23",
+        "x": -480,
+        "y": -271.69,
+        "width": 960,
+        "height": 543.75,
+        "images": "./addistional assets/images/",
+        "audio": ""
+    },
+    "bones": [
+        { "name": "root", "scaleX": 0.5, "scaleY": 0.5 },
+        { "name": "scale", "parent": "root", "scaleX": 0.75, "scaleY": 0.75 },
+        { "name": "Picker Stage", "parent": "scale", "color": "1aff00ff" },
+        { "name": "enviorment", "parent": "Picker Stage", "color": "ffef00ff" },
+        { "name": "pickerStage/poduim", "parent": "enviorment", "y": 0.5, "scaleX": 2, "scaleY": 2 }
+    ],
+    "slots": [
+        { "name": "portraitMask", "bone": "root", "attachment": "portraitMask" },
+        { "name": "pickerStage/poduim", "bone": "pickerStage/poduim", "attachment": "pickerStage/poduim" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "pickerStage/poduim": {
+                    "pickerStage/poduim": { "width": 1280, "height": 725 }
+                },
+                "portraitMask": {
+                    "portraitMask": {
+                        "type": "clipping",
+                        "end": "portraitMask",
+                        "vertexCount": 4,
+                        "vertices": [-1140, -1682.31, 1281.11, -1926.23, 1299.18, 1840.95, -1212.27, 2102.94],
+                        "color": "ce3a3aff"
+                    }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "Landscape/in": {
+            "slots": {
+                "pickerStage/poduim": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2667, "color": "ffffffff" }]
+                }
+            },
+            "bones": {
+                "pickerStage/poduim": {
+                    "translate": [{ "y": -119.47 }, { "time": 0.2667, "y": 75.73 }, { "time": 0.5 }],
+                    "scale": [{}, { "time": 0.2667, "y": 1.1 }, { "time": 0.5 }]
+                }
+            }
+        },
+        "Landscape/out": {
+            "bones": {
+                "pickerStage/poduim": {
+                    "translate": [{}, { "time": 0.1333, "y": 97.01 }, { "time": 0.3333, "y": -416.35 }],
+                    "scale": [{}, { "time": 0.1333, "y": 1.134 }, { "time": 0.3333 }]
+                }
+            }
+        },
+        "portrait/inPortrait": {
+            "slots": {
+                "pickerStage/poduim": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.2667, "color": "ffffffff" }]
+                }
+            },
+            "bones": {
+                "pickerStage/poduim": {
+                    "translate": [{ "y": -401.68 }, { "time": 0.2667, "y": -293.62 }, { "time": 0.5, "y": -401.68 }],
+                    "scale": [
+                        { "x": 0.7, "y": 0.7 },
+                        { "time": 0.2667, "x": 0.7, "y": 0.8 },
+                        { "time": 0.5, "x": 0.7, "y": 0.7 }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "portraitMask": {
+                        "portraitMask": {
+                            "deform": [
+                                {
+                                    "offset": 1,
+                                    "vertices": [1000.342, 0, 1245.6495, 0, 188.20264, 0, 188.20264]
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "portrait/outPortrait": {
+            "bones": {
+                "pickerStage/poduim": {
+                    "translate": [{ "y": -401.68 }, { "time": 0.1333, "y": -352.35 }, { "time": 0.3333, "y": -686.48 }],
+                    "scale": [
+                        { "x": 0.7, "y": 0.7 },
+                        { "time": 0.1333, "x": 0.7, "y": 0.768 },
+                        { "time": 0.3333, "x": 0.7, "y": 0.7 }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "portraitMask": {
+                        "portraitMask": {
+                            "deform": [
+                                {
+                                    "offset": 1,
+                                    "vertices": [1000.342, 0, 1245.6495, 0, 188.20264, 0, 188.20264]
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

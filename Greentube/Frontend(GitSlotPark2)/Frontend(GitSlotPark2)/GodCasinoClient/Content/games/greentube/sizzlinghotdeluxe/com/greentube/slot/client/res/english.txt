@@ -1,0 +1,53 @@
+#include /com/greentube/casinolobbymanager/client/res/english.txt
+#include /com/greentube/casinolobbymanager/client/res/slottranslations/english.txt
+#include /com/greentube/gameconsole/res/english.txt
+
+buttontext_autoplay = Autoplay
+buttontext_autostop = Stop
+buttontext_collect = Collect
+buttontext_collecthalf = Collect half
+buttontext_continue = Continue
+buttontext_gamble = Gamble
+buttontext_gambleblack = Black
+buttontext_gamblered = Red
+buttontext_info = Info
+buttontext_paytable = Paytable
+buttontext_paytablenext = More info
+buttontext_start = Start
+console_bonusgametext = Free Game #0 of #1
+console_label_bet = Bet
+console_label_betperline = Bet/Line
+console_label_credit = Credit
+console_label_credit_plurius = Credit
+console_label_lastwin = Last Win
+console_label_lines = Lines
+console_label_totalroundwin = Win
+console_lastwin_na = Not available in this situation.
+console_wintext = #0 won
+entityparticipationid = participation ID:
+entitysessionid = session ID:
+freespin_end_count = #1 Free Game played
+freespin_more = #0 more%0aFree Game
+freespin_won = #0 Free Game
+freespins_auto = Free games are played automatically.
+freespins_end_count = #1 Free Games played
+freespins_end_nowin = End of Free Games
+freespins_end_prize = FEATURE WIN%0a#0
+freespins_more = #0 more%0aFree Games
+freespins_won = #0 Free Games
+gamemenu_header = MENU
+infotable_currency = All prizes shown in #0.
+infotable_multiplier_header = Multipliers
+infotable_mutliplier_bet = based on total bet
+infotable_mutliplier_line = based on bet per line
+infotable_substitutes = SUBSTITUTES FOR
+infotable_winlines = WIN LINES
+maximumroundwin_achieved = Congratulations! You've achieved the maximum win!
+winlineraster_line = Line
+winways = Win Ways
+
+#if bigbutton==1 #include /com/greentube/slot/client/res/bigbutton/english.txt
+#if skin>=mobile #include /com/greentube/slot/client/res/bigbutton/english.txt
+#if mobileproduct==mynovo #include /com/greentube/slot/client/res/mynovo/english.txt
+#if onebutton==1 #include /com/greentube/casinolobbymanager/client/res/onebutton/english.txt
+#if devicetype>=landbased #include /com/greentube/slot/client/res/thinclient/translations/english.txt

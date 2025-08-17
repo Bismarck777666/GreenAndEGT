@@ -1,0 +1,28 @@
+{
+    "frames": {
+        "reelBorder.png": {
+            "frame": { "x": 1, "y": 1, "w": 1072, "h": 626 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 183, "y": 66, "w": 1072, "h": 626 },
+            "sourceSize": { "w": 1440, "h": 810 }
+        },
+        "reelsBackground.png": {
+            "frame": { "x": 1, "y": 629, "w": 1181, "h": 735 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 130, "y": 2, "w": 1181, "h": 735 },
+            "sourceSize": { "w": 1440, "h": 810 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "mainResources-1.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "related_multi_packs": ["mainResources-0.json"],
+        "smartupdate": "$TexturePacker:SmartUpdate:e16bd6c9628d9ca9968f1b5a75d249bb:fa16ef728cec4f88f651bd4b3768d057:dafddb722ce051e701a6253852b9848b$"
+    }
+}

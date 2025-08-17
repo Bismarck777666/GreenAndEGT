@@ -1,0 +1,212 @@
+02.png
+size:2048,2048
+filter:Linear,Linear
+scale:0.75
+LEMON_BODY
+bounds:2,1782,247,243
+LOWER_LEAF
+bounds:1932,1877,73,148
+Layer 738
+bounds:251,1646,239,170
+offsets:0,0,245,176
+UPPER_LEAF
+bounds:2,43,70,209
+rotate:90
+prerender effect/effect_000
+bounds:1603,1234,179,159
+offsets:29,34,240,240
+rotate:90
+prerender effect/effect_001
+bounds:1602,1052,180,163
+offsets:28,31,240,240
+rotate:90
+prerender effect/effect_002
+bounds:1044,1048,181,168
+offsets:28,28,240,240
+prerender effect/effect_003
+bounds:1417,1059,183,174
+offsets:27,25,240,240
+prerender effect/effect_004
+bounds:1417,1235,184,178
+offsets:27,24,240,240
+prerender effect/effect_005
+bounds:1842,1420,190,183
+offsets:24,21,240,240
+rotate:90
+prerender effect/effect_006
+bounds:1649,1424,191,186
+offsets:24,19,240,240
+prerender effect/effect_007
+bounds:1071,1411,196,188
+offsets:22,18,240,240
+rotate:90
+prerender effect/effect_008
+bounds:408,19,199,192
+offsets:20,16,240,240
+prerender effect/effect_009
+bounds:415,213,203,193
+offsets:18,16,240,240
+prerender effect/effect_010
+bounds:912,1609,207,197
+offsets:16,14,240,240
+rotate:90
+prerender effect/effect_011
+bounds:1321,1611,206,197
+offsets:17,14,240,240
+rotate:90
+prerender effect/effect_012
+bounds:446,1413,207,198
+offsets:17,13,240,240
+prerender effect/effect_013
+bounds:655,1411,207,199
+offsets:17,13,240,240
+prerender effect/effect_014
+bounds:629,1210,207,199
+offsets:17,13,240,240
+prerender effect/effect_015
+bounds:420,1211,207,200
+offsets:17,12,240,240
+prerender effect/effect_016
+bounds:212,257,207,201
+offsets:17,12,240,240
+rotate:90
+prerender effect/effect_017
+bounds:1728,1612,207,202
+offsets:17,11,240,240
+rotate:90
+prerender effect/effect_018
+bounds:492,1613,208,203
+offsets:17,11,240,240
+prerender effect/effect_019
+bounds:1512,1821,208,204
+offsets:17,10,240,240
+prerender effect/effect_020
+bounds:2,115,208,204
+offsets:17,10,240,240
+prerender effect/effect_021
+bounds:1722,1821,208,204
+offsets:18,10,240,240
+prerender effect/effect_022
+bounds:702,1612,208,204
+offsets:18,10,240,240
+prerender effect/effect_023
+bounds:1111,1613,208,204
+offsets:18,10,240,240
+prerender effect/effect_024
+bounds:1092,1819,208,206
+offsets:19,9,240,240
+prerender effect/effect_025
+bounds:2,529,208,206
+offsets:19,9,240,240
+prerender effect/effect_026
+bounds:2,1573,209,207
+offsets:18,8,240,240
+prerender effect/effect_027
+bounds:251,1818,209,207
+offsets:18,8,240,240
+prerender effect/effect_028
+bounds:2,1364,208,207
+offsets:19,8,240,240
+prerender effect/effect_029
+bounds:462,1818,208,207
+offsets:19,8,240,240
+prerender effect/effect_030
+bounds:2,1155,208,207
+offsets:19,8,240,240
+prerender effect/effect_031
+bounds:672,1818,208,207
+offsets:19,8,240,240
+prerender effect/effect_032
+bounds:2,946,208,207
+offsets:19,8,240,240
+prerender effect/effect_033
+bounds:882,1818,208,207
+offsets:19,8,240,240
+prerender effect/effect_034
+bounds:2,737,208,207
+offsets:19,8,240,240
+prerender effect/effect_035
+bounds:1302,1819,208,206
+offsets:19,9,240,240
+prerender effect/effect_036
+bounds:2,321,208,206
+offsets:19,9,240,240
+prerender effect/effect_037
+bounds:1520,1615,206,204
+offsets:20,10,240,240
+prerender effect/effect_038
+bounds:212,1292,206,204
+offsets:20,10,240,240
+prerender effect/effect_039
+bounds:212,1086,206,204
+offsets:20,10,240,240
+prerender effect/effect_040
+bounds:212,880,205,204
+offsets:20,10,240,240
+prerender effect/effect_041
+bounds:212,674,205,204
+offsets:20,10,240,240
+prerender effect/effect_042
+bounds:212,466,206,203
+offsets:19,11,240,240
+rotate:90
+prerender effect/effect_043
+bounds:838,1205,204,202
+offsets:20,11,240,240
+prerender effect/effect_044
+bounds:420,1008,204,201
+offsets:20,12,240,240
+prerender effect/effect_045
+bounds:419,806,204,200
+offsets:20,12,240,240
+prerender effect/effect_046
+bounds:626,1009,204,199
+offsets:20,13,240,240
+prerender effect/effect_047
+bounds:832,1004,204,199
+offsets:20,13,240,240
+prerender effect/effect_048
+bounds:864,1409,205,198
+offsets:19,13,240,240
+prerender effect/effect_049
+bounds:419,607,204,197
+offsets:19,14,240,240
+prerender effect/effect_050
+bounds:417,408,204,197
+offsets:19,14,240,240
+prerender effect/effect_051
+bounds:213,54,201,193
+offsets:20,16,240,240
+rotate:90
+prerender effect/effect_052
+bounds:1261,1417,196,192
+offsets:23,16,240,240
+prerender effect/effect_053
+bounds:1459,1415,194,188
+offsets:24,18,240,240
+rotate:90
+prerender effect/effect_054
+bounds:1044,1218,189,186
+offsets:26,19,240,240
+rotate:90
+prerender effect/effect_055
+bounds:1232,1221,188,183
+offsets:26,21,240,240
+rotate:90
+prerender effect/effect_056
+bounds:1764,1240,183,178
+offsets:28,24,240,240
+prerender effect/effect_057
+bounds:1767,1056,182,174
+offsets:28,25,240,240
+rotate:90
+prerender effect/effect_058
+bounds:1038,878,181,168
+offsets:28,28,240,240
+prerender effect/effect_059
+bounds:609,32,179,163
+offsets:29,31,240,240
+rotate:90
+shadow
+bounds:213,1498,146,231
+rotate:90

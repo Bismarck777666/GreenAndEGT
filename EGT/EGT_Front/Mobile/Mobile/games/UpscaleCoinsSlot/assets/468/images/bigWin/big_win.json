@@ -1,0 +1,92 @@
+{"frames": {
+
+"big.png":
+{
+	"frame": {"x":1,"y":906,"w":344,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":344,"h":184},
+	"sourceSize": {"w":344,"h":184}
+},
+"frame.png":
+{
+	"frame": {"x":737,"y":685,"w":674,"h":475},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":674,"h":475},
+	"sourceSize": {"w":674,"h":475}
+},
+"huge.png":
+{
+	"frame": {"x":1438,"y":571,"w":538,"h":187},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":538,"h":187},
+	"sourceSize": {"w":538,"h":187}
+},
+"lights_0000.png":
+{
+	"frame": {"x":1443,"y":1,"w":597,"h":406},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":597,"h":406},
+	"sourceSize": {"w":597,"h":406}
+},
+"lights_0001.png":
+{
+	"frame": {"x":1413,"y":760,"w":615,"h":424},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":615,"h":424},
+	"sourceSize": {"w":615,"h":424}
+},
+"mega.png":
+{
+	"frame": {"x":737,"y":496,"w":699,"h":187},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":699,"h":187},
+	"sourceSize": {"w":699,"h":187}
+},
+"neon.png":
+{
+	"frame": {"x":737,"y":1,"w":704,"h":493},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":704,"h":493},
+	"sourceSize": {"w":704,"h":493}
+},
+"rays.png":
+{
+	"frame": {"x":1,"y":1,"w":734,"h":714},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":734,"h":714},
+	"sourceSize": {"w":734,"h":714}
+},
+"shadow.png":
+{
+	"frame": {"x":1443,"y":409,"w":572,"h":160},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":572,"h":160},
+	"sourceSize": {"w":572,"h":160}
+},
+"win.png":
+{
+	"frame": {"x":1,"y":717,"w":479,"h":187},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":479,"h":187},
+	"sourceSize": {"w":479,"h":187}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "big_win.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:32409e8cac898c8a47f327934e97f81a:bac7075630caed3a87277a2ee7e64c62:7b1e65b23876fb5991564cf39b714fb3$"
+}
+}

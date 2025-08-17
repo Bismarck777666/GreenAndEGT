@@ -1,0 +1,27 @@
+
+bonusFreeSpinsSplash.png
+size: 2048, 2048
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+bg
+  rotate: true
+  xy: 1284, 1051
+  size: 548, 487
+  orig: 1280, 720
+  offset: 366, 118
+  index: -1
+black_fade
+  rotate: false
+  xy: 2, 1051
+  size: 1280, 720
+  orig: 1280, 720
+  offset: 0, 0
+  index: -1
+empty
+  rotate: false
+  xy: 1284, 1601
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

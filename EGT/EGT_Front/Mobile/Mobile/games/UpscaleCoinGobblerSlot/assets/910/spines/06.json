@@ -1,0 +1,131 @@
+{
+  "skeleton": {
+    "hash": "VMwyBDIQ660",
+    "spine": "4.1.24",
+    "x": -125,
+    "y": -125,
+    "width": 250,
+    "height": 250,
+    "images": "./images/",
+    "audio": "C:/KAGPID/Amusnet/67th Coin Gobbler/03 videos/06 star"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.9,
+      "scaleY": 0.9
+    },
+    {
+      "name": "root 02",
+      "parent": "root",
+      "scaleX": 0.9,
+      "scaleY": 0.9
+    }
+  ],
+  "slots": [
+    {
+      "name": "effect/efx_000",
+      "bone": "root 02",
+      "attachment": "effect/efx_"
+    },
+    {
+      "name": "test render/Star_000",
+      "bone": "root",
+      "attachment": "test render/Star_"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "effect/efx_000": {
+          "effect/efx_": {
+            "width": 500,
+            "height": 500,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "test render/Star_000": {
+          "test render/Star_": {
+            "width": 500,
+            "height": 500,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {
+      "slots": {
+        "effect/efx_000": {
+          "attachment": [
+            {
+              "time": 1.3
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "effect/efx_000": {
+            "effect/efx_": {
+              "sequence": [
+                {
+                  "time": 0.3333,
+                  "mode": "once",
+                  "index": 10,
+                  "delay": 0.0333
+                },
+                {
+                  "time": 1.2667,
+                  "mode": "once",
+                  "index": 38
+                }
+              ]
+            }
+          },
+          "test render/Star_000": {
+            "test render/Star_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                },
+                {
+                  "time": 1.9667,
+                  "mode": "once",
+                  "index": 59
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "static": {
+      "attachments": {
+        "default": {
+          "effect/efx_000": {
+            "effect/efx_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

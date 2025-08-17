@@ -1,0 +1,63 @@
+{
+"skeleton": {
+	"hash": "Vl9yt3m/ulk",
+	"spine": "4.1.23",
+	"x": -196,
+	"y": -196,
+	"width": 392,
+	"height": 392,
+	"images": "../",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "04", "bone": "root", "attachment": "04/04/04_" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"04": {
+				"04/04/04_": {
+					"width": 392,
+					"height": 392,
+					"sequence": { "count": 60, "start": 0, "digits": 3 }
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"static": {
+		"slots": {
+			"04": {
+				"attachment": [
+					{ "name": "04/04/04_" }
+				]
+			}
+		}
+	},
+	"win": {
+		"bones": {
+			"root": {
+				"shear": [
+					{ "time": 2 }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"04": {
+					"04/04/04_": {
+						"sequence": [
+							{ "mode": "once", "delay": 0.0333 }
+						]
+					}
+				}
+			}
+		}
+	}
+}
+}

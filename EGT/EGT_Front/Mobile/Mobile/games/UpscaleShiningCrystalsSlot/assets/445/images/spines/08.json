@@ -1,0 +1,119 @@
+{
+    "skeleton": { "hash": "+zsR6Tnc5Z0", "spine": "4.1.24" },
+    "bones": [{ "name": "root" }, { "name": "Main", "parent": "root" }],
+    "slots": [
+        { "name": "Expand", "bone": "Main" },
+        { "name": "08", "bone": "Main" },
+        { "name": "PopUp", "bone": "Main" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "08": {
+                    "08/08_": {
+                        "width": 420,
+                        "height": 710,
+                        "sequence": { "count": 60, "start": 0, "digits": 3 }
+                    }
+                },
+                "Expand": {
+                    "08_expand/08_expand_": {
+                        "width": 420,
+                        "height": 710,
+                        "sequence": { "count": 19, "start": 0, "digits": 3 }
+                    }
+                },
+                "PopUp": {
+                    "08_popup/08_popup_": {
+                        "width": 260,
+                        "height": 260,
+                        "sequence": { "count": 16, "start": 0, "digits": 3 }
+                    }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "expand": {
+            "slots": {
+                "Expand": {
+                    "attachment": [{ "name": "08_expand/08_expand_" }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Expand": {
+                        "08_expand/08_expand_": {
+                            "sequence": [
+                                { "mode": "once", "delay": 0.0333 },
+                                { "time": 0.6, "index": 18 }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "expandStatic": {
+            "slots": {
+                "08": {
+                    "attachment": [{ "name": "08/08_" }]
+                }
+            }
+        },
+        "popUp": {
+            "slots": {
+                "PopUp": {
+                    "attachment": [{ "name": "08_popup/08_popup_" }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "PopUp": {
+                        "08_popup/08_popup_": {
+                            "sequence": [
+                                { "mode": "once", "delay": 0.0333 },
+                                { "time": 0.5, "index": 15 }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "static": {
+            "slots": {
+                "PopUp": {
+                    "attachment": [{ "name": "08_popup/08_popup_" }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "PopUp": {
+                        "08_popup/08_popup_": {
+                            "sequence": [{ "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "win": {
+            "slots": {
+                "08": {
+                    "attachment": [{ "name": "08/08_" }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "08": {
+                        "08/08_": {
+                            "sequence": [
+                                { "mode": "once", "delay": 0.0333 },
+                                { "time": 1.9667, "index": 59 }
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

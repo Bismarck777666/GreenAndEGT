@@ -1,0 +1,811 @@
+
+background_Idle.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Background_Idle/Bg_Idle001
+  rotate: true
+  xy: 806, 2005
+  size: 39, 167
+  orig: 1280, 720
+  offset: 428, 276
+  index: -1
+Background_Idle/Bg_Idle002
+  rotate: true
+  xy: 1142, 1995
+  size: 49, 168
+  orig: 1280, 720
+  offset: 428, 275
+  index: -1
+Background_Idle/Bg_Idle003
+  rotate: true
+  xy: 1665, 1988
+  size: 56, 170
+  orig: 1280, 720
+  offset: 428, 274
+  index: -1
+Background_Idle/Bg_Idle004
+  rotate: true
+  xy: 74, 1958
+  size: 64, 174
+  orig: 1280, 720
+  offset: 428, 272
+  index: -1
+Background_Idle/Bg_Idle005
+  rotate: true
+  xy: 249, 1957
+  size: 64, 175
+  orig: 1280, 720
+  offset: 428, 271
+  index: -1
+Background_Idle/Bg_Idle006
+  rotate: true
+  xy: 618, 1938
+  size: 67, 176
+  orig: 1280, 720
+  offset: 428, 271
+  index: -1
+Background_Idle/Bg_Idle007
+  rotate: true
+  xy: 1406, 1910
+  size: 81, 177
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle008
+  rotate: true
+  xy: 277, 1852
+  size: 94, 177
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle009
+  rotate: true
+  xy: 455, 1841
+  size: 96, 179
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle010
+  rotate: true
+  xy: 969, 1815
+  size: 110, 179
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle011
+  rotate: true
+  xy: 1694, 1777
+  size: 119, 180
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle012
+  rotate: true
+  xy: 1, 1744
+  size: 119, 180
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle013
+  rotate: true
+  xy: 568, 1702
+  size: 129, 180
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle014
+  rotate: true
+  xy: 749, 1689
+  size: 139, 180
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle015
+  rotate: true
+  xy: 1483, 1642
+  size: 148, 179
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle016
+  rotate: false
+  xy: 1868, 1591
+  size: 163, 180
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle017
+  rotate: true
+  xy: 1, 1580
+  size: 163, 180
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle018
+  rotate: false
+  xy: 1, 1399
+  size: 180, 180
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle019
+  rotate: false
+  xy: 182, 1364
+  size: 181, 180
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle020
+  rotate: false
+  xy: 1833, 1230
+  size: 197, 180
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle021
+  rotate: false
+  xy: 426, 1162
+  size: 197, 181
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle022
+  rotate: false
+  xy: 989, 1119
+  size: 214, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle023
+  rotate: false
+  xy: 1204, 1110
+  size: 229, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle024
+  rotate: false
+  xy: 1800, 1047
+  size: 229, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle025
+  rotate: false
+  xy: 1158, 927
+  size: 230, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle026
+  rotate: false
+  xy: 1777, 864
+  size: 267, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle027
+  rotate: false
+  xy: 1056, 565
+  size: 276, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle028
+  rotate: false
+  xy: 1705, 485
+  size: 286, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle029
+  rotate: false
+  xy: 381, 419
+  size: 286, 182
+  orig: 1280, 720
+  offset: 428, 269
+  index: -1
+Background_Idle/Bg_Idle030
+  rotate: false
+  xy: 426, 784
+  size: 306, 181
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle031
+  rotate: false
+  xy: 394, 602
+  size: 330, 181
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle032
+  rotate: false
+  xy: 725, 566
+  size: 330, 181
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle033
+  rotate: false
+  xy: 1333, 532
+  size: 371, 181
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle034
+  rotate: false
+  xy: 1, 464
+  size: 379, 181
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle035
+  rotate: false
+  xy: 1, 646
+  size: 392, 180
+  orig: 1280, 720
+  offset: 428, 271
+  index: -1
+Background_Idle/Bg_Idle036
+  rotate: false
+  xy: 668, 383
+  size: 409, 181
+  orig: 1280, 720
+  offset: 428, 271
+  index: -1
+Background_Idle/Bg_Idle037
+  rotate: false
+  xy: 1552, 303
+  size: 418, 181
+  orig: 1280, 720
+  offset: 428, 271
+  index: -1
+Background_Idle/Bg_Idle038
+  rotate: false
+  xy: 1, 31
+  size: 423, 182
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle039
+  rotate: false
+  xy: 596, 201
+  size: 424, 181
+  orig: 1280, 720
+  offset: 428, 271
+  index: -1
+Background_Idle/Bg_Idle040
+  rotate: false
+  xy: 1280, 121
+  size: 424, 181
+  orig: 1280, 720
+  offset: 428, 271
+  index: -1
+Background_Idle/Bg_Idle041
+  rotate: false
+  xy: 425, 18
+  size: 424, 182
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle042
+  rotate: false
+  xy: 1, 1184
+  size: 424, 177
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle043
+  rotate: false
+  xy: 1, 1006
+  size: 424, 177
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle044
+  rotate: false
+  xy: 1, 827
+  size: 424, 178
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle045
+  rotate: false
+  xy: 928, 748
+  size: 424, 178
+  orig: 1280, 720
+  offset: 428, 270
+  index: -1
+Background_Idle/Bg_Idle046
+  rotate: false
+  xy: 1353, 714
+  size: 423, 178
+  orig: 1280, 720
+  offset: 429, 270
+  index: -1
+Background_Idle/Bg_Idle047
+  rotate: false
+  xy: 1469, 1463
+  size: 183, 178
+  orig: 1280, 720
+  offset: 669, 270
+  index: -1
+Background_Idle/Bg_Idle048
+  rotate: false
+  xy: 1653, 1442
+  size: 183, 179
+  orig: 1280, 720
+  offset: 669, 270
+  index: -1
+Background_Idle/Bg_Idle049
+  rotate: false
+  xy: 1837, 1411
+  size: 183, 179
+  orig: 1280, 720
+  offset: 669, 270
+  index: -1
+Background_Idle/Bg_Idle050
+  rotate: false
+  xy: 548, 1344
+  size: 183, 180
+  orig: 1280, 720
+  offset: 669, 269
+  index: -1
+Background_Idle/Bg_Idle051
+  rotate: false
+  xy: 364, 1362
+  size: 183, 179
+  orig: 1280, 720
+  offset: 669, 270
+  index: -1
+Background_Idle/Bg_Idle052
+  rotate: false
+  xy: 732, 1331
+  size: 183, 180
+  orig: 1280, 720
+  offset: 669, 269
+  index: -1
+Background_Idle/Bg_Idle053
+  rotate: false
+  xy: 1098, 1302
+  size: 183, 181
+  orig: 1280, 720
+  offset: 669, 269
+  index: -1
+Background_Idle/Bg_Idle054
+  rotate: false
+  xy: 1282, 1293
+  size: 183, 181
+  orig: 1280, 720
+  offset: 669, 269
+  index: -1
+Background_Idle/Bg_Idle055
+  rotate: false
+  xy: 1466, 1281
+  size: 183, 181
+  orig: 1280, 720
+  offset: 669, 269
+  index: -1
+Background_Idle/Bg_Idle056
+  rotate: false
+  xy: 1434, 1098
+  size: 182, 182
+  orig: 1280, 720
+  offset: 670, 269
+  index: -1
+Background_Idle/Bg_Idle057
+  rotate: false
+  xy: 1617, 1077
+  size: 182, 182
+  orig: 1280, 720
+  offset: 670, 269
+  index: -1
+Background_Idle/Bg_Idle058
+  rotate: false
+  xy: 1650, 1260
+  size: 182, 181
+  orig: 1280, 720
+  offset: 670, 270
+  index: -1
+Background_Idle/Bg_Idle059
+  rotate: false
+  xy: 426, 979
+  size: 182, 182
+  orig: 1280, 720
+  offset: 670, 270
+  index: -1
+Background_Idle/Bg_Idle060
+  rotate: false
+  xy: 609, 966
+  size: 182, 182
+  orig: 1280, 720
+  offset: 670, 270
+  index: -1
+Background_Idle/Bg_Idle061
+  rotate: false
+  xy: 792, 949
+  size: 182, 182
+  orig: 1280, 720
+  offset: 670, 270
+  index: -1
+Background_Idle/Bg_Idle062
+  rotate: false
+  xy: 975, 936
+  size: 182, 182
+  orig: 1280, 720
+  offset: 670, 270
+  index: -1
+Background_Idle/Bg_Idle063
+  rotate: false
+  xy: 1389, 915
+  size: 182, 182
+  orig: 1280, 720
+  offset: 670, 270
+  index: -1
+Background_Idle/Bg_Idle064
+  rotate: true
+  xy: 624, 1149
+  size: 181, 182
+  orig: 1280, 720
+  offset: 671, 270
+  index: -1
+Background_Idle/Bg_Idle065
+  rotate: false
+  xy: 807, 1132
+  size: 181, 181
+  orig: 1280, 720
+  offset: 671, 270
+  index: -1
+Background_Idle/Bg_Idle066
+  rotate: true
+  xy: 916, 1314
+  size: 180, 181
+  orig: 1280, 720
+  offset: 672, 270
+  index: -1
+Background_Idle/Bg_Idle067
+  rotate: true
+  xy: 559, 1525
+  size: 176, 181
+  orig: 1280, 720
+  offset: 676, 270
+  index: -1
+Background_Idle/Bg_Idle068
+  rotate: true
+  xy: 741, 1512
+  size: 176, 181
+  orig: 1280, 720
+  offset: 676, 270
+  index: -1
+Background_Idle/Bg_Idle069
+  rotate: true
+  xy: 923, 1495
+  size: 176, 181
+  orig: 1280, 720
+  offset: 676, 270
+  index: -1
+Background_Idle/Bg_Idle070
+  rotate: true
+  xy: 1105, 1484
+  size: 176, 181
+  orig: 1280, 720
+  offset: 676, 270
+  index: -1
+Background_Idle/Bg_Idle071
+  rotate: true
+  xy: 1287, 1475
+  size: 176, 181
+  orig: 1280, 720
+  offset: 676, 270
+  index: -1
+Background_Idle/Bg_Idle072
+  rotate: true
+  xy: 182, 1545
+  size: 167, 181
+  orig: 1280, 720
+  offset: 685, 270
+  index: -1
+Background_Idle/Bg_Idle073
+  rotate: true
+  xy: 930, 1672
+  size: 142, 180
+  orig: 1280, 720
+  offset: 710, 271
+  index: -1
+Background_Idle/Bg_Idle074
+  rotate: true
+  xy: 1111, 1661
+  size: 142, 181
+  orig: 1280, 720
+  offset: 710, 270
+  index: -1
+Background_Idle/Bg_Idle075
+  rotate: true
+  xy: 182, 1724
+  size: 127, 180
+  orig: 1280, 720
+  offset: 725, 270
+  index: -1
+Background_Idle/Bg_Idle076
+  rotate: true
+  xy: 1149, 1804
+  size: 112, 181
+  orig: 1280, 720
+  offset: 740, 270
+  index: -1
+Background_Idle/Bg_Idle077
+  rotate: true
+  xy: 1331, 1797
+  size: 112, 181
+  orig: 1280, 720
+  offset: 740, 270
+  index: -1
+Background_Idle/Bg_Idle078
+  rotate: true
+  xy: 1513, 1791
+  size: 112, 180
+  orig: 1280, 720
+  offset: 740, 271
+  index: -1
+Background_Idle/Bg_Idle079
+  rotate: true
+  xy: 1785, 1897
+  size: 84, 179
+  orig: 1280, 720
+  offset: 768, 271
+  index: -1
+Background_Idle/Bg_Idle080
+  rotate: true
+  xy: 1, 1873
+  size: 84, 178
+  orig: 1280, 720
+  offset: 768, 272
+  index: -1
+Background_Idle/Bg_Idle081
+  rotate: true
+  xy: 1228, 1917
+  size: 74, 177
+  orig: 1280, 720
+  offset: 778, 273
+  index: -1
+Background_Idle/Bg_Idle082
+  rotate: true
+  xy: 1050, 1926
+  size: 68, 177
+  orig: 1280, 720
+  offset: 784, 273
+  index: -1
+Background_Idle/Bg_Idle083
+  rotate: true
+  xy: 795, 1937
+  size: 67, 175
+  orig: 1280, 720
+  offset: 785, 274
+  index: -1
+Background_Idle/Bg_Idle084
+  rotate: true
+  xy: 1836, 1982
+  size: 62, 174
+  orig: 1280, 720
+  offset: 790, 275
+  index: -1
+Background_Idle/Bg_Idle085
+  rotate: true
+  xy: 1311, 1992
+  size: 52, 171
+  orig: 1280, 720
+  offset: 800, 277
+  index: -1
+Background_Idle/Bg_Idle086
+  rotate: true
+  xy: 974, 2003
+  size: 41, 167
+  orig: 1280, 720
+  offset: 811, 279
+  index: -1
+Background_Idle/Bg_Idle087
+  rotate: true
+  xy: 461, 2013
+  size: 31, 162
+  orig: 1280, 720
+  offset: 821, 281
+  index: -1
+Background_Idle/Bg_Idle088
+  rotate: true
+  xy: 151, 2023
+  size: 21, 158
+  orig: 1280, 720
+  offset: 831, 285
+  index: -1
+Background_Idle/Bg_Idle089
+  rotate: true
+  xy: 16, 2032
+  size: 12, 134
+  orig: 1280, 720
+  offset: 840, 297
+  index: -1
+Frame_Idle/Frame_Idle_001
+  rotate: true
+  xy: 310, 2022
+  size: 22, 124
+  orig: 1280, 720
+  offset: 799, 335
+  index: -1
+Frame_Idle/Frame_Idle_002
+  rotate: true
+  xy: 624, 2006
+  size: 38, 181
+  orig: 1280, 720
+  offset: 789, 278
+  index: -1
+Frame_Idle/Frame_Idle_003
+  rotate: true
+  xy: 1483, 1992
+  size: 52, 181
+  orig: 1280, 720
+  offset: 774, 278
+  index: -1
+Frame_Idle/Frame_Idle_004
+  rotate: true
+  xy: 425, 1947
+  size: 65, 192
+  orig: 1280, 720
+  offset: 756, 273
+  index: -1
+Frame_Idle/Frame_Idle_005
+  rotate: true
+  xy: 1584, 1904
+  size: 83, 200
+  orig: 1280, 720
+  offset: 736, 271
+  index: -1
+Frame_Idle/Frame_Idle_006
+  rotate: true
+  xy: 635, 1832
+  size: 104, 204
+  orig: 1280, 720
+  offset: 715, 268
+  index: -1
+Frame_Idle/Frame_Idle_007
+  rotate: true
+  xy: 363, 1713
+  size: 127, 204
+  orig: 1280, 720
+  offset: 692, 268
+  index: -1
+Frame_Idle/Frame_Idle_008
+  rotate: true
+  xy: 1663, 1622
+  size: 154, 204
+  orig: 1280, 720
+  offset: 665, 268
+  index: -1
+Frame_Idle/Frame_Idle_009
+  rotate: true
+  xy: 1572, 893
+  size: 183, 204
+  orig: 1280, 720
+  offset: 636, 268
+  index: -1
+Frame_Idle/Frame_Idle_010
+  rotate: false
+  xy: 1078, 360
+  size: 217, 204
+  orig: 1280, 720
+  offset: 602, 268
+  index: -1
+Frame_Idle/Frame_Idle_011
+  rotate: false
+  xy: 1296, 327
+  size: 255, 204
+  orig: 1280, 720
+  offset: 563, 268
+  index: -1
+Frame_Idle/Frame_Idle_012
+  rotate: false
+  xy: 1, 259
+  size: 285, 204
+  orig: 1280, 720
+  offset: 516, 268
+  index: -1
+Frame_Idle/Frame_Idle_013
+  rotate: false
+  xy: 287, 214
+  size: 308, 204
+  orig: 1280, 720
+  offset: 480, 268
+  index: -1
+Frame_Idle/Frame_Idle_014
+  rotate: false
+  xy: 1705, 98
+  size: 304, 204
+  orig: 1280, 720
+  offset: 452, 268
+  index: -1
+Frame_Idle/Frame_Idle_015
+  rotate: false
+  xy: 1021, 154
+  size: 258, 205
+  orig: 1280, 720
+  offset: 452, 267
+  index: -1
+Frame_Idle/Frame_Idle_016
+  rotate: false
+  xy: 1777, 668
+  size: 220, 195
+  orig: 1280, 720
+  offset: 452, 277
+  index: -1
+Frame_Idle/Frame_Idle_017
+  rotate: true
+  xy: 733, 758
+  size: 190, 194
+  orig: 1280, 720
+  offset: 452, 278
+  index: -1
+Frame_Idle/Frame_Idle_018
+  rotate: true
+  xy: 364, 1542
+  size: 170, 194
+  orig: 1280, 720
+  offset: 446, 278
+  index: -1
+Frame_Idle/Frame_Idle_019
+  rotate: true
+  xy: 1293, 1652
+  size: 144, 189
+  orig: 1280, 720
+  offset: 451, 283
+  index: -1
+Frame_Idle/Frame_Idle_020
+  rotate: true
+  xy: 1875, 1772
+  size: 124, 147
+  orig: 1280, 720
+  offset: 452, 324
+  index: -1
+Frame_Idle/Frame_Idle_021
+  rotate: true
+  xy: 840, 1829
+  size: 107, 128
+  orig: 1280, 720
+  offset: 452, 337
+  index: -1
+Frame_Idle/Frame_Idle_022
+  rotate: true
+  xy: 180, 1864
+  size: 92, 96
+  orig: 1280, 720
+  offset: 452, 363
+  index: -1
+Frame_Idle/Frame_Idle_023
+  rotate: false
+  xy: 971, 1929
+  size: 78, 73
+  orig: 1280, 720
+  offset: 452, 386
+  index: -1
+Frame_Idle/Frame_Idle_024
+  rotate: true
+  xy: 1, 1965
+  size: 66, 72
+  orig: 1280, 720
+  offset: 452, 387
+  index: -1
+Frame_Idle/Frame_Idle_025
+  rotate: false
+  xy: 435, 2022
+  size: 25, 22
+  orig: 1280, 720
+  offset: 480, 437
+  index: -1
+Frame_Idle/Frame_Idle_026
+  rotate: false
+  xy: 1, 2038
+  size: 14, 6
+  orig: 1280, 720
+  offset: 480, 453
+  index: -1

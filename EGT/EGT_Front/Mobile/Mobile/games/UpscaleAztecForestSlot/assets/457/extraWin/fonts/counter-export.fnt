@@ -1,0 +1,25 @@
+<font>
+	<info face="counter-export" size="106" />
+	<common lineHeight="106" scaleW="304" scaleH="306" pages="1" />
+	<pages>
+		<page id="0" file="counter-export.png" />
+	</pages>
+	<chars count="14">
+		<char id="48" x="0" y="0" width="82" height="103" xoffset="0" yoffset="5" xadvance="82" /><!-- 0 -->
+		<char id="49" x="227" y="204" width="50" height="100" xoffset="0" yoffset="6" xadvance="50" /><!-- 1 -->
+		<char id="50" x="158" y="0" width="68" height="101" xoffset="0" yoffset="5" xadvance="68" /><!-- 2 -->
+		<char id="51" x="231" y="0" width="72" height="102" xoffset="0" yoffset="5" xadvance="72" /><!-- 3 -->
+		<char id="52" x="0" y="104" width="78" height="100" xoffset="0" yoffset="6" xadvance="78" /><!-- 4 -->
+		<char id="53" x="156" y="204" width="70" height="101" xoffset="0" yoffset="6" xadvance="70" /><!-- 5 -->
+		<char id="54" x="156" y="102" width="74" height="101" xoffset="0" yoffset="6" xadvance="74" /><!-- 6 -->
+		<char id="55" x="0" y="205" width="66" height="100" xoffset="0" yoffset="6" xadvance="66" /><!-- 7 -->
+		<char id="56" x="79" y="104" width="76" height="103" xoffset="0" yoffset="5" xadvance="76" /><!-- 8 -->
+		<char id="57" x="83" y="0" width="74" height="101" xoffset="0" yoffset="5" xadvance="74" /><!-- 9 -->
+		<char id="46" x="67" y="252" width="32" height="37" xoffset="0" yoffset="70" xadvance="32" /><!-- . -->
+		<char id="44" x="67" y="208" width="32" height="43" xoffset="0" yoffset="75" xadvance="32" /><!-- , -->
+		<char id="32" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="20" /><!--   -->
+		<char id="9" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="160" /><!-- 	 -->
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

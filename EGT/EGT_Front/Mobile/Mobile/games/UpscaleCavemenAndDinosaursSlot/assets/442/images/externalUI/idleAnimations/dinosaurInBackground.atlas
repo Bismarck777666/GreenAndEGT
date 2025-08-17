@@ -1,0 +1,698 @@
+
+dinosaurInBackground.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Assets/Backhand
+  rotate: 180
+  xy: 1737, 22
+  size: 257, 235
+  orig: 261, 235
+  offset: 4, 0
+  index: -1
+Assets/Body
+  rotate: false
+  xy: 2, 658
+  size: 1701, 1388
+  orig: 1723, 1388
+  offset: 22, 0
+  index: -1
+Assets/BodyWithoutHead
+  rotate: 180
+  xy: 2, 397
+  size: 1701, 1388
+  orig: 1723, 1388
+  offset: 22, 0
+  index: -1
+Assets/Eye
+  rotate: false
+  xy: 18, 2004
+  size: 12, 12
+  orig: 15, 12
+  offset: 3, 0
+  index: -1
+Assets/EyeClose
+  rotate: false
+  xy: 379, 1753
+  size: 71, 34
+  orig: 71, 34
+  offset: 0, 0
+  index: -1
+Assets/EyeClosed
+  rotate: false
+  xy: 163, 1933
+  size: 85, 42
+  orig: 85, 42
+  offset: 0, 0
+  index: -1
+Assets/FrontHand
+  rotate: false
+  xy: 2, 1211
+  size: 137, 309
+  orig: 144, 311
+  offset: 0, 1
+  index: -1
+Assets/FrontLegMiddle
+  rotate: false
+  xy: 1491, 1676
+  size: 315, 370
+  orig: 316, 370
+  offset: 1, 0
+  index: -1
+Assets/FrontLegMiddle2
+  rotate: true
+  xy: 1537, 1379
+  size: 287, 191
+  orig: 287, 191
+  offset: 0, 0
+  index: -1
+Assets/FrontLegTop
+  rotate: true
+  xy: 2, 245
+  size: 342, 583
+  orig: 347, 583
+  offset: 0, 0
+  index: -1
+Assets/FrontThumb
+  rotate: false
+  xy: 1431, 599
+  size: 151, 68
+  orig: 151, 69
+  offset: 0, 1
+  index: -1
+Assets/JawFront
+  rotate: true
+  xy: 1531, 908
+  size: 469, 271
+  orig: 469, 271
+  offset: 0, 0
+  index: -1
+Assets/MouthBack
+  rotate: 180
+  xy: 156, 156
+  size: 434, 124
+  orig: 434, 144
+  offset: 0, 20
+  index: -1
+Assets/Nail1
+  rotate: false
+  xy: 1241, 1929
+  size: 246, 117
+  orig: 246, 118
+  offset: 0, 1
+  index: -1
+Assets/Nail2
+  rotate: false
+  xy: 570, 25
+  size: 240, 114
+  orig: 241, 116
+  offset: 0, 1
+  index: -1
+Assets/Teeths
+  rotate: false
+  xy: 141, 1460
+  size: 65, 52
+  orig: 66, 55
+  offset: 0, 3
+  index: -1
+Assets/dragonfly/body
+  rotate: false
+  xy: 141, 1379
+  size: 19, 81
+  orig: 144, 124
+  offset: 62, 3
+  index: -1
+Assets/dragonfly/head
+  rotate: false
+  xy: 426, 1797
+  size: 28, 28
+  orig: 144, 124
+  offset: 58, 69
+  index: -1
+Assets/dragonfly/legs
+  rotate: false
+  xy: 35, 1522
+  size: 54, 31
+  orig: 144, 124
+  offset: 45, 45
+  index: -1
+Assets/dragonfly/wing
+  rotate: false
+  xy: 207, 1459
+  size: 75, 16
+  orig: 144, 124
+  offset: 69, 65
+  index: -1
+Assets/fire 1/fire 1_000
+  rotate: false
+  xy: 141, 1301
+  size: 56, 66
+  orig: 75, 75
+  offset: 4, 3
+  index: -1
+Assets/fire 1/fire 1_001
+  rotate: false
+  xy: 1424, 1793
+  size: 56, 65
+  orig: 75, 75
+  offset: 4, 3
+  index: -1
+Assets/fire 1/fire 1_002
+  rotate: false
+  xy: 1026, 965
+  size: 58, 61
+  orig: 75, 75
+  offset: 4, 3
+  index: -1
+Assets/fire 1/fire 1_003
+  rotate: false
+  xy: 118, 816
+  size: 60, 61
+  orig: 75, 75
+  offset: 4, 4
+  index: -1
+Assets/fire 1/fire 1_004
+  rotate: false
+  xy: 194, 627
+  size: 62, 64
+  orig: 75, 75
+  offset: 4, 3
+  index: -1
+Assets/meteor
+  rotate: false
+  xy: 998, 1028
+  size: 121, 120
+  orig: 124, 122
+  offset: 1, 1
+  index: -1
+Assets/steam/steam_00008
+  rotate: false
+  xy: 32, 2005
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Assets/steam/steam_00009
+  rotate: false
+  xy: 32, 2008
+  size: 4, 7
+  orig: 640, 360
+  offset: 636, 182
+  index: -1
+Assets/steam/steam_00010
+  rotate: false
+  xy: 2, 2005
+  size: 14, 11
+  orig: 640, 360
+  offset: 626, 181
+  index: -1
+Assets/steam/steam_00011
+  rotate: false
+  xy: 179, 1773
+  size: 18, 18
+  orig: 640, 360
+  offset: 622, 179
+  index: -1
+Assets/steam/steam_00012
+  rotate: false
+  xy: 373, 1858
+  size: 21, 21
+  orig: 640, 360
+  offset: 619, 179
+  index: -1
+Assets/steam/steam_00013
+  rotate: false
+  xy: 420, 2023
+  size: 24, 23
+  orig: 640, 360
+  offset: 616, 179
+  index: -1
+Assets/steam/steam_00014
+  rotate: false
+  xy: 47, 1765
+  size: 27, 26
+  orig: 640, 360
+  offset: 613, 178
+  index: -1
+Assets/steam/steam_00015
+  rotate: false
+  xy: 250, 1928
+  size: 30, 29
+  orig: 640, 360
+  offset: 610, 177
+  index: -1
+Assets/steam/steam_00016
+  rotate: false
+  xy: 451, 2012
+  size: 33, 34
+  orig: 640, 360
+  offset: 607, 175
+  index: -1
+Assets/steam/steam_00017
+  rotate: false
+  xy: 336, 1863
+  size: 35, 35
+  orig: 640, 360
+  offset: 605, 175
+  index: -1
+Assets/steam/steam_00018
+  rotate: false
+  xy: 2, 1751
+  size: 43, 40
+  orig: 640, 360
+  offset: 597, 173
+  index: -1
+Assets/steam/steam_00019
+  rotate: false
+  xy: 488, 1999
+  size: 52, 47
+  orig: 640, 360
+  offset: 588, 170
+  index: -1
+Assets/steam/steam_00020
+  rotate: false
+  xy: 208, 1511
+  size: 60, 53
+  orig: 640, 360
+  offset: 580, 167
+  index: -1
+Assets/steam/steam_00021
+  rotate: false
+  xy: 658, 1310
+  size: 71, 56
+  orig: 640, 360
+  offset: 569, 165
+  index: -1
+Assets/steam/steam_00022
+  rotate: false
+  xy: 1141, 1985
+  size: 79, 61
+  orig: 640, 360
+  offset: 561, 161
+  index: -1
+Assets/steam/steam_00023
+  rotate: false
+  xy: 336, 1789
+  size: 88, 64
+  orig: 640, 360
+  offset: 552, 159
+  index: -1
+Assets/steam/steam_00024
+  rotate: false
+  xy: 543, 1981
+  size: 99, 65
+  orig: 640, 360
+  offset: 541, 159
+  index: -1
+Assets/steam/steam_00025
+  rotate: false
+  xy: 1281, 588
+  size: 110, 68
+  orig: 640, 360
+  offset: 530, 157
+  index: -1
+Assets/steam/steam_00026
+  rotate: false
+  xy: 2, 197
+  size: 123, 68
+  orig: 640, 360
+  offset: 517, 157
+  index: -1
+Assets/steam/steam_00027
+  rotate: false
+  xy: 1351, 1860
+  size: 135, 67
+  orig: 640, 360
+  offset: 505, 157
+  index: -1
+Assets/steam/steam_00028
+  rotate: false
+  xy: 857, 436
+  size: 147, 69
+  orig: 640, 360
+  offset: 493, 154
+  index: -1
+Assets/steam/steam_00029
+  rotate: false
+  xy: 2, 1931
+  size: 159, 70
+  orig: 640, 360
+  offset: 481, 153
+  index: -1
+Assets/steam/steam_00032
+  rotate: false
+  xy: 1584, 321
+  size: 189, 74
+  orig: 640, 360
+  offset: 451, 148
+  index: -1
+Assets/steam/steam_00033
+  rotate: true
+  xy: 118, 615
+  size: 198, 74
+  orig: 640, 360
+  offset: 442, 148
+  index: -1
+Assets/steam/steam_00034
+  rotate: true
+  xy: 582, 1296
+  size: 206, 74
+  orig: 640, 360
+  offset: 434, 147
+  index: -1
+Assets/steam/steam_00035
+  rotate: false
+  xy: 924, 1971
+  size: 215, 75
+  orig: 640, 360
+  offset: 425, 145
+  index: -1
+Assets/steam/steam_00038
+  rotate: false
+  xy: 1804, 1264
+  size: 237, 81
+  orig: 640, 360
+  offset: 403, 141
+  index: -1
+Assets/steam/steam_00044
+  rotate: true
+  xy: 1952, 672
+  size: 266, 91
+  orig: 640, 360
+  offset: 364, 133
+  index: -1
+Assets/steam/steam_00045
+  rotate: false
+  xy: 1090, 64
+  size: 271, 92
+  orig: 640, 360
+  offset: 359, 132
+  index: -1
+Assets/steam/steam_00046
+  rotate: false
+  xy: 1363, 63
+  size: 264, 93
+  orig: 640, 360
+  offset: 354, 132
+  index: -1
+Assets/steam/steam_00047
+  rotate: false
+  xy: 587, 381
+  size: 268, 94
+  orig: 640, 360
+  offset: 350, 131
+  index: -1
+Assets/steam/steam_00048
+  rotate: false
+  xy: 651, 1950
+  size: 271, 96
+  orig: 640, 360
+  offset: 346, 130
+  index: -1
+Assets/steam/steam_00049
+  rotate: false
+  xy: 812, 41
+  size: 276, 98
+  orig: 640, 360
+  offset: 341, 128
+  index: -1
+Assets/steam/steam_00050
+  rotate: false
+  xy: 288, 52
+  size: 280, 101
+  orig: 640, 360
+  offset: 337, 126
+  index: -1
+Assets/steam/steam_00051
+  rotate: false
+  xy: 2, 49
+  size: 284, 104
+  orig: 640, 360
+  offset: 333, 124
+  index: -1
+Assets/steam/steam_00052
+  rotate: false
+  xy: 592, 141
+  size: 288, 105
+  orig: 640, 360
+  offset: 329, 123
+  index: -1
+Assets/steam/steam_00053
+  rotate: false
+  xy: 1226, 158
+  size: 293, 105
+  orig: 640, 360
+  offset: 325, 123
+  index: -1
+Assets/steam/steam_00054
+  rotate: true
+  xy: 1909, 271
+  size: 297, 107
+  orig: 640, 360
+  offset: 321, 121
+  index: -1
+Assets/steam/steam_00055
+  rotate: false
+  xy: 1584, 160
+  size: 300, 109
+  orig: 640, 360
+  offset: 318, 121
+  index: -1
+Assets/steam/steam_00056
+  rotate: false
+  xy: 921, 188
+  size: 303, 112
+  orig: 640, 360
+  offset: 315, 120
+  index: -1
+Assets/steam/steam_00057
+  rotate: true
+  xy: 2, 571
+  size: 306, 114
+  orig: 640, 360
+  offset: 312, 119
+  index: -1
+Assets/steam/steam_00058
+  rotate: true
+  xy: 1928, 940
+  size: 310, 115
+  orig: 640, 360
+  offset: 309, 119
+  index: -1
+Assets/steam/steam_00059
+  rotate: true
+  xy: 1930, 1734
+  size: 312, 115
+  orig: 640, 360
+  offset: 307, 119
+  index: -1
+Assets/steam/steam_00060
+  rotate: true
+  xy: 1897, 1410
+  size: 315, 116
+  orig: 640, 360
+  offset: 304, 118
+  index: -1
+Assets/steam/steam_00061
+  rotate: true
+  xy: 1833, 607
+  size: 318, 117
+  orig: 640, 360
+  offset: 302, 117
+  index: -1
+Assets/steam/steam_00062
+  rotate: true
+  xy: 1808, 1727
+  size: 319, 120
+  orig: 640, 360
+  offset: 301, 115
+  index: -1
+Assets/steam/steam_00063
+  rotate: true
+  xy: 1804, 927
+  size: 323, 122
+  orig: 640, 360
+  offset: 297, 114
+  index: -1
+Assets/steam/steam_00064
+  rotate: true
+  xy: 1783, 271
+  size: 326, 124
+  orig: 640, 360
+  offset: 295, 114
+  index: -1
+Assets/steam/steam_00065
+  rotate: true
+  xy: 1770, 1347
+  size: 327, 125
+  orig: 640, 360
+  offset: 294, 113
+  index: -1
+Assets/steam/steam_00066
+  rotate: true
+  xy: 2, 879
+  size: 330, 126
+  orig: 640, 360
+  offset: 291, 113
+  index: -1
+Assets/steam/steam_00067
+  rotate: true
+  xy: 1704, 599
+  size: 326, 127
+  orig: 640, 360
+  offset: 290, 113
+  index: -1
+Assets/steam/steam_00068
+  rotate: false
+  xy: 1455, 469
+  size: 326, 128
+  orig: 640, 360
+  offset: 290, 112
+  index: -1
+Assets/steam/steam_00069
+  rotate: false
+  xy: 1253, 265
+  size: 329, 130
+  orig: 640, 360
+  offset: 287, 111
+  index: -1
+Assets/steam/steam_00070
+  rotate: false
+  xy: 921, 302
+  size: 330, 130
+  orig: 640, 360
+  offset: 286, 111
+  index: -1
+Assets/steam/steam_00071
+  rotate: false
+  xy: 587, 248
+  size: 332, 131
+  orig: 640, 360
+  offset: 284, 110
+  index: -1
+Assets/steam/steam_00072
+  rotate: false
+  xy: 2, 1793
+  size: 332, 132
+  orig: 640, 360
+  offset: 284, 110
+  index: -1
+
+dinosaurInBackground2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Assets/+1
+  rotate: false
+  xy: 1534, 1475
+  size: 94, 161
+  orig: 273, 167
+  offset: 152, 6
+  index: -1
+Assets/+6
+  rotate: true
+  xy: 450, 1542
+  size: 133, 191
+  orig: 254, 191
+  offset: 121, 0
+  index: -1
+Assets/+9
+  rotate: true
+  xy: 635, 1454
+  size: 137, 191
+  orig: 254, 191
+  offset: 117, 0
+  index: -1
+Assets/FrontForearm
+  rotate: true
+  xy: 1081, 1506
+  size: 201, 112
+  orig: 202, 116
+  offset: 0, 0
+  index: -1
+Assets/FrontHand2
+  rotate: false
+  xy: 820, 1468
+  size: 259, 239
+  orig: 259, 239
+  offset: 0, 0
+  index: -1
+Assets/Tongue
+  rotate: 180
+  xy: 156, 1539
+  size: 303, 169
+  orig: 303, 169
+  offset: 0, 0
+  index: -1
+Assets/steam/steam_00030
+  rotate: false
+  xy: 1534, 1637
+  size: 172, 70
+  orig: 640, 360
+  offset: 468, 152
+  index: -1
+Assets/steam/steam_00031
+  rotate: true
+  xy: 1629, 1453
+  size: 182, 72
+  orig: 640, 360
+  offset: 458, 150
+  index: -1
+Assets/steam/steam_00036
+  rotate: true
+  xy: 1453, 1484
+  size: 223, 79
+  orig: 640, 360
+  offset: 417, 144
+  index: -1
+Assets/steam/steam_00037
+  rotate: true
+  xy: 1369, 1477
+  size: 230, 82
+  orig: 640, 360
+  offset: 410, 141
+  index: -1
+Assets/steam/steam_00039
+  rotate: true
+  xy: 1283, 1464
+  size: 243, 84
+  orig: 640, 360
+  offset: 396, 139
+  index: -1
+Assets/steam/steam_00040
+  rotate: true
+  xy: 1195, 1458
+  size: 249, 86
+  orig: 640, 360
+  offset: 389, 137
+  index: -1
+Assets/steam/steam_00041
+  rotate: false
+  xy: 2, 1452
+  size: 254, 85
+  orig: 640, 360
+  offset: 381, 137
+  index: -1
+Assets/steam/steam_00042
+  rotate: false
+  xy: 259, 1452
+  size: 259, 87
+  orig: 640, 360
+  offset: 375, 136
+  index: -1
+Assets/steam/steam_00043
+  rotate: false
+  xy: 634, 1619
+  size: 266, 88
+  orig: 640, 360
+  offset: 369, 135
+  index: -1
+Assets/tears-112671/dizzy_00000
+  rotate: false
+  xy: 2, 1547
+  size: 152, 160
+  orig: 152, 160
+  offset: 0, 0
+  index: -1

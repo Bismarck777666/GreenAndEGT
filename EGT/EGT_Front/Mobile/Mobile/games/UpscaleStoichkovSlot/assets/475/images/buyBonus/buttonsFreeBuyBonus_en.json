@@ -1,0 +1,44 @@
+{"frames": {
+
+"buttonClicked.png":
+{
+	"frame": {"x":1,"y":1,"w":138,"h":138},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":570,"y":449,"w":138,"h":138},
+	"sourceSize": {"w":1280,"h":720}
+},
+"buttonHover.png":
+{
+	"frame": {"x":141,"y":1,"w":158,"h":158},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":560,"y":439,"w":158,"h":158},
+	"sourceSize": {"w":1280,"h":720}
+},
+"buttonIdle.png":
+{
+	"frame": {"x":301,"y":1,"w":121,"h":121},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":579,"y":457,"w":121,"h":121},
+	"sourceSize": {"w":1280,"h":720}
+},
+"text.png":
+{
+	"frame": {"x":424,"y":1,"w":516,"h":270},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":382,"y":175,"w":516,"h":270},
+	"sourceSize": {"w":1280,"h":720}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "buttonsFreeBuyBonus_en.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:d4ae0609d485b161d6eacda37b3d6ef9:3bd5c45e4e6d786b726a6d8833b22463:0ee8e2302a0593182c05c05d3c3986b9$"
+}
+}

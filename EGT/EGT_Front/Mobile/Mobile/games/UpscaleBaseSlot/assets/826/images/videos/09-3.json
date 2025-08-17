@@ -1,0 +1,21 @@
+{"frames": {
+
+"09_075.png":
+{
+	"frame": {"x":1,"y":1,"w":198,"h":198},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":198,"h":198},
+	"sourceSize": {"w":198,"h":198}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "09-3.jpg",
+	"format": "RGB888",
+	"size": {"w":256,"h":256},
+	"scale": "1",
+	"related_multi_packs": [ "09-0.json", "09-1.json", "09-2.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:8f7874922aed6886a409031a9b762d76:a7b2064a9fb873657259c0586eab9b1b:fdc517333272bdbffe3936afcd9047a7$"
+}
+}

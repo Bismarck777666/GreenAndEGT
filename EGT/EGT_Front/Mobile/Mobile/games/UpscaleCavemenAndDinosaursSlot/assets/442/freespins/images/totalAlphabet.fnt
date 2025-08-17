@@ -1,0 +1,25 @@
+<font>
+	<info face="totalAlphabet" size="92" />
+	<common lineHeight="92" scaleW="64" scaleH="1024" pages="1" />
+	<pages>
+		<page id="0" file="totalAlphabet.png" />
+	</pages>
+	<chars count="14">
+		<char id="49" x="0" y="344" width="56" height="87" xoffset="0" yoffset="3" xadvance="61" /><!-- 1 -->
+		<char id="50" x="0" y="803" width="55" height="91" xoffset="0" yoffset="1" xadvance="60" /><!-- 2 -->
+		<char id="51" x="0" y="617" width="56" height="90" xoffset="0" yoffset="4" xadvance="61" /><!-- 3 -->
+		<char id="52" x="0" y="896" width="55" height="88" xoffset="0" yoffset="3" xadvance="60" /><!-- 4 -->
+		<char id="53" x="0" y="525" width="56" height="90" xoffset="0" yoffset="4" xadvance="61" /><!-- 5 -->
+		<char id="54" x="0" y="433" width="56" height="90" xoffset="0" yoffset="5" xadvance="61" /><!-- 6 -->
+		<char id="55" x="0" y="163" width="56" height="87" xoffset="0" yoffset="4" xadvance="61" /><!-- 7 -->
+		<char id="56" x="0" y="252" width="56" height="90" xoffset="0" yoffset="3" xadvance="61" /><!-- 8 -->
+		<char id="57" x="0" y="709" width="55" height="92" xoffset="0" yoffset="0" xadvance="60" /><!-- 9 -->
+		<char id="48" x="0" y="72" width="56" height="89" xoffset="0" yoffset="3" xadvance="61" /><!-- 0 -->
+		<char id="44" x="0" y="30" width="56" height="40" xoffset="0" yoffset="63" xadvance="61" /><!-- , -->
+		<char id="46" x="0" y="0" width="56" height="28" xoffset="0" yoffset="65" xadvance="61" /><!-- . -->
+		<char id="32" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="20" /><!--   -->
+		<char id="9" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="20" /><!-- 	 -->
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

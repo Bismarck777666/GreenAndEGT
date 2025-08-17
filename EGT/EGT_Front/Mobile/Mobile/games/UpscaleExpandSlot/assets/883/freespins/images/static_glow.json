@@ -1,0 +1,21 @@
+{"frames": {
+
+"static_glow.png":
+{
+	"frame": {"x":1,"y":1,"w":208,"h":208},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":208,"h":208},
+	"sourceSize": {"w":208,"h":208},
+	"pivot": {"x":0.5,"y":0.5}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "static_glow.png",
+	"format": "RGBA8888",
+	"size": {"w":256,"h":256},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:1ea0917caa296de5b1099412bb2e66c1:18f4a27cf6663d1f33ac58d60e1c4762:560e484cf2d8fcab262b42c7faef9725$"
+}
+}

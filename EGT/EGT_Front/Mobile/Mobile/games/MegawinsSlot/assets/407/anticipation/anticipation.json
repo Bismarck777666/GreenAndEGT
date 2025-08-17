@@ -1,0 +1,116 @@
+{
+"skeleton": {
+	"hash": "9W1BRJwVy2c",
+	"spine": "4.1.24",
+	"x": -720,
+	"y": -405,
+	"width": 1440,
+	"height": 810,
+	"images": "./images/",
+	"audio": "M:/Shared drives/Game Design - Arcane 2020-2022 (Internal)/Fruity Time Megawins/07 Anticipation/spine"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "landscape_grid", "bone": "root" },
+	{ "name": "overlay", "bone": "bone", "attachment": "overlay", "blend": "additive" },
+	{ "name": "overlay2", "bone": "bone", "attachment": "overlay", "blend": "additive" },
+	{ "name": "Anti", "bone": "bone", "attachment": "anticipation_000", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Anti": {
+				"anticipation_000": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_001": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_002": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_003": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_004": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_005": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_006": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_007": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_008": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_009": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_010": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_011": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_012": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_013": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_014": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_015": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_016": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_017": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_018": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_019": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_020": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_021": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_022": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_023": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_024": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_025": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_026": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_027": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_028": { "y": 0.5, "width": 188, "height": 473 },
+				"anticipation_029": { "y": 0.5, "width": 188, "height": 473 }
+			},
+			"overlay": {
+				"overlay": { "y": 0.5, "width": 184, "height": 473 }
+			},
+			"overlay2": {
+				"overlay": { "y": 0.5, "width": 184, "height": 473 }
+			}
+		}
+	}
+],
+"animations": {
+	"landscape": {
+		"slots": {
+			"Anti": {
+				"attachment": [
+					{ "time": 0.0333, "name": "anticipation_001" },
+					{ "time": 0.0667, "name": "anticipation_002" },
+					{ "time": 0.1, "name": "anticipation_003" },
+					{ "time": 0.1333, "name": "anticipation_004" },
+					{ "time": 0.1667, "name": "anticipation_005" },
+					{ "time": 0.2, "name": "anticipation_006" },
+					{ "time": 0.2333, "name": "anticipation_007" },
+					{ "time": 0.2667, "name": "anticipation_008" },
+					{ "time": 0.3, "name": "anticipation_009" },
+					{ "time": 0.3333, "name": "anticipation_010" },
+					{ "time": 0.3667, "name": "anticipation_011" },
+					{ "time": 0.4, "name": "anticipation_012" },
+					{ "time": 0.4333, "name": "anticipation_013" },
+					{ "time": 0.4667, "name": "anticipation_014" },
+					{ "time": 0.5, "name": "anticipation_015" },
+					{ "time": 0.5333, "name": "anticipation_016" },
+					{ "time": 0.5667, "name": "anticipation_017" },
+					{ "time": 0.6, "name": "anticipation_018" },
+					{ "time": 0.6333, "name": "anticipation_019" },
+					{ "time": 0.6667, "name": "anticipation_020" },
+					{ "time": 0.7, "name": "anticipation_021" },
+					{ "time": 0.7333, "name": "anticipation_022" },
+					{ "time": 0.7667, "name": "anticipation_023" },
+					{ "time": 0.8, "name": "anticipation_024" },
+					{ "time": 0.8333, "name": "anticipation_025" },
+					{ "time": 0.8667, "name": "anticipation_026" },
+					{ "time": 0.9, "name": "anticipation_027" },
+					{ "time": 0.9333, "name": "anticipation_028" },
+					{ "time": 0.9667, "name": "anticipation_029" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"translate": [
+					{ "x": 201.51, "y": -17.69 }
+				],
+				"scale": [
+					{ "x": 1.048, "y": 1.211 }
+				]
+			}
+		}
+	}
+}
+}

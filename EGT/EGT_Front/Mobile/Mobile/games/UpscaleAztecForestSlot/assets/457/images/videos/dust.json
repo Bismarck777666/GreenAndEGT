@@ -1,0 +1,116 @@
+{"frames": {
+
+"dust_000.png":
+{
+	"frame": {"x":468,"y":215,"w":222,"h":19},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":39,"y":39,"w":222,"h":19},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_001.png":
+{
+	"frame": {"x":468,"y":177,"w":227,"h":36},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":37,"y":31,"w":227,"h":36},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_002.png":
+{
+	"frame": {"x":238,"y":176,"w":228,"h":52},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":36,"y":23,"w":228,"h":52},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_003.png":
+{
+	"frame": {"x":910,"y":1,"w":234,"h":71},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":15,"w":234,"h":71},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_004.png":
+{
+	"frame": {"x":506,"y":1,"w":240,"h":90},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":31,"y":5,"w":240,"h":90},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_005.png":
+{
+	"frame": {"x":1,"y":94,"w":235,"h":83},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":9,"w":235,"h":83},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_006.png":
+{
+	"frame": {"x":260,"y":1,"w":244,"h":86},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":24,"y":4,"w":244,"h":86},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_007.png":
+{
+	"frame": {"x":1,"y":1,"w":257,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":0,"w":257,"h":91},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_008.png":
+{
+	"frame": {"x":493,"y":93,"w":240,"h":82},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":28,"y":10,"w":240,"h":82},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_009.png":
+{
+	"frame": {"x":830,"y":1,"w":231,"h":78},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":9,"w":231,"h":78},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_010.png":
+{
+	"frame": {"x":748,"y":1,"w":234,"h":80},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":8,"w":234,"h":80},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_011.png":
+{
+	"frame": {"x":260,"y":89,"w":231,"h":85},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":33,"y":5,"w":231,"h":85},
+	"sourceSize": {"w":300,"h":100}
+},
+"dust_012.png":
+{
+	"frame": {"x":1,"y":179,"w":223,"h":57},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":40,"y":25,"w":223,"h":57},
+	"sourceSize": {"w":300,"h":100}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "dust.png",
+	"format": "RGBA8888",
+	"size": {"w":982,"h":237},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:b68f2807db131c155c33ea65914fa678:e88a2c72f3688520c0d1f5d673c35b4a:6102e2432638aae1387580555bbf3708$"
+}
+}

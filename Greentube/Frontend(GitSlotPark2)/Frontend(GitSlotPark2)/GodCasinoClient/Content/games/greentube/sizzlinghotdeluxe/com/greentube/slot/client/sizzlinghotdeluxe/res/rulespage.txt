@@ -1,0 +1,361 @@
+<header>Sizzling Hot™ deluxe</header>
+<rules>
+    <pageheader>${gamerules_header}</pageheader>
+    <list>
+        <element>${general_howto}</element>
+        <element>${general_scrolldown}</element>
+    </list>
+    <start>
+        <header>${gettingstarted_header}</header>
+        <list>
+            <lobby><element>${gettingstarted_startgame}</element></lobby>
+            <element>${gettingstarted_singleplayer}</element>
+            <maxpayin><element replace="#0;maxpayin">${gettingstarted_maxpayin}</element></maxpayin>
+            <lobby><element>${gettingstarted_spectator}</element></lobby>
+            <payin><element>${gettingstarted_payin}</element></payin>
+        </list>
+    </start>
+    <playing>
+        <header>${playing_header}</header>
+        <list>
+            <element>${playing_totalbet}</element>
+            <element replace="#0;minbet">${playing_minbet}</element>
+            <element replace="#0;maxbet">${playing_maxbet}</element>
+            <element>${playing_startbutton}</element>
+            <element>${playing_roundsindependent}</element>
+            <element>${playing_outcomesindependent}</element>
+            <element>${playing_betting}</element>
+            <element>${playing_windisplay}</element>
+        </list>
+    </playing>
+    <winlines>
+        <header>${winlines_header}</header>
+        <list>
+            <element replace="#0;reels;#1;maxlines">${winlines_reelslines}</element>
+            <paytable><element>${winlines_paytable}</element></paytable>
+            <nopaytable><buttoninfo><element>${winlines_info}</element></buttoninfo></nopaytable>
+        </list>
+    </winlines>
+    <autoplay>
+        <header>${autoplay_header}</header>
+        <list>
+            <noukgc>
+                <element>${autoplay_start}</element>
+            </noukgc>
+            <ukgc>
+                <element>
+                    <text>${autoplay_ukgc_dialog}</text>
+                    <list>
+                        <element>${autoplay_ukgc_numberofrounds}</element>
+                        <element>${autoplay_ukgc_losslimit}</element>
+                        <element>${autoplay_ukgc_winlimit}</element>
+                        <element>${autoplay_ukgc_start}</element>
+                    </list>
+                </element>
+            </ukgc>
+            <element>${autoplay_stop}</element>
+            <element>${autoplay_stop_funds}</element>
+        </list>
+    </autoplay>
+    <winnings>
+        <header>${winnings_header}</header>
+        <list>
+            <element>${winnings_paytable}</element>
+            <element>${winnings_values}</element>
+            <element>${winnings_lefttorightlines_except_scatters}</element>
+            <maxroundwin><element replace="#0;maxroundwin">${winnings_maxroundwin}</element></maxroundwin>
+            <maxwinhitchance><element replace="#0;maxwinhitchance">${winnings_maxsinglewinhitrate}</element></maxwinhitchance>
+            <maxexposuremultiplier><element replace="#0;maxexposuremultiplier">${winnings_maxexposuremultiplier}</element></maxexposuremultiplier>
+        </list>
+    </winnings>
+    <rtp>
+        <header>${rtp_header}</header>
+        <list>
+            <rtp_theoretical><element replace="#0;rtp">${rtp_theoretical}</element></rtp_theoretical>
+            <rtp_averagepayout><element replace="#0;rtp_averagepayout;#1;rtp_maxbet">${rtp_theoretical_averagepayout}</element></rtp_averagepayout>
+            <element>${rtp_calculation}</element>
+        </list>
+    </rtp>
+    <connectionloss>
+        <header>${connectionloss_header}</header>
+        <list>
+            <element replace="SERVER_RESUME_DELAY_EXPLANATION;serverresumedelayexplanation;#0;serverresumedelayvalue">SERVER_RESUME_DELAY_EXPLANATION</element>
+            <element>${connectionloss_continueplaying}</element>
+            <element>${connectionloss_samesettings}</element>
+            <element>${connectionloss_determinewin}</element>
+        </list>
+    </connectionloss>
+    <space>20</space>
+    <text>${rtp_malfunction}</text>
+</rules>
+<features>
+    <pageheader>${gamefeatures_header}</pageheader>
+    <gamble>
+        <header>${gamefeatures_gambling_header}</header>
+        <list>
+            <highestgamblestepsandwin><element replace="#0;maxgamblesteps;#1;maxgamblewin">${infopt_payouts_highestgamblestepsandwin}</element></highestgamblestepsandwin>
+            <maxgamblestepsandwin><element replace="#0;maxgamblesteps;#1;maxgamblestake">${infopt_payouts_maxgamblestepsandwin}</element></maxgamblestepsandwin>
+            <maxgamblesteps><element replace="#0;maxgamblesteps">${infopt_payouts_maxgamblesteps}</element></maxgamblesteps>
+            <maxgambleabsolutewin><element replace="#0;maxgamblewin">${infopt_payouts_maxgambleabsolutewin}</element></maxgambleabsolutewin>
+            <highestgamblewin><element replace="#1;maxgamblewin">${infopt_payouts_highestgamblewin}</element></highestgamblewin>
+            <maxgamblewin><element replace="#0;maxgamblestake">${infopt_payouts_maxgamblewin}</element></maxgamblewin>
+            <gambleautoplay><element>${infopt_payouts_gamblepossible_autoplay}</element></gambleautoplay>
+            <gambleautoplayorwin><element>${infopt_payouts_gamblepossible_autoplayorwin}</element></gambleautoplayorwin>
+            <gamblewin><element>${infopt_payouts_gamblepossible_win}</element></gamblewin>
+            <rtp_averagepayout><element>${gamefeatures_gambling_rtp_payoutpercentage}</element></rtp_averagepayout>
+        </list>
+    </gamble>
+</features>
+<interface>
+    <pageheader>${ui_header}</pageheader>
+    <buttons>
+        <header>${ui_buttons_header}</header>
+        <text>${ui_buttons_tabledesc}</text>
+        <table>
+            <column hAlign="center" vAlign="center">
+                <row><image>/com/greentube/slot/client/res/rulespage/UI_start.png</image></row>
+                <row><image>/com/greentube/slot/client/res/rulespage/UI_totalBet.png</image></row>
+                <maxbet>
+                <row><image>/com/greentube/slot/client/res/rulespage/UI_maxBet.png</image></row>
+                </maxbet>
+                <autoplay>
+                    <row><image>/com/greentube/slot/client/res/rulespage/UI_autoplay.png</image></row>
+                </autoplay>
+                <turboplay>
+                    <row><image>/com/greentube/slot/client/res/rulespage/UI_turboplay.png</image></row>
+                </turboplay>
+                <buttonline>
+                	<row><image>/com/greentube/slot/client/res/rulespage/UI_lines.png</image></row>
+                </buttonline>
+                <buttoninfo>
+                    <row><image>/com/greentube/slot/client/res/rulespage/UI_info.png</image></row>
+                </buttoninfo>
+                <buttonmenu>
+                <row><image>/com/greentube/slot/client/res/rulespage/UI_menu.png</image></row>
+                </buttonmenu>
+                <gamble>
+                    <gamblesetting>
+                        <row><image>/com/greentube/slot/client/res/rulespage/UI_gambling_switch.png</image></row>
+                    </gamblesetting>
+                    <row><image>/com/greentube/slot/client/res/rulespage/UI_gamble.png</image></row>
+                </gamble>
+                <buttonrememberreset>
+                    <row><image>/com/greentube/slot/client/res/rulespage/UI_interface_buttons.png</image></row>
+                </buttonrememberreset>
+                <row><image>/com/greentube/slot/client/res/rulespage/UI_paytable_buttons.png</image></row>
+                <desktop>
+                    <buttonexit>
+                      <row><image>/com/greentube/casinolobbymanager/client/res/rulespage/UI_controlbar_exit.png</image></row>
+                    </buttonexit>
+                </desktop>
+                <desktop>
+                	<row><image>/com/greentube/casinolobbymanager/client/res/rulespage/UI_controlbar_sound.png</image></row>
+                </desktop>
+                <desktop>
+                    <buttonfullscreen>
+                         <row><image>/com/greentube/casinolobbymanager/client/res/rulespage/UI_controlbar_screenmode.png</image></row>
+                    </buttonfullscreen>
+                 </desktop>
+                <replay>
+                    <row><image>/com/greentube/slot/client/res/rulespage/UI_replay.png</image></row>
+                </replay>
+            </column>
+            <column vAlign="center">
+                <row><text>${ui_table_start_mobile}</text></row>
+                <desktop>
+                    <row><text>${ui_table_bet}</text></row>
+                </desktop>
+                <mobile>
+                    <text>${ui_table_bet_mobile}</text>
+                </mobile>
+                <maxbet>
+                <row><text>${ui_table_maxbet}</text></row>
+                </maxbet>
+                <autoplay>
+                    <row><text>${ui_table_autoplay}</text></row>
+                </autoplay>
+				<turboplay>
+                    <row><text>${ui_table_turboplay}</text></row>
+                </turboplay>
+                <buttonline>
+                	<row><text>${ui_table_lines}</text></row>
+                </buttonline>
+                <buttoninfo>
+                    <row><text>${ui_table_info}</text></row>
+                    <row><text>${ui_paytable_symbols}</text></row>
+                    <row><text>${ui_paytable_pageswitch}</text></row>
+                </buttoninfo>
+                <buttonmenu>
+                	<row><text>${ui_table_menu}</text></row>
+                </buttonmenu>
+                <gamble>
+                    <gamblesetting>
+                        <row><text>${ui_table_gamblesetting}</text></row>
+                    </gamblesetting>
+                    <row><text>${ui_table_gamble}</text></row>
+                </gamble>
+                <buttonrememberreset>
+                    <row><text>${ui_table_interfacesetting}</text></row>
+                </buttonrememberreset>
+                <row><text>${ui_table_paytablecontrols}</text></row>
+                <desktop>
+                    <buttonexit>
+                         <row><text>${ui_table_exit}</text></row>
+                    </buttonexit>
+                 </desktop>
+                <desktop>
+                    <row><text>${ui_table_sound}</text></row>
+                </desktop>
+                <desktop>
+                    <buttonfullscreen>
+                         <row><text>${ui_table_fullscreen}</text></row>
+                    </buttonfullscreen>
+                 </desktop>
+                <replay>
+                    <row><text>${ui_table_replaycontrols}</text></row>
+                </replay>
+            </column>
+        </table>
+        <text>${ui_buttons_moveable}</text>
+    </buttons>
+    <keyboardinput>
+        <header>${keyboard_header}</header>
+        <text>${keyboard_tabledesc}</text>
+        <table>
+            <column hAlign="center" vAlign="center" width="350">
+                <row><image>/com/greentube/slot/client/res/rulespage/keyboard_space.png</image></row>
+                <row><image>/com/greentube/slot/client/res/rulespage/keyboard_left_arrow.png</image></row>
+                <row><image>/com/greentube/slot/client/res/rulespage/keyboard_right_arrow.png</image></row>
+                <row><image>/com/greentube/slot/client/res/rulespage/keyboard_up_arrow.png</image></row>
+                <row><image>/com/greentube/slot/client/res/rulespage/keyboard_down_arrow.png</image></row>
+                <row><image>/com/greentube/slot/client/res/rulespage/keyboard_tab.png</image></row>
+            </column>
+            <column vAlign="center">
+                <row>
+                    <text>${keyboard_space_label}</text>
+                    <list>
+                        <element>${keyboard_space_startspin}</element>
+                        <element>${keyboard_space_collectwin}</element>
+                        <faststop><element>${keyboard_space_faststop}</element></faststop>
+                    </list>
+                </row>
+                <row>
+                    <text>${keyboard_left_arrow_label}</text>
+                    <list>
+                        <element>${keyboard_left_arrow_basebet}</element>
+                        <gamble>
+							<element>${keyboard_leftright_arrow_gamble}</element>
+							<element>${keyboard_left_arrow_gamblecard}</element>
+						</gamble>
+                    </list>
+                </row>
+                <row>
+                    <text>${keyboard_right_arrow_label}</text>
+                    <list>
+                        <element>${keyboard_right_arrow_basebet}</element>
+                        <gamble>
+							<element>${keyboard_leftright_arrow_gamble}</element>
+							<element>${keyboard_right_arrow_gamblecard}</element>
+						</gamble>
+                    </list>
+                </row>
+                <row>
+                    <text>${keyboard_up_arrow_label}</text>
+                    <list>
+                        <element>${keyboard_key_disabled}</element>
+                    </list>
+                </row>
+                <row>
+                    <text>${keyboard_down_arrow_label}</text>
+                    <list>
+                        <element>${keyboard_key_disabled}</element>
+                    </list>
+                </row>
+                <row>
+                    <text>${keyboard_tab_label}</text>
+                    <list>
+                        <element>${keyboard_tab_openpaytable}</element>
+                        <element>${keyboard_tab_nextpage}</element>
+                        <element>${keyboard_tab_closepaytable}</element>
+                    </list>
+                </row>
+            </column>
+        </table>
+    </keyboardinput>
+    <paytable>
+        <header>${ui_paytable}</header>
+        <list>
+            <element>${ui_paytable_symbols}</element>
+            <element>${infopt_paytable_shownprizes}</element>
+            <element>${ui_paytable_pageswitch}</element>
+        </list>
+    </paytable>
+    <deposit>
+        <header>${ui_deposit_header}</header>
+        <list>
+            <payin><element>${ui_deposit_menu}</element></payin>
+            <element>${ui_deposit_topup}</element>
+        </list>
+    </deposit>
+    <mobile>
+        <settings>
+            <header>${ui_settings_header}</header>
+            <list>
+                <element>${ui_settings_layouts}</element>
+                <element>${ui_settings_sound}</element>
+            </list>
+        </settings>
+    </mobile>
+    <replay>
+        <header>${ui_replay_header}</header>
+        <list>
+            <element>${ui_replay_rewatch}</element>
+            <element>${ui_replay_tableref}</element>
+        </list>
+    </replay>
+    <help>
+        <header>${ui_help_header}</header>
+        <list>
+            <element>${ui_help_button}</element>
+        </list>
+    </help>
+    <buttonexit>
+        <header>${ui_exit_header}</header>
+        <list>
+            <element>${ui_exit_endofround}</element>
+        </list>
+    </buttonexit>
+</interface>
+<versions>
+    <pageheader>${version_header}</pageheader>
+    <header>${version_game_certification}</header>
+    <list>
+        <element replace="#0;buildgameserver;#1;serverlogic">${version_game_certification_version}</element>
+    </list>
+    <header>${version_gameserver}</header>
+    <list>
+        <element>${version_gameserver_build_technology}</element>
+        <gameserversdkversion><element replace="#0;novosdkgameserver">${version_gameserver_sdk}</element></gameserversdkversion>
+        <gameserverfactoryversion><element replace="#0;factorygameserver">${version_gameserver_factory}</element></gameserverfactoryversion>
+        <gameserverbuildversion><element replace="#0;buildgameserver">${version_gameserver_build_version}</element></gameserverbuildversion>
+        <gameservermathversion><element replace="#0;serverlogic">${version_gameserver_math}</element></gameservermathversion>
+    </list>
+    <header>${version_gameclient}</header>
+    <list>
+        <element>${version_gameclient_build_technology}</element>
+        <gameclientsdkversion><element replace="#0;sdkversion">${version_gameclient_sdk}</element></gameclientsdkversion>
+        <gameclientbuildversion><element replace="#0;clientbuildversion">${version_gameclient_build_version}</element></gameclientbuildversion>
+        <gameclientbuildtimestamp><element replace="#0;clientbuildtimestamp">${version_gameclient_build_timestamp}</element></gameclientbuildtimestamp>
+        <gameclientdevicetype><element replace="#0;technologygameclient">${version_gameclient_technology}</element></gameclientdevicetype>
+        <gameclientlastupdate><element replace="#0;lastupdate"><lastupdate year="2023" month="11" day="22">${version_helpdate}</lastupdate></element></gameclientlastupdate>
+    </list>
+    <header>${version_manufacturer_supplier}</header>
+    <list>
+        <element>${version_manufacturer}</element>
+        <element>${version_supplier}</element>
+    </list>
+</versions>
+<additionalinfo>
+    <space>50</space>
+    <infolink>${additional_information}</infolink>
+</additionalinfo>

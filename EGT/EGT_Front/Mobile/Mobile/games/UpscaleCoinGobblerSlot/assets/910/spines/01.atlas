@@ -1,0 +1,134 @@
+01.png
+size:1024,1024
+filter:Linear,Linear
+eff leaf copy
+bounds:395,574,63,23
+offsets:37,101,192,132
+eff orange copy
+bounds:875,877,110,112
+offsets:42,0,192,132
+rotate:90
+eff stem
+bounds:542,794,13,29
+offsets:92,101,192,132
+leaf
+bounds:303,755,63,23
+offsets:37,101,192,132
+orange
+bounds:526,297,110,112
+offsets:42,0,192,132
+shadow Leaf
+bounds:253,749,48,29
+offsets:55,84,192,132
+stem
+bounds:230,498,11,27
+offsets:93,102,192,132
+test prerender effects/Pre-comp 1_011
+bounds:831,754,115,120
+offsets:245,181,500,500
+test prerender effects/Pre-comp 1_012
+bounds:774,105,137,133
+offsets:228,174,500,500
+rotate:90
+test prerender effects/Pre-comp 1_013
+bounds:696,671,152,133
+offsets:214,171,500,500
+rotate:90
+test prerender effects/Pre-comp 1_014
+bounds:646,244,165,127
+offsets:201,169,500,500
+rotate:90
+test prerender effects/Pre-comp 1_015
+bounds:699,876,174,111
+offsets:188,168,500,500
+test prerender effects/Pre-comp 1_016
+bounds:775,315,175,92
+offsets:176,167,500,500
+rotate:90
+test prerender effects/Pre-comp 1_017
+bounds:517,90,204,127
+offsets:134,166,500,500
+rotate:90
+test prerender effects/Pre-comp 1_018
+bounds:526,411,186,136
+offsets:134,163,500,500
+rotate:90
+test prerender effects/Pre-comp 1_019
+bounds:560,653,170,134
+offsets:134,162,500,500
+rotate:90
+test prerender effects/Pre-comp 1_020
+bounds:646,78,164,126
+offsets:132,162,500,500
+rotate:90
+test prerender effects/Pre-comp 1_021
+bounds:382,320,205,142
+offsets:122,161,500,500
+rotate:90
+test prerender effects/Pre-comp 1_022
+bounds:252,527,217,141
+offsets:115,161,500,500
+rotate:90
+test prerender effects/Pre-comp 1_023
+bounds:244,296,229,136
+offsets:111,161,500,500
+rotate:90
+test prerender effects/Pre-comp 1_024
+bounds:2,229,240,142
+offsets:111,163,500,500
+test prerender effects/Pre-comp 1_025
+bounds:2,682,249,150
+offsets:113,163,500,500
+test prerender effects/Pre-comp 1_026
+bounds:2,834,250,153
+offsets:118,166,500,500
+test prerender effects/Pre-comp 1_027
+bounds:2,527,242,153
+offsets:128,169,500,500
+test prerender effects/Pre-comp 1_028
+bounds:2,373,226,152
+offsets:143,173,500,500
+test prerender effects/Pre-comp 1_029
+bounds:370,87,207,145
+offsets:161,180,500,500
+rotate:90
+test prerender effects/Pre-comp 1_030
+bounds:402,782,205,138
+offsets:162,183,500,500
+rotate:90
+test prerender effects/Pre-comp 1_031
+bounds:254,780,207,146
+offsets:157,177,500,500
+rotate:90
+test prerender effects/Pre-comp 1_032
+bounds:2,74,205,153
+offsets:155,171,500,500
+test prerender effects/Pre-comp 1_033
+bounds:209,30,197,159
+offsets:155,166,500,500
+rotate:90
+test prerender effects/Pre-comp 1_034
+bounds:395,599,179,162
+offsets:159,163,500,500
+rotate:90
+test prerender effects/Pre-comp 1_035
+bounds:542,825,155,162
+offsets:166,162,500,500
+test prerender effects/Pre-comp 1_036
+bounds:664,492,129,159
+offsets:175,163,500,500
+test prerender effects/Pre-comp 1_037
+bounds:795,516,98,153
+offsets:186,167,500,500
+test prerender effects/Pre-comp 1_038
+bounds:869,367,51,147
+offsets:198,175,500,500
+test prerender effects/Pre-comp 1_039
+bounds:367,746,25,27
+offsets:214,296,500,500
+test prerender effects/Pre-comp 1_040
+bounds:395,563,21,16
+offsets:226,304,500,500
+test prerender effects/Pre-comp 1_041
+bounds:303,755,10,10
+offsets:243,304,500,500

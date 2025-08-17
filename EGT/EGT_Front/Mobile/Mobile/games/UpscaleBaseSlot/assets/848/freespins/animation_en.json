@@ -1,0 +1,175 @@
+{
+  "children": [
+    {
+      "type": "image",
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "name": "background",
+      "picID": "OC2_sp_bgr.png",
+      "movable": true,
+      "visible": true,
+      "scale": 1,
+      "id": "background"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "name": "intro",
+          "picID": "OC2_sp_intro.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        }
+      ],
+      "type": "rectangle",
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "introContainer",
+      "movable": true,
+      "visible": false,
+      "graphicsAlpha": 0,
+      "id": "introContainer"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "name": "retr",
+          "picID": "OC2_sp_retr.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        }
+      ],
+      "type": "rectangle",
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "retriggerContainer",
+      "movable": true,
+      "visible": false,
+      "graphicsAlpha": 0,
+      "id": "retriggerContainer"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "name": "total",
+          "picID": "OC2_sp_total.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        },
+        {
+          "type": "BText",
+          "x": 310,
+          "y": 360,
+          "fontSize": 90,
+          "name": "winAmount",
+          "scale": 1,
+          "text": "10000",
+          "id": "winAmount",
+          "fontFamily": "total",
+          "align": "left",
+          "movable": true,
+          "visible": true
+        },
+        {
+          "type": "BText",
+          "x": 710,
+          "y": 480,
+          "fontSize": 120,
+          "name": "winAmountCurrency",
+          "scale": 1,
+          "text": "EUR",
+          "id": "winAmountCurrency",
+          "fontFamily": "total",
+          "align": "left",
+          "movable": true,
+          "visible": true
+        }
+      ],
+      "type": "rectangle",
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "outroContainer",
+      "movable": true,
+      "visible": true,
+      "graphicsAlpha": 0,
+      "id": "outroContainer"
+    },
+    {
+      "type": "image",
+      "x": 299,
+      "y": 207,
+      "width": 362,
+      "height": 143,
+      "name": "pressStartOff",
+      "picID": "pressStartOff.png",
+      "movable": true,
+      "visible": false,
+      "scale": 1,
+      "id": "pressStartOff"
+    },
+    {
+      "type": "image",
+      "x": 299,
+      "y": 207,
+      "width": 362,
+      "height": 143,
+      "name": "pressStartOn",
+      "picID": "pressStartOn.png",
+      "movable": true,
+      "visible": false,
+      "scale": 1,
+      "id": "pressStartOn"
+    }
+  ],
+  "resources": [
+    "background.json",
+    "freespinResources_en.json",
+    "pressStart_en.json"
+  ],
+  "fontNames": [],
+  "videos": [],
+  "bitmapFonts": [
+    "total"
+  ],
+  "fontStyles": []
+}

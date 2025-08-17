@@ -1,0 +1,935 @@
+{
+  "sounds" : {
+    "/com/greentube/brasilbingo/client/res/room/lobby2" : {
+      "end" : 4.207,
+      "panning" : 0.0,
+      "samplingFrequency" : 22050,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/sound/autoplayforcedstop" : {
+      "end" : 0.183,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/sound/autoplaystart" : {
+      "end" : 0.497,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/sound/autoplaystop" : {
+      "end" : 0.758,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/sound/click" : {
+      "end" : 0.105,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/sound/creditincrease" : {
+      "end" : 9.667,
+      "panning" : 0.0,
+      "samplingFrequency" : 22050,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/sound/overlayclose" : {
+      "end" : 0.392,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/sound/overlayopen" : {
+      "end" : 0.497,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/thinclient/autoplaystart" : {
+      "end" : 1.437,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/thinclient/autoplaystop" : {
+      "end" : 1.49,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/thinclient/changebet" : {
+      "end" : 0.392,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/thinclient/decidegamble" : {
+      "end" : 4.128,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/brasilbingo/client/res/thinclient/wincountstop" : {
+      "end" : 0.419,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/casinolobbymanager/client/res/loader/audio/preloader_sound" : {
+      "end" : 4.023,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/gameconsole/res/neon/sounds/creditincrease" : {
+      "end" : 9.744,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/gameconsole/res/neon/sounds/sfx_bonus_spin_end" : {
+      "end" : 0.775,
+      "panning" : 0.0,
+      "samplingFrequency" : 48000,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/gameconsole/res/neon/sounds/wincountstop" : {
+      "end" : 0.419,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/countup" : {
+      "end" : 1.518,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gamble0" : {
+      "end" : 0.34,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gamble1" : {
+      "end" : 0.34,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gamble2" : {
+      "end" : 0.366,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gamble3" : {
+      "end" : 0.366,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gamble4" : {
+      "end" : 0.34,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gamble5" : {
+      "end" : 0.34,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gamble6" : {
+      "end" : 0.366,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/gambledtojackpot" : {
+      "end" : 8.595,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/lose" : {
+      "end" : 0.72,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/luckyloser" : {
+      "end" : 3.04,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/swoosh" : {
+      "end" : 0.781,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/astra/win" : {
+      "end" : 1.439,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/autoplayforcedstop" : {
+      "end" : 0.183,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/autoplaystart" : {
+      "end" : 0.497,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/autoplaystop" : {
+      "end" : 0.758,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/bonusspin_sound" : {
+      "end" : 0.813,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/changebet" : {
+      "end" : 0.445,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/changemaxbet" : {
+      "end" : 0.288,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/creditincrease" : {
+      "end" : 9.744,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/decidegamble" : {
+      "end" : 2.482,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblelost" : {
+      "end" : 0.262,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblesuspense" : {
+      "end" : 1.15,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin" : {
+      "end" : 1.568,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin1" : {
+      "end" : 0.601,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin10" : {
+      "end" : 0.784,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin11" : {
+      "end" : 0.784,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin12" : {
+      "end" : 0.758,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin2" : {
+      "end" : 0.654,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin3" : {
+      "end" : 0.706,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin4" : {
+      "end" : 0.654,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin5" : {
+      "end" : 0.654,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin6" : {
+      "end" : 0.732,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin7" : {
+      "end" : 0.732,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin8" : {
+      "end" : 0.758,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewin9" : {
+      "end" : 0.758,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/gamble/gamblewintop" : {
+      "end" : 28.108,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/html5/100ms" : {
+      "end" : 0.1,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/html5/1sec" : {
+      "end" : 1.0,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/html5/500ms" : {
+      "end" : 0.499,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/html5/gamblesuspense" : {
+      "end" : 6.934,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/html5/reelrun" : {
+      "end" : 2.648,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/html5/silence" : {
+      "end" : 0.499,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/anyadmi" : {
+      "end" : 1.828,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/autoplaystart" : {
+      "end" : 1.437,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/autoplaystop" : {
+      "end" : 1.49,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/casper" : {
+      "end" : 19.566,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/changebet" : {
+      "end" : 0.392,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/clou" : {
+      "end" : 28.996,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/creditincrease" : {
+      "end" : 0.236,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/decidegamble" : {
+      "end" : 4.128,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/gamblewin" : {
+      "end" : 1.568,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/oneadmi" : {
+      "end" : 3.188,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/overlayopen" : {
+      "end" : 1.594,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/reelrun" : {
+      "end" : 4.676,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/reelsilent" : {
+      "end" : 3.814,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/reelsilent2016" : {
+      "end" : 0.053,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/reelstop" : {
+      "end" : 0.392,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/reelstop2016" : {
+      "end" : 0.497,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/threeadmi" : {
+      "end" : 5.669,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/triumph" : {
+      "end" : 14.734,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/twoadmi" : {
+      "end" : 4.232,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/win10" : {
+      "end" : 1.045,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/win2" : {
+      "end" : 0.653,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/win20" : {
+      "end" : 1.098,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/win25" : {
+      "end" : 2.378,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/win5" : {
+      "end" : 0.863,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/wincountstop" : {
+      "end" : 0.419,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/winring" : {
+      "end" : 1.359,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/winring_10steps" : {
+      "end" : 7.916,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/novo/wintiny" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/overlayclose" : {
+      "end" : 0.392,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/overlayopen" : {
+      "end" : 0.497,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card1" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card10" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card11" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card12" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card13" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card14" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card15" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card2" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card3" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card4" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card5" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card6" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card7" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card8" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/card9" : {
+      "end" : 0.157,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/playingcards/turn_card" : {
+      "end" : 0.105,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/reelrun1" : {
+      "end" : 2.378,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/reelrun2" : {
+      "end" : 2.378,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/reelrun3" : {
+      "end" : 2.378,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/reelrun4" : {
+      "end" : 2.378,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/reelrun5" : {
+      "end" : 2.378,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/reelrun_clickering" : {
+      "end" : 2.325,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/reelstop" : {
+      "end" : 0.34,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/room/lobby2" : {
+      "end" : 4.259,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/sfx_bonus_spin_count_1" : {
+      "end" : 1.0,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/sfx_bonus_spin_count_2" : {
+      "end" : 0.999,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/sfx_bonus_spin_count_3" : {
+      "end" : 0.999,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/sfx_bonus_spin_count_4" : {
+      "end" : 1.0,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/sfx_bonus_spin_count_5" : {
+      "end" : 0.999,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/sfx_bonus_spin_count_6" : {
+      "end" : 0.999,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/sfx_bonus_spin_count_7" : {
+      "end" : 0.999,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/supergame/rouletteincrease" : {
+      "end" : 0.863,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/supergame/roulettelost" : {
+      "end" : 0.288,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/supergame/roulettespin" : {
+      "end" : 3.083,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/supergame/roulettestep" : {
+      "end" : 0.131,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/supergame/roulettewinsg" : {
+      "end" : 1.124,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/supergame/supergamewon" : {
+      "end" : 0.549,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/thinclient/autoplaystart" : {
+      "end" : 1.437,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/thinclient/autoplaystop" : {
+      "end" : 1.49,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/thinclient/changebet" : {
+      "end" : 0.392,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/thinclient/decidegamble" : {
+      "end" : 4.128,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/thinclient/wincountstop" : {
+      "end" : 0.419,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    },
+    "/com/greentube/slot/client/res/threeadmi" : {
+      "end" : 5.669,
+      "panning" : 0.0,
+      "samplingFrequency" : 44100,
+      "sourceformat" : "wav",
+      "start" : 0.0
+    }
+  }
+}

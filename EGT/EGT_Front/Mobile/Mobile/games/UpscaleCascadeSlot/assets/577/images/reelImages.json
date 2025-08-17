@@ -1,0 +1,44 @@
+{"frames": {
+
+"00.png":
+{
+	"frame": {"x":1,"y":1,"w":110,"h":183},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":38,"y":7,"w":110,"h":183},
+	"sourceSize": {"w":198,"h":198}
+},
+"01.png":
+{
+	"frame": {"x":113,"y":1,"w":175,"h":196},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":2,"w":175,"h":196},
+	"sourceSize": {"w":198,"h":198}
+},
+"02.png":
+{
+	"frame": {"x":290,"y":1,"w":178,"h":181},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":9,"w":178,"h":181},
+	"sourceSize": {"w":198,"h":198}
+},
+"03.png":
+{
+	"frame": {"x":1,"y":199,"w":173,"h":173},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":14,"w":173,"h":173},
+	"sourceSize": {"w":198,"h":198}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "reelImages.png",
+	"format": "BGRA8888",
+	"size": {"w":512,"h":512},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:38b80f3a5019a25361cd37c924e16b94:2ea08f8938d28951ccb4ac5bd22870c6:0fe7ca86fe258be62b2cd08d8ea27311$"
+}
+}

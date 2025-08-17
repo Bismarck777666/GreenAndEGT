@@ -1,0 +1,652 @@
+08.png
+size:2048,2048
+filter:Linear,Linear
+FRONT
+bounds:2,1120,936,926
+offsets:181,188,1300,1300
+Idle blue light/idle blue light_000
+bounds:424,155,318,265
+offsets:83,118,500,500
+rotate:90
+LEFT
+bounds:2,188,81,930
+offsets:584,185,1300,1300
+bonus
+bounds:1917,1290,190,97
+offsets:0,46,192,175
+rotate:90
+bonus copy
+bounds:1998,1579,147,38
+offsets:21,71,192,175
+rotate:90
+effect 02/stop efx ADD_000
+bounds:442,837,1,1
+effects 03/idle efx ADD_000
+bounds:442,837,1,1
+effects 03/idle efx ADD_019
+bounds:442,837,1,1
+effects/Pre-comp 1_055
+bounds:442,837,1,1
+effect 02/stop efx ADD_003
+bounds:1489,7,258,198
+offsets:119,149,500,500
+effect 02/stop efx ADD_011
+bounds:1216,5,271,200
+offsets:125,148,500,500
+effects 03/idle efx ADD_001
+bounds:1565,1490,33,32
+offsets:193,193,500,500
+effects 03/idle efx ADD_002
+bounds:1914,207,59,58
+offsets:185,186,500,500
+effects 03/idle efx ADD_007
+bounds:1914,267,108,106
+offsets:185,186,500,500
+effects 03/idle efx ADD_008
+bounds:1914,487,112,110
+offsets:187,188,500,500
+effects 03/idle efx ADD_009
+bounds:1916,713,114,112
+offsets:191,192,500,500
+effects 03/idle efx ADD_010
+bounds:1914,599,114,112
+offsets:195,196,500,500
+effects 03/idle efx ADD_011
+bounds:1914,375,112,110
+offsets:201,202,500,500
+effects 03/idle efx ADD_014
+bounds:861,509,96,94
+offsets:222,223,500,500
+effects 03/idle efx ADD_017
+bounds:803,877,62,61
+offsets:254,254,500,500
+effects 03/idle efx ADD_018
+bounds:1645,1739,38,37
+offsets:271,271,500,500
+effects/Pre-comp 1_011
+bounds:1916,827,117,122
+offsets:249,181,500,500
+effects/Pre-comp 1_014
+bounds:1912,35,170,134
+offsets:203,165,500,500
+rotate:90
+effects/Pre-comp 1_015
+bounds:803,940,178,122
+offsets:191,162,500,500
+rotate:90
+effects/Pre-comp 1_016
+bounds:1917,1110,178,103
+offsets:179,162,500,500
+rotate:90
+effects/Pre-comp 1_017
+bounds:676,8,228,139
+offsets:116,160,500,500
+effects/Pre-comp 1_020
+bounds:1749,5,200,161
+offsets:111,154,500,500
+rotate:90
+effects/Pre-comp 1_033
+bounds:959,67,255,186
+offsets:111,156,500,500
+effects/Pre-comp 1_045
+bounds:424,3,250,150
+offsets:136,188,500,500
+effects/Pre-comp 1_046
+bounds:2,2,249,151
+offsets:134,189,500,500
+effects/Pre-comp 1_050
+bounds:253,8,175,169
+offsets:156,172,500,500
+rotate:90
+effects/Pre-comp 1_052
+bounds:1917,951,109,157
+offsets:185,176,500,500
+effects/Pre-comp 1_053
+bounds:906,17,39,130
+offsets:200,182,500,500
+effects/Pre-comp 1_054
+bounds:1214,1532,21,21
+offsets:216,290,500,500
+lights
+bounds:1292,1789,85,59
+offsets:26,82,192,175
+shadow drop
+bounds:947,5,152,60
+offsets:18,52,192,175
+stop blue light/stop blue light_002
+bounds:85,185,337,282
+offsets:78,110,500,500
+stop blue light/stop blue light_003
+bounds:940,1555,350,293
+offsets:72,104,500,500
+stop blue light/stop blue light_004
+bounds:85,827,355,291
+offsets:68,105,500,500
+stop blue light/stop blue light_005
+bounds:85,469,356,287
+offsets:67,107,500,500
+rotate:90
+stop blue light/stop blue light_006
+bounds:442,840,359,278
+offsets:65,112,500,500
+stop blue light/stop blue light_007
+bounds:940,1194,359,272
+offsets:65,114,500,500
+rotate:90
+stop blue light/stop blue light_008
+bounds:1408,1778,352,268
+offsets:70,116,500,500
+stop blue light/stop blue light_009
+bounds:861,605,345,266
+offsets:75,117,500,500
+stop blue light/stop blue light_010
+bounds:691,149,337,266
+offsets:78,117,500,500
+rotate:90
+trail
+bounds:940,1850,466,196
+win blue light/win blue light_008
+bounds:1218,473,344,264
+offsets:74,119,500,500
+win blue light/win blue light_011
+bounds:1214,739,348,258
+offsets:71,121,500,500
+win blue light/win blue light_012
+bounds:959,255,348,257
+offsets:71,122,500,500
+rotate:90
+win blue light/win blue light_013
+bounds:1564,469,348,259
+offsets:71,120,500,500
+win blue light/win blue light_014
+bounds:1564,207,348,260
+offsets:71,119,500,500
+win blue light/win blue light_015
+bounds:1214,1259,349,263
+offsets:71,117,500,500
+win blue light/win blue light_016
+bounds:1565,1220,350,260
+offsets:71,118,500,500
+win blue light/win blue light_017
+bounds:1292,1524,351,252
+offsets:71,124,500,500
+win blue light/win blue light_018
+bounds:1565,974,350,244
+offsets:72,128,500,500
+win blue light/win blue light_019
+bounds:1564,730,350,242
+offsets:72,133,500,500
+win blue light/win blue light_030
+bounds:1762,1728,318,273
+offsets:83,116,500,500
+rotate:90
+win blue light/win blue light_032
+bounds:940,873,319,272
+offsets:83,116,500,500
+rotate:90
+win blue light/win blue light_038
+bounds:1218,207,344,264
+offsets:74,118,500,500
+win blue light/win blue light_045
+bounds:1214,999,349,258
+offsets:71,125,500,500
+win blue light/win blue light_046
+bounds:374,475,350,254
+offsets:71,128,500,500
+rotate:90
+win blue light/win blue light_047
+bounds:1645,1482,351,244
+offsets:71,132,500,500
+win blue light/win blue light_048
+bounds:630,488,350,229
+offsets:72,143,500,500
+rotate:90
+
+08_2.png
+size:2048,2048
+filter:Linear,Linear
+Idle blue light/idle blue light_010
+bounds:350,1515,318,267
+offsets:83,118,500,500
+Layer 1
+bounds:670,1589,94,89
+offsets:72,86,192,175
+effect 02/stop efx ADD_001
+bounds:1859,428,230,180
+offsets:133,160,500,500
+rotate:90
+effect 02/stop efx ADD_002
+bounds:1845,181,245,188
+offsets:126,154,500,500
+rotate:90
+effect 02/stop efx ADD_008
+bounds:1747,1573,299,233
+offsets:97,136,500,500
+effect 02/stop efx ADD_010
+bounds:1747,1808,299,238
+offsets:97,130,500,500
+effects 03/idle efx ADD_004
+bounds:304,41,86,84
+offsets:182,183,500,500
+effects 03/idle efx ADD_005
+bounds:695,51,95,93
+offsets:182,183,500,500
+effects 03/idle efx ADD_006
+bounds:670,1680,102,100
+offsets:183,184,500,500
+rotate:90
+effects 03/idle efx ADD_012
+bounds:2,11,108,106
+offsets:207,208,500,500
+effects 03/idle efx ADD_013
+bounds:112,16,103,101
+offsets:214,215,500,500
+effects 03/idle efx ADD_015
+bounds:217,30,87,85
+offsets:231,232,500,500
+rotate:90
+effects 03/idle efx ADD_016
+bounds:392,50,76,75
+offsets:242,242,500,500
+effects/Pre-comp 1_012
+bounds:1899,1273,140,138
+offsets:232,173,500,500
+rotate:90
+effects/Pre-comp 1_013
+bounds:1899,1415,156,139
+offsets:217,168,500,500
+rotate:90
+effects/Pre-comp 1_024
+bounds:795,13,260,161
+offsets:111,155,500,500
+effects/Pre-comp 1_025
+bounds:1850,933,271,162
+offsets:113,156,500,500
+rotate:90
+effects/Pre-comp 1_026
+bounds:1859,660,271,164
+offsets:119,160,500,500
+rotate:90
+effects/Pre-comp 1_027
+bounds:1578,32,262,166
+offsets:129,162,500,500
+effects/Pre-comp 1_030
+bounds:1057,5,250,176
+offsets:136,162,500,500
+effects/Pre-comp 1_035
+bounds:1314,2,220,187
+offsets:111,154,500,500
+effects/Pre-comp 1_049
+bounds:1842,10,204,169
+offsets:145,173,500,500
+effects/Pre-comp 1_051
+bounds:527,2,142,166
+offsets:170,173,500,500
+rotate:90
+stop blue light/stop blue light_001
+bounds:772,1193,320,271
+offsets:82,115,500,500
+stop blue light/stop blue light_011
+bounds:1365,1201,330,266
+offsets:81,117,500,500
+rotate:90
+win blue light/win blue light_003
+bounds:1320,528,327,265
+offsets:82,118,500,500
+rotate:90
+win blue light/win blue light_004
+bounds:1633,1206,330,264
+offsets:81,118,500,500
+rotate:90
+win blue light/win blue light_005
+bounds:1055,857,334,264
+offsets:80,118,500,500
+rotate:90
+win blue light/win blue light_006
+bounds:525,487,339,264
+offsets:78,118,500,500
+rotate:90
+win blue light/win blue light_007
+bounds:262,127,342,263
+offsets:76,119,500,500
+rotate:90
+win blue light/win blue light_009
+bounds:2,1783,346,263
+offsets:73,119,500,500
+win blue light/win blue light_010
+bounds:698,1786,347,260
+offsets:72,120,500,500
+win blue light/win blue light_020
+bounds:1397,1538,348,249
+offsets:73,128,500,500
+win blue light/win blue light_021
+bounds:263,816,345,257
+offsets:74,122,500,500
+rotate:90
+win blue light/win blue light_022
+bounds:262,471,343,261
+offsets:75,120,500,500
+rotate:90
+win blue light/win blue light_023
+bounds:522,828,340,261
+offsets:77,122,500,500
+rotate:90
+win blue light/win blue light_024
+bounds:791,518,337,261
+offsets:79,122,500,500
+rotate:90
+win blue light/win blue light_025
+bounds:1054,522,333,264
+offsets:81,120,500,500
+rotate:90
+win blue light/win blue light_026
+bounds:1583,870,329,265
+offsets:82,119,500,500
+rotate:90
+win blue light/win blue light_027
+bounds:1578,200,326,265
+offsets:83,119,500,500
+rotate:90
+win blue light/win blue light_031
+bounds:772,1466,318,273
+offsets:83,115,500,500
+rotate:90
+win blue light/win blue light_033
+bounds:1587,541,327,270
+offsets:82,118,500,500
+rotate:90
+win blue light/win blue light_034
+bounds:1094,1201,330,269
+offsets:81,118,500,500
+rotate:90
+win blue light/win blue light_035
+bounds:785,857,334,268
+offsets:80,118,500,500
+rotate:90
+win blue light/win blue light_036
+bounds:527,146,339,266
+offsets:78,118,500,500
+rotate:90
+win blue light/win blue light_037
+bounds:2,1515,342,266
+offsets:76,117,500,500
+win blue light/win blue light_039
+bounds:350,1784,346,262
+offsets:73,119,500,500
+win blue light/win blue light_040
+bounds:2,1166,347,261
+offsets:72,120,500,500
+rotate:90
+win blue light/win blue light_041
+bounds:1047,1788,348,258
+offsets:71,121,500,500
+win blue light/win blue light_042
+bounds:1397,1789,348,257
+offsets:71,122,500,500
+win blue light/win blue light_043
+bounds:2,466,348,258
+offsets:71,123,500,500
+rotate:90
+win blue light/win blue light_044
+bounds:2,816,348,259
+offsets:71,124,500,500
+rotate:90
+win blue light/win blue light_049
+bounds:265,1163,350,244
+offsets:72,133,500,500
+rotate:90
+win blue light/win blue light_050
+bounds:1047,1533,348,253
+offsets:73,130,500,500
+win blue light/win blue light_051
+bounds:2,119,345,258
+offsets:74,127,500,500
+rotate:90
+win blue light/win blue light_052
+bounds:511,1170,343,259
+offsets:75,125,500,500
+rotate:90
+win blue light/win blue light_053
+bounds:795,176,340,257
+offsets:77,123,500,500
+rotate:90
+win blue light/win blue light_054
+bounds:1054,183,337,258
+offsets:79,122,500,500
+rotate:90
+win blue light/win blue light_055
+bounds:1321,867,332,260
+offsets:81,120,500,500
+rotate:90
+win blue light/win blue light_056
+bounds:1314,191,329,262
+offsets:82,119,500,500
+rotate:90
+
+08_3.png
+size:2048,2048
+filter:Linear,Linear
+Idle blue light/idle blue light_001
+bounds:270,1134,318,265
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_002
+bounds:2,806,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_003
+bounds:2,486,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_004
+bounds:2,166,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_005
+bounds:270,814,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_006
+bounds:270,494,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_007
+bounds:270,174,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_008
+bounds:532,1458,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_009
+bounds:537,1138,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_011
+bounds:538,818,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_012
+bounds:643,1779,318,267
+offsets:83,118,500,500
+Idle blue light/idle blue light_013
+bounds:538,498,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_014
+bounds:963,1779,318,267
+offsets:83,118,500,500
+Idle blue light/idle blue light_015
+bounds:538,178,318,266
+offsets:83,118,500,500
+rotate:90
+Idle blue light/idle blue light_016
+bounds:1283,1779,318,267
+offsets:83,118,500,500
+Idle blue light/idle blue light_017
+bounds:1603,1779,318,267
+offsets:83,118,500,500
+Idle blue light/idle blue light_018
+bounds:800,1510,318,267
+offsets:83,118,500,500
+Idle blue light/idle blue light_019
+bounds:1120,1510,318,267
+offsets:83,118,500,500
+Idle blue light/idle blue light_020
+bounds:1440,1510,318,267
+offsets:83,118,500,500
+Idle blue light/idle blue light_021
+bounds:805,1242,318,266
+offsets:83,118,500,500
+Idle blue light/idle blue light_022
+bounds:1125,1242,318,266
+offsets:83,118,500,500
+Idle blue light/idle blue light_023
+bounds:1445,1242,318,266
+offsets:83,118,500,500
+Idle blue light/idle blue light_024
+bounds:806,974,318,266
+offsets:83,118,500,500
+Idle blue light/idle blue light_025
+bounds:806,706,318,266
+offsets:83,118,500,500
+Idle blue light/idle blue light_026
+bounds:1126,974,318,266
+offsets:83,118,500,500
+Idle blue light/idle blue light_027
+bounds:806,438,318,266
+offsets:83,118,500,500
+Idle blue light/idle blue light_028
+bounds:1126,439,318,265
+offsets:83,118,500,500
+Idle blue light/idle blue light_029
+bounds:1446,602,318,265
+offsets:83,118,500,500
+rotate:90
+effect 02/stop efx ADD_004
+bounds:1446,90,271,208
+offsets:113,144,500,500
+effect 02/stop efx ADD_005
+bounds:1765,1298,281,215
+offsets:108,141,500,500
+effect 02/stop efx ADD_006
+bounds:1685,311,289,221
+offsets:104,138,500,500
+rotate:90
+effect 02/stop efx ADD_007
+bounds:1714,945,295,227
+offsets:101,137,500,500
+rotate:90
+effect 02/stop efx ADD_009
+bounds:1446,300,300,237
+offsets:96,135,500,500
+rotate:90
+effects 03/idle efx ADD_003
+bounds:1923,1973,75,73
+offsets:182,183,500,500
+effects/Pre-comp 1_028
+bounds:548,11,246,165
+offsets:144,165,500,500
+effects/Pre-comp 1_029
+bounds:1126,2,247,168
+offsets:142,165,500,500
+effects/Pre-comp 1_032
+bounds:1713,659,261,182
+offsets:116,160,500,500
+rotate:90
+effects/Pre-comp 1_034
+bounds:1719,70,239,188
+offsets:110,154,500,500
+rotate:90
+effects/Pre-comp 1_039
+bounds:796,8,260,161
+offsets:111,155,500,500
+effects/Pre-comp 1_040
+bounds:2,2,271,162
+offsets:113,156,500,500
+effects/Pre-comp 1_041
+bounds:275,8,271,164
+offsets:119,160,500,500
+effects/Pre-comp 1_042
+bounds:1760,1515,262,164
+offsets:129,164,500,500
+rotate:90
+stop blue light/stop blue light_000
+bounds:1126,706,318,266
+offsets:83,117,500,500
+win blue light/win blue light_000
+bounds:806,171,318,265
+offsets:83,118,500,500
+win blue light/win blue light_001
+bounds:1446,922,318,266
+offsets:83,118,500,500
+rotate:90
+win blue light/win blue light_002
+bounds:2,1126,319,266
+offsets:83,118,500,500
+rotate:90
+win blue light/win blue light_028
+bounds:322,1778,319,268
+offsets:83,118,500,500
+win blue light/win blue light_029
+bounds:2,1775,318,271
+offsets:83,118,500,500
+win blue light/win blue light_057
+bounds:2,1447,326,262
+offsets:83,119,500,500
+rotate:90
+win blue light/win blue light_058
+bounds:266,1454,319,264
+offsets:83,118,500,500
+rotate:90
+win blue light/win blue light_059
+bounds:1126,172,318,265
+offsets:83,118,500,500
+
+08_4.png
+size:1024,1024
+filter:Linear,Linear
+effects/Pre-comp 1_018
+bounds:253,701,216,156
+offsets:111,156,500,500
+effects/Pre-comp 1_019
+bounds:232,9,202,158
+offsets:110,154,500,500
+effects/Pre-comp 1_021
+bounds:324,185,231,163
+offsets:113,153,500,500
+rotate:90
+effects/Pre-comp 1_022
+bounds:184,418,236,164
+offsets:115,153,500,500
+rotate:90
+effects/Pre-comp 1_023
+bounds:253,859,247,163
+offsets:113,154,500,500
+effects/Pre-comp 1_031
+bounds:2,844,249,178
+offsets:134,162,500,500
+effects/Pre-comp 1_036
+bounds:2,656,231,186
+offsets:113,153,500,500
+effects/Pre-comp 1_037
+bounds:2,418,236,180
+offsets:115,153,500,500
+rotate:90
+effects/Pre-comp 1_038
+bounds:2,169,247,163
+offsets:113,154,500,500
+rotate:90
+effects/Pre-comp 1_043
+bounds:502,862,246,160
+offsets:144,170,500,500
+effects/Pre-comp 1_044
+bounds:167,169,247,155
+offsets:142,178,500,500
+rotate:90
+effects/Pre-comp 1_047
+bounds:750,862,243,160
+offsets:134,182,500,500
+effects/Pre-comp 1_048
+bounds:2,2,228,165
+offsets:138,177,500,500

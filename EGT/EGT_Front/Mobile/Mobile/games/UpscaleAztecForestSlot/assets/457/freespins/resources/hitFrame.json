@@ -1,0 +1,20 @@
+{"frames": {
+
+"hitFrame.png":
+{
+	"frame": {"x":1,"y":1,"w":219,"h":104},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":219,"h":104},
+	"sourceSize": {"w":219,"h":104}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "hitFrame.png",
+	"format": "RGBA8888",
+	"size": {"w":256,"h":256},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:2cbc8cbacc1b0b7b3d462ccb78b7dcde:0637df7e7c0146ea334111a4db0310bc:ae445e839b0b454f22332e43fd8386d4$"
+}
+}

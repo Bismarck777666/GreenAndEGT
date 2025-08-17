@@ -1,0 +1,252 @@
+{"frames": {
+
+"logo_idle_000.png":
+{
+	"frame": {"x":1,"y":1,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_001.png":
+{
+	"frame": {"x":425,"y":1,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_002.png":
+{
+	"frame": {"x":849,"y":1,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_003.png":
+{
+	"frame": {"x":1273,"y":1,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_004.png":
+{
+	"frame": {"x":1,"y":80,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_005.png":
+{
+	"frame": {"x":425,"y":80,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_006.png":
+{
+	"frame": {"x":849,"y":80,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_007.png":
+{
+	"frame": {"x":1273,"y":80,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_008.png":
+{
+	"frame": {"x":1,"y":159,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_009.png":
+{
+	"frame": {"x":425,"y":159,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_010.png":
+{
+	"frame": {"x":849,"y":159,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_011.png":
+{
+	"frame": {"x":1273,"y":159,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_012.png":
+{
+	"frame": {"x":1,"y":238,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_013.png":
+{
+	"frame": {"x":425,"y":238,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_014.png":
+{
+	"frame": {"x":849,"y":238,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_015.png":
+{
+	"frame": {"x":1273,"y":238,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_016.png":
+{
+	"frame": {"x":1,"y":317,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_017.png":
+{
+	"frame": {"x":425,"y":317,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_018.png":
+{
+	"frame": {"x":849,"y":317,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_019.png":
+{
+	"frame": {"x":1273,"y":317,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_020.png":
+{
+	"frame": {"x":1,"y":396,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_021.png":
+{
+	"frame": {"x":425,"y":396,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_022.png":
+{
+	"frame": {"x":849,"y":396,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_023.png":
+{
+	"frame": {"x":1273,"y":396,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_024.png":
+{
+	"frame": {"x":1,"y":475,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_025.png":
+{
+	"frame": {"x":425,"y":475,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_026.png":
+{
+	"frame": {"x":849,"y":475,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_027.png":
+{
+	"frame": {"x":1273,"y":475,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_028.png":
+{
+	"frame": {"x":1,"y":554,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+},
+"logo_idle_029.png":
+{
+	"frame": {"x":1,"y":1,"w":422,"h":77},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":422,"h":77},
+	"sourceSize": {"w":422,"h":77}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "logo.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:3441c8981bbfa6283e56453457457a7e:2dcb5b76d69b0d81e8879afa5ed3a689:39dbb18561f392609bc306cbc71c408c$"
+}
+}

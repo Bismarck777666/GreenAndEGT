@@ -1,0 +1,283 @@
+10.png
+size:2048,2048
+filter:Linear,Linear
+10 Bone L on shadow
+bounds:1206,483,139,123
+offsets:1,2,142,126
+10 Bone R on shadow
+bounds:1151,6,136,124
+offsets:1,1,138,126
+10 Bone l
+bounds:1854,1172,193,180
+rotate:90
+10 Bone r
+bounds:1459,962,193,179
+offsets:0,0,193,180
+10 Glow
+bounds:1506,1355,220,220
+offsets:2,2,224,224
+10 Jaw
+bounds:971,2,178,128
+offsets:15,0,193,128
+10 Jaw shadow
+bounds:377,36,104,72
+10 Jaw_exposure
+bounds:1854,1036,184,134
+offsets:14,0,207,290
+10 Ornaments
+bounds:1870,1876,170,170
+10 Ornaments Blur
+bounds:1289,912,168,168
+offsets:1,1,170,170
+10 Outer circle
+bounds:2,1654,393,392
+offsets:1,1,395,394
+10 Shadow Spikes
+bounds:2,16,197,100
+offsets:0,0,197,102
+10 Shadow bone L
+bounds:1838,873,173,161
+offsets:1,1,175,166
+10 Shadow bone R
+bounds:1827,712,170,159
+offsets:4,1,176,163
+10 Shadow bones ornaments
+bounds:1459,791,170,169
+offsets:0,1,170,170
+10 Shadow on Spikes
+bounds:1654,799,171,169
+offsets:1,2,173,172
+10 Shadow on ornaments
+bounds:1205,608,160,149
+offsets:1,1,162,152
+10 Shadow ornaments
+bounds:1654,970,182,179
+offsets:2,1,186,182
+10 Shadow teeth
+bounds:1870,1807,59,17
+offsets:0,1,60,18
+10 Skull
+bounds:1568,1577,209,227
+10 Skull cheeck shadow
+bounds:1870,1826,176,48
+10 Skull holes
+bounds:201,2,174,106
+offsets:0,5,174,111
+10 Skull shadow
+bounds:1928,1399,177,58
+offsets:1,1,179,60
+rotate:90
+10 Skull_exposure
+bounds:1129,1573,207,230
+offsets:0,57,207,290
+10 Small C darkening
+bounds:483,34,152,73
+offsets:1,0,154,78
+10 Small circle
+bounds:2,1346,306,306
+offsets:1,1,308,308
+10 Spikes
+bounds:1651,1151,201,202
+effects v2/Skull winEFF00
+bounds:1129,1561,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF01
+bounds:1129,1561,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF02
+bounds:1129,1561,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF03
+bounds:1129,1561,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF04
+bounds:1728,1355,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF05
+bounds:1190,1561,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF06
+bounds:1827,909,59,9
+offsets:119,160,300,300
+rotate:90
+effects v2/Skull winEFF07
+bounds:1789,1355,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF08
+bounds:246,1334,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF09
+bounds:246,1322,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF10
+bounds:386,1593,59,9
+offsets:119,160,300,300
+rotate:90
+effects v2/Skull winEFF11
+bounds:2,4,59,10
+offsets:119,160,300,300
+effects v2/Skull winEFF12
+bounds:1206,406,59,75
+offsets:119,95,300,300
+effects v2/Skull winEFF13
+bounds:310,1565,74,87
+offsets:104,83,300,300
+effects v2/Skull winEFF14
+bounds:1289,759,168,151
+offsets:63,69,300,300
+effects v2/Skull winEFF15
+bounds:1459,1143,205,190
+offsets:42,57,300,300
+rotate:90
+effects v2/Skull winEFF16
+bounds:1288,1350,221,216
+offsets:35,44,300,300
+rotate:90
+effects v2/Skull winEFF17
+bounds:1338,1577,228,227
+offsets:31,37,300,300
+effects v2/Skull winEFF18
+bounds:971,132,231,231
+offsets:30,35,300,300
+effects v2/Skull winEFF19
+bounds:969,601,234,235
+offsets:29,33,300,300
+effects v2/Skull winEFF20
+bounds:1221,1082,236,237
+offsets:29,32,300,300
+effects v2/Skull winEFF21
+bounds:1048,1321,238,238
+offsets:28,31,300,300
+effects v2/Skull winEFF22
+bounds:244,353,239,239
+offsets:28,31,300,300
+effects v2/Skull winEFF23
+bounds:243,110,241,241
+offsets:28,30,300,300
+effects v2/Skull winEFF24
+bounds:642,1561,242,242
+offsets:28,30,300,300
+effects v2/Skull winEFF25
+bounds:397,1803,243,243
+offsets:28,29,300,300
+effects v2/Skull winEFF26
+bounds:888,1805,241,243
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF27
+bounds:2,364,240,243
+offsets:29,29,300,300
+effects v2/Skull winEFF28
+bounds:397,1562,239,243
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF29
+bounds:491,838,239,242
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF30
+bounds:492,1079,239,243
+offsets:29,28,300,300
+rotate:90
+effects v2/Skull winEFF31
+bounds:886,1561,241,242
+offsets:29,29,300,300
+effects v2/Skull winEFF32
+bounds:2,1101,242,243
+offsets:29,28,300,300
+effects v2/Skull winEFF33
+bounds:642,1805,241,244
+offsets:29,28,300,300
+rotate:90
+effects v2/Skull winEFF34
+bounds:2,855,241,244
+offsets:28,28,300,300
+effects v2/Skull winEFF35
+bounds:1379,1806,240,243
+offsets:28,29,300,300
+rotate:90
+effects v2/Skull winEFF36
+bounds:737,1079,239,243
+offsets:28,29,300,300
+rotate:90
+effects v2/Skull winEFF37
+bounds:735,838,239,242
+offsets:28,30,300,300
+rotate:90
+effects v2/Skull winEFF38
+bounds:485,353,239,242
+offsets:28,30,300,300
+rotate:90
+effects v2/Skull winEFF39
+bounds:485,594,240,242
+offsets:27,30,300,300
+effects v2/Skull winEFF40
+bounds:486,109,239,242
+offsets:28,30,300,300
+effects v2/Skull winEFF41
+bounds:727,594,240,242
+offsets:27,30,300,300
+effects v2/Skull winEFF42
+bounds:729,350,239,242
+offsets:28,30,300,300
+effects v2/Skull winEFF43
+bounds:2,118,239,244
+offsets:28,29,300,300
+effects v2/Skull winEFF44
+bounds:1624,1807,239,244
+offsets:28,29,300,300
+rotate:90
+effects v2/Skull winEFF45
+bounds:2,609,240,244
+offsets:28,29,300,300
+effects v2/Skull winEFF46
+bounds:1133,1806,240,244
+offsets:28,29,300,300
+rotate:90
+effects v2/Skull winEFF47
+bounds:310,1322,238,244
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF48
+bounds:246,1081,239,244
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF49
+bounds:245,840,239,244
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF50
+bounds:244,594,239,244
+offsets:29,29,300,300
+effects v2/Skull winEFF51
+bounds:556,1320,239,244
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF52
+bounds:802,1320,239,244
+offsets:29,29,300,300
+rotate:90
+effects v2/Skull winEFF53
+bounds:727,109,239,242
+offsets:29,30,300,300
+rotate:90
+effects v2/Skull winEFF54
+bounds:982,1080,237,238
+offsets:30,32,300,300
+effects v2/Skull winEFF55
+bounds:970,365,234,234
+offsets:31,34,300,300
+effects v2/Skull winEFF56
+bounds:1779,1578,227,227
+offsets:34,39,300,300
+effects v2/Skull winEFF57
+bounds:1728,1367,208,198
+offsets:42,54,300,300
+rotate:90
+effects v2/Skull winEFF58
+bounds:637,67,113,40
+offsets:94,151,300,300
+effects v2/Skull winEFF59
+bounds:1367,644,113,40
+offsets:94,151,300,300
+rotate:90

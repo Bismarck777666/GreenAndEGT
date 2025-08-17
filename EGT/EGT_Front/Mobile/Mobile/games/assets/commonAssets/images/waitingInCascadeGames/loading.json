@@ -1,0 +1,55 @@
+{
+    "skeleton": {
+        "hash": "GdFNLav/yMd8W32oxzBbS9XAmRs",
+        "spine": "3.8.97",
+        "x": -37,
+        "y": -47.82,
+        "width": 78,
+        "height": 84.82,
+        "images": "./images/",
+        "audio": "C:/Users/psych/Desktop/Loading"
+    },
+    "bones": [
+        { "name": "root" },
+        { "name": "whiteBase", "parent": "root" },
+        { "name": "white", "parent": "whiteBase" },
+        { "name": "blackCTR", "parent": "root", "y": -6.82 },
+        { "name": "blackBase", "parent": "blackCTR" },
+        { "name": "black", "parent": "blackBase" }
+    ],
+    "slots": [
+        { "name": "black", "bone": "black", "color": "ffffff7a", "attachment": "Ellipse 1 copy" },
+        { "name": "whie", "bone": "white", "attachment": "Ellipse 1" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "black": {
+                    "Ellipse 1 copy": { "x": 2, "y": -2, "width": 78, "height": 78 }
+                },
+                "whie": {
+                    "Ellipse 1": { "x": 2, "y": -2, "width": 78, "height": 78 }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "animation": {
+            "bones": {
+                "white": {
+                    "rotate": [{}, { "time": 0.5, "angle": 180 }]
+                },
+                "whiteBase": {
+                    "rotate": [{ "time": 0.5 }, { "time": 1, "angle": 180 }]
+                },
+                "black": {
+                    "rotate": [{}, { "time": 0.5, "angle": 180 }]
+                },
+                "blackBase": {
+                    "rotate": [{ "time": 0.5 }, { "time": 1, "angle": 180 }]
+                }
+            }
+        }
+    }
+}

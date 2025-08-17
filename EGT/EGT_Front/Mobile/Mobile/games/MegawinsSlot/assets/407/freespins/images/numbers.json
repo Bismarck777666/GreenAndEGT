@@ -1,0 +1,28 @@
+{"frames": {
+
+"+15.png":
+{
+	"frame": {"x":1,"y":1,"w":239,"h":147},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":239,"h":147},
+	"sourceSize": {"w":239,"h":147}
+},
+"15.png":
+{
+	"frame": {"x":1,"y":150,"w":167,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":167,"h":149},
+	"sourceSize": {"w":167,"h":149}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "numbers.png",
+	"format": "RGBA8888",
+	"size": {"w":300,"h":300},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:f8948898e518fef0667c1464e2cb24b4:f8f293a92bf87c54671d64d3bd01a188:1070938cc284949ced1e46ffd0a9abd0$"
+}
+}

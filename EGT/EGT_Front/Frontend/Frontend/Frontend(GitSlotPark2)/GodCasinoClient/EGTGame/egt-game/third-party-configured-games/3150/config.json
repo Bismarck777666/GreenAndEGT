@@ -1,0 +1,10 @@
+{
+  "gameType": "FootballThrill",
+  "promoMode": {},
+  "imageURL": {
+    "tall": "./third-party-configured-games/3150/icons/tall.jpg?v=1744612764936",
+    "small": "./third-party-configured-games/3150/icons/small.jpg?v=1744612764936",
+    "placeholder": "./third-party-configured-games/3150/icons/placeholder.jpg?v=1744612764936"
+  },
+  "gameUrl": "/games/live-casino-games/football-thrill/index.html"
+}

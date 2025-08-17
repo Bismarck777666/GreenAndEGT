@@ -1,0 +1,160 @@
+05.png
+size:1024,1024
+filter:Linear,Linear
+ball 01
+bounds:668,609,47,46
+offsets:72,36,192,132
+ball 02
+bounds:940,117,44,45
+offsets:108,42,192,132
+rotate:90
+ball 03
+bounds:513,131,45,44
+offsets:85,58,192,132
+ball 04
+bounds:2,106,44,45
+offsets:43,34,192,132
+rotate:90
+ball 05
+bounds:850,174,44,46
+offsets:59,7,192,132
+ball 06
+bounds:93,106,44,44
+offsets:55,53,192,132
+ball 07
+bounds:459,129,46,44
+offsets:28,6,192,132
+rotate:270
+ball 08
+bounds:805,228,45,44
+offsets:123,19,192,132
+ball 09
+bounds:941,162,47,46
+offsets:89,12,192,132
+eff ball 01
+bounds:668,654,47,46
+offsets:72,36,192,132
+eff ball 02
+bounds:895,123,44,45
+offsets:108,42,192,132
+rotate:90
+eff ball 03
+bounds:805,135,45,44
+offsets:85,58,192,132
+rotate:180
+eff ball 04
+bounds:615,108,44,45
+offsets:43,34,192,132
+rotate:90
+eff ball 05
+bounds:805,180,44,46
+offsets:59,7,192,132
+eff ball 06
+bounds:48,106,44,44
+offsets:55,53,192,132
+eff ball 07
+bounds:849,129,46,44
+offsets:28,6,192,132
+eff ball 08
+bounds:667,552,45,44
+offsets:123,19,192,132
+eff ball 09
+bounds:896,168,47,46
+offsets:89,12,192,132
+effects/Pre-comp 1_011
+bounds:334,144,119,124
+offsets:243,179,500,500
+effects/Pre-comp 1_012
+bounds:662,138,141,136
+offsets:226,173,500,500
+effects/Pre-comp 1_013
+bounds:504,254,156,137
+offsets:212,169,500,500
+effects/Pre-comp 1_014
+bounds:334,270,168,131
+offsets:199,167,500,500
+effects/Pre-comp 1_015
+bounds:662,276,178,115
+offsets:186,166,500,500
+effects/Pre-comp 1_016
+bounds:2,152,179,94
+offsets:174,166,500,500
+effects/Pre-comp 1_017
+bounds:2,409,206,131
+offsets:134,164,500,500
+effects/Pre-comp 1_018
+bounds:210,405,188,142
+offsets:134,162,500,500
+effects/Pre-comp 1_019
+bounds:2,262,172,145
+offsets:134,160,500,500
+effects/Pre-comp 1_020
+bounds:824,401,175,149
+offsets:130,158,500,500
+effects/Pre-comp 1_021
+bounds:431,403,207,150
+offsets:121,158,500,500
+effects/Pre-comp 1_022
+bounds:2,699,222,148
+offsets:113,160,500,500
+effects/Pre-comp 1_023
+bounds:507,702,233,148
+offsets:110,160,500,500
+effects/Pre-comp 1_024
+bounds:761,859,244,146
+offsets:109,161,500,500
+effects/Pre-comp 1_025
+bounds:507,852,252,153
+offsets:111,162,500,500
+effects/Pre-comp 1_026
+bounds:2,849,255,156
+offsets:116,164,500,500
+effects/Pre-comp 1_027
+bounds:259,848,246,157
+offsets:126,167,500,500
+effects/Pre-comp 1_028
+bounds:761,703,229,154
+offsets:142,172,500,500
+effects/Pre-comp 1_029
+bounds:742,552,218,149
+offsets:152,178,500,500
+effects/Pre-comp 1_030
+bounds:208,549,221,143
+offsets:147,183,500,500
+effects/Pre-comp 1_031
+bounds:444,555,222,145
+offsets:144,179,500,500
+effects/Pre-comp 1_032
+bounds:226,694,216,152
+offsets:146,174,500,500
+effects/Pre-comp 1_033
+bounds:2,542,204,155
+offsets:150,171,500,500
+effects/Pre-comp 1_034
+bounds:640,393,182,157
+offsets:158,169,500,500
+effects/Pre-comp 1_035
+bounds:176,248,155,156
+offsets:168,169,500,500
+rotate:90
+effects/Pre-comp 1_036
+bounds:842,273,126,154
+offsets:180,170,500,500
+rotate:90
+effects/Pre-comp 1_037
+bounds:183,149,97,147
+offsets:192,173,500,500
+rotate:90
+effects/Pre-comp 1_038
+bounds:444,733,33,113
+offsets:206,180,500,500
+effects/Pre-comp 1_039
+bounds:208,696,1,1
+effects/Pre-comp 1_040
+bounds:208,696,1,1
+leaf
+bounds:455,173,93,87
+offsets:39,38,192,132
+leaf copy
+bounds:549,150,93,87
+offsets:39,38,192,132

@@ -1,0 +1,1467 @@
+
+bigWin.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BW_Dinosaur/BW_armFronttSh
+  rotate: false
+  xy: 2, 1890
+  size: 20, 31
+  orig: 520, 406
+  offset: 126, 185
+  index: -1
+BW_Dinosaur/BW_armNailsBack
+  rotate: false
+  xy: 44, 1945
+  size: 17, 25
+  orig: 520, 406
+  offset: 38, 205
+  index: -1
+BW_Dinosaur/BW_eggTeethsSh
+  rotate: false
+  xy: 1481, 1173
+  size: 75, 84
+  orig: 520, 406
+  offset: 65, 276
+  index: -1
+BW_Dinosaur/BW_eye
+  rotate: false
+  xy: 407, 1987
+  size: 24, 25
+  orig: 520, 406
+  offset: 154, 304
+  index: -1
+BW_Dinosaur/BW_iris
+  rotate: false
+  xy: 2, 2025
+  size: 4, 6
+  orig: 520, 406
+  offset: 172, 312
+  index: -1
+BW_Dinosaur/BW_legFrontSh
+  rotate: false
+  xy: 58, 831
+  size: 51, 34
+  orig: 520, 406
+  offset: 182, 156
+  index: -1
+BW_Dinosaur/BW_new_eye
+  rotate: false
+  xy: 2, 2033
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+BW_Dinosaur/BW_refEggsHands
+  rotate: false
+  xy: 1110, 879
+  size: 101, 105
+  orig: 520, 406
+  offset: 42, 156
+  index: -1
+BW_Dinosaur/BW_spikesBack
+  rotate: false
+  xy: 1338, 1392
+  size: 104, 44
+  orig: 520, 406
+  offset: 146, 226
+  index: -1
+BW_Dinosaur/BW_taleStraight
+  rotate: 180
+  xy: 1724, 975
+  size: 290, 91
+  orig: 520, 406
+  offset: 229, 154
+  index: -1
+BW_Dinosaur/BW_teethDown
+  rotate: false
+  xy: 376, 1612
+  size: 38, 20
+  orig: 520, 406
+  offset: 59, 293
+  index: -1
+BW_Dinosaur/BW_teethUp
+  rotate: false
+  xy: 52, 1828
+  size: 23, 37
+  orig: 520, 406
+  offset: 117, 327
+  index: -1
+BW_Dinosaur/BW_tongueLiga
+  rotate: false
+  xy: 2, 1797
+  size: 157, 30
+  orig: 520, 406
+  offset: 98, 278
+  index: -1
+BW_Dinosaur/BW_tongueSh
+  rotate: false
+  xy: 44, 1972
+  size: 58, 36
+  orig: 520, 406
+  offset: 100, 265
+  index: -1
+BW_Dinosaur/BW_torso
+  rotate: false
+  xy: 931, 653
+  size: 159, 120
+  orig: 520, 406
+  offset: 106, 153
+  index: -1
+GlowEffectDinoAnnouncer
+  rotate: false
+  xy: 2, 1236
+  size: 111, 111
+  orig: 121, 123
+  offset: 5, 6
+  index: -1
+HW_Dinosaur/HW_BODY_FRONT
+  rotate: 180
+  xy: 1715, 1055
+  size: 322, 383
+  orig: 322, 383
+  offset: 0, 0
+  index: -1
+HW_Dinosaur/HW_Feathers_FRONT
+  rotate: false
+  xy: 912, 773
+  size: 196, 211
+  orig: 200, 216
+  offset: 2, 3
+  index: -1
+HW_Dinosaur/HW_Head_UP
+  rotate: 270
+  xy: 1831, 3
+  size: 317, 204
+  orig: 317, 204
+  offset: 0, 0
+  index: -1
+HW_Dinosaur/HW_Head_Up_Inner
+  rotate: false
+  xy: 423, 1578
+  size: 188, 72
+  orig: 188, 72
+  offset: 0, 0
+  index: -1
+HW_Dinosaur/HW_Jaw_DOWN
+  rotate: false
+  xy: 519, 1933
+  size: 180, 113
+  orig: 180, 113
+  offset: 0, 0
+  index: -1
+HW_Dinosaur/HW_Teeth_Down
+  rotate: false
+  xy: 1892, 1059
+  size: 142, 92
+  orig: 1282, 722
+  offset: 286, 509
+  index: -1
+HW_Dinosaur/HW_Teeth_UP
+  rotate: false
+  xy: 142, 1982
+  size: 143, 35
+  orig: 1282, 722
+  offset: 305, 576
+  index: -1
+HW_Dinosaur/HW_Tongue
+  rotate: false
+  xy: 701, 2002
+  size: 151, 45
+  orig: 151, 45
+  offset: 0, 0
+  index: -1
+Holder
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fireFlies_explode/fireFlies_explode_000
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fireFlies_explode/fireFlies_explode_001
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fireFlies_explode/fireFlies_explode_002
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fireFlies_explode/fireFlies_explode_037
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fireFlies_explode/fireFlies_explode_038
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fireFlies_explode/fireFlies_explode_039
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fireFlies_explode/fireFlies_explode_040
+  rotate: false
+  xy: 2, 2022
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Light
+  rotate: false
+  xy: 431, 208
+  size: 322, 296
+  orig: 380, 371
+  offset: 27, 36
+  index: -1
+backLeavesL_upscale
+  rotate: true
+  xy: 2, 432
+  size: 244, 427
+  orig: 2560, 1440
+  offset: 655, 650
+  index: -1
+backLeavesR_upscale
+  rotate: true
+  xy: 1609, 1795
+  size: 251, 387
+  orig: 2560, 1440
+  offset: 1708, 654
+  index: -1
+bg/downFlower2_upscale
+  rotate: 180
+  xy: 639, 1476
+  size: 135, 136
+  orig: 2560, 1440
+  offset: 496, 0
+  index: -1
+bg/downFlower3_upscale
+  rotate: true
+  xy: 377, 1107
+  size: 128, 125
+  orig: 2560, 1440
+  offset: 1449, 0
+  index: -1
+bg/fruitsTop_upscale
+  rotate: false
+  xy: 2, 1955
+  size: 496, 93
+  orig: 2560, 1440
+  offset: 1085, 1313
+  index: -1
+bg/grassStrandsa21_upscale
+  rotate: false
+  xy: 764, 1095
+  size: 56, 87
+  orig: 2560, 1440
+  offset: 621, 0
+  index: -1
+bg/grassStrandsa22_upscale
+  rotate: false
+  xy: 1357, 1536
+  size: 108, 100
+  orig: 2560, 1440
+  offset: 870, 0
+  index: -1
+bg/grassStrandsa23_upscale
+  rotate: 180
+  xy: 1939, 322
+  size: 86, 95
+  orig: 2560, 1440
+  offset: 1056, 0
+  index: -1
+bg/grassStrandsa26_upscale
+  rotate: false
+  xy: 323, 967
+  size: 45, 66
+  orig: 2560, 1440
+  offset: 1568, 0
+  index: -1
+bg/grassStrandsaL1_upscale
+  rotate: true
+  xy: 1545, 795
+  size: 138, 127
+  orig: 2560, 1440
+  offset: 389, 0
+  index: -1
+bg/palmBackR_upscale
+  rotate: false
+  xy: 1136, 632
+  size: 577, 456
+  orig: 2560, 1440
+  offset: 1983, 858
+  index: -1
+bg/palmFrontL_upscale
+  rotate: false
+  xy: 31, 811
+  size: 797, 447
+  orig: 2560, 1440
+  offset: 49, 993
+  index: -1
+bg/palmFruteR_upscale
+  rotate: false
+  xy: 1125, 346
+  size: 144, 144
+  orig: 2560, 1440
+  offset: 2172, 1247
+  index: -1
+bg/palmVineL_upscale
+  rotate: true
+  xy: 2, 4
+  size: 90, 507
+  orig: 2560, 1440
+  offset: 160, 670
+  index: -1
+bg/palmVineR_upscale
+  rotate: 180
+  xy: 1948, 368
+  size: 93, 355
+  orig: 2560, 1440
+  offset: 2413, 662
+  index: -1
+bg/vineFalling_upscale
+  rotate: false
+  xy: 116, 1235
+  size: 523, 341
+  orig: 2560, 1440
+  offset: 972, 1039
+  index: -1
+bigB
+  rotate: false
+  xy: 1609, 1435
+  size: 296, 360
+  orig: 2560, 1440
+  offset: 569, 646
+  index: -1
+bigMossR_portrait
+  rotate: false
+  xy: 641, 1465
+  size: 34, 45
+  orig: 540, 960
+  offset: 318, 352
+  index: -1
+bigN
+  rotate: 270
+  xy: 1537, 43
+  size: 314, 339
+  orig: 2560, 1440
+  offset: 1697, 655
+  index: -1
+bigVines_portrait
+  rotate: true
+  xy: 2, 1349
+  size: 226, 110
+  orig: 540, 960
+  offset: 160, 332
+  index: -1
+dino/MW_Back_Arm
+  rotate: 180
+  xy: 755, 188
+  size: 158, 171
+  orig: 1928, 980
+  offset: 513, 282
+  index: -1
+dino/MW_Body
+  rotate: false
+  xy: 2, 1386
+  size: 1810, 661
+  orig: 1926, 978
+  offset: 73, 251
+  index: -1
+dino/MW_Eye
+  rotate: false
+  xy: 17, 2036
+  size: 13, 12
+  orig: 1928, 980
+  offset: 335, 652
+  index: -1
+dino/MW_FrontBiceps
+  rotate: false
+  xy: 151, 944
+  size: 191, 91
+  orig: 1928, 980
+  offset: 723, 404
+  index: -1
+dino/MW_FrontForearm
+  rotate: false
+  xy: 431, 516
+  size: 74, 162
+  orig: 1928, 980
+  offset: 849, 296
+  index: -1
+dino/MW_FrontHandShoulder
+  rotate: false
+  xy: 1904, 1686
+  size: 131, 109
+  orig: 1928, 980
+  offset: 690, 418
+  index: -1
+dino/MW_FrontLegMiddle
+  rotate: false
+  xy: 1566, 1033
+  size: 114, 226
+  orig: 1928, 980
+  offset: 1398, 210
+  index: -1
+dino/MW_FrontLegNail1
+  rotate: false
+  xy: 336, 209
+  size: 76, 201
+  orig: 1928, 980
+  offset: 1424, 36
+  index: -1
+dino/MW_FrontLegNail2
+  rotate: true
+  xy: 1295, 880
+  size: 101, 179
+  orig: 1928, 980
+  offset: 1435, 103
+  index: -1
+dino/MW_FrontLegTop
+  rotate: 270
+  xy: 837, 111
+  size: 387, 392
+  orig: 1928, 980
+  offset: 915, 314
+  index: -1
+dino/MW_FrontThumb
+  rotate: false
+  xy: 1138, 1926
+  size: 66, 121
+  orig: 1928, 980
+  offset: 829, 182
+  index: -1
+dino/MW_Saliva2
+  rotate: 180
+  xy: 1444, 1497
+  size: 137, 140
+  orig: 1928, 980
+  offset: 93, 408
+  index: -1
+fireFlies_explode/fireFlies_explode_003
+  rotate: false
+  xy: 473, 1652
+  size: 86, 33
+  orig: 1280, 720
+  offset: 615, 338
+  index: -1
+fireFlies_explode/fireFlies_explode_004
+  rotate: false
+  xy: 393, 810
+  size: 88, 32
+  orig: 1280, 720
+  offset: 614, 338
+  index: -1
+fireFlies_explode/fireFlies_explode_005
+  rotate: false
+  xy: 313, 1578
+  size: 89, 32
+  orig: 1280, 720
+  offset: 613, 338
+  index: -1
+fireFlies_explode/fireFlies_explode_006
+  rotate: true
+  xy: 2, 811
+  size: 120, 54
+  orig: 1280, 720
+  offset: 583, 332
+  index: -1
+fireFlies_explode/fireFlies_explode_014
+  rotate: true
+  xy: 1251, 1760
+  size: 128, 63
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_015
+  rotate: true
+  xy: 755, 364
+  size: 128, 63
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_016
+  rotate: false
+  xy: 1073, 1396
+  size: 129, 63
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_017
+  rotate: false
+  xy: 941, 1399
+  size: 130, 63
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_018
+  rotate: true
+  xy: 1877, 218
+  size: 130, 62
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_028
+  rotate: false
+  xy: 1204, 1390
+  size: 132, 54
+  orig: 1280, 720
+  offset: 583, 333
+  index: -1
+fireFlies_explode/fireFlies_explode_029
+  rotate: false
+  xy: 502, 506
+  size: 106, 53
+  orig: 1280, 720
+  offset: 609, 333
+  index: -1
+fireFlies_explode/fireFlies_explode_030
+  rotate: false
+  xy: 626, 810
+  size: 59, 53
+  orig: 1280, 720
+  offset: 609, 333
+  index: -1
+fireFlies_explode/fireFlies_explode_031
+  rotate: false
+  xy: 97, 980
+  size: 50, 53
+  orig: 1280, 720
+  offset: 619, 333
+  index: -1
+fireFlies_explode/fireFlies_explode_032
+  rotate: false
+  xy: 2, 1923
+  size: 40, 53
+  orig: 1280, 720
+  offset: 620, 333
+  index: -1
+fireFlies_explode/fireFlies_explode_033
+  rotate: false
+  xy: 2, 1824
+  size: 39, 49
+  orig: 1280, 720
+  offset: 620, 333
+  index: -1
+fireFlies_explode/fireFlies_explode_034
+  rotate: false
+  xy: 308, 924
+  size: 38, 37
+  orig: 1280, 720
+  offset: 620, 345
+  index: -1
+fireFlies_explode/fireFlies_explode_035
+  rotate: false
+  xy: 2, 1577
+  size: 38, 38
+  orig: 1280, 720
+  offset: 620, 345
+  index: -1
+fireFlies_explode/fireFlies_explode_036
+  rotate: false
+  xy: 152, 1957
+  size: 24, 23
+  orig: 1280, 720
+  offset: 621, 360
+  index: -1
+glow
+  rotate: false
+  xy: 516, 996
+  size: 60, 60
+  orig: 1280, 720
+  offset: 611, 331
+  index: -1
+greenVineBigR
+  rotate: false
+  xy: 641, 1390
+  size: 298, 72
+  orig: 1280, 720
+  offset: 760, 357
+  index: -1
+greensR_upscale
+  rotate: false
+  xy: 1319, 1637
+  size: 288, 409
+  orig: 2560, 1440
+  offset: 1789, 624
+  index: -1
+hugeH
+  rotate: true
+  xy: 1283, 343
+  size: 326, 352
+  orig: 2560, 1440
+  offset: 371, 642
+  index: -1
+hugeMoss_portrait
+  rotate: false
+  xy: 965, 8
+  size: 226, 100
+  orig: 540, 960
+  offset: 167, 331
+  index: -1
+hugeN
+  rotate: true
+  xy: 1663, 685
+  size: 319, 336
+  orig: 2560, 1440
+  offset: 1857, 653
+  index: -1
+hugeVineC_portrait
+  rotate: false
+  xy: 499, 159
+  size: 118, 47
+  orig: 540, 960
+  offset: 220, 391
+  index: -1
+hugeVines_portrait
+  rotate: false
+  xy: 698, 810
+  size: 193, 96
+  orig: 540, 960
+  offset: 190, 347
+  index: -1
+leafR2_upscale
+  rotate: true
+  xy: 1906, 1440
+  size: 242, 123
+  orig: 2560, 1440
+  offset: 1919, 727
+  index: -1
+longGreenMoss_upscale
+  rotate: false
+  xy: 2, 678
+  size: 908, 130
+  orig: 2560, 1440
+  offset: 824, 574
+  index: -1
+longGreenVines_upscale
+  rotate: false
+  xy: 641, 1259
+  size: 1153, 128
+  orig: 2560, 1440
+  offset: 736, 645
+  index: -1
+megaG
+  rotate: false
+  xy: 1228, 5
+  size: 292, 343
+  orig: 2560, 1440
+  offset: 848, 640
+  index: -1
+megaM
+  rotate: false
+  xy: 1637, 350
+  size: 318, 334
+  orig: 2560, 1440
+  offset: 365, 651
+  index: -1
+megaVineC_portrait
+  rotate: false
+  xy: 2, 1035
+  size: 358, 198
+  orig: 540, 960
+  offset: 90, 318
+  index: -1
+megаN
+  rotate: true
+  xy: 2, 111
+  size: 321, 334
+  orig: 2560, 1440
+  offset: 1862, 653
+  index: -1
+shadTxt1
+  rotate: false
+  xy: 830, 986
+  size: 734, 175
+  orig: 1280, 720
+  offset: 276, 333
+  index: -1
+shadTxt2
+  rotate: false
+  xy: 705, 1183
+  size: 774, 74
+  orig: 1280, 720
+  offset: 291, 334
+  index: -1
+shadTxt3l
+  rotate: false
+  xy: 507, 1058
+  size: 114, 175
+  orig: 1280, 720
+  offset: 169, 318
+  index: -1
+shadTxt3r
+  rotate: false
+  xy: 1205, 1890
+  size: 108, 156
+  orig: 1280, 720
+  offset: 986, 334
+  index: -1
+woodL_upscale
+  rotate: 180
+  xy: 499, 457
+  size: 801, 240
+  orig: 2560, 1440
+  offset: 604, 744
+  index: -1
+woodR_upscale
+  rotate: false
+  xy: 331, 5
+  size: 646, 206
+  orig: 2560, 1440
+  offset: 1407, 758
+  index: -1
+yellowFlowerC_upscale
+  rotate: false
+  xy: 1800, 1291
+  size: 75, 125
+  orig: 2560, 1440
+  offset: 1343, 899
+  index: -1
+yellowFlowerR_upscale
+  rotate: false
+  xy: 809, 909
+  size: 75, 75
+  orig: 2560, 1440
+  offset: 1871, 901
+  index: -1
+
+bigWin2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BW_Dinosaur/BW_armBack
+  rotate: false
+  xy: 262, 1183
+  size: 115, 48
+  orig: 520, 406
+  offset: 37, 190
+  index: -1
+BW_Dinosaur/BW_armFront
+  rotate: false
+  xy: 1050, 835
+  size: 102, 75
+  orig: 520, 406
+  offset: 51, 157
+  index: -1
+BW_Dinosaur/BW_head
+  rotate: false
+  xy: 565, 359
+  size: 125, 141
+  orig: 520, 406
+  offset: 54, 237
+  index: -1
+BW_Dinosaur/BW_legBack
+  rotate: false
+  xy: 1827, 361
+  size: 194, 187
+  orig: 520, 406
+  offset: 171, 51
+  index: -1
+BW_Dinosaur/BW_legFront
+  rotate: false
+  xy: 2, 402
+  size: 150, 204
+  orig: 520, 406
+  offset: 94, 28
+  index: -1
+BW_Dinosaur/BW_patchOverLeg2
+  rotate: false
+  xy: 1335, 1171
+  size: 86, 64
+  orig: 520, 406
+  offset: 162, 174
+  index: -1
+BW_Dinosaur/BW_spikesTale
+  rotate: false
+  xy: 1572, 1365
+  size: 290, 91
+  orig: 520, 406
+  offset: 229, 154
+  index: -1
+HW_Dinosaur/HW_ARM_BACK
+  rotate: false
+  xy: 684, 1342
+  size: 103, 186
+  orig: 151, 192
+  offset: 24, 3
+  index: -1
+HW_Dinosaur/HW_BODY
+  rotate: 270
+  xy: 2, 1233
+  size: 354, 383
+  orig: 359, 383
+  offset: 5, 0
+  index: -1
+HW_Dinosaur/HW_Front_Leg_New
+  rotate: 270
+  xy: 2, 146
+  size: 201, 406
+  orig: 299, 416
+  offset: 4, 10
+  index: -1
+HW_Dinosaur/HW_Head_FRONT
+  rotate: false
+  xy: 2, 712
+  size: 321, 198
+  orig: 324, 200
+  offset: 2, 1
+  index: -1
+HW_Dinosaur/HW_LEG_FRONT
+  rotate: 270
+  xy: 1651, 235
+  size: 195, 395
+  orig: 374, 396
+  offset: 128, 1
+  index: -1
+HW_Dinosaur/HW_feathers
+  rotate: true
+  xy: 1184, 1196
+  size: 143, 215
+  orig: 199, 215
+  offset: 0, 0
+  index: -1
+HW_TAIL_2
+  rotate: 180
+  xy: 1181, 1209
+  size: 828, 170
+  orig: 828, 170
+  offset: 0, 0
+  index: -1
+bg/downBlueRootsL1_upscale
+  rotate: true
+  xy: 1748, 992
+  size: 149, 265
+  orig: 2560, 1440
+  offset: 347, 0
+  index: -1
+bg/downBlueRootsR_upscale
+  rotate: 180
+  xy: 1126, 970
+  size: 696, 511
+  orig: 2560, 1440
+  offset: 1863, 0
+  index: -1
+bg/downFlower0_upscale
+  rotate: false
+  xy: 1550, 324
+  size: 153, 257
+  orig: 2560, 1440
+  offset: 2187, 0
+  index: -1
+bg/downFlower1_upscale
+  rotate: false
+  xy: 1945, 674
+  size: 101, 181
+  orig: 2560, 1440
+  offset: 170, 89
+  index: -1
+bg/downLeafL1_upscale
+  rotate: true
+  xy: 1186, 291
+  size: 415, 347
+  orig: 2560, 1440
+  offset: 48, 0
+  index: -1
+bg/downLeafL2_upscale
+  rotate: true
+  xy: 1633, 392
+  size: 275, 413
+  orig: 2560, 1440
+  offset: 0, 0
+  index: -1
+bg/downLeafR1_upscale
+  rotate: 180
+  xy: 857, 586
+  size: 495, 383
+  orig: 2560, 1440
+  offset: 1959, 0
+  index: -1
+bg/downLeafR2_upscale
+  rotate: true
+  xy: 505, 359
+  size: 302, 422
+  orig: 2560, 1440
+  offset: 2233, 0
+  index: -1
+bg/downPurpleGrass
+  rotate: false
+  xy: 2, 912
+  size: 1279, 56
+  orig: 1280, 720
+  offset: 0, 0
+  index: -1
+bg/downWoodBack
+  rotate: false
+  xy: 2, 1120
+  size: 1203, 58
+  orig: 1280, 720
+  offset: 77, 0
+  index: -1
+bg/downWoodL_upscale
+  rotate: false
+  xy: 1499, 7
+  size: 519, 123
+  orig: 2560, 1440
+  offset: 565, 0
+  index: -1
+bg/downWoodR_upscale
+  rotate: false
+  xy: 2, 977
+  size: 754, 142
+  orig: 2560, 1440
+  offset: 1502, 0
+  index: -1
+bg/grassStrandsa24_upscale
+  rotate: false
+  xy: 1572, 1471
+  size: 70, 120
+  orig: 2560, 1440
+  offset: 1243, 0
+  index: -1
+bg/grassStrandsa25_upscale
+  rotate: false
+  xy: 169, 1509
+  size: 90, 82
+  orig: 2560, 1440
+  offset: 1375, 0
+  index: -1
+bg/grassStrandsa27_upscale
+  rotate: false
+  xy: 1407, 1181
+  size: 139, 106
+  orig: 2560, 1440
+  offset: 1849, 0
+  index: -1
+bg/grassStrandsaC1_upscale
+  rotate: false
+  xy: 1511, 1915
+  size: 245, 131
+  orig: 2560, 1440
+  offset: 667, 0
+  index: -1
+bg/grassStrandsaR1_upscale
+  rotate: 180
+  xy: 586, 14
+  size: 301, 103
+  orig: 2560, 1440
+  offset: 1493, 0
+  index: -1
+bg/palmBackL_upscale
+  rotate: false
+  xy: 427, 1190
+  size: 512, 365
+  orig: 2560, 1440
+  offset: 131, 1012
+  index: -1
+bg/palmFrontR_upscale
+  rotate: false
+  xy: 1493, 754
+  size: 530, 290
+  orig: 2560, 1440
+  offset: 2030, 1150
+  index: -1
+bg/palmLeavesFrontR_upscale
+  rotate: 180
+  xy: 1568, 1620
+  size: 479, 354
+  orig: 2560, 1440
+  offset: 1970, 951
+  index: -1
+bg/palmWoodL_upscale
+  rotate: 270
+  xy: 1020, 309
+  size: 479, 505
+  orig: 2560, 1440
+  offset: 0, 887
+  index: -1
+bg/vineTop_upscale
+  rotate: 180
+  xy: 23, 263
+  size: 1060, 160
+  orig: 2560, 1440
+  offset: 840, 1280
+  index: -1
+bigG
+  rotate: true
+  xy: 863, 1434
+  size: 299, 337
+  orig: 2560, 1440
+  offset: 938, 648
+  index: -1
+bigI1
+  rotate: true
+  xy: 1620, 93
+  size: 166, 286
+  orig: 2560, 1440
+  offset: 812, 639
+  index: -1
+bigI2
+  rotate: true
+  xy: 322, 13
+  size: 164, 283
+  orig: 2560, 1440
+  offset: 1560, 643
+  index: -1
+bigIi1
+  rotate: true
+  xy: 929, 389
+  size: 195, 225
+  orig: 2560, 1440
+  offset: 805, 793
+  index: -1
+bigMossL_portrait
+  rotate: false
+  xy: 386, 1184
+  size: 93, 62
+  orig: 540, 960
+  offset: 171, 335
+  index: -1
+bigVineL_upscale
+  rotate: false
+  xy: 2, 535
+  size: 802, 206
+  orig: 2560, 1440
+  offset: 612, 811
+  index: -1
+bigVineR_upscale
+  rotate: 180
+  xy: 1350, 575
+  size: 620, 317
+  orig: 2560, 1440
+  offset: 1402, 653
+  index: -1
+bigW
+  rotate: false
+  xy: 1247, 1711
+  size: 337, 336
+  orig: 2560, 1440
+  offset: 1280, 655
+  index: -1
+blueMossL_upscale
+  rotate: false
+  xy: 1417, 1062
+  size: 510, 198
+  orig: 2560, 1440
+  offset: 577, 555
+  index: -1
+blueVineL_upscale
+  rotate: false
+  xy: 1535, 921
+  size: 179, 126
+  orig: 2560, 1440
+  offset: 890, 620
+  index: -1
+blueVineR_upscale
+  rotate: false
+  xy: 101, 447
+  size: 108, 119
+  orig: 2560, 1440
+  offset: 1913, 631
+  index: -1
+dino/MW_FrontLegMiddle2
+  rotate: false
+  xy: 2, 29
+  size: 292, 148
+  orig: 1928, 980
+  offset: 1171, 314
+  index: -1
+dino/MW_MouthBasebehind
+  rotate: 180
+  xy: 865, 94
+  size: 389, 224
+  orig: 1926, 978
+  offset: 86, 402
+  index: -1
+dino/MW_Saliva
+  rotate: false
+  xy: 1244, 10
+  size: 204, 156
+  orig: 1928, 980
+  offset: 51, 400
+  index: -1
+dino/MW_Tongue
+  rotate: true
+  xy: 1598, 1593
+  size: 254, 147
+  orig: 1928, 980
+  offset: 190, 442
+  index: -1
+fireFlies_explode/fireFlies_explode_007
+  rotate: false
+  xy: 634, 972
+  size: 121, 55
+  orig: 1280, 720
+  offset: 583, 332
+  index: -1
+fireFlies_explode/fireFlies_explode_008
+  rotate: false
+  xy: 1050, 775
+  size: 123, 58
+  orig: 1280, 720
+  offset: 582, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_009
+  rotate: false
+  xy: 404, 560
+  size: 124, 59
+  orig: 1280, 720
+  offset: 582, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_010
+  rotate: false
+  xy: 325, 730
+  size: 124, 61
+  orig: 1280, 720
+  offset: 582, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_011
+  rotate: false
+  xy: 2, 1218
+  size: 126, 62
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_012
+  rotate: false
+  xy: 438, 1371
+  size: 127, 62
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_013
+  rotate: false
+  xy: 1824, 1671
+  size: 127, 63
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_019
+  rotate: false
+  xy: 1740, 1984
+  size: 130, 62
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_020
+  rotate: false
+  xy: 1872, 1984
+  size: 130, 62
+  orig: 1280, 720
+  offset: 581, 330
+  index: -1
+fireFlies_explode/fireFlies_explode_021
+  rotate: false
+  xy: 130, 1201
+  size: 130, 60
+  orig: 1280, 720
+  offset: 582, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_022
+  rotate: false
+  xy: 1916, 1147
+  size: 130, 60
+  orig: 1280, 720
+  offset: 582, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_023
+  rotate: false
+  xy: 2, 984
+  size: 130, 60
+  orig: 1280, 720
+  offset: 582, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_024
+  rotate: false
+  xy: 1352, 909
+  size: 130, 59
+  orig: 1280, 720
+  offset: 583, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_025
+  rotate: false
+  xy: 934, 1181
+  size: 131, 58
+  orig: 1280, 720
+  offset: 582, 331
+  index: -1
+fireFlies_explode/fireFlies_explode_026
+  rotate: false
+  xy: 795, 683
+  size: 130, 57
+  orig: 1280, 720
+  offset: 583, 332
+  index: -1
+fireFlies_explode/fireFlies_explode_027
+  rotate: false
+  xy: 189, 654
+  size: 131, 56
+  orig: 1280, 720
+  offset: 583, 332
+  index: -1
+greenVineBigL_upscale
+  rotate: false
+  xy: 757, 996
+  size: 484, 122
+  orig: 2560, 1440
+  offset: 717, 715
+  index: -1
+greenVineBigR_upscale
+  rotate: false
+  xy: 325, 793
+  size: 485, 117
+  orig: 2560, 1440
+  offset: 1427, 727
+  index: -1
+hugeBigGreenVine_portrait
+  rotate: false
+  xy: 215, 404
+  size: 348, 144
+  orig: 540, 960
+  offset: 162, 434
+  index: -1
+hugeE
+  rotate: true
+  xy: 1229, 1452
+  size: 274, 353
+  orig: 2560, 1440
+  offset: 1129, 633
+  index: -1
+hugeG
+  rotate: true
+  xy: 260, 1435
+  size: 292, 346
+  orig: 2560, 1440
+  offset: 895, 638
+  index: -1
+hugeI
+  rotate: true
+  xy: 1356, 162
+  size: 159, 295
+  orig: 2560, 1440
+  offset: 1729, 632
+  index: -1
+hugeU
+  rotate: false
+  xy: 650, 1704
+  size: 303, 343
+  orig: 2560, 1440
+  offset: 638, 640
+  index: -1
+hugeW
+  rotate: false
+  xy: 2, 1708
+  size: 340, 339
+  orig: 2560, 1440
+  offset: 1440, 647
+  index: -1
+leafBackL_upscale
+  rotate: 270
+  xy: 848, 23
+  size: 172, 331
+  orig: 2560, 1440
+  offset: 369, 866
+  index: -1
+leafL1upscale
+  rotate: false
+  xy: 812, 742
+  size: 236, 168
+  orig: 2560, 1440
+  offset: 426, 835
+  index: -1
+leafL2upscale
+  rotate: false
+  xy: 2, 1592
+  size: 227, 116
+  orig: 2560, 1440
+  offset: 432, 729
+  index: -1
+leafR1_upscale
+  rotate: false
+  xy: 627, 1530
+  size: 233, 174
+  orig: 2560, 1440
+  offset: 1950, 834
+  index: -1
+megaA
+  rotate: false
+  xy: 954, 1708
+  size: 334, 339
+  orig: 2560, 1440
+  offset: 1087, 655
+  index: -1
+megaE
+  rotate: true
+  xy: 1641, 1389
+  size: 277, 352
+  orig: 2560, 1440
+  offset: 631, 636
+  index: -1
+megaVineAd_portrait
+  rotate: false
+  xy: 1335, 1353
+  size: 235, 96
+  orig: 540, 960
+  offset: 166, 344
+  index: -1
+megaW
+  rotate: 270
+  xy: 330, 1711
+  size: 336, 336
+  orig: 2560, 1440
+  offset: 1452, 649
+  index: -1
+megаI
+  rotate: true
+  xy: 585, 111
+  size: 167, 283
+  orig: 2560, 1440
+  offset: 1728, 638
+  index: -1
+shadTxt4L
+  rotate: true
+  xy: 940, 1241
+  size: 192, 175
+  orig: 1280, 720
+  offset: 205, 333
+  index: -1
+yellowFlowerL_upscale
+  rotate: false
+  xy: 407, 332
+  size: 182, 77
+  orig: 2560, 1440
+  offset: 760, 958
+  index: -1
+
+bigWin3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+HW_Dinosaur/HW_ARM_FRONT
+  rotate: 270
+  xy: 2, 1132
+  size: 158, 219
+  orig: 158, 220
+  offset: 0, 1
+  index: -1
+HW_Dinosaur/HW_Front_Arm_new
+  rotate: true
+  xy: 1178, 1119
+  size: 162, 221
+  orig: 198, 223
+  offset: 36, 2
+  index: -1
+HW_Dinosaur/HW_HEAD_SIDE
+  rotate: false
+  xy: 2, 1401
+  size: 324, 178
+  orig: 324, 200
+  offset: 0, 22
+  index: -1
+HW_Dinosaur/HW_LEG_BACK
+  rotate: false
+  xy: 542, 1277
+  size: 198, 302
+  orig: 198, 303
+  offset: 0, 1
+  index: -1
+bg/downBlueRootsL2_upscale
+  rotate: 270
+  xy: 2, 1212
+  size: 213, 429
+  orig: 2560, 1440
+  offset: 15, 0
+  index: -1
+bigIi2
+  rotate: 270
+  xy: 403, 1181
+  size: 199, 213
+  orig: 2560, 1440
+  offset: 1548, 796
+  index: -1
+blueMossR_upscale
+  rotate: 270
+  xy: 1174, 1260
+  size: 319, 194
+  orig: 2560, 1440
+  offset: 1741, 563
+  index: -1
+dino/MW_FrontHandPinky
+  rotate: false
+  xy: 1312, 1255
+  size: 189, 218
+  orig: 1928, 980
+  offset: 868, 127
+  index: -1
+hugeIi
+  rotate: 270
+  xy: 302, 1378
+  size: 199, 230
+  orig: 2560, 1440
+  offset: 1704, 785
+  index: -1
+leafBackR_upscale
+  rotate: false
+  xy: 882, 1261
+  size: 152, 319
+  orig: 2560, 1440
+  offset: 2021, 881
+  index: -1
+leafL3upscale
+  rotate: true
+  xy: 1035, 1169
+  size: 183, 141
+  orig: 2560, 1440
+  offset: 507, 646
+  index: -1
+leafR3_upscale
+  rotate: false
+  xy: 742, 1152
+  size: 180, 157
+  orig: 2560, 1440
+  offset: 1899, 646
+  index: -1
+megаIi
+  rotate: 180
+  xy: 718, 1312
+  size: 181, 204
+  orig: 2560, 1440
+  offset: 1733, 798
+  index: -1
+purpFlower_upscale
+  rotate: true
+  xy: 1368, 1133
+  size: 206, 210
+  orig: 2560, 1440
+  offset: 1658, 886
+  index: -1
+shadTxt4R
+  rotate: true
+  xy: 1034, 1382
+  size: 196, 138
+  orig: 1280, 720
+  offset: 885, 340
+  index: -1

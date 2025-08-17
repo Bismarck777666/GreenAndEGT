@@ -1,0 +1,20 @@
+{
+    "frames": {
+        "ticket_06.jpg": {
+            "frame": { "x": 1, "y": 1, "w": 960, "h": 540 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 960, "h": 540 },
+            "sourceSize": { "w": 960, "h": 540 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "freespinResources-3.jpg",
+        "format": "RGBA8888",
+        "size": { "w": 1024, "h": 1024 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:154e163f045f4ead63a390de2c8788ce:ed418a20126a24653f39b6f9e1cd32f5:e9ed92cdf8d50823187484a2e3893a81$"
+    }
+}

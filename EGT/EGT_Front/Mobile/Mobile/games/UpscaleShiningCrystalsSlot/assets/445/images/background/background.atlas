@@ -1,0 +1,13 @@
+
+background.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light_gradiant
+  rotate: false
+  xy: 1, 1
+  size: 150, 400
+  orig: 150, 400
+  offset: 0, 0
+  index: -1

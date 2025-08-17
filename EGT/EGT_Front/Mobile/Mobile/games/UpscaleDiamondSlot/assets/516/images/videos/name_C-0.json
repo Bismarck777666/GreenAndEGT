@@ -1,0 +1,55 @@
+{"frames": {
+
+"name_C_000.png":
+{
+	"frame": {"x":1,"y":1,"w":637,"h":145},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":22,"y":6,"w":637,"h":145},
+	"sourceSize": {"w":685,"h":160}
+},
+"name_C_001.png":
+{
+	"frame": {"x":1,"y":148,"w":647,"h":150},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":5,"w":647,"h":150},
+	"sourceSize": {"w":685,"h":160}
+},
+"name_C_002.png":
+{
+	"frame": {"x":1,"y":300,"w":532,"h":150},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":76,"y":5,"w":532,"h":150},
+	"sourceSize": {"w":685,"h":160}
+},
+"name_C_003.png":
+{
+	"frame": {"x":535,"y":300,"w":414,"h":150},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":134,"y":5,"w":414,"h":150},
+	"sourceSize": {"w":685,"h":160}
+},
+"name_C_004.png":
+{
+	"frame": {"x":1,"y":452,"w":298,"h":150},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":191,"y":5,"w":298,"h":150},
+	"sourceSize": {"w":685,"h":160}
+}},
+"animations": {
+	"name_C": ["name_C_000.png","name_C_001.png","name_C_002.png","name_C_003.png","name_C_004.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "name_C-0.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:5854700f0f7b1f5e7958f9503e10bd90:339222ca5039148f603ce937b8d5fdae:12113cd0a74d3f94e68ff92e0e1cc967$"
+}
+}

@@ -1,0 +1,11 @@
+{
+  "gameType": "LiveSlot",
+  "isMultiplayer": true,
+  "promoMode": {},
+  "imageURL": {
+    "placeholder": "./third-party-configured-games/3400/icons/placeholder.jpg?v=1",
+    "tall": "./third-party-configured-games/3400/icons/tall.jpg?v=1",
+    "small": "./third-party-configured-games/3400/icons/small.jpg?v=1"
+  },
+  "gameUrl": "/games/live-casino-games/live-slot/index.html"
+}

@@ -1,0 +1,20 @@
+{"frames": {
+
+"star2_000.png":
+{
+	"frame": {"x":1,"y":1,"w":112,"h":109},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":40,"y":40,"w":112,"h":109},
+	"sourceSize": {"w":191,"h":189}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "star2.png",
+	"format": "RGBA8888",
+	"size": {"w":128,"h":128},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:8ef1d924cb1ecaab8f813eed0ab53eda:3c359f6d7062bffebb3d59f403c09b87:ab4ed556a0b9aa86f301b0444b8a3770$"
+}
+}

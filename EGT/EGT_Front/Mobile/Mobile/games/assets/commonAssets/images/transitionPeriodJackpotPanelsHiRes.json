@@ -1,0 +1,104 @@
+{
+    "frames": {
+        "Club_Panel_D.png": {
+            "frame": { "x": 2, "y": 374, "w": 596, "h": 160 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 596, "h": 160 },
+            "sourceSize": { "w": 596, "h": 160 }
+        },
+        "Diamond_Panel_D.png": {
+            "frame": { "x": 600, "y": 374, "w": 596, "h": 160 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 596, "h": 160 },
+            "sourceSize": { "w": 596, "h": 160 }
+        },
+        "Heart_Panel_D.png": {
+            "frame": { "x": 1198, "y": 374, "w": 596, "h": 160 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 596, "h": 160 },
+            "sourceSize": { "w": 596, "h": 160 }
+        },
+        "Spade_Panel_D.png": {
+            "frame": { "x": 2, "y": 536, "w": 596, "h": 160 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 596, "h": 160 },
+            "sourceSize": { "w": 596, "h": 160 }
+        },
+        "transitionPeriodClubPanel.png": {
+            "frame": { "x": 1362, "y": 2, "w": 444, "h": 120 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 444, "h": 120 },
+            "sourceSize": { "w": 444, "h": 120 }
+        },
+        "transitionPeriodClubPanelPortrait.png": {
+            "frame": { "x": 2, "y": 2, "w": 678, "h": 108 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 678, "h": 108 },
+            "sourceSize": { "w": 678, "h": 108 }
+        },
+        "transitionPeriodDiamondPanel.png": {
+            "frame": { "x": 2, "y": 124, "w": 444, "h": 120 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 444, "h": 120 },
+            "sourceSize": { "w": 444, "h": 120 }
+        },
+        "transitionPeriodDiamondPanelPortrait.png": {
+            "frame": { "x": 682, "y": 2, "w": 678, "h": 108 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 678, "h": 108 },
+            "sourceSize": { "w": 678, "h": 108 }
+        },
+        "transitionPeriodDropdown.png": {
+            "frame": { "x": 600, "y": 536, "w": 600, "h": 696 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 600, "h": 696 },
+            "sourceSize": { "w": 600, "h": 696 }
+        },
+        "transitionPeriodHeartPanel.png": {
+            "frame": { "x": 448, "y": 124, "w": 444, "h": 120 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 444, "h": 120 },
+            "sourceSize": { "w": 444, "h": 120 }
+        },
+        "transitionPeriodHeartPanelPortrait.png": {
+            "frame": { "x": 2, "y": 246, "w": 786, "h": 126 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 786, "h": 126 },
+            "sourceSize": { "w": 786, "h": 126 }
+        },
+        "transitionPeriodSpadePanel.png": {
+            "frame": { "x": 894, "y": 124, "w": 444, "h": 120 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 444, "h": 120 },
+            "sourceSize": { "w": 444, "h": 120 }
+        },
+        "transitionPeriodSpadePanelPortrait.png": {
+            "frame": { "x": 790, "y": 246, "w": 786, "h": 126 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 786, "h": 126 },
+            "sourceSize": { "w": 786, "h": 126 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.1",
+        "image": "transitionPeriodJackpotPanelsHiRes.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:0f19814c58a865cda5678a2181df924b:a97036ee2b81989db76f5a7938b10509:e12b68ea1ae01dd3cd8517f1f92559ef$"
+    }
+}

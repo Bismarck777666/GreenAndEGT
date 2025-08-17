@@ -1,0 +1,439 @@
+{
+    "skeleton": {
+        "hash": "BDbSUUKSRhU",
+        "spine": "4.1.24",
+        "x": -1071.75,
+        "y": -540,
+        "width": 2143.5,
+        "height": 1080,
+        "images": "./images/",
+        "audio": ""
+    },
+    "bones": [
+        { "name": "root" },
+        { "name": "SCALER", "parent": "root", "scaleX": 0.75, "scaleY": 0.75 },
+        { "name": "Frame2", "parent": "SCALER", "y": 30, "scaleX": 2, "scaleY": 2, "color": "35ff00ff" },
+        {
+            "name": "Frame1",
+            "parent": "SCALER",
+            "x": -469,
+            "y": 30,
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "35ff00ff"
+        },
+        {
+            "name": "Frame3",
+            "parent": "SCALER",
+            "x": 469,
+            "y": 30,
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "35ff00ff"
+        },
+        { "name": "LineController", "parent": "SCALER", "y": 29 },
+        {
+            "name": "1",
+            "parent": "LineController",
+            "length": 100,
+            "rotation": 90,
+            "x": -777.28,
+            "y": -100.32,
+            "scaleX": 2,
+            "scaleY": 2
+        },
+        {
+            "name": "2",
+            "parent": "LineController",
+            "length": 100,
+            "rotation": 90,
+            "x": -469.11,
+            "y": -100.32,
+            "scaleX": 2,
+            "scaleY": 2
+        },
+        {
+            "name": "3",
+            "parent": "LineController",
+            "length": 100,
+            "rotation": 90,
+            "y": -100.32,
+            "scaleX": 2,
+            "scaleY": 2
+        },
+        {
+            "name": "4",
+            "parent": "LineController",
+            "length": 100,
+            "rotation": 90,
+            "x": 466.72,
+            "y": -100.32,
+            "scaleX": 2,
+            "scaleY": 2
+        },
+        {
+            "name": "5",
+            "parent": "LineController",
+            "length": 100,
+            "rotation": 90,
+            "x": 785.15,
+            "y": -100.32,
+            "scaleX": 2,
+            "scaleY": 2
+        }
+    ],
+    "slots": [
+        { "name": "Guide", "bone": "root", "color": "ffffff53" },
+        { "name": "Grid2", "bone": "root" },
+        { "name": "SC_Landscape_FullHD", "bone": "root" },
+        { "name": "WinFrame/WinFrame00", "bone": "Frame2", "attachment": "WinFrame/WinFrame00", "blend": "additive" },
+        { "name": "WinFrame/WinFrame01", "bone": "Frame1", "attachment": "WinFrame/WinFrame00", "blend": "additive" },
+        { "name": "WinFrame/WinFrame02", "bone": "Frame3", "attachment": "WinFrame/WinFrame00", "blend": "additive" },
+        { "name": "Line/Line000", "bone": "LineController", "attachment": "Line/Line000", "blend": "additive" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "Line/Line000": {
+                    "Line/Line000": {
+                        "type": "mesh",
+                        "path": "Line/Line0",
+                        "uvs": [
+                            0.09603, 0.34872, 0.90912, 0.34815, 0.90951, 0.59236, 0.74655, 0.59513, 0.09603, 0.59418,
+                            0.25504, 0.59417, 0.25406, 0.3493, 0.49968, 0.34884, 0.4989, 0.59443, 0.74538, 0.34953
+                        ],
+                        "triangles": [
+                            9, 1, 2, 3, 8, 9, 3, 9, 2, 8, 7, 9, 8, 5, 7, 9, 7, 1, 5, 8, 3, 4, 6, 5, 5, 6, 7, 6, 0, 7, 4,
+                            0, 6, 7, 0, 1, 4, 5, 3
+                        ],
+                        "vertices": [
+                            1, 6, 117.35, -0.83, 1, 1, 10, 117.66, -0.18, 1, 1, 10, -14.21, -0.56, 1, 1, 9, -15.71,
+                            -3.33, 1, 1, 6, -15.2, -0.83, 1, 1, 7, -15.2, 0.61, 1, 1, 7, 117.03, 1.55, 1, 1, 8, 117.28,
+                            0.3, 1, 1, 8, -15.34, 1.05, 1, 1, 9, 116.91, -2.21, 1
+                        ],
+                        "hull": 5,
+                        "sequence": { "count": 23, "start": 0, "digits": 2 },
+                        "edges": [4, 6, 6, 8, 2, 4, 8, 0, 0, 2],
+                        "width": 960,
+                        "height": 540
+                    }
+                },
+                "WinFrame/WinFrame00": {
+                    "WinFrame/WinFrame00": {
+                        "path": "WinFrame/WinFrame",
+                        "y": -14.97,
+                        "width": 960,
+                        "height": 540,
+                        "sequence": { "count": 30, "start": 0, "digits": 2 }
+                    }
+                },
+                "WinFrame/WinFrame01": {
+                    "WinFrame/WinFrame00": {
+                        "path": "WinFrame/WinFrame",
+                        "y": -14.97,
+                        "width": 960,
+                        "height": 540,
+                        "sequence": { "count": 30, "start": 0, "digits": 2 }
+                    }
+                },
+                "WinFrame/WinFrame02": {
+                    "WinFrame/WinFrame00": {
+                        "path": "WinFrame/WinFrame",
+                        "y": -14.97,
+                        "width": 960,
+                        "height": 540,
+                        "sequence": { "count": 30, "start": 0, "digits": 2 }
+                    }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "1": {
+            "slots": {
+                "Line/Line000": {
+                    "rgba": [
+                        { "time": 0.7333, "color": "ffffffff" },
+                        { "time": 1, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "root": {
+                    "translate": [{ "time": 1.6667 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Line/Line000": {
+                        "Line/Line000": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame00": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.1667, "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame01": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame02": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.3333, "mode": "once", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "2": {
+            "slots": {
+                "Line/Line000": {
+                    "rgba": [
+                        { "time": 0.7333, "color": "ffffffff" },
+                        { "time": 1, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "root": {
+                    "translate": [{ "time": 1.6667 }]
+                },
+                "Frame2": {
+                    "translate": [{ "y": 264 }]
+                },
+                "Frame1": {
+                    "translate": [{ "y": 264 }]
+                },
+                "Frame3": {
+                    "translate": [{ "y": 264 }]
+                },
+                "1": {
+                    "translate": [{ "y": 262.32 }]
+                },
+                "2": {
+                    "translate": [{ "y": 262.32 }]
+                },
+                "3": {
+                    "translate": [{ "y": 262.32 }]
+                },
+                "4": {
+                    "translate": [{ "y": 262.32 }]
+                },
+                "5": {
+                    "translate": [{ "y": 262.32 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Line/Line000": {
+                        "Line/Line000": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame00": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.1667, "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame01": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame02": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.3333, "mode": "once", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "3": {
+            "slots": {
+                "Line/Line000": {
+                    "rgba": [
+                        { "time": 0.7333, "color": "ffffffff" },
+                        { "time": 1, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "root": {
+                    "translate": [{ "time": 1.6667 }]
+                },
+                "Frame2": {
+                    "translate": [{ "y": -262 }]
+                },
+                "Frame1": {
+                    "translate": [{ "y": -262 }]
+                },
+                "Frame3": {
+                    "translate": [{ "y": -262 }]
+                },
+                "1": {
+                    "translate": [{ "y": -263.68 }]
+                },
+                "2": {
+                    "translate": [{ "y": -263.68 }]
+                },
+                "3": {
+                    "translate": [{ "y": -263.68 }]
+                },
+                "4": {
+                    "translate": [{ "y": -263.68 }]
+                },
+                "5": {
+                    "translate": [{ "y": -263.68 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Line/Line000": {
+                        "Line/Line000": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame00": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.1667, "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame01": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame02": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.3333, "mode": "once", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "4": {
+            "slots": {
+                "Line/Line000": {
+                    "rgba": [
+                        { "time": 0.7333, "color": "ffffffff" },
+                        { "time": 1, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "root": {
+                    "translate": [{ "time": 1.6667 }]
+                },
+                "Frame2": {
+                    "translate": [{ "y": -262 }, { "time": 0.0333 }]
+                },
+                "Frame1": {
+                    "translate": [{ "y": 264 }]
+                },
+                "Frame3": {
+                    "translate": [{ "y": -262 }]
+                },
+                "1": {
+                    "translate": [{ "y": 262.32 }]
+                },
+                "2": {
+                    "translate": [{ "y": 262.32 }]
+                },
+                "4": {
+                    "translate": [{ "y": -263.68 }]
+                },
+                "5": {
+                    "translate": [{ "y": -263.68 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Line/Line000": {
+                        "Line/Line000": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame00": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.1667, "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame01": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame02": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.3333, "mode": "once", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "5": {
+            "slots": {
+                "Line/Line000": {
+                    "rgba": [
+                        { "time": 0.7333, "color": "ffffffff" },
+                        { "time": 1, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "root": {
+                    "translate": [{ "time": 1.6667 }]
+                },
+                "Frame2": {
+                    "translate": [{ "y": -262 }, { "time": 0.0333 }]
+                },
+                "Frame1": {
+                    "translate": [{ "y": -262 }]
+                },
+                "Frame3": {
+                    "translate": [{ "y": 264 }]
+                },
+                "1": {
+                    "translate": [{ "y": -263.68 }]
+                },
+                "2": {
+                    "translate": [{ "y": -263.68 }]
+                },
+                "4": {
+                    "translate": [{ "y": 262.32 }]
+                },
+                "5": {
+                    "translate": [{ "y": 262.32 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "Line/Line000": {
+                        "Line/Line000": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame00": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.1667, "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame01": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "mode": "once", "delay": 0.0333 }]
+                        }
+                    },
+                    "WinFrame/WinFrame02": {
+                        "WinFrame/WinFrame00": {
+                            "sequence": [{ "time": 0.3333, "mode": "once", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

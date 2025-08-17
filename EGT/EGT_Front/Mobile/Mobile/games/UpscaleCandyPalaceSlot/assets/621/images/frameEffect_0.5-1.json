@@ -1,0 +1,49 @@
+{
+    "frames": {
+        "frame_effect_015.png": {
+            "frame": { "x": 0, "y": 0, "w": 546, "h": 399 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 87, "y": 32, "w": 546, "h": 399 },
+            "sourceSize": { "w": 720, "h": 500 }
+        },
+        "frame_effect_016.png": {
+            "frame": { "x": 546, "y": 0, "w": 546, "h": 399 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 87, "y": 32, "w": 546, "h": 399 },
+            "sourceSize": { "w": 720, "h": 500 }
+        },
+        "frame_effect_017.png": {
+            "frame": { "x": 1092, "y": 0, "w": 546, "h": 399 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 87, "y": 32, "w": 546, "h": 399 },
+            "sourceSize": { "w": 720, "h": 500 }
+        },
+        "frame_effect_018.png": {
+            "frame": { "x": 0, "y": 399, "w": 546, "h": 399 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 87, "y": 32, "w": 546, "h": 399 },
+            "sourceSize": { "w": 720, "h": 500 }
+        },
+        "frame_effect_019.png": {
+            "frame": { "x": 546, "y": 399, "w": 546, "h": 399 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 87, "y": 32, "w": 546, "h": 399 },
+            "sourceSize": { "w": 720, "h": 500 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "frameEffect_0.5-1.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "0.5",
+        "related_multi_packs": ["frameEffect_0.5-0.json"],
+        "smartupdate": "$TexturePacker:SmartUpdate:a721eee49ac98c5a5b88ea50ab6650b2:6cb4d3d21d7c45251688765acaab1043:f0b12aa71623d67522d8c86c70a7538d$"
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "skeleton": {
+        "hash": "p2sIq0M46EY",
+        "spine": "4.1.24",
+        "x": -130,
+        "y": -120,
+        "width": 260,
+        "height": 240,
+        "images": "",
+        "audio": "C:/GGGames/_Upscale/20 Pirate Bombs/08_WinLine"
+    },
+    "bones": [{ "name": "root" }],
+    "slots": [{ "name": "images/vp_eff_00", "bone": "root", "attachment": "images/vp_eff_" }],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "images/vp_eff_00": {
+                    "images/vp_eff_": {
+                        "width": 260,
+                        "height": 240,
+                        "sequence": { "count": 30, "start": 0, "digits": 2 }
+                    }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "animation": {
+            "slots": {
+                "images/vp_eff_00": {
+                    "rgba": [{ "color": "ffffff00" }, { "time": 0.3333, "color": "ffffffff" }],
+                    "attachment": [{ "time": 2, "name": "images/vp_eff_" }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "images/vp_eff_00": { "images/vp_eff_": { "sequence": [{ "mode": "loop", "delay": 0.0333 }] } }
+                }
+            }
+        }
+    }
+}

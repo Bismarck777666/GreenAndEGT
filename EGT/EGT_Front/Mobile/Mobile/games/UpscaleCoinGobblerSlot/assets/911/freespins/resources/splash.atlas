@@ -1,0 +1,486 @@
+splash.png
+size:2048,2048
+filter:Linear,Linear
+scale:0.75
+Layer 73 02
+bounds:131,6,42,43
+offsets:16,10,74,63
+rotate:90
+Light beam
+bounds:1771,1565,481,259
+offsets:529,299,1440,810
+rotate:90
+background
+bounds:1443,275,694,466
+offsets:434,161,1440,810
+rotate:90
+eff 6/06_035
+bounds:2011,899,45,34
+offsets:149,47,330,330
+rotate:90
+eff 6/06_041
+bounds:1732,20,253,238
+offsets:73,0,330,330
+rotate:90
+eff 6/06_044
+bounds:1771,985,256,285
+offsets:74,0,330,330
+eff 6/06_045
+bounds:1771,1272,255,291
+offsets:75,0,330,330
+eff 6/06_046
+bounds:1443,20,253,287
+offsets:77,4,330,330
+rotate:90
+eff 6/06_053
+bounds:1972,178,99,65
+offsets:172,167,330,330
+rotate:90
+eff 6/06_054
+bounds:2,5,69,43
+offsets:200,189,330,330
+frame
+bounds:905,128,761,536
+offsets:401,124,1440,810
+rotate:90
+frame TW
+bounds:1325,971,1075,444
+offsets:238,211,1440,810
+rotate:90
+holder Respin
+bounds:1401,891,1,1
+holder TW numbers - Copy
+bounds:1401,891,1,1
+holder TW total win
+bounds:1401,891,1,1
+holder-coin
+bounds:1401,891,1,1
+holder-congrats
+bounds:1401,891,1,1
+holder-text
+bounds:1401,891,1,1
+holder-text 02
+bounds:1401,891,1,1
+render eff TW/eff TW_007
+bounds:1401,891,1,1
+render eff/effects_010
+bounds:1401,891,1,1
+lamp
+bounds:176,5,43,43
+offsets:729,140,1440,810
+lamp efx
+bounds:1401,894,24,24
+offsets:738,150,1440,810
+light2
+bounds:2,891,1321,1155
+offsets:74,84,1440,1239
+lightswipes
+bounds:2,50,901,839
+offsets:241,278,1440,1239
+render eff TW/eff TW_008
+bounds:1419,105,17,21
+offsets:77,91,329,263
+render eff TW/eff TW_009
+bounds:2011,946,35,37
+offsets:70,91,329,263
+render eff TW/eff TW_011
+bounds:1325,891,74,78
+offsets:52,88,329,263
+render eff TW/eff TW_017
+bounds:1911,279,135,88
+offsets:48,88,329,263
+render eff TW/eff TW_039
+bounds:905,29,255,97
+offsets:52,91,329,263
+render eff TW/eff TW_040
+bounds:1911,728,255,98
+offsets:52,91,329,263
+rotate:90
+render eff TW/eff TW_041
+bounds:1911,471,255,98
+offsets:52,91,329,263
+rotate:90
+render eff TW/eff TW_042
+bounds:1162,28,255,98
+offsets:52,91,329,263
+render eff TW/eff TW_045
+bounds:73,6,56,42
+offsets:251,147,329,263
+render eff TW/eff TW_046
+bounds:221,18,47,30
+offsets:260,159,329,263
+render eff TW/eff TW_047
+bounds:2011,860,37,28
+offsets:269,160,329,263
+rotate:90
+render eff TW/eff TW_048
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_049
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_050
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_051
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_052
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_053
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_054
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_055
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_056
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_057
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_058
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff TW/eff TW_059
+bounds:1771,972,11,21
+offsets:287,165,329,263
+rotate:90
+render eff/effects_011
+bounds:270,2,15,17
+offsets:92,76,263,263
+rotate:90
+render eff/effects_012
+bounds:270,19,29,32
+offsets:87,76,263,263
+rotate:90
+render eff/effects_013
+bounds:1401,920,40,49
+offsets:80,76,263,263
+render eff/effects_015
+bounds:1972,94,67,82
+offsets:69,75,263,263
+render eff/effects_025
+bounds:1911,369,135,100
+offsets:64,74,263,263
+render eff/effects_043
+bounds:2028,1538,25,18
+offsets:204,164,263,263
+rotate:90
+render eff/effects_044
+bounds:2011,845,16,13
+offsets:213,169,263,263
+render eff/effects_045
+bounds:1438,123,3,3
+offsets:222,178,263,263
+star 02
+bounds:1972,17,73,75
+offsets:684,367,1440,810
+
+splash_2.png
+size:2048,2048
+filter:Linear,Linear
+scale:0.75
+6
+bounds:1482,190,143,191
+offsets:690,280,1440,810
+rotate:90
+Arrow
+bounds:1019,211,364,461
+offsets:274,252,1440,810
+rotate:90
+background TW
+bounds:2,271,1015,384
+offsets:269,243,1440,810
+big light 02
+bounds:1009,1001,1045,907
+offsets:207,265,1440,1239
+rotate:90
+eff 6/06_038
+bounds:1678,79,180,171
+offsets:89,0,330,330
+eff 6/06_039
+bounds:1015,16,217,193
+offsets:77,0,330,330
+eff 6/06_040
+bounds:1482,335,240,215
+offsets:73,0,330,330
+rotate:90
+eff 6/06_042
+bounds:549,13,256,257
+offsets:74,0,330,330
+rotate:90
+eff 6/06_043
+bounds:2,13,256,273
+offsets:74,0,330,330
+rotate:90
+eff 6/06_047
+bounds:277,20,249,270
+offsets:81,21,330,330
+rotate:90
+eff 6/06_048
+bounds:1668,748,241,251
+offsets:89,40,330,330
+eff 6/06_049
+bounds:1699,347,230,227
+offsets:100,65,330,330
+rotate:90
+eff 6/06_050
+bounds:808,55,214,205
+offsets:115,87,330,330
+rotate:90
+eff 6/06_051
+bounds:1234,26,189,183
+offsets:136,109,330,330
+eff 6/06_052
+bounds:1860,70,153,147
+offsets:158,135,330,330
+light
+bounds:2,1036,1005,1010
+offsets:220,115,1440,1239
+render eff TW/eff TW_010
+bounds:1648,2,57,66
+offsets:57,88,329,263
+render eff TW/eff TW_014
+bounds:1541,3,105,85
+offsets:50,88,329,263
+render eff TW/eff TW_015
+bounds:1425,2,114,86
+offsets:49,88,329,263
+render eff TW/eff TW_025
+bounds:1699,252,183,93
+offsets:76,88,329,263
+render eff TW/eff TW_028
+bounds:1918,1285,251,98
+offsets:52,88,329,263
+rotate:90
+render eff TW/eff TW_029
+bounds:1918,1032,251,98
+offsets:52,88,329,263
+rotate:90
+render eff TW/eff TW_030
+bounds:1425,90,251,98
+offsets:52,88,329,263
+render eff TW/eff TW_031
+bounds:1911,748,251,98
+offsets:52,88,329,263
+rotate:90
+render eff TW/eff TW_032
+bounds:1918,1538,252,98
+offsets:51,88,329,263
+rotate:90
+render eff TW/eff TW_033
+bounds:1928,327,252,97
+offsets:51,89,329,263
+rotate:90
+render eff TW/eff TW_038
+bounds:1918,1792,254,97
+offsets:52,91,329,263
+rotate:90
+render eff TW/eff TW_043
+bounds:1707,21,72,56
+offsets:235,133,329,263
+render eff TW/eff TW_044
+bounds:1781,29,64,48
+offsets:243,141,329,263
+render eff/effects_014
+bounds:808,5,48,60
+offsets:77,75,263,263
+rotate:90
+render eff/effects_030
+bounds:1884,219,162,106
+offsets:65,76,263,263
+render eff/effects_038
+bounds:1915,581,165,107
+offsets:65,76,263,263
+rotate:90
+star
+bounds:1668,579,167,245
+offsets:392,360,1440,810
+rotate:90
+texture
+bounds:1019,577,647,422
+offsets:456,183,1440,810
+texture TW
+bounds:2,657,1005,377
+offsets:269,244,1440,810
+
+splash_3.png
+size:1024,1024
+filter:Linear,Linear
+scale:0.75
++
+bounds:100,768,129,155
+offsets:584,340,1440,810
+eff 6/06_036
+bounds:231,668,94,80
+offsets:136,38,330,330
+eff 6/06_037
+bounds:99,375,125,124
+offsets:126,22,330,330
+render eff TW/eff TW_012
+bounds:711,845,84,83
+offsets:52,88,329,263
+render eff TW/eff TW_013
+bounds:498,731,94,83
+offsets:51,88,329,263
+render eff TW/eff TW_016
+bounds:483,363,124,87
+offsets:48,88,329,263
+render eff TW/eff TW_018
+bounds:226,359,141,89
+offsets:49,88,329,263
+rotate:90
+render eff TW/eff TW_019
+bounds:590,461,154,89
+offsets:50,88,329,263
+rotate:90
+render eff TW/eff TW_020
+bounds:317,308,163,90
+offsets:52,88,329,263
+render eff TW/eff TW_021
+bounds:327,725,169,90
+offsets:55,88,329,263
+render eff TW/eff TW_022
+bounds:2,59,175,91
+offsets:58,88,329,263
+rotate:90
+render eff TW/eff TW_023
+bounds:2,236,178,92
+offsets:64,88,329,263
+rotate:90
+render eff TW/eff TW_024
+bounds:694,930,177,92
+offsets:70,88,329,263
+render eff TW/eff TW_026
+bounds:510,929,182,93
+offsets:81,88,329,263
+render eff TW/eff TW_027
+bounds:231,750,173,94
+offsets:94,88,329,263
+rotate:90
+render eff TW/eff TW_034
+bounds:2,925,252,97
+offsets:51,89,329,263
+render eff TW/eff TW_035
+bounds:2,416,252,95
+offsets:51,91,329,263
+rotate:90
+render eff TW/eff TW_036
+bounds:256,926,252,96
+offsets:51,91,329,263
+render eff TW/eff TW_037
+bounds:2,670,253,96
+offsets:51,91,329,263
+rotate:90
+render eff/effects_016
+bounds:624,835,85,92
+offsets:66,75,263,263
+render eff/effects_017
+bounds:311,2,98,93
+offsets:65,75,263,263
+render eff/effects_018
+bounds:452,69,112,94
+offsets:64,75,263,263
+render eff/effects_019
+bounds:610,266,121,95
+offsets:64,75,263,263
+render eff/effects_020
+bounds:609,363,123,96
+offsets:64,75,263,263
+render eff/effects_021
+bounds:482,265,126,96
+offsets:64,75,263,263
+render eff/effects_022
+bounds:100,668,129,98
+offsets:64,74,263,263
+render eff/effects_023
+bounds:477,165,132,98
+offsets:64,74,263,263
+render eff/effects_024
+bounds:611,165,133,99
+offsets:64,74,263,263
+render eff/effects_026
+bounds:312,97,138,101
+offsets:65,74,263,263
+render eff/effects_027
+bounds:873,920,142,102
+offsets:66,74,263,263
+render eff/effects_028
+bounds:96,212,161,106
+offsets:66,75,263,263
+rotate:90
+render eff/effects_029
+bounds:95,49,161,106
+offsets:66,75,263,263
+rotate:90
+render eff/effects_031
+bounds:204,195,162,106
+offsets:65,76,263,263
+rotate:90
+render eff/effects_032
+bounds:203,31,162,106
+offsets:65,76,263,263
+rotate:90
+render eff/effects_033
+bounds:493,617,162,106
+offsets:65,76,263,263
+render eff/effects_034
+bounds:312,200,163,106
+offsets:65,76,263,263
+render eff/effects_035
+bounds:327,617,164,106
+offsets:65,76,263,263
+render eff/effects_036
+bounds:317,400,164,106
+offsets:65,76,263,263
+render eff/effects_037
+bounds:327,817,164,107
+offsets:65,76,263,263
+render eff/effects_039
+bounds:99,501,165,107
+offsets:65,76,263,263
+rotate:90
+render eff/effects_040
+bounds:208,502,164,107
+offsets:66,76,263,263
+rotate:90
+render eff/effects_041
+bounds:317,508,164,107
+offsets:66,76,263,263
+render eff/effects_042
+bounds:483,452,163,105
+offsets:66,77,263,263
+rotate:90
+star 01
+bounds:594,732,80,82
+offsets:680,364,1440,810
+star 03
+bounds:680,52,108,111
+offsets:666,349,1440,810
+star 04
+bounds:676,753,80,80
+offsets:681,365,1440,810
+star 05
+bounds:566,52,111,112
+offsets:665,349,1440,810
+rotate:90
+star 06
+bounds:510,816,111,112
+offsets:665,349,1440,810
+rotate:90

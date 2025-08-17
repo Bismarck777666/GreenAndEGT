@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\1_Dev\\Slot\\EGT\\SpinDataFetchTool\\EGTSpinCollector\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE233D19-DE56-4AEE-9C7F-B0D92A9F0636}|EGTSpinCollector\\EGTSpinCollector.csproj|e:\\1_dev\\slot\\egt\\spindatafetchtool\\egtspincollector\\egtspincollector\\config.hocon||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FE233D19-DE56-4AEE-9C7F-B0D92A9F0636}|EGTSpinCollector\\EGTSpinCollector.csproj|solutionrelative:egtspincollector\\config.hocon||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE233D19-DE56-4AEE-9C7F-B0D92A9F0636}|EGTSpinCollector\\EGTSpinCollector.csproj|E:\\1_Dev\\Slot\\EGT\\SpinDataFetchTool\\EGTSpinCollector\\egtspincollector\\spindatafetcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE233D19-DE56-4AEE-9C7F-B0D92A9F0636}|EGTSpinCollector\\EGTSpinCollector.csproj|solutionrelative:egtspincollector\\spindatafetcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\1_Dev\\Slot\\EGT\\FetchFolder\\SupremeDice\\config.hocon||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "config.hocon",
+              "DocumentMoniker": "E:\\1_Dev\\Slot\\EGT\\FetchFolder\\SupremeDice\\config.hocon",
+              "RelativeDocumentMoniker": "..\\..\\FetchFolder\\SupremeDice\\config.hocon",
+              "ToolTip": "E:\\1_Dev\\Slot\\EGT\\FetchFolder\\SupremeDice\\config.hocon",
+              "RelativeToolTip": "..\\..\\FetchFolder\\SupremeDice\\config.hocon",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-18T14:45:23.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "config.hocon",
+              "DocumentMoniker": "E:\\1_Dev\\Slot\\EGT\\SpinDataFetchTool\\EGTSpinCollector\\EGTSpinCollector\\config.hocon",
+              "RelativeDocumentMoniker": "EGTSpinCollector\\config.hocon",
+              "ToolTip": "E:\\1_Dev\\Slot\\EGT\\SpinDataFetchTool\\EGTSpinCollector\\EGTSpinCollector\\config.hocon",
+              "RelativeToolTip": "EGTSpinCollector\\config.hocon",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-18T10:16:48.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpinDataFetcher.cs",
+              "DocumentMoniker": "E:\\1_Dev\\Slot\\EGT\\SpinDataFetchTool\\EGTSpinCollector\\EGTSpinCollector\\SpinDataFetcher.cs",
+              "RelativeDocumentMoniker": "EGTSpinCollector\\SpinDataFetcher.cs",
+              "ToolTip": "E:\\1_Dev\\Slot\\EGT\\SpinDataFetchTool\\EGTSpinCollector\\EGTSpinCollector\\SpinDataFetcher.cs",
+              "RelativeToolTip": "EGTSpinCollector\\SpinDataFetcher.cs",
+              "ViewState": "AgIAAOMBAAAAAAAAAAAqwPMBAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T13:28:47.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

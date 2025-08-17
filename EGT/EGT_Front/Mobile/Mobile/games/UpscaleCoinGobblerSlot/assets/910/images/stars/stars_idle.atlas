@@ -1,0 +1,17 @@
+stars_idle.png
+size:512,512
+filter:Linear,Linear
+scale:0.75
+blue_star
+bounds:208,383,87,83
+offsets:2,2,90,86
+blue_tail
+bounds:2,191,101,275
+pink_star
+bounds:2,2,82,80
+offsets:1,2,84,83
+pink_tail
+bounds:105,191,101,275
+pinkbig_star
+bounds:2,84,107,105
+offsets:1,1,109,107

@@ -1,0 +1,149 @@
+00.png
+size:1024,1024
+filter:Linear,Linear
+cherry left
+bounds:824,679,74,74
+offsets:43,4,192,132
+cherry right
+bounds:640,665,90,88
+offsets:83,0,192,132
+eff cherry left
+bounds:900,679,74,74
+offsets:43,4,192,132
+eff cherry right
+bounds:732,665,90,88
+offsets:83,0,192,132
+eff leaf down
+bounds:211,2,70,52
+offsets:38,61,192,132
+eff leaf up
+bounds:969,944,78,35
+offsets:30,91,192,132
+rotate:90
+eff stem right
+bounds:563,351,24,40
+offsets:98,59,192,132
+rotate:90
+effect/Pre-comp 1_011
+bounds:563,377,109,119
+offsets:142,182,500,500
+effect/Pre-comp 1_012
+bounds:431,344,130,132
+offsets:137,175,500,500
+effect/Pre-comp 1_013
+bounds:871,755,145,134
+offsets:136,171,500,500
+effect/Pre-comp 1_014
+bounds:398,46,158,128
+offsets:136,169,500,500
+rotate:90
+effect/Pre-comp 1_015
+bounds:528,37,167,116
+offsets:139,167,500,500
+rotate:90
+effect/Pre-comp 1_016
+bounds:469,662,169,95
+offsets:149,167,500,500
+effect/Pre-comp 1_017
+bounds:251,621,209,127
+offsets:160,165,500,500
+effect/Pre-comp 1_018
+bounds:220,206,192,137
+offsets:177,162,500,500
+effect/Pre-comp 1_019
+bounds:691,755,178,134
+offsets:191,161,500,500
+effect/Pre-comp 1_020
+bounds:508,759,181,130
+offsets:188,162,500,500
+effect/Pre-comp 1_021
+bounds:230,345,199,131
+offsets:171,162,500,500
+effect/Pre-comp 1_022
+bounds:748,891,219,131
+offsets:158,162,500,500
+effect/Pre-comp 1_023
+bounds:508,891,238,131
+offsets:144,162,500,500
+effect/Pre-comp 1_024
+bounds:255,885,251,137
+offsets:132,164,500,500
+effect/Pre-comp 1_025
+bounds:2,877,251,145
+offsets:131,165,500,500
+effect/Pre-comp 1_026
+bounds:2,727,247,148
+offsets:131,168,500,500
+effect/Pre-comp 1_027
+bounds:2,576,239,149
+offsets:131,172,500,500
+effect/Pre-comp 1_028
+bounds:2,428,226,146
+offsets:131,178,500,500
+effect/Pre-comp 1_029
+bounds:243,478,209,141
+offsets:131,184,500,500
+effect/Pre-comp 1_030
+bounds:2,4,207,133
+offsets:131,191,500,500
+effect/Pre-comp 1_031
+bounds:255,750,212,133
+offsets:131,188,500,500
+effect/Pre-comp 1_032
+bounds:2,288,216,138
+offsets:131,182,500,500
+effect/Pre-comp 1_033
+bounds:2,139,204,147
+offsets:144,178,500,500
+effect/Pre-comp 1_034
+bounds:211,56,185,148
+offsets:161,177,500,500
+effect/Pre-comp 1_035
+bounds:548,498,162,147
+offsets:179,177,500,500
+rotate:90
+effect/Pre-comp 1_036
+bounds:414,206,136,143
+offsets:197,179,500,500
+rotate:90
+effect/Pre-comp 1_037
+bounds:454,484,92,135
+offsets:230,183,500,500
+effect/Pre-comp 1_038
+bounds:674,372,64,124
+offsets:246,191,500,500
+effect/Pre-comp 1_039
+bounds:773,636,27,27
+offsets:269,287,500,500
+effect/Pre-comp 1_040
+bounds:377,35,19,19
+offsets:262,291,500,500
+effect/Pre-comp 1_041
+bounds:230,565,11,9
+offsets:255,294,500,500
+leaf down
+bounds:283,2,70,52
+offsets:38,61,192,132
+leaf up
+bounds:469,805,78,35
+offsets:30,91,192,132
+rotate:90
+shadow cherry left
+bounds:969,921,27,21
+offsets:52,53,192,132
+shadow cherry right
+bounds:697,589,74,74
+offsets:43,4,192,132
+shadow leaf down
+bounds:462,621,25,39
+offsets:80,65,192,132
+shadow leaf up
+bounds:355,9,45,20
+offsets:61,95,192,132
+rotate:90
+stem left
+bounds:976,697,36,56
+offsets:77,56,192,132
+stem right
+bounds:697,547,24,40
+offsets:98,59,192,132

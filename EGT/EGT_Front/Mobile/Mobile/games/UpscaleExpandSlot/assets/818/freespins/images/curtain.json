@@ -1,0 +1,21 @@
+{"frames": {
+
+"curtain.png":
+{
+	"frame": {"x":1,"y":1,"w":960,"h":1183},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":960,"h":1183},
+	"sourceSize": {"w":960,"h":1219},
+	"pivot": {"x":0.5,"y":0.5}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "curtain.png",
+	"format": "RGBA8888",
+	"size": {"w":962,"h":1185},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:2e5f5a82e67a53de6abb8928809c6276:3b7c34a7c708c1443af8619613a44329:af97d2790f6c1899b5d5c7ef256bdfd1$"
+}
+}

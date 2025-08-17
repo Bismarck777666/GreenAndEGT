@@ -1,0 +1,147 @@
+{
+    "skeleton": {
+        "hash": "TdC16jcrvmY",
+        "spine": "4.1.24",
+        "x": -125,
+        "y": -125,
+        "width": 250,
+        "height": 250,
+        "images": "./Images/",
+        "audio": "C:/GGGames/20 Pirate Bombs/03_Video/00-03_Royals/Spine"
+    },
+    "bones": [
+        { "name": "[RED]root", "color": "ff0000ff" },
+        { "name": "Master control", "parent": "[RED]root", "color": "00ff25ff" },
+        { "name": "effects", "parent": "[RED]root", "color": "ff0000ff" }
+    ],
+    "slots": [
+        { "name": "03 Glow/03 Glow00", "bone": "effects", "attachment": "03 Glow/03 Glow" },
+        { "name": "03 Glow", "bone": "Master control", "attachment": "03 Glow" },
+        { "name": "03 Extrude", "bone": "Master control", "attachment": "03 Extrude" },
+        { "name": "03 Face", "bone": "Master control", "attachment": "03 Face" },
+        { "name": "03 Face dark0", "bone": "Master control", "color": "ffffff00", "attachment": "03 Face dark0" },
+        { "name": "03 Texture", "bone": "Master control", "attachment": "03 Texture" },
+        { "name": "03 Stroke", "bone": "Master control", "attachment": "03 Stroke" },
+        { "name": "03 Shine/03 Glow00", "bone": "effects", "attachment": "03 Shine/03 Glow" }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "03 Extrude": {
+                    "03 Extrude": { "x": 3.7, "y": -2.59, "width": 155, "height": 156 }
+                },
+                "03 Face": {
+                    "03 Face": { "width": 149, "height": 148 }
+                },
+                "03 Face dark0": {
+                    "03 Face dark0": { "width": 250, "height": 250 }
+                },
+                "03 Glow": {
+                    "03 Glow": { "x": -13.02, "y": -1.3, "width": 132, "height": 180 }
+                },
+                "03 Glow/03 Glow00": {
+                    "03 Glow/03 Glow": {
+                        "width": 250,
+                        "height": 250,
+                        "sequence": { "count": 60, "start": 0, "digits": 2 }
+                    }
+                },
+                "03 Shine/03 Glow00": {
+                    "03 Shine/03 Glow": {
+                        "width": 250,
+                        "height": 250,
+                        "sequence": { "count": 60, "start": 0, "digits": 2 }
+                    }
+                },
+                "03 Stroke": {
+                    "03 Stroke": { "x": 1.48, "width": 152, "height": 151 }
+                },
+                "03 Texture": {
+                    "03 Texture": { "width": 211, "height": 193 }
+                }
+            }
+        }
+    ],
+    "animations": {
+        "win": {
+            "slots": {
+                "03 Face dark0": {
+                    "rgba": [
+                        { "time": 0.3333, "color": "ffffff00" },
+                        { "time": 0.6667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 1.6667, "color": "ffffffff" },
+                        { "time": 2, "color": "ffffff00" }
+                    ]
+                },
+                "03 Glow": {
+                    "rgba": [
+                        { "color": "ffffffff" },
+                        { "time": 0.3333, "color": "ffffff00", "curve": "stepped" },
+                        { "time": 1.6667, "color": "ffffff00" },
+                        { "time": 2, "color": "ffffffff" }
+                    ]
+                }
+            },
+            "bones": {
+                "Master control": {
+                    "rotate": [
+                        {
+                            "curve": [0.111, 0, 0.222, 2]
+                        },
+                        {
+                            "time": 0.3333,
+                            "value": 2,
+                            "curve": [0.66, 2, 0.778, 0]
+                        },
+                        {
+                            "time": 1,
+                            "value": -1,
+                            "curve": [1.222, -2, 1.444, -2]
+                        },
+                        {
+                            "time": 1.6667,
+                            "value": -2,
+                            "curve": [1.778, -2, 1.889, 0]
+                        },
+                        { "time": 2 }
+                    ],
+                    "translate": [{ "curve": "stepped" }, { "time": 2 }],
+                    "scale": [
+                        {
+                            "curve": [0.111, 1, 0.222, 0.8, 0.111, 1, 0.222, 0.8]
+                        },
+                        {
+                            "time": 0.3333,
+                            "x": 0.8,
+                            "y": 0.8,
+                            "curve": [0.834, 0.8, 0.778, 1.1, 0.834, 0.8, 0.778, 1.1]
+                        },
+                        { "time": 1, "x": 1.1, "y": 1.1, "curve": "stepped" },
+                        {
+                            "time": 1.6667,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [1.778, 1.1, 1.889, 1, 1.778, 1.1, 1.889, 1]
+                        },
+                        { "time": 2 }
+                    ]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "03 Glow/03 Glow00": {
+                        "03 Glow/03 Glow": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    },
+                    "03 Shine/03 Glow00": {
+                        "03 Shine/03 Glow": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

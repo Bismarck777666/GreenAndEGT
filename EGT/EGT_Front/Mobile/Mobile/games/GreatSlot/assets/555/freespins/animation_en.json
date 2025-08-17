@@ -1,0 +1,267 @@
+{
+  "children": [
+    {
+      "type": "image",
+      "x": 300,
+      "y": 185,
+      "width": 362,
+      "height": 143,
+      "name": "pressStartOff",
+      "picID": "pressStartOff.png",
+      "movable": true,
+      "visible": false,
+      "scale": 1,
+      "id": "pressStartOff"
+    },
+    {
+      "type": "image",
+      "x": 300,
+      "y": 185,
+      "width": 362,
+      "height": 143,
+      "name": "pressStartOn",
+      "picID": "pressStartOn.png",
+      "movable": true,
+      "visible": false,
+      "scale": 1,
+      "id": "pressStartOn"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "background",
+          "picID": "PLOCHA.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": "background"
+        }
+      ],
+      "type": "rectangle",
+      "x": 5,
+      "y": 15,
+      "width": 960,
+      "height": 540,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "backgroundContainer",
+      "movable": true,
+      "visible": true,
+      "graphicsAlpha": 0,
+      "id": "backgroundContainer"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "intro-1",
+          "picID": "intro-1.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        },
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "1",
+          "picID": "1.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        }
+      ],
+      "type": "rectangle",
+      "x": 0,
+      "y": 13,
+      "width": 960,
+      "height": 540,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "introContainerx1",
+      "movable": true,
+      "visible": false,
+      "graphicsAlpha": 0,
+      "id": "introContainerx1"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "intro-2",
+          "picID": "intro-2.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        },
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "10",
+          "picID": "10.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        }
+      ],
+      "type": "rectangle",
+      "x": 5,
+      "y": 13,
+      "width": 960,
+      "height": 540,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "introContainerx10",
+      "movable": true,
+      "visible": false,
+      "graphicsAlpha": 0,
+      "id": "introContainerx10"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "retr-1",
+          "picID": "retr-1.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        }
+      ],
+      "type": "rectangle",
+      "x": 5,
+      "y": 1,
+      "width": 960,
+      "height": 540,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "retriggerContainerx1",
+      "movable": true,
+      "visible": false,
+      "graphicsAlpha": 0,
+      "id": "retriggerContainerx1"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "retr-2",
+          "picID": "retr-2.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        }
+      ],
+      "type": "rectangle",
+      "x": 5,
+      "y": 1,
+      "width": 960,
+      "height": 540,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "retriggerContainerx10",
+      "movable": true,
+      "visible": false,
+      "graphicsAlpha": 0,
+      "id": "retriggerContainerx10"
+    },
+    {
+      "children": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540,
+          "name": "total",
+          "picID": "total.png",
+          "movable": true,
+          "visible": true,
+          "scale": 1,
+          "id": ""
+        },
+        {
+          "type": "BText",
+          "x": 355,
+          "y": 300,
+          "fontSize": 54,
+          "name": "winAmount",
+          "scale": 1,
+          "text": "21.60 EUR",
+          "id": "winAmount",
+          "fontFamily": "numbers",
+          "align": "center",
+          "movable": true,
+          "visible": true
+        }
+      ],
+      "type": "rectangle",
+      "x": 10,
+      "y": 15,
+      "width": 1280,
+      "height": 720,
+      "fillColor": 16727615,
+      "scale": 1,
+      "strokeColor": 1378570,
+      "strokeWidth": 0,
+      "name": "outroContainer",
+      "movable": true,
+      "visible": true,
+      "graphicsAlpha": 0,
+      "id": "outroContainer"
+    }
+  ],
+  "resources": [
+    "freespinResources.json",
+    "freespinResources_en.json",
+    "pressStart_en.json"
+  ],
+  "fontNames": [],
+  "videos": [],
+  "bitmapFonts": [
+    "numbers"
+  ],
+  "fontStyles": []
+}

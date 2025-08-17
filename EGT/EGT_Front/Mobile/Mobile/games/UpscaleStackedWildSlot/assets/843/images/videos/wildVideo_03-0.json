@@ -1,0 +1,112 @@
+{
+    "frames": {
+        "wildVideo_03_000.png": {
+            "frame": { "x": 1, "y": 1, "w": 247, "h": 663 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 9, "y": 0, "w": 247, "h": 663 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_001.png": {
+            "frame": { "x": 250, "y": 1, "w": 253, "h": 664 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 9, "y": 0, "w": 253, "h": 664 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_002.png": {
+            "frame": { "x": 505, "y": 1, "w": 255, "h": 665 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 9, "y": 0, "w": 255, "h": 665 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_003.png": {
+            "frame": { "x": 762, "y": 1, "w": 264, "h": 672 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 672 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_004.png": {
+            "frame": { "x": 1028, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_005.png": {
+            "frame": { "x": 1294, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_006.png": {
+            "frame": { "x": 1560, "y": 1, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_014.png": {
+            "frame": { "x": 1, "y": 667, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_015.png": {
+            "frame": { "x": 267, "y": 668, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_016.png": {
+            "frame": { "x": 533, "y": 675, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_017.png": {
+            "frame": { "x": 799, "y": 678, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_018.png": {
+            "frame": { "x": 1065, "y": 678, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_019.png": {
+            "frame": { "x": 1331, "y": 678, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        },
+        "wildVideo_03_020.png": {
+            "frame": { "x": 1597, "y": 678, "w": 264, "h": 675 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 264, "h": 675 },
+            "sourceSize": { "w": 264, "h": 675 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "wildVideo_03-0.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "related_multi_packs": ["wildVideo_03-1.json"],
+        "smartupdate": "$TexturePacker:SmartUpdate:954f983c74e133e64a3e263b5fbe3f15:b3af290067806b530dac41b5be5d71e4:7a020bc514302d21ab63ab3565e8fa60$"
+    }
+}

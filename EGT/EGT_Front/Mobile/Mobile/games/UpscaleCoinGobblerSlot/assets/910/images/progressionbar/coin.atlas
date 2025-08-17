@@ -1,0 +1,256 @@
+coin.png
+size:2048,2048
+filter:Linear,Linear
+scale:0.75
+FRONT
+bounds:336,1393,331,326
+offsets:60,62,450,450
+FRONT-2x2
+bounds:2,1721,332,325
+offsets:60,63,450,450
+FRONT-3x3
+bounds:2,1394,332,325
+offsets:60,63,450,450
+FRONT-4x4
+bounds:336,1721,332,325
+offsets:60,63,450,450
+FRONT-5x5
+bounds:2,1067,332,325
+offsets:60,63,450,450
+FRONT-DARK
+bounds:670,1725,325,321
+offsets:62,65,450,450
+LEFT
+bounds:670,1694,29,323
+offsets:202,63,450,450
+rotate:90
+idle efx add/idle efx add_000
+bounds:1247,1601,1,1
+idle efx add/idle efx add_001
+bounds:1247,1601,1,1
+idle efx normal/idle efx normal_000
+bounds:1247,1601,1,1
+idle efx normal/idle efx normal_029
+bounds:1247,1601,1,1
+red-2x2-EMPTY
+bounds:1247,1601,1,1
+red-3x3-EMPTY
+bounds:1247,1601,1,1
+red-4x4-EMPTY
+bounds:1247,1601,1,1
+red-5x5-EMPTY
+bounds:1247,1601,1,1
+red-6x6-EMPTY
+bounds:1247,1601,1,1
+idle efx add/idle efx add_002
+bounds:1504,1399,31,34
+offsets:126,129,375,375
+idle efx add/idle efx add_003
+bounds:812,1151,50,53
+offsets:121,124,375,375
+rotate:90
+idle efx add/idle efx add_004
+bounds:669,1399,62,66
+offsets:119,121,375,375
+idle efx add/idle efx add_005
+bounds:812,1392,73,76
+offsets:118,120,375,375
+rotate:90
+idle efx add/idle efx add_006
+bounds:876,1115,81,86
+offsets:118,119,375,375
+idle efx add/idle efx add_007
+bounds:1927,1213,88,92
+offsets:118,119,375,375
+rotate:90
+idle efx add/idle efx add_008
+bounds:1208,1187,96,99
+offsets:117,119,375,375
+idle efx add/idle efx add_009
+bounds:1562,1218,102,104
+offsets:117,119,375,375
+rotate:90
+idle efx add/idle efx add_010
+bounds:1939,1936,107,110
+offsets:118,119,375,375
+idle efx add/idle efx add_011
+bounds:1930,1583,112,115
+offsets:118,119,375,375
+rotate:90
+idle efx add/idle efx add_012
+bounds:1927,1303,117,119
+offsets:118,119,375,375
+rotate:90
+idle efx add/idle efx add_013
+bounds:338,2,120,122
+offsets:119,120,375,375
+idle efx add/idle efx add_014
+bounds:1801,1269,124,125
+offsets:120,121,375,375
+idle efx add/idle efx add_015
+bounds:1435,1261,125,126
+offsets:122,122,375,375
+idle efx add/idle efx add_016
+bounds:1306,1261,126,127
+offsets:124,124,375,375
+rotate:90
+idle efx add/idle efx add_017
+bounds:1672,1268,126,127
+offsets:127,126,375,375
+rotate:90
+idle efx add/idle efx add_018
+bounds:1668,1143,123,125
+offsets:131,129,375,375
+rotate:90
+idle efx add/idle efx add_019
+bounds:213,2,122,123
+offsets:134,132,375,375
+rotate:90
+idle efx add/idle efx add_020
+bounds:1306,1142,117,120
+offsets:139,136,375,375
+rotate:90
+idle efx add/idle efx add_021
+bounds:1930,1697,113,116
+offsets:144,140,375,375
+rotate:90
+idle efx add/idle efx add_022
+bounds:1562,1322,108,111
+offsets:149,145,375,375
+idle efx add/idle efx add_023
+bounds:1939,1829,102,105
+offsets:155,151,375,375
+idle efx add/idle efx add_024
+bounds:1208,1288,96,100
+offsets:161,156,375,375
+idle efx add/idle efx add_025
+bounds:1428,1166,90,93
+offsets:167,163,375,375
+idle efx add/idle efx add_026
+bounds:904,1605,82,87
+offsets:175,169,375,375
+idle efx add/idle efx add_027
+bounds:876,1036,74,77
+offsets:183,178,375,375
+idle efx add/idle efx add_028
+bounds:336,1071,64,68
+offsets:192,186,375,375
+idle efx add/idle efx add_029
+bounds:733,1409,52,56
+offsets:202,196,375,375
+idle efx normal/idle efx normal_001
+bounds:1883,1422,115,159
+offsets:152,110,375,375
+idle efx normal/idle efx normal_002
+bounds:812,1203,146,187
+offsets:138,97,375,375
+idle efx normal/idle efx normal_003
+bounds:1131,1390,175,209
+offsets:124,89,375,375
+idle efx normal/idle efx normal_004
+bounds:1495,1623,189,212
+offsets:113,88,375,375
+idle efx normal/idle efx normal_005
+bounds:673,915,201,233
+offsets:111,77,375,375
+idle efx normal/idle efx normal_006
+bounds:214,600,215,240
+offsets:102,73,375,375
+rotate:90
+idle efx normal/idle efx normal_007
+bounds:1686,1585,225,242
+offsets:95,74,375,375
+rotate:90
+idle efx normal/idle efx normal_008
+bounds:1247,1604,231,246
+offsets:90,73,375,375
+rotate:90
+idle efx normal/idle efx normal_009
+bounds:1687,1812,234,250
+offsets:85,70,375,375
+rotate:90
+idle efx normal/idle efx normal_010
+bounds:336,1141,236,250
+offsets:80,71,375,375
+idle efx normal/idle efx normal_011
+bounds:214,817,234,248
+offsets:78,73,375,375
+idle efx normal/idle efx normal_012
+bounds:997,1601,234,248
+offsets:74,72,375,375
+rotate:90
+idle efx normal/idle efx normal_013
+bounds:574,1150,236,241
+offsets:69,76,375,375
+idle efx normal/idle efx normal_014
+bounds:213,363,229,235
+offsets:69,77,375,375
+idle efx normal/idle efx normal_015
+bounds:460,4,221,221
+offsets:68,83,375,375
+idle efx normal/idle efx normal_016
+bounds:456,671,232,224
+offsets:62,80,375,375
+rotate:90
+idle efx normal/idle efx normal_017
+bounds:450,905,234,221
+offsets:57,82,375,375
+rotate:90
+idle efx normal/idle efx normal_018
+bounds:213,126,235,223
+offsets:54,79,375,375
+rotate:90
+idle efx normal/idle efx normal_019
+bounds:669,1467,233,225
+offsets:57,76,375,375
+idle efx normal/idle efx normal_020
+bounds:456,442,229,227
+offsets:58,74,375,375
+idle efx normal/idle efx normal_021
+bounds:682,682,224,231
+offsets:61,70,375,375
+idle efx normal/idle efx normal_022
+bounds:687,451,216,229
+offsets:65,71,375,375
+idle efx normal/idle efx normal_023
+bounds:444,227,213,228
+offsets:69,71,375,375
+rotate:90
+idle efx normal/idle efx normal_024
+bounds:904,1392,207,225
+offsets:73,72,375,375
+rotate:90
+idle efx normal/idle efx normal_025
+bounds:1308,1389,194,213
+offsets:83,76,375,375
+idle efx normal/idle efx normal_026
+bounds:1673,1396,187,208
+offsets:88,78,375,375
+rotate:90
+idle efx normal/idle efx normal_027
+bounds:1504,1435,167,186
+offsets:101,86,375,375
+idle efx normal/idle efx normal_028
+bounds:960,1232,117,158
+offsets:117,100,375,375
+red-2x2
+bounds:997,1837,343,209
+offsets:35,14,413,413
+red-3x3
+bounds:2,377,343,209
+offsets:35,14,413,413
+rotate:90
+red-4x4
+bounds:2,722,343,210
+offsets:35,13,413,413
+rotate:90
+red-5x5
+bounds:1342,1837,343,209
+offsets:35,14,413,413
+red-6x6
+bounds:2,32,343,209
+offsets:35,14,413,413
+rotate:90
+star
+bounds:1079,1259,127,129
+offsets:127,129,413,413

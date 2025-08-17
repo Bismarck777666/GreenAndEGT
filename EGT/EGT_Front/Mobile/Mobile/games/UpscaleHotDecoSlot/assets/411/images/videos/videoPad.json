@@ -1,0 +1,223 @@
+{
+    "frames": {
+        "videoPad_000.png": {
+            "frame": { "x": 793, "y": 759, "w": 354, "h": 202 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 463, "y": 259, "w": 354, "h": 202 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_001.png": {
+            "frame": { "x": 1169, "y": 756, "w": 356, "h": 205 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 462, "y": 257, "w": 356, "h": 205 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_002.png": {
+            "frame": { "x": 1537, "y": 752, "w": 358, "h": 206 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 461, "y": 257, "w": 358, "h": 206 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_003.png": {
+            "frame": { "x": 1537, "y": 542, "w": 360, "h": 208 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 460, "y": 256, "w": 360, "h": 208 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_004.png": {
+            "frame": { "x": 1169, "y": 542, "w": 366, "h": 212 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 457, "y": 254, "w": 366, "h": 212 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_005.png": {
+            "frame": { "x": 793, "y": 539, "w": 374, "h": 218 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 453, "y": 251, "w": 374, "h": 218 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_006.png": {
+            "frame": { "x": 405, "y": 535, "w": 386, "h": 224 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 447, "y": 248, "w": 386, "h": 224 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_007.png": {
+            "frame": { "x": 1, "y": 529, "w": 402, "h": 234 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 439, "y": 243, "w": 402, "h": 234 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_008.png": {
+            "frame": { "x": 1, "y": 285, "w": 420, "h": 242 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 430, "y": 239, "w": 420, "h": 242 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_009.png": {
+            "frame": { "x": 485, "y": 281, "w": 434, "h": 252 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 423, "y": 234, "w": 434, "h": 252 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_010.png": {
+            "frame": { "x": 967, "y": 279, "w": 448, "h": 258 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 416, "y": 231, "w": 448, "h": 258 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_011.png": {
+            "frame": { "x": 1445, "y": 274, "w": 460, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 410, "y": 227, "w": 460, "h": 266 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_012.png": {
+            "frame": { "x": 1445, "y": 1, "w": 468, "h": 271 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 406, "y": 224, "w": 468, "h": 271 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_013.png": {
+            "frame": { "x": 967, "y": 1, "w": 476, "h": 276 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 402, "y": 222, "w": 476, "h": 276 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_014.png": {
+            "frame": { "x": 485, "y": 1, "w": 480, "h": 278 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 400, "y": 221, "w": 480, "h": 278 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_015.png": {
+            "frame": { "x": 1, "y": 1, "w": 482, "h": 282 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 399, "y": 219, "w": 482, "h": 282 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_016.png": {
+            "frame": { "x": 485, "y": 1, "w": 480, "h": 278 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 400, "y": 221, "w": 480, "h": 278 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_017.png": {
+            "frame": { "x": 967, "y": 1, "w": 476, "h": 276 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 402, "y": 222, "w": 476, "h": 276 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_018.png": {
+            "frame": { "x": 1445, "y": 1, "w": 468, "h": 271 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 406, "y": 224, "w": 468, "h": 271 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_019.png": {
+            "frame": { "x": 1445, "y": 274, "w": 460, "h": 266 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 410, "y": 227, "w": 460, "h": 266 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_020.png": {
+            "frame": { "x": 967, "y": 279, "w": 448, "h": 258 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 416, "y": 231, "w": 448, "h": 258 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_021.png": {
+            "frame": { "x": 485, "y": 281, "w": 434, "h": 252 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 423, "y": 234, "w": 434, "h": 252 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_022.png": {
+            "frame": { "x": 1, "y": 285, "w": 420, "h": 242 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 430, "y": 239, "w": 420, "h": 242 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_023.png": {
+            "frame": { "x": 1, "y": 529, "w": 402, "h": 234 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 439, "y": 243, "w": 402, "h": 234 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_024.png": {
+            "frame": { "x": 405, "y": 535, "w": 386, "h": 224 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 447, "y": 248, "w": 386, "h": 224 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_025.png": {
+            "frame": { "x": 793, "y": 539, "w": 374, "h": 218 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 453, "y": 251, "w": 374, "h": 218 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_026.png": {
+            "frame": { "x": 1169, "y": 542, "w": 366, "h": 212 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 457, "y": 254, "w": 366, "h": 212 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_027.png": {
+            "frame": { "x": 1537, "y": 542, "w": 360, "h": 208 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 460, "y": 256, "w": 360, "h": 208 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_028.png": {
+            "frame": { "x": 1537, "y": 752, "w": 358, "h": 206 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 461, "y": 257, "w": 358, "h": 206 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        },
+        "videoPad_029.png": {
+            "frame": { "x": 1169, "y": 756, "w": 356, "h": 205 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 462, "y": 257, "w": 356, "h": 205 },
+            "sourceSize": { "w": 1280, "h": 720 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "videoPad.png",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:46a8b33c09e47f170dcdcee91670b83c:02caf91175af6e5b2cafb5a49bcffad6:2640569670205bd4634ef32990e90841$"
+    }
+}

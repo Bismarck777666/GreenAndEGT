@@ -1,0 +1,150 @@
+{
+    "children": [
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "congratulations",
+                    "picID": "congratulations.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "congratulations"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "freeSpins",
+                    "picID": "freeSpins.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "freeSpins"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "youWon",
+                    "picID": "youWon.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "youWon"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "tapToStart",
+                    "picID": "tapToStart.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "tapToStart"
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "introContainer",
+            "movable": false,
+            "visible": true,
+            "graphicsAlpha": 0,
+            "id": "introContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 507,
+                    "height": 80,
+                    "name": "congratulations",
+                    "picID": "congratulations_Portrait.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "congratulations"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 321,
+                    "height": 70,
+                    "name": "freeSpins",
+                    "picID": "freeSpins_Portrait.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "freeSpins"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 256,
+                    "height": 68,
+                    "name": "youWon",
+                    "picID": "youWon_Portrait.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "youWon"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 185,
+                    "height": 23,
+                    "name": "tapToStart",
+                    "picID": "tapToStart_Portrait.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "tapToStart"
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 540,
+            "height": 960,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "introContainer_portrait",
+            "movable": false,
+            "visible": true,
+            "graphicsAlpha": 0,
+            "id": "introContainer_portrait"
+        }
+    ],
+    "resources": ["EN.json"],
+    "fontNames": [],
+    "videos": [],
+    "videoAlternative": [],
+    "bitmapFonts": [],
+    "fontStyles": []
+}

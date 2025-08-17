@@ -1,0 +1,92 @@
+{"frames": {
+
+"06_coin_00.png":
+{
+	"frame": {"x":1,"y":1,"w":40,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":90,"y":0,"w":40,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_01.png":
+{
+	"frame": {"x":135,"y":1,"w":90,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":65,"y":0,"w":90,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_02.png":
+{
+	"frame": {"x":363,"y":1,"w":134,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":0,"w":134,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_03.png":
+{
+	"frame": {"x":661,"y":1,"w":162,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":28,"y":0,"w":162,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_04.png":
+{
+	"frame": {"x":1,"y":223,"w":216,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":216,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_05.png":
+{
+	"frame": {"x":437,"y":223,"w":220,"h":220},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":220,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_06.png":
+{
+	"frame": {"x":219,"y":223,"w":216,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":216,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_07.png":
+{
+	"frame": {"x":499,"y":1,"w":160,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":30,"y":0,"w":160,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_08.png":
+{
+	"frame": {"x":227,"y":1,"w":134,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":0,"w":134,"h":220},
+	"sourceSize": {"w":220,"h":220}
+},
+"06_coin_09.png":
+{
+	"frame": {"x":43,"y":1,"w":90,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":65,"y":0,"w":90,"h":220},
+	"sourceSize": {"w":220,"h":220}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "coin-6.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:d5051045d6ba2fe24e479becb304425f:864f979a278294b617ce539f5af2e339:04e5cf2aa2784bcf0cb9f052e00b7c50$"
+}
+}

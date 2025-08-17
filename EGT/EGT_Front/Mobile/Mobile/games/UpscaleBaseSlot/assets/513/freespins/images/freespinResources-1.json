@@ -1,0 +1,27 @@
+{
+    "frames": {
+        "ticket_02.jpg": {
+            "frame": { "x": 1, "y": 1, "w": 960, "h": 540 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 960, "h": 540 },
+            "sourceSize": { "w": 960, "h": 540 }
+        },
+        "ticket_03.jpg": {
+            "frame": { "x": 963, "y": 1, "w": 960, "h": 540 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 960, "h": 540 },
+            "sourceSize": { "w": 960, "h": 540 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "freespinResources-1.jpg",
+        "format": "RGBA8888",
+        "size": { "w": 2048, "h": 2048 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:98b5927516e65cdf9206f95f27fbd2d4:e7b45c71eb2ab22b68e2f4e3e50c67c7:320a9de7f6418f337391e78d189e30a9$"
+    }
+}

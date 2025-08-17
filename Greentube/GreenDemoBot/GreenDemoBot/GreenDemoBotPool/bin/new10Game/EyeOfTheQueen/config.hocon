@@ -1,0 +1,25 @@
+﻿greenbotpool {
+    httpProxyList	= ["83.147.12.42:50100"]
+    socks5ProxyList	= ["83.147.12.42:50101"]
+    proxyUserID     = "valiksoin"
+    proxyPassword   = "KiRnY7DQk4"
+    gameName        = "EyeOfTheQueen"
+    maxSpinCount    = 500
+    lineIndex       = 2
+    count           =200
+    emptyDown       = false
+    realBet         = 2
+    gameCategory    = 2
+    playmini        = 1
+    linetype        = 0 # (0: 5)    
+    gameURL         = "https://cdn02.cdn.amatic.com/gmsl/mpp/amarent"
+    WssURL__          = "wss://stg-gs10.greentube.com/mux?websocket={0}_"
+    WssURL          = "wss://gtat-gs3.greentube.com/mux?websocket={0}_"
+    minOdd          = 0.0
+    maxOdd          = 3000.0 
+    freeOpts        = [] 
+    purType         = -1
+    anteType        = -1
+    onlyFree        = 0
+    betStep         = 0
+}

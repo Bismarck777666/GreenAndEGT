@@ -1,0 +1,188 @@
+anticipation.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.75
+intro/intro_000
+	bounds: 1138, 1718, 90, 316
+	offsets: 31, 31, 150, 375
+intro/intro_001
+	bounds: 1138, 1039, 92, 333
+	offsets: 30, 22, 150, 375
+intro/intro_002
+	bounds: 1139, 698, 90, 339
+	offsets: 31, 19, 150, 375
+intro/intro_003
+	bounds: 1139, 358, 89, 338
+	offsets: 32, 20, 150, 375
+intro/intro_004
+	bounds: 1070, 2, 93, 336
+	offsets: 29, 21, 150, 375
+intro/intro_005
+	bounds: 1040, 1368, 94, 336
+	offsets: 29, 21, 150, 375
+intro/intro_006
+	bounds: 1043, 679, 94, 333
+	offsets: 29, 22, 150, 375
+intro/intro_007
+	bounds: 1136, 1374, 94, 330
+	offsets: 29, 24, 150, 375
+intro/intro_008
+	bounds: 1039, 340, 97, 328
+	offsets: 27, 25, 150, 375
+intro/intro_009
+	bounds: 1039, 1706, 97, 328
+	offsets: 27, 25, 150, 375
+intro/intro_010
+	bounds: 938, 1710, 99, 324
+	offsets: 26, 27, 150, 375
+intro/intro_011
+	bounds: 1038, 1014, 98, 340
+	offsets: 27, 19, 150, 375
+intro/intro_012
+	bounds: 720, 34, 96, 348
+	offsets: 28, 15, 150, 375
+	rotate: 90
+intro/intro_013
+	bounds: 720, 132, 99, 344
+	offsets: 26, 17, 150, 375
+	rotate: 90
+intro/intro_014
+	bounds: 936, 302, 101, 342
+	offsets: 26, 18, 150, 375
+intro/intro_015
+	bounds: 832, 302, 102, 342
+	offsets: 25, 18, 150, 375
+intro/intro_016
+	bounds: 935, 1356, 103, 338
+	offsets: 24, 20, 150, 375
+intro/intro_017
+	bounds: 933, 1004, 103, 338
+	offsets: 24, 20, 150, 375
+intro/intro_018
+	bounds: 937, 670, 104, 332
+	offsets: 24, 23, 150, 375
+intro/intro_019
+	bounds: 831, 1344, 102, 350
+	offsets: 25, 14, 150, 375
+intro/intro_020
+	bounds: 828, 988, 103, 350
+	offsets: 24, 14, 150, 375
+intro/intro_021
+	bounds: 722, 1686, 106, 348
+	offsets: 23, 15, 150, 375
+intro/intro_022
+	bounds: 723, 1340, 106, 344
+	offsets: 23, 17, 150, 375
+intro/intro_023
+	bounds: 829, 646, 106, 340
+	offsets: 23, 19, 150, 375
+intro/intro_024
+	bounds: 830, 1696, 106, 338
+	offsets: 23, 20, 150, 375
+intro/intro_025
+	bounds: 720, 980, 106, 354
+	offsets: 23, 12, 150, 375
+intro/intro_026
+	bounds: 610, 968, 108, 354
+	offsets: 22, 12, 150, 375
+intro/intro_027
+	bounds: 719, 616, 108, 350
+	offsets: 22, 14, 150, 375
+intro/intro_028
+	bounds: 611, 1336, 110, 346
+	offsets: 21, 16, 150, 375
+intro/intro_029
+	bounds: 721, 270, 109, 344
+	offsets: 21, 17, 150, 375
+intro/intro_030
+	bounds: 609, 592, 108, 357
+	offsets: 22, 10, 150, 375
+intro/intro_031
+	bounds: 608, 233, 111, 356
+	offsets: 20, 11, 150, 375
+intro/intro_032
+	bounds: 366, 90, 112, 352
+	offsets: 20, 13, 150, 375
+	rotate: 90
+intro/intro_033
+	bounds: 608, 1684, 112, 350
+	offsets: 20, 14, 150, 375
+intro/intro_034
+	bounds: 495, 591, 112, 358
+	offsets: 20, 10, 150, 375
+intro/intro_035
+	bounds: 494, 214, 112, 360
+	offsets: 20, 9, 150, 375
+intro/intro_036
+	bounds: 492, 1678, 114, 356
+	offsets: 19, 11, 150, 375
+intro/intro_037
+	bounds: 495, 1324, 114, 352
+	offsets: 19, 13, 150, 375
+intro/intro_038
+	bounds: 494, 951, 114, 362
+	offsets: 19, 8, 150, 375
+intro/intro_039
+	bounds: 375, 212, 117, 362
+	offsets: 17, 8, 150, 375
+intro/intro_040
+	bounds: 376, 1315, 117, 357
+	offsets: 17, 10, 150, 375
+intro/intro_041
+	bounds: 373, 1674, 117, 360
+	offsets: 17, 9, 150, 375
+intro/intro_042
+	bounds: 375, 576, 118, 366
+	offsets: 17, 6, 150, 375
+intro/intro_043
+	bounds: 372, 944, 120, 364
+	offsets: 16, 7, 150, 375
+intro/intro_044
+	bounds: 2, 64, 121, 362
+	offsets: 15, 8, 150, 375
+	rotate: 90
+loop/loop_000
+	bounds: 252, 1310, 122, 360
+	offsets: 15, 9, 150, 375
+loop/loop_001
+	bounds: 250, 933, 120, 368
+	offsets: 16, 5, 150, 375
+loop/loop_002
+	bounds: 2, 1296, 123, 368
+	offsets: 14, 5, 150, 375
+loop/loop_003
+	bounds: 126, 198, 122, 364
+	offsets: 15, 7, 150, 375
+loop/loop_004
+	bounds: 127, 1303, 123, 360
+	offsets: 14, 9, 150, 375
+loop/loop_005
+	bounds: 2, 555, 122, 368
+	offsets: 15, 5, 150, 375
+loop/loop_006
+	bounds: 2, 925, 122, 369
+	offsets: 15, 4, 150, 375
+loop/loop_007
+	bounds: 126, 928, 122, 366
+	offsets: 15, 6, 150, 375
+loop/loop_008
+	bounds: 249, 1672, 122, 362
+	offsets: 15, 8, 150, 375
+loop/loop_009
+	bounds: 251, 571, 122, 360
+	offsets: 15, 9, 150, 375
+loop/loop_010
+	bounds: 127, 1665, 120, 369
+	offsets: 16, 4, 150, 375
+loop/loop_011
+	bounds: 2, 1666, 123, 368
+	offsets: 14, 5, 150, 375
+loop/loop_012
+	bounds: 2, 187, 122, 366
+	offsets: 15, 6, 150, 375
+loop/loop_013
+	bounds: 126, 564, 123, 362
+	offsets: 14, 8, 150, 375
+loop/loop_014
+	bounds: 250, 204, 123, 358
+	offsets: 14, 10, 150, 375

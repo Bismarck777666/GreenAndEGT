@@ -1,0 +1,36 @@
+{"frames": {
+
+"dust_27.png":
+{
+	"frame": {"x":1,"y":1,"w":1280,"h":642},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":49,"w":1280,"h":642},
+	"sourceSize": {"w":1280,"h":800},
+	"pivot": {"x":0.5,"y":0.5}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "dust-13.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+    "related_multi_packs": [
+        "dust-0.json",
+        "dust-1.json",
+        "dust-2.json",
+        "dust-3.json",
+        "dust-4.json",
+        "dust-5.json",
+        "dust-6.json",
+        "dust-7.json",
+        "dust-8.json",
+        "dust-9.json",
+        "dust-10.json",
+        "dust-11.json",
+        "dust-12.json"
+    ],
+	"smartupdate": "$TexturePacker:SmartUpdate:1443ea99bb4ab19c4aa50386041656b3:886df1db33a583ebc30f57271e782815:dd2ebf76daf1647f79e3c2ed1175009e$"
+}
+}

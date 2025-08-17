@@ -1,0 +1,52 @@
+{"frames": {
+
+"text.png":
+{
+	"frame": {"x":1,"y":1,"w":483,"h":271},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":396,"y":188,"w":483,"h":271},
+	"sourceSize": {"w":1280,"h":720}
+},
+"okButtonDown.png":
+{
+	"frame": {"x":1,"y":274,"w":124,"h":83},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":578,"y":466,"w":124,"h":83},
+	"sourceSize": {"w":1280,"h":720}
+},
+"okButtonHitArea.png":
+{
+	"frame": {"x":1,"y":444,"w":104,"h":61},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":589,"y":478,"w":104,"h":61},
+	"sourceSize": {"w":1282,"h":722}
+},
+"okButtonHover.png":
+{
+	"frame": {"x":1,"y":359,"w":124,"h":83},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":578,"y":466,"w":124,"h":83},
+	"sourceSize": {"w":1280,"h":720}
+},
+"okButtonIdle.png":
+{
+	"frame": {"x":127,"y":274,"w":124,"h":83},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":578,"y":466,"w":124,"h":83},
+	"sourceSize": {"w":1280,"h":720}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "buttonsFreeSpinsSplash_en.png",
+	"format": "RGBA8888",
+	"size": {"w":512,"h":512},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:fd2b18b62265b4df2ddff659799d5d11:840b4928211fc33253bf80f76f2c28c9:2c537ae92e47bb8fa60c0ac0db786ba2$"
+}
+}

@@ -1,0 +1,576 @@
+{
+  "skeleton": {
+    "hash": "f3xyhL6ihuc",
+    "spine": "4.1.24",
+    "x": -335.61,
+    "y": -70.62,
+    "width": 671.22,
+    "height": 140.58,
+    "images": "./images/",
+    "audio": "C:/Workfiles/147 MDAR Reskin/Logo"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "L",
+      "parent": "root",
+      "x": 29.23,
+      "y": 4.11
+    },
+    {
+      "name": "I",
+      "parent": "root",
+      "x": 65.19,
+      "y": 2.59
+    },
+    {
+      "name": "O",
+      "parent": "root",
+      "x": 104.51,
+      "y": 2.91
+    },
+    {
+      "name": "N",
+      "parent": "root",
+      "x": 151.31,
+      "y": 1.58
+    },
+    {
+      "name": "Wenshi",
+      "parent": "root",
+      "x": -77.15,
+      "y": -5.52
+    }
+  ],
+  "slots": [
+    {
+      "name": "Lion copy",
+      "bone": "O",
+      "attachment": "Lion copy"
+    },
+    {
+      "name": "Lion copy2",
+      "bone": "O",
+      "attachment": "O2",
+      "blend": "additive"
+    },
+    {
+      "name": "Lion copy 2",
+      "bone": "N",
+      "attachment": "Lion copy 2"
+    },
+    {
+      "name": "Lion copy 4",
+      "bone": "L",
+      "attachment": "Lion copy 4"
+    },
+    {
+      "name": "Layer 42",
+      "bone": "I",
+      "attachment": "Layer 42"
+    },
+    {
+      "name": "Wenshi",
+      "bone": "Wenshi",
+      "attachment": "Wenshi"
+    },
+    {
+      "name": "FX/lightsweepFX_000",
+      "bone": "root",
+      "attachment": "FX/lightsweepFX_0"
+    },
+    {
+      "name": "I",
+      "bone": "I",
+      "color": "ffffff00",
+      "attachment": "I"
+    },
+    {
+      "name": "L",
+      "bone": "L",
+      "color": "ffffff00",
+      "attachment": "L"
+    },
+    {
+      "name": "N",
+      "bone": "N",
+      "color": "ffffff00",
+      "attachment": "N"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "FX/lightsweepFX_000": {
+          "FX/lightsweepFX_0": {
+            "x": -0.04,
+            "y": -0.67,
+            "width": 504,
+            "height": 103,
+            "sequence": {
+              "count": 29,
+              "start": 0,
+              "digits": 2
+            }
+          }
+        },
+        "I": {
+          "I": {
+            "x": 0.44,
+            "y": -0.93,
+            "width": 22,
+            "height": 56
+          }
+        },
+        "L": {
+          "L": {
+            "x": 4.98,
+            "y": -1.79,
+            "width": 34,
+            "height": 57
+          }
+        },
+        "Layer 42": {
+          "Layer 42": {
+            "x": -65.19,
+            "y": -3.09,
+            "width": 358,
+            "height": 75
+          }
+        },
+        "Lion copy": {
+          "Lion copy": {
+            "x": -104.51,
+            "y": -3.41,
+            "width": 358,
+            "height": 75
+          }
+        },
+        "Lion copy2": {
+          "O2": {
+            "x": -104.51,
+            "y": -3.41,
+            "width": 1017,
+            "height": 213
+          }
+        },
+        "Lion copy 2": {
+          "Lion copy 2": {
+            "x": -151.31,
+            "y": -2.08,
+            "width": 358,
+            "height": 75
+          }
+        },
+        "Lion copy 4": {
+          "Lion copy 4": {
+            "x": -29.23,
+            "y": -4.61,
+            "width": 358,
+            "height": 75
+          }
+        },
+        "N": {
+          "N": {
+            "x": 2.76,
+            "y": 0.24,
+            "width": 40,
+            "height": 56
+          }
+        },
+        "Wenshi": {
+          "Wenshi": {
+            "x": 77.15,
+            "y": 5.02,
+            "width": 358,
+            "height": 75
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "win": {
+      "slots": {
+        "I": {
+          "rgba": [
+            {
+              "time": 0.5333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffffc5"
+            },
+            {
+              "time": 0.9333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "L": {
+          "rgba": [
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffc5",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffffc5"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Lion copy2": {
+          "rgba": [
+            {
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "N": {
+          "rgba": [
+            {
+              "time": 0.6333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.8,
+              "color": "ffffffc5"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "I": {
+          "rotate": [
+            {
+              "time": 0.4333
+            },
+            {
+              "time": 0.7,
+              "value": 2.4
+            },
+            {
+              "time": 1.0667
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.5,
+              "curve": [
+                0.551,
+                1.124,
+                0.633,
+                1.097,
+                0.551,
+                1.124,
+                0.633,
+                1.097
+              ]
+            },
+            {
+              "time": 0.7,
+              "x": 1.097,
+              "y": 1.097,
+              "curve": [
+                0.761,
+                1.097,
+                0.805,
+                1.032,
+                0.761,
+                1.097,
+                0.805,
+                1.032
+              ]
+            },
+            {
+              "time": 0.8667,
+              "curve": [
+                0.925,
+                0.969,
+                1.008,
+                1,
+                0.925,
+                0.969,
+                1.008,
+                1
+              ]
+            },
+            {
+              "time": 1.0667
+            }
+          ]
+        },
+        "L": {
+          "rotate": [
+            {
+              "time": 0.4333
+            },
+            {
+              "time": 0.7,
+              "value": 2.4
+            },
+            {
+              "time": 1.0667
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.4333,
+              "curve": [
+                0.573,
+                1.237,
+                0.594,
+                1.097,
+                0.573,
+                1.237,
+                0.594,
+                1.097
+              ]
+            },
+            {
+              "time": 0.6667,
+              "x": 1.097,
+              "y": 1.097,
+              "curve": [
+                0.728,
+                1.097,
+                0.805,
+                1.032,
+                0.728,
+                1.097,
+                0.805,
+                1.032
+              ]
+            },
+            {
+              "time": 0.8667,
+              "curve": [
+                0.933,
+                0.965,
+                1.001,
+                1,
+                0.933,
+                0.965,
+                1.001,
+                1
+              ]
+            },
+            {
+              "time": 1.0667
+            }
+          ]
+        },
+        "N": {
+          "rotate": [
+            {
+              "time": 0.4333
+            },
+            {
+              "time": 0.7,
+              "value": 2.4
+            },
+            {
+              "time": 1.0667
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.5333,
+              "curve": [
+                0.631,
+                1.137,
+                0.766,
+                1.108,
+                0.631,
+                1.137,
+                0.766,
+                1.108
+              ]
+            },
+            {
+              "time": 0.8667,
+              "x": 1.097,
+              "y": 1.097,
+              "curve": [
+                1.003,
+                1.082,
+                1.164,
+                1,
+                1.003,
+                1.082,
+                1.164,
+                1
+              ]
+            },
+            {
+              "time": 1.3
+            }
+          ]
+        },
+        "O": {
+          "rotate": [
+            {
+              "value": 360,
+              "curve": [
+                0.118,
+                360,
+                0.249,
+                0
+              ]
+            },
+            {
+              "time": 0.3667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 4,
+              "value": 360
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.1667,
+              "x": 0.782,
+              "y": 0.782,
+              "curve": [
+                0.314,
+                0.879,
+                0.453,
+                0.929,
+                0.314,
+                0.879,
+                0.453,
+                0.929
+              ]
+            },
+            {
+              "time": 0.6,
+              "curve": [
+                0.68,
+                1.039,
+                0.786,
+                1.097,
+                0.68,
+                1.039,
+                0.786,
+                1.097
+              ]
+            },
+            {
+              "time": 0.8667,
+              "x": 1.097,
+              "y": 1.097,
+              "curve": [
+                0.905,
+                1.097,
+                0.928,
+                1.02,
+                0.905,
+                1.097,
+                0.928,
+                1.02
+              ]
+            },
+            {
+              "time": 0.9667,
+              "curve": [
+                0.996,
+                0.985,
+                1.037,
+                1,
+                0.996,
+                0.985,
+                1.037,
+                1
+              ]
+            },
+            {
+              "time": 1.0667
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "FX/lightsweepFX_000": {
+            "FX/lightsweepFX_0": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.02
+                }
+              ]
+            }
+          }
+        }
+      },
+      "drawOrder": [
+        {
+          "offsets": [
+            {
+              "slot": "Lion copy",
+              "offset": 4
+            },
+            {
+              "slot": "Lion copy2",
+              "offset": 4
+            }
+          ]
+        },
+        {
+          "time": 0.9333
+        },
+        {
+          "time": 4,
+          "offsets": [
+            {
+              "slot": "Lion copy",
+              "offset": 4
+            },
+            {
+              "slot": "Lion copy2",
+              "offset": 4
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

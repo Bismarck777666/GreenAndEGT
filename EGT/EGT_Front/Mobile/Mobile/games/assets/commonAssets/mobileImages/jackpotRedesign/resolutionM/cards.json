@@ -1,0 +1,4165 @@
+{
+    "skeleton": {
+        "hash": "zSjkwXOA46M",
+        "spine": "4.1.23",
+        "x": -165,
+        "y": -225,
+        "width": 330,
+        "height": 450,
+        "images": "./addistional assets/images/",
+        "audio": ""
+    },
+    "bones": [
+        { "name": "root", "scaleX": 0.5, "scaleY": 0.5 },
+        { "name": "scale", "parent": "root", "scaleX": 0.75, "scaleY": 0.75 },
+        { "name": "Picker Stage", "parent": "scale", "color": "1aff00ff" },
+        { "name": "CardsBack", "parent": "Picker Stage", "color": "ff1bf3ff" },
+        { "name": "card-back1", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "cf3cffff" },
+        {
+            "name": "ace-spades",
+            "parent": "Picker Stage",
+            "x": 0.5,
+            "scaleX": 0.84,
+            "scaleY": 0.84,
+            "color": "1aff00ff"
+        },
+        {
+            "name": "ace-hearts",
+            "parent": "Picker Stage",
+            "x": 0.5,
+            "scaleX": 0.84,
+            "scaleY": 0.84,
+            "color": "1aff00ff"
+        },
+        {
+            "name": "ace-diamonds",
+            "parent": "Picker Stage",
+            "x": 0.5,
+            "scaleX": 0.84,
+            "scaleY": 0.84,
+            "color": "1aff00ff"
+        },
+        { "name": "ace-clubs", "parent": "Picker Stage", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back2", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back3", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back4", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back5", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back6", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back7", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back8", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back9", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back10", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back11", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-back12", "parent": "CardsBack", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-shadow1", "parent": "card-back1", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "card-shadow12", "parent": "card-back12", "color": "1aff00ff" },
+        { "name": "card-shadow11", "parent": "card-back11", "color": "1aff00ff" },
+        { "name": "card-shadow10", "parent": "card-back10", "color": "1aff00ff" },
+        { "name": "card-shadow9", "parent": "card-back9", "color": "1aff00ff" },
+        { "name": "card-shadow8", "parent": "card-back8", "color": "1aff00ff" },
+        { "name": "card-shadow7", "parent": "card-back7", "color": "1aff00ff" },
+        { "name": "card-shadow6", "parent": "card-back6", "color": "1aff00ff" },
+        { "name": "card-shadow5", "parent": "card-back5", "color": "1aff00ff" },
+        { "name": "card-shadow4", "parent": "card-back4", "color": "1aff00ff" },
+        { "name": "card-shadow3", "parent": "card-back3", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        {
+            "name": "card-shadow2",
+            "parent": "card-back2",
+            "y": 1.2,
+            "scaleX": 0.84,
+            "scaleY": 0.84,
+            "color": "1aff00ff"
+        },
+        { "name": "R", "parent": "card-back1", "x": 154.51, "y": -2.14, "color": "1aff00ff" },
+        { "name": "L", "parent": "card-back1", "x": -156.53, "y": -1.52, "color": "1aff00ff" },
+        { "name": "ace-clubs2", "parent": "scale", "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "ace-diamonds2", "parent": "scale", "x": 0.67, "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "ace-hearts2", "parent": "scale", "x": 0.67, "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "ace-spades2", "parent": "scale", "x": 0.67, "scaleX": 0.84, "scaleY": 0.84, "color": "1aff00ff" },
+        { "name": "L2", "parent": "card-back2", "x": -156.53, "y": -1.52, "color": "1aff00ff" },
+        { "name": "R2", "parent": "card-back2", "x": 154.51, "y": -2.14, "color": "1aff00ff" },
+        { "name": "R3", "parent": "card-back3", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L3", "parent": "card-back3", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "L4", "parent": "card-back4", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "R4", "parent": "card-back4", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L5", "parent": "card-back5", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "R5", "parent": "card-back5", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "R6", "parent": "card-back6", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L6", "parent": "card-back6", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "L7", "parent": "card-back7", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "R7", "parent": "card-back7", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L8", "parent": "card-back8", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "R8", "parent": "card-back8", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "R9", "parent": "card-back9", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L9", "parent": "card-back9", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "R10", "parent": "card-back10", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L10", "parent": "card-back10", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "R11", "parent": "card-back11", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L11", "parent": "card-back11", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "R12", "parent": "card-back12", "x": 154.45, "y": -2.08, "color": "1aff00ff" },
+        { "name": "L12", "parent": "card-back12", "x": -156.59, "y": -1.46, "color": "1aff00ff" },
+        { "name": "suitsPicked", "parent": "scale", "color": "ff00f6ff" },
+        { "name": "club", "parent": "suitsPicked", "color": "ff00f6ff" },
+        { "name": "diamonds", "parent": "suitsPicked", "color": "ff00f6ff" },
+        { "name": "hearts", "parent": "suitsPicked", "color": "ff00f6ff" },
+        { "name": "spades", "parent": "suitsPicked", "color": "ff00f6ff" },
+        {
+            "name": "spadesGlow",
+            "parent": "spades",
+            "x": 0.5,
+            "y": 0.5,
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "ff00f6ff"
+        },
+        {
+            "name": "heartsGlow",
+            "parent": "hearts",
+            "x": 0.5,
+            "y": 0.5,
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "ff00f6ff"
+        },
+        {
+            "name": "diamonds/Glow",
+            "parent": "diamonds",
+            "x": 0.5,
+            "y": 0.5,
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "ff00f6ff"
+        },
+        {
+            "name": "Cards/clubsGlow",
+            "parent": "club",
+            "x": 0.5,
+            "y": 0.5,
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "ff00f6ff"
+        },
+        { "name": "pickEffect/pickEffectAdd_000", "parent": "scale" },
+        { "name": "cardGlow", "parent": "scale", "scaleX": 4, "scaleY": 4 },
+        { "name": "bone15", "parent": "cardGlow" },
+        { "name": "backgrounds", "parent": "scale" },
+        { "name": "saber2", "parent": "cardGlow" }
+    ],
+    "slots": [
+        { "name": "backgroundPreview", "bone": "backgrounds", "color": "ffffff00" },
+        { "name": "backgroundPreview2", "bone": "backgrounds", "color": "2e2e2e00" },
+        { "name": "card-shadow1", "bone": "card-shadow1", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow13", "bone": "card-shadow12", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "saber3", "bone": "saber2", "color": "ffffff00", "attachment": "2/saber_000" },
+        { "name": "cardGlow", "bone": "bone15", "color": "ffffff00", "attachment": "cardGlow" },
+        { "name": "card-back1", "bone": "card-back1", "attachment": "Cards/card-back" },
+        { "name": "card-shadow2", "bone": "card-shadow2", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow11", "bone": "card-shadow11", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow3", "bone": "card-shadow3", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow10", "bone": "card-shadow10", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow4", "bone": "card-shadow4", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow9", "bone": "card-shadow9", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow5", "bone": "card-shadow5", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow8", "bone": "card-shadow8", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow6", "bone": "card-shadow6", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        { "name": "card-shadow7", "bone": "card-shadow7", "color": "ffffff7c", "attachment": "Cards/shadow" },
+        {
+            "name": "pickEffect/pickEffectAdd_000",
+            "bone": "pickEffect/pickEffectAdd_000",
+            "attachment": "pickEffect/pickEffectAdd_000"
+        },
+        { "name": "ace-clubs", "bone": "ace-clubs", "attachment": "Cards/ace-clubs" },
+        { "name": "ace-clubs2", "bone": "ace-clubs2", "attachment": "Cards/ace-clubs" },
+        { "name": "ace-diamonds", "bone": "ace-diamonds", "attachment": "Cards/ace-diamonds" },
+        { "name": "ace-diamonds2", "bone": "ace-diamonds2", "attachment": "Cards/ace-diamonds" },
+        { "name": "ace-hearts", "bone": "ace-hearts", "attachment": "Cards/ace-hearts" },
+        { "name": "ace-hearts2", "bone": "ace-hearts2", "attachment": "Cards/ace-hearts" },
+        { "name": "ace-spades", "bone": "ace-spades", "attachment": "Cards/ace-spades" },
+        { "name": "ace-spades2", "bone": "ace-spades2", "attachment": "Cards/ace-spades" },
+        { "name": "card-back12", "bone": "card-back12", "attachment": "Cards/card-back" },
+        { "name": "card-back2", "bone": "card-back2", "attachment": "Cards/card-back" },
+        { "name": "card-back11", "bone": "card-back11", "attachment": "Cards/card-back" },
+        { "name": "card-back3", "bone": "card-back3", "attachment": "Cards/card-back" },
+        { "name": "card-back10", "bone": "card-back10", "attachment": "Cards/card-back" },
+        { "name": "card-back4", "bone": "card-back4", "attachment": "Cards/card-back" },
+        { "name": "card-back9", "bone": "card-back9", "attachment": "Cards/card-back" },
+        { "name": "card-back5", "bone": "card-back5", "attachment": "Cards/card-back" },
+        { "name": "card-back8", "bone": "card-back8", "attachment": "Cards/card-back" },
+        { "name": "card-back6", "bone": "card-back6", "attachment": "Cards/card-back" },
+        { "name": "card-back7", "bone": "card-back7", "attachment": "Cards/card-back" },
+        { "name": "Cards/clubsPicked", "bone": "club", "attachment": "Cards/clubsPicked" },
+        { "name": "Cards/clubsGlow", "bone": "Cards/clubsGlow", "attachment": "Cards/clubsGlow" },
+        { "name": "Cards/diamondsPicked", "bone": "diamonds", "attachment": "Cards/diamondsPicked" },
+        { "name": "diamonds/Glow", "bone": "diamonds/Glow", "attachment": "Cards/diamondsGlow" },
+        { "name": "Cards/heartsPicked", "bone": "hearts", "attachment": "Cards/heartsPicked" },
+        { "name": "heartsGlow", "bone": "heartsGlow", "attachment": "Cards/heartsGlow" },
+        { "name": "Cards/spadesPicked", "bone": "spades", "attachment": "Cards/spadesPicked" },
+        { "name": "spadesGlow", "bone": "spadesGlow", "attachment": "Cards/spadesGlow" }
+    ],
+    "transform": [
+        {
+            "name": "aceClubConst",
+            "order": 2,
+            "bones": ["ace-clubs"],
+            "target": "card-back1",
+            "mixX": 1.4672,
+            "mixY": 1,
+            "mixScaleX": 1.2896,
+            "mixScaleY": 1,
+            "mixShearY": 0
+        },
+        {
+            "name": "card-back",
+            "bones": ["card-shadow1"],
+            "target": "card-back1",
+            "mixShearY": 0
+        },
+        {
+            "name": "card-back1",
+            "order": 16,
+            "bones": ["cardGlow"],
+            "target": "card-back1",
+            "scaleX": 1.185,
+            "scaleY": 1.185,
+            "mixShearY": 0
+        },
+        {
+            "name": "card-back2",
+            "order": 3,
+            "bones": ["card-shadow2"],
+            "target": "card-back2",
+            "y": 1.2
+        },
+        {
+            "name": "card-back3",
+            "order": 5,
+            "bones": ["card-shadow3"],
+            "target": "card-back3",
+            "mixRotate": 0
+        },
+        {
+            "name": "R",
+            "order": 1,
+            "bones": ["L"],
+            "target": "R",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R2",
+            "order": 4,
+            "bones": ["L2"],
+            "target": "R2",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R3",
+            "order": 6,
+            "bones": ["L3"],
+            "target": "R3",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R4",
+            "order": 7,
+            "bones": ["L4"],
+            "target": "R4",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R5",
+            "order": 8,
+            "bones": ["L5"],
+            "target": "R5",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R6",
+            "order": 9,
+            "bones": ["L6"],
+            "target": "R6",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R7",
+            "order": 10,
+            "bones": ["L7"],
+            "target": "R7",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R8",
+            "order": 11,
+            "bones": ["L8"],
+            "target": "R8",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R9",
+            "order": 12,
+            "bones": ["L9"],
+            "target": "R9",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R10",
+            "order": 13,
+            "bones": ["L10"],
+            "target": "R10",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R11",
+            "order": 14,
+            "bones": ["L11"],
+            "target": "R11",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        },
+        {
+            "name": "R12",
+            "order": 15,
+            "bones": ["L12"],
+            "target": "R12",
+            "x": -311.05,
+            "y": 0.61,
+            "mixRotate": 0,
+            "mixX": -1,
+            "mixScaleX": -1
+        }
+    ],
+    "skins": [
+        {
+            "name": "default",
+            "attachments": {
+                "ace-clubs": {
+                    "Cards/ace-clubs": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "ace-clubs2": {
+                    "Cards/ace-clubs": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "ace-diamonds": {
+                    "Cards/ace-diamonds": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "ace-diamonds2": {
+                    "Cards/ace-diamonds": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "ace-hearts": {
+                    "Cards/ace-hearts": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "ace-hearts2": {
+                    "Cards/ace-hearts": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "ace-spades": {
+                    "Cards/ace-spades": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "ace-spades2": {
+                    "Cards/ace-spades": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.04, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back1": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, -2.01, -225.86, 1, 1, 33, 4.03, -226.48, 1, 1, 33, 4.03, 229.52, 1, 1, 32, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back2": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 39, -2.01, -225.86, 1, 1, 38, 4.03, -226.48, 1, 1, 38, 4.03, 229.52, 1, 1, 39, -2.01,
+                            230.14, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back3": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 40, -1.95, -225.92, 1, 1, 41, 4.09, -226.54, 1, 1, 41, 4.09, 229.46, 1, 1, 40, -1.95,
+                            230.08, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back4": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 43, -1.95, -225.92, 1, 1, 42, 4.09, -226.54, 1, 1, 42, 4.09, 229.46, 1, 1, 43, -1.95,
+                            230.08, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back5": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 45, -1.95, -225.92, 1, 1, 44, 4.09, -226.54, 1, 1, 44, 4.09, 229.46, 1, 1, 45, -1.95,
+                            230.08, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back6": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 46, -1.95, -225.92, 1, 1, 47, 4.09, -226.54, 1, 1, 47, 4.09, 229.46, 1, 1, 46, -1.95,
+                            230.08, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back7": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 49, -1.95, -225.92, 1, 1, 48, 4.09, -226.54, 1, 1, 48, 4.09, 229.46, 1, 1, 49, -1.95,
+                            230.08, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back8": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 50, 309.09, -226.54, 1, 1, 51, -306.95, -225.92, 1, 1, 51, -306.95, 230.08, 1, 1, 50,
+                            309.09, 229.46, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back9": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 52, -1.95, -225.92, 1, 1, 53, 4.09, -226.54, 1, 1, 53, 4.09, 229.46, 1, 1, 52, -1.95,
+                            230.08, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back10": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 55, 309.09, -226.54, 1, 1, 54, -306.95, -225.92, 1, 1, 54, -306.95, 230.08, 1, 1, 55,
+                            309.09, 229.46, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back11": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 56, -1.95, -225.92, 1, 1, 57, 4.09, -226.54, 1, 1, 57, 4.09, 229.46, 1, 1, 56, -1.95,
+                            230.08, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-back12": {
+                    "Cards/card-back": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 59, 309.09, -226.54, 1, 1, 58, -306.95, -225.92, 1, 1, 58, -306.95, 230.08, 1, 1, 59,
+                            309.09, 229.46, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 305,
+                        "height": 456
+                    }
+                },
+                "card-shadow1": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 32, 13.89, -249.7, 1, 1, 33, -11.87, -250.32, 1, 1, 33, -11.87, 253.37, 1, 1, 32, 13.89,
+                            253.98, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow2": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 39, 13.89, -248.5, 1, 1, 38, -11.87, -249.11, 1, 1, 38, -11.87, 254.57, 1, 1, 39, 13.89,
+                            255.18, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow3": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 40, 13.95, -249.76, 1, 1, 41, -11.81, -250.38, 1, 1, 41, -11.81, 253.31, 1, 1, 40, 13.95,
+                            253.92, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow4": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 43, 13.95, -249.77, 1, 1, 42, -11.81, -250.38, 1, 1, 42, -11.81, 253.31, 1, 1, 43, 13.95,
+                            253.92, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow5": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 45, 13.95, -249.76, 1, 1, 44, -11.81, -250.38, 1, 1, 44, -11.81, 253.31, 1, 1, 45, 13.95,
+                            253.92, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow6": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 46, 13.95, -249.76, 1, 1, 47, -11.81, -250.38, 1, 1, 47, -11.81, 253.31, 1, 1, 46, 13.95,
+                            253.92, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow7": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 49, 13.95, -249.76, 1, 1, 48, -11.81, -250.38, 1, 1, 48, -11.81, 253.31, 1, 1, 49, 13.95,
+                            253.92, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow8": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 50, 324.99, -250.38, 1, 1, 51, -322.85, -249.76, 1, 1, 51, -322.85, 253.92, 1, 1, 50,
+                            324.99, 253.31, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow9": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 52, 13.95, -249.76, 1, 1, 53, -11.81, -250.38, 1, 1, 53, -11.81, 253.31, 1, 1, 52, 13.95,
+                            253.92, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow10": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 55, 324.99, -250.38, 1, 1, 54, -322.85, -249.76, 1, 1, 54, -322.85, 253.92, 1, 1, 55,
+                            324.99, 253.31, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow11": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 56, 13.95, -249.76, 1, 1, 57, -11.81, -250.38, 1, 1, 57, -11.81, 253.31, 1, 1, 56, 13.95,
+                            253.92, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "card-shadow13": {
+                    "Cards/shadow": {
+                        "type": "mesh",
+                        "uvs": [1, 1, 0, 1, 0, 0, 1, 0],
+                        "triangles": [1, 3, 0, 1, 2, 3],
+                        "vertices": [
+                            1, 59, 324.99, -250.38, 1, 1, 58, -322.85, -249.76, 1, 1, 58, -322.85, 253.92, 1, 1, 59,
+                            324.99, 253.31, 1
+                        ],
+                        "hull": 4,
+                        "edges": [0, 2, 2, 4, 4, 6, 0, 6],
+                        "width": 333,
+                        "height": 498
+                    }
+                },
+                "cardGlow": {
+                    "cardGlow": { "width": 110, "height": 150 }
+                },
+                "Cards/clubsGlow": {
+                    "Cards/clubsGlow": { "width": 210, "height": 225 }
+                },
+                "Cards/clubsPicked": {
+                    "Cards/clubsPicked": { "x": 0.5, "y": 0.5, "width": 421, "height": 451 }
+                },
+                "Cards/diamondsPicked": {
+                    "Cards/diamondsPicked": { "x": 0.5, "y": 0.5, "width": 421, "height": 451 }
+                },
+                "Cards/heartsPicked": {
+                    "Cards/heartsPicked": { "x": 0.5, "y": 0.5, "width": 421, "height": 451 }
+                },
+                "Cards/spadesPicked": {
+                    "Cards/spadesPicked": { "x": 0.5, "y": 0.5, "width": 421, "height": 451 }
+                },
+                "diamonds/Glow": {
+                    "Cards/diamondsGlow": { "width": 230, "height": 247 }
+                },
+                "heartsGlow": {
+                    "Cards/heartsGlow": { "width": 210, "height": 225 }
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "pickEffect/pickEffectAdd_000": {
+                        "path": "pickEffect/pickEffectAdd_",
+                        "width": 100,
+                        "height": 150,
+                        "sequence": { "count": 10, "start": 0, "digits": 3, "setup": 9 }
+                    }
+                },
+                "saber3": {
+                    "2/saber_000": {
+                        "path": "saberRotate/saber_",
+                        "width": 220,
+                        "height": 300,
+                        "sequence": { "count": 30, "start": 0, "digits": 3 }
+                    }
+                },
+                "spadesGlow": {
+                    "Cards/spadesGlow": { "width": 210, "height": 225 }
+                }
+            }
+        }
+    ],
+    "events": {
+        "buttons": {},
+        "card1": {},
+        "card2": {},
+        "card3": {},
+        "card4": {},
+        "card5": {},
+        "card6": {},
+        "card7": {},
+        "card8": {},
+        "card9": {},
+        "card10": {},
+        "card11": {},
+        "card12": {},
+        "fadeIn": {},
+        "podiumLights": {},
+        "swap": {}
+    },
+    "animations": {
+        "cardFlipClubs": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "ffffffff" }
+                    ]
+                },
+                "ace-clubs2": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "ffffffff" }
+                    ]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [
+                        { "time": 0.3, "color": "fffffffe" },
+                        { "time": 0.3333, "color": "ffffff00" }
+                    ]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.0333, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.3333, "color": "ffffffff" },
+                        { "time": 0.4333, "color": "ffffff00" }
+                    ]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "card-back1": {
+                    "scale": [
+                        { "time": 0.0333 },
+                        {
+                            "time": 0.1,
+                            "x": 0.952,
+                            "y": 0.952,
+                            "curve": [0.177, 0.587, 0.233, 0, 0.167, 0.952, 0.233, 1.19]
+                        },
+                        {
+                            "time": 0.3,
+                            "x": 0,
+                            "y": 1.19,
+                            "curve": [0.367, 0, 0.483, 0.952, 0.367, 1.19, 0.483, 0.952]
+                        },
+                        { "time": 0.5, "x": 0.952, "y": 0.952 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R": {
+                    "scale": [
+                        { "time": 0.1 },
+                        { "time": 0.2333, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.3, "y": 1.121 },
+                        { "time": 0.3333, "y": 0.88 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [
+                        { "x": 0.412, "y": 0.412, "curve": "stepped" },
+                        { "time": 0.5667, "x": 0.412, "y": 0.412 },
+                        { "time": 0.7333, "x": 0.753, "y": 0.753 },
+                        { "time": 0.8333, "x": 0.473, "y": 0.473 }
+                    ]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "time": 0.6 }, { "time": 0.8333, "x": 1.05, "y": 1.05 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "pickEffect/pickEffectAdd_000": {
+                        "pickEffect/pickEffectAdd_000": {
+                            "sequence": [
+                                { "time": 0.0333, "mode": "loop", "delay": 0.0333 },
+                                { "time": 0.3667, "mode": "loop", "index": 9, "delay": 0.0833 },
+                                { "time": 0.4, "mode": "loop", "index": 9 }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "cardFlipDiamonds": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "ffffffff" }
+                    ]
+                },
+                "ace-diamonds": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "ffffffff" }
+                    ]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [
+                        { "time": 0.3, "color": "fffffffe" },
+                        { "time": 0.3333, "color": "ffffff00" }
+                    ]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.0333, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.3333, "color": "ffffffff" },
+                        { "time": 0.4333, "color": "ffffff00" }
+                    ]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "card-back1": {
+                    "scale": [
+                        { "time": 0.0333 },
+                        {
+                            "time": 0.1,
+                            "x": 0.952,
+                            "y": 0.952,
+                            "curve": [0.177, 0.587, 0.233, 0, 0.167, 0.952, 0.233, 1.19]
+                        },
+                        {
+                            "time": 0.3,
+                            "x": 0,
+                            "y": 1.19,
+                            "curve": [0.367, 0, 0.483, 0.952, 0.367, 1.19, 0.483, 0.952]
+                        },
+                        { "time": 0.5, "x": 0.952, "y": 0.952 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R": {
+                    "scale": [
+                        { "time": 0.1 },
+                        { "time": 0.2333, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.3, "y": 1.121 },
+                        { "time": 0.3333, "y": 0.88 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "diamonds": {
+                    "scale": [
+                        { "x": 0.328, "y": 0.328, "curve": "stepped" },
+                        { "time": 0.5667, "x": 0.328, "y": 0.328 },
+                        { "time": 0.7333, "x": 0.753, "y": 0.753 },
+                        { "time": 0.8333, "x": 0.473, "y": 0.473 }
+                    ]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "time": 0.6 }, { "time": 0.8333, "x": 1.05, "y": 1.05 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "pickEffect/pickEffectAdd_000": {
+                        "pickEffect/pickEffectAdd_000": {
+                            "sequence": [
+                                { "time": 0.0333, "mode": "loop", "delay": 0.0333 },
+                                { "time": 0.3667, "mode": "loop", "index": 9, "delay": 0.0833 },
+                                { "time": 0.4, "mode": "loop", "index": 9 }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "cardFlipHearts": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "ffffffff" }
+                    ]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "fffffffe" }
+                    ]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [
+                        { "time": 0.3, "color": "fffffffe" },
+                        { "time": 0.3333, "color": "ffffff00" }
+                    ]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.0333, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.3333, "color": "ffffffff" },
+                        { "time": 0.4333, "color": "ffffff00" }
+                    ]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "card-back1": {
+                    "scale": [
+                        { "time": 0.0333 },
+                        {
+                            "time": 0.1,
+                            "x": 0.952,
+                            "y": 0.952,
+                            "curve": [0.177, 0.587, 0.233, 0, 0.167, 0.952, 0.233, 1.19]
+                        },
+                        {
+                            "time": 0.3,
+                            "x": 0,
+                            "y": 1.19,
+                            "curve": [0.367, 0, 0.483, 0.952, 0.367, 1.19, 0.483, 0.952]
+                        },
+                        { "time": 0.5, "x": 0.952, "y": 0.952 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R": {
+                    "scale": [
+                        { "time": 0.1 },
+                        { "time": 0.2333, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.3, "y": 1.121 },
+                        { "time": 0.3333, "y": 0.88 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "diamonds": {
+                    "scale": [{ "x": 0.328, "y": 0.328 }]
+                },
+                "hearts": {
+                    "translate": [{ "x": -2.5 }],
+                    "scale": [
+                        { "x": 0.412, "y": 0.412, "curve": "stepped" },
+                        { "time": 0.5667, "x": 0.412, "y": 0.412 },
+                        { "time": 0.7333, "x": 0.753, "y": 0.753 },
+                        { "time": 0.8333, "x": 0.473, "y": 0.473 }
+                    ]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "time": 0.6 }, { "time": 0.8333, "x": 1.05, "y": 1.05 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "pickEffect/pickEffectAdd_000": {
+                        "pickEffect/pickEffectAdd_000": {
+                            "sequence": [
+                                { "time": 0.0333, "mode": "loop", "delay": 0.0333 },
+                                { "time": 0.3667, "mode": "loop", "index": 9, "delay": 0.0833 },
+                                { "time": 0.4, "mode": "loop", "index": 9 }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "cardFlipSpades": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "ffffffff" }
+                    ]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.2667, "color": "ffffff00" },
+                        { "time": 0.3, "color": "ffffffff" }
+                    ]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [
+                        { "time": 0.3, "color": "fffffffe" },
+                        { "time": 0.3333, "color": "ffffff00" }
+                    ]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.0333, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.3333, "color": "ffffffff" },
+                        { "time": 0.4333, "color": "ffffff00" }
+                    ]
+                },
+                "spadesGlow": {
+                    "rgba": [
+                        { "color": "ffffff00", "curve": "stepped" },
+                        { "time": 0.5333, "color": "ffffff00" },
+                        { "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+                        { "time": 0.8, "color": "ffffffff" },
+                        { "time": 0.8333, "color": "ffffff00" }
+                    ]
+                }
+            },
+            "bones": {
+                "card-back1": {
+                    "scale": [
+                        { "time": 0.0333 },
+                        {
+                            "time": 0.1,
+                            "x": 0.952,
+                            "y": 0.952,
+                            "curve": [0.177, 0.587, 0.233, 0, 0.167, 0.952, 0.233, 1.19]
+                        },
+                        {
+                            "time": 0.3,
+                            "x": 0,
+                            "y": 1.19,
+                            "curve": [0.367, 0, 0.483, 0.952, 0.367, 1.19, 0.483, 0.952]
+                        },
+                        { "time": 0.5, "x": 0.952, "y": 0.952 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R": {
+                    "scale": [
+                        { "time": 0.1 },
+                        { "time": 0.2333, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.3, "y": 1.121 },
+                        { "time": 0.3333, "y": 0.88 },
+                        { "time": 0.5667 }
+                    ]
+                },
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "diamonds": {
+                    "scale": [{ "x": 0.328, "y": 0.328 }]
+                },
+                "hearts": {
+                    "translate": [{ "x": -2.5 }],
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "spades": {
+                    "scale": [
+                        { "x": 0.401, "y": 0.401, "curve": "stepped" },
+                        { "time": 0.5667, "x": 0.401, "y": 0.401 },
+                        { "time": 0.7333, "x": 0.753, "y": 0.753 },
+                        { "time": 0.8, "x": 0.401, "y": 0.401 }
+                    ]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "time": 0.6 }, { "time": 0.8333, "x": 1.05, "y": 1.05 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "pickEffect/pickEffectAdd_000": {
+                        "pickEffect/pickEffectAdd_000": {
+                            "sequence": [
+                                { "time": 0.0333, "mode": "loop", "delay": 0.0333 },
+                                { "time": 0.3667, "mode": "loop", "index": 9, "delay": 0.0833 },
+                                { "time": 0.4, "mode": "loop", "index": 9 }
+                            ]
+                        }
+                    }
+                }
+            }
+        },
+        "cardIdle": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "cardGlow": {
+                    "rgba": [
+                        { "color": "ffffff00" },
+                        { "time": 1, "color": "ffffffff" },
+                        { "time": 2, "color": "ffffff00" }
+                    ]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "saber3": {
+                    "rgba": [
+                        {
+                            "color": "ffffff00",
+                            "curve": [0.333, 1, 0.667, 1, 0.333, 1, 0.667, 1, 0.333, 1, 0.667, 1, 0.249, 0, 0.304, 1]
+                        },
+                        {
+                            "time": 1,
+                            "color": "ffffffff",
+                            "curve": [1.333, 1, 1.667, 1, 1.333, 1, 1.667, 1, 1.333, 1, 1.667, 1, 1.695, 1, 1.667, 0]
+                        },
+                        { "time": 2, "color": "ffffff00" }
+                    ]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "card-back1": {
+                    "rotate": [{ "value": 0.24 }],
+                    "translate": [{ "x": 0.02, "y": 1.53 }]
+                },
+                "bone15": {
+                    "scale": [
+                        { "x": 0.932, "y": 0.932 },
+                        { "time": 1, "x": 0.994, "y": 0.994 },
+                        { "time": 2, "x": 0.932, "y": 0.932 }
+                    ]
+                },
+                "saber2": {
+                    "scale": [
+                        { "x": 0.461, "y": 0.461 },
+                        { "time": 1, "x": 0.49, "y": 0.49 },
+                        { "time": 2, "x": 0.461, "y": 0.461 }
+                    ]
+                },
+                "root": {
+                    "scale": [{ "x": 1.046 }]
+                }
+            },
+            "attachments": {
+                "default": {
+                    "saber3": {
+                        "2/saber_000": {
+                            "sequence": [{ "mode": "loop", "delay": 0.0333 }]
+                        }
+                    }
+                }
+            }
+        },
+        "clubsIdle": {
+            "slots": {
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "x": 1.05, "y": 1.05 }]
+                }
+            }
+        },
+        "clubsOff": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffffff" }, { "time": 0.3333, "color": "ffffff89" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{}, { "time": 0.3333, "x": 0.96, "y": 0.96 }]
+                }
+            }
+        },
+        "diamondsIdle": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "x": 1.05, "y": 1.05 }]
+                }
+            }
+        },
+        "diamondsOff": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffffff" }, { "time": 0.3333, "color": "ffffff89" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{}, { "time": 0.3333, "x": 0.96, "y": 0.96 }]
+                }
+            }
+        },
+        "heartsIdle": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "x": 1.05, "y": 1.05 }]
+                }
+            }
+        },
+        "heartsOff": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffffff" }, { "time": 0.3333, "color": "ffffff89" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{}, { "time": 0.3333, "x": 0.96, "y": 0.96 }]
+                }
+            }
+        },
+        "spadesIdle": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 },
+                        { "time": 0.5333 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{ "x": 1.05, "y": 1.05 }]
+                }
+            }
+        },
+        "spadesOff": {
+            "slots": {
+                "ace-clubs": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-clubs2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-diamonds2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-hearts2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "ace-spades2": {
+                    "rgba": [{ "color": "ffffffff" }, { "time": 0.3333, "color": "ffffff89" }]
+                },
+                "card-back1": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-back12": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow2": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow3": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow4": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow5": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow6": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow7": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow8": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow9": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow10": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow11": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "card-shadow13": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/clubsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/diamondsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/heartsPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "Cards/spadesPicked": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "diamonds/Glow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "heartsGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "rgba": [{ "color": "ffffff00" }]
+                },
+                "spadesGlow": {
+                    "rgba": [{ "color": "ffffff00" }]
+                }
+            },
+            "bones": {
+                "R2": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R3": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R4": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R5": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R6": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R7": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R8": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R9": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R10": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R11": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "R12": {
+                    "scale": [
+                        { "time": 0.0667 },
+                        { "time": 0.2, "y": 1.121, "curve": "stepped" },
+                        { "time": 0.2667, "y": 1.121 },
+                        { "time": 0.3, "y": 0.88 }
+                    ]
+                },
+                "club": {
+                    "scale": [{ "x": 0.412, "y": 0.412 }]
+                },
+                "pickEffect/pickEffectAdd_000": {
+                    "scale": [{ "x": 4, "y": 4 }]
+                },
+                "Picker Stage": {
+                    "scale": [{}, { "time": 0.3333, "x": 0.96, "y": 0.96 }]
+                }
+            }
+        }
+    }
+}

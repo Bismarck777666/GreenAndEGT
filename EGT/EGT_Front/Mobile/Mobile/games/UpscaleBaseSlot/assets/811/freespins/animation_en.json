@@ -1,0 +1,157 @@
+{
+    "children": [
+        {
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "name": "fsBackground",
+            "picID": "bgr.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "fsBackground"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "text_intro",
+                    "picID": "FK_sp_intro.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "text_intro"
+                },
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "pressStart",
+                    "picID": "FK_sp_start.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "pressStart"
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "introContainer",
+            "movable": false,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "introContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "text_retr",
+                    "picID": "FK_sp_retr.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "text_retr"
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "retriggerContainer",
+            "movable": false,
+            "visible": false,
+            "graphicsAlpha": 0,
+            "id": "retriggerContainer"
+        },
+        {
+            "children": [
+                {
+                    "type": "image",
+                    "x": 0,
+                    "y": 0,
+                    "width": 960,
+                    "height": 540,
+                    "name": "text_outro",
+                    "picID": "FK_sp_total.png",
+                    "movable": true,
+                    "visible": true,
+                    "scale": 1,
+                    "id": "text_outro"
+                },
+                {
+                    "type": "BText",
+                    "x": 384,
+                    "y": 300,
+                    "fontSize": 70,
+                    "name": "winAmount",
+                    "scale": 1,
+                    "text": "2.56",
+                    "id": "winAmount",
+                    "fontFamily": "numbers",
+                    "align": "left",
+                    "movable": true,
+                    "visible": true
+                },
+                {
+                    "type": "BText",
+                    "x": 580,
+                    "y": 304,
+                    "fontSize": 65,
+                    "name": "winCurrency",
+                    "scale": 1,
+                    "text": "EUR",
+                    "id": "winCurrency",
+                    "fontFamily": "numbers",
+                    "align": "left",
+                    "movable": true,
+                    "visible": true
+                }
+            ],
+            "type": "rectangle",
+            "x": 0,
+            "y": 0,
+            "width": 960,
+            "height": 540,
+            "fillColor": 16727615,
+            "scale": 1,
+            "strokeColor": 1378570,
+            "strokeWidth": 0,
+            "name": "outroContainer",
+            "movable": false,
+            "visible": true,
+            "graphicsAlpha": 0,
+            "id": "outroContainer"
+        }
+    ],
+    "resources": ["bgr.png", "freespinResources_en.json"],
+    "fontNames": [],
+    "videos": [],
+    "videoAlternative": [],
+    "bitmapFonts": ["numbers"],
+    "fontStyles": []
+}

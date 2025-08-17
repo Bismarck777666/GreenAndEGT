@@ -1,0 +1,1294 @@
+
+09.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG_25
+  rotate: false
+  xy: 1825, 847
+  size: 166, 127
+  orig: 176, 233
+  offset: 5, 53
+  index: -1
+Border_25
+  rotate: false
+  xy: 2, 1737
+  size: 176, 129
+  orig: 176, 233
+  offset: 0, 52
+  index: -1
+shadow-under-text_25
+  rotate: false
+  xy: 1595, 88
+  size: 172, 40
+  orig: 176, 233
+  offset: 0, 52
+  index: -1
+spine_ball/spine_ball_000
+  rotate: true
+  xy: 739, 543
+  size: 141, 145
+  orig: 192, 192
+  offset: 27, 44
+  index: -1
+spine_ball/spine_ball_001
+  rotate: true
+  xy: 886, 543
+  size: 141, 145
+  orig: 325, 325
+  offset: 94, 108
+  index: -1
+spine_ball/spine_ball_002
+  rotate: true
+  xy: 1033, 543
+  size: 141, 145
+  orig: 325, 325
+  offset: 94, 106
+  index: -1
+spine_ball/spine_ball_003
+  rotate: true
+  xy: 1795, 559
+  size: 141, 146
+  orig: 325, 325
+  offset: 94, 105
+  index: -1
+spine_ball/spine_ball_004
+  rotate: true
+  xy: 1500, 687
+  size: 142, 146
+  orig: 325, 325
+  offset: 94, 103
+  index: -1
+spine_ball/spine_ball_005
+  rotate: true
+  xy: 1500, 831
+  size: 142, 147
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_006
+  rotate: true
+  xy: 742, 686
+  size: 142, 146
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_007
+  rotate: true
+  xy: 2, 685
+  size: 142, 145
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_008
+  rotate: true
+  xy: 149, 685
+  size: 142, 145
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_009
+  rotate: true
+  xy: 592, 685
+  size: 142, 145
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_010
+  rotate: true
+  xy: 298, 830
+  size: 143, 145
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_011
+  rotate: true
+  xy: 1649, 830
+  size: 143, 145
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_012
+  rotate: true
+  xy: 1796, 702
+  size: 143, 145
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_013
+  rotate: true
+  xy: 1352, 829
+  size: 143, 146
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_014
+  rotate: true
+  xy: 446, 832
+  size: 144, 146
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_015
+  rotate: true
+  xy: 905, 830
+  size: 143, 147
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_016
+  rotate: true
+  xy: 1054, 830
+  size: 143, 147
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_017
+  rotate: true
+  xy: 607, 975
+  size: 144, 148
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_018
+  rotate: true
+  xy: 1056, 975
+  size: 144, 148
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_019
+  rotate: false
+  xy: 2, 987
+  size: 144, 150
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_020
+  rotate: true
+  xy: 911, 1123
+  size: 144, 151
+  orig: 325, 325
+  offset: 94, 102
+  index: -1
+spine_ball/spine_ball_021
+  rotate: true
+  xy: 455, 978
+  size: 144, 150
+  orig: 325, 325
+  offset: 94, 104
+  index: -1
+spine_ball/spine_ball_022
+  rotate: true
+  xy: 305, 1270
+  size: 145, 151
+  orig: 325, 325
+  offset: 94, 105
+  index: -1
+spine_ball/spine_ball_023
+  rotate: true
+  xy: 1864, 1272
+  size: 145, 151
+  orig: 325, 325
+  offset: 94, 107
+  index: -1
+spine_ball/spine_ball_024
+  rotate: true
+  xy: 303, 1123
+  size: 145, 150
+  orig: 325, 325
+  offset: 94, 109
+  index: -1
+spine_ball/spine_ball_025
+  rotate: true
+  xy: 458, 1124
+  size: 146, 149
+  orig: 325, 325
+  offset: 94, 111
+  index: -1
+spine_ball/spine_ball_026
+  rotate: true
+  xy: 1864, 1124
+  size: 146, 149
+  orig: 325, 325
+  offset: 94, 113
+  index: -1
+spine_ball/spine_ball_027
+  rotate: true
+  xy: 773, 1273
+  size: 147, 150
+  orig: 325, 325
+  offset: 94, 114
+  index: -1
+spine_ball/spine_ball_028
+  rotate: true
+  xy: 1075, 1270
+  size: 147, 149
+  orig: 325, 325
+  offset: 94, 116
+  index: -1
+spine_ball/spine_ball_029
+  rotate: true
+  xy: 1848, 1419
+  size: 148, 149
+  orig: 325, 325
+  offset: 94, 117
+  index: -1
+spine_ball/spine_ball_030
+  rotate: false
+  xy: 611, 1269
+  size: 148, 148
+  orig: 325, 325
+  offset: 94, 118
+  index: -1
+spine_ball/spine_ball_031
+  rotate: false
+  xy: 308, 1417
+  size: 149, 148
+  orig: 325, 325
+  offset: 94, 119
+  index: -1
+spine_ball/spine_ball_032
+  rotate: false
+  xy: 1696, 1568
+  size: 150, 149
+  orig: 325, 325
+  offset: 94, 119
+  index: -1
+spine_ball/spine_ball_033
+  rotate: false
+  xy: 1106, 1419
+  size: 150, 148
+  orig: 325, 325
+  offset: 94, 120
+  index: -1
+spine_ball/spine_ball_034
+  rotate: false
+  xy: 1848, 1569
+  size: 151, 148
+  orig: 325, 325
+  offset: 94, 121
+  index: -1
+spine_ball/spine_ball_035
+  rotate: false
+  xy: 646, 1568
+  size: 152, 148
+  orig: 325, 325
+  offset: 94, 121
+  index: -1
+spine_ball/spine_ball_036
+  rotate: false
+  xy: 1080, 1569
+  size: 152, 148
+  orig: 325, 325
+  offset: 94, 122
+  index: -1
+spine_ball/spine_ball_037
+  rotate: false
+  xy: 180, 1719
+  size: 153, 148
+  orig: 325, 325
+  offset: 94, 123
+  index: -1
+spine_ball/spine_ball_038
+  rotate: false
+  xy: 335, 1719
+  size: 153, 148
+  orig: 325, 325
+  offset: 94, 123
+  index: -1
+spine_ball/spine_ball_039
+  rotate: true
+  xy: 1376, 1869
+  size: 154, 148
+  orig: 325, 325
+  offset: 94, 123
+  index: -1
+spine_ball/spine_ball_040
+  rotate: true
+  xy: 1526, 1869
+  size: 154, 148
+  orig: 325, 325
+  offset: 94, 124
+  index: -1
+spine_ball/spine_ball_041
+  rotate: true
+  xy: 1676, 1869
+  size: 154, 148
+  orig: 325, 325
+  offset: 94, 124
+  index: -1
+spine_ball/spine_ball_042
+  rotate: false
+  xy: 2, 1588
+  size: 154, 147
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_043
+  rotate: false
+  xy: 924, 1572
+  size: 154, 147
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_044
+  rotate: true
+  xy: 1826, 1869
+  size: 154, 148
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_045
+  rotate: false
+  xy: 1072, 1721
+  size: 154, 148
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_046
+  rotate: false
+  xy: 615, 1720
+  size: 154, 148
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_047
+  rotate: false
+  xy: 490, 1571
+  size: 154, 147
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_048
+  rotate: false
+  xy: 158, 1570
+  size: 154, 147
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_049
+  rotate: false
+  xy: 1228, 1719
+  size: 153, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_050
+  rotate: false
+  xy: 1383, 1719
+  size: 153, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_051
+  rotate: false
+  xy: 1538, 1719
+  size: 153, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_052
+  rotate: false
+  xy: 1693, 1719
+  size: 153, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_053
+  rotate: false
+  xy: 1848, 1719
+  size: 153, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_054
+  rotate: false
+  xy: 1234, 1569
+  size: 152, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_055
+  rotate: false
+  xy: 1388, 1569
+  size: 152, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_056
+  rotate: false
+  xy: 619, 1419
+  size: 152, 147
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_057
+  rotate: false
+  xy: 1542, 1569
+  size: 152, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_058
+  rotate: false
+  xy: 2, 1438
+  size: 151, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_059
+  rotate: false
+  xy: 800, 1422
+  size: 151, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_060
+  rotate: false
+  xy: 1410, 1420
+  size: 151, 147
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_061
+  rotate: false
+  xy: 466, 1421
+  size: 151, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_062
+  rotate: false
+  xy: 1258, 1419
+  size: 150, 148
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_063
+  rotate: false
+  xy: 459, 1272
+  size: 150, 147
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_064
+  rotate: false
+  xy: 153, 1271
+  size: 150, 147
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_065
+  rotate: false
+  xy: 152, 1123
+  size: 149, 146
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_066
+  rotate: false
+  xy: 1226, 1270
+  size: 149, 147
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_067
+  rotate: false
+  xy: 1377, 1123
+  size: 149, 146
+  orig: 325, 325
+  offset: 94, 126
+  index: -1
+spine_ball/spine_ball_068
+  rotate: false
+  xy: 2, 1139
+  size: 148, 147
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_069
+  rotate: false
+  xy: 761, 1124
+  size: 148, 147
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_070
+  rotate: false
+  xy: 609, 1121
+  size: 148, 146
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_071
+  rotate: false
+  xy: 759, 976
+  size: 147, 146
+  orig: 325, 325
+  offset: 94, 125
+  index: -1
+spine_ball/spine_ball_072
+  rotate: false
+  xy: 1075, 1121
+  size: 147, 147
+  orig: 325, 325
+  offset: 94, 124
+  index: -1
+spine_ball/spine_ball_073
+  rotate: false
+  xy: 1829, 976
+  size: 147, 146
+  orig: 325, 325
+  offset: 94, 124
+  index: -1
+spine_ball/spine_ball_074
+  rotate: false
+  xy: 908, 975
+  size: 146, 146
+  orig: 325, 325
+  offset: 94, 124
+  index: -1
+spine_ball/spine_ball_075
+  rotate: true
+  xy: 148, 975
+  size: 146, 147
+  orig: 325, 325
+  offset: 94, 123
+  index: -1
+spine_ball/spine_ball_076
+  rotate: false
+  xy: 1373, 975
+  size: 146, 146
+  orig: 325, 325
+  offset: 94, 123
+  index: -1
+spine_ball/spine_ball_077
+  rotate: false
+  xy: 924, 1722
+  size: 145, 146
+  orig: 325, 325
+  offset: 94, 122
+  index: -1
+spine_ball/spine_ball_078
+  rotate: false
+  xy: 1678, 975
+  size: 145, 146
+  orig: 325, 325
+  offset: 94, 122
+  index: -1
+spine_ball/spine_ball_079
+  rotate: true
+  xy: 757, 830
+  size: 144, 146
+  orig: 325, 325
+  offset: 94, 121
+  index: -1
+spine_ball/spine_ball_080
+  rotate: true
+  xy: 2, 829
+  size: 144, 146
+  orig: 325, 325
+  offset: 94, 120
+  index: -1
+spine_ball/spine_ball_081
+  rotate: true
+  xy: 150, 829
+  size: 144, 146
+  orig: 325, 325
+  offset: 94, 119
+  index: -1
+spine_ball/spine_ball_082
+  rotate: true
+  xy: 594, 829
+  size: 144, 146
+  orig: 325, 325
+  offset: 94, 118
+  index: -1
+spine_ball/spine_ball_083
+  rotate: true
+  xy: 445, 687
+  size: 143, 145
+  orig: 325, 325
+  offset: 94, 117
+  index: -1
+spine_ball/spine_ball_084
+  rotate: true
+  xy: 1038, 686
+  size: 142, 145
+  orig: 325, 325
+  offset: 94, 116
+  index: -1
+spine_ball/spine_ball_085
+  rotate: true
+  xy: 298, 685
+  size: 143, 144
+  orig: 325, 325
+  offset: 94, 115
+  index: -1
+spine_ball/spine_ball_086
+  rotate: true
+  xy: 1185, 685
+  size: 142, 145
+  orig: 325, 325
+  offset: 94, 113
+  index: -1
+spine_ball/spine_ball_087
+  rotate: true
+  xy: 1332, 685
+  size: 142, 145
+  orig: 325, 325
+  offset: 94, 111
+  index: -1
+spine_ball/spine_ball_088
+  rotate: true
+  xy: 1629, 543
+  size: 141, 145
+  orig: 325, 325
+  offset: 94, 110
+  index: -1
+spine_ball/spine_ball_089
+  rotate: true
+  xy: 157, 542
+  size: 141, 145
+  orig: 325, 325
+  offset: 94, 110
+  index: -1
+spine_ball_fx/spine_ball_fx_000
+  rotate: true
+  xy: 1923, 443
+  size: 114, 97
+  orig: 203, 203
+  offset: 33, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_001
+  rotate: false
+  xy: 1472, 31
+  size: 121, 97
+  orig: 203, 203
+  offset: 30, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_002
+  rotate: false
+  xy: 861, 55
+  size: 134, 96
+  orig: 203, 203
+  offset: 28, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_003
+  rotate: false
+  xy: 719, 41
+  size: 140, 96
+  orig: 203, 203
+  offset: 27, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_004
+  rotate: true
+  xy: 490, 1724
+  size: 143, 107
+  orig: 203, 203
+  offset: 26, 50
+  index: -1
+spine_ball_fx/spine_ball_fx_005
+  rotate: false
+  xy: 902, 153
+  size: 145, 114
+  orig: 203, 203
+  offset: 24, 42
+  index: -1
+spine_ball_fx/spine_ball_fx_006
+  rotate: false
+  xy: 158, 150
+  size: 146, 119
+  orig: 203, 203
+  offset: 24, 37
+  index: -1
+spine_ball_fx/spine_ball_fx_007
+  rotate: false
+  xy: 1184, 274
+  size: 148, 124
+  orig: 203, 203
+  offset: 24, 32
+  index: -1
+spine_ball_fx/spine_ball_fx_008
+  rotate: false
+  xy: 154, 52
+  size: 149, 96
+  orig: 203, 203
+  offset: 24, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_009
+  rotate: false
+  xy: 2, 57
+  size: 150, 97
+  orig: 203, 203
+  offset: 24, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_010
+  rotate: false
+  xy: 438, 57
+  size: 151, 100
+  orig: 203, 203
+  offset: 24, 59
+  index: -1
+spine_ball_fx/spine_ball_fx_011
+  rotate: false
+  xy: 1318, 57
+  size: 152, 101
+  orig: 203, 203
+  offset: 24, 59
+  index: -1
+spine_ball_fx/spine_ball_fx_012
+  rotate: false
+  xy: 1474, 130
+  size: 152, 102
+  orig: 203, 203
+  offset: 24, 59
+  index: -1
+spine_ball_fx/spine_ball_fx_013
+  rotate: false
+  xy: 1869, 153
+  size: 153, 106
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_014
+  rotate: false
+  xy: 1318, 160
+  size: 154, 107
+  orig: 203, 203
+  offset: 23, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_015
+  rotate: false
+  xy: 746, 158
+  size: 154, 109
+  orig: 203, 203
+  offset: 23, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_016
+  rotate: false
+  xy: 438, 159
+  size: 154, 110
+  orig: 203, 203
+  offset: 23, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_017
+  rotate: false
+  xy: 2, 156
+  size: 154, 113
+  orig: 203, 203
+  offset: 23, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_018
+  rotate: true
+  xy: 1622, 234
+  size: 154, 116
+  orig: 203, 203
+  offset: 23, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_019
+  rotate: true
+  xy: 1904, 261
+  size: 154, 119
+  orig: 203, 203
+  offset: 23, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_020
+  rotate: false
+  xy: 610, 274
+  size: 154, 122
+  orig: 203, 203
+  offset: 23, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_021
+  rotate: false
+  xy: 455, 271
+  size: 153, 125
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_022
+  rotate: false
+  xy: 300, 273
+  size: 153, 127
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_023
+  rotate: false
+  xy: 145, 271
+  size: 153, 129
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_024
+  rotate: false
+  xy: 1043, 410
+  size: 153, 131
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_025
+  rotate: false
+  xy: 440, 408
+  size: 152, 132
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_026
+  rotate: false
+  xy: 2, 414
+  size: 152, 133
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_027
+  rotate: true
+  xy: 304, 531
+  size: 152, 134
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_028
+  rotate: false
+  xy: 2, 549
+  size: 153, 134
+  orig: 203, 203
+  offset: 24, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_029
+  rotate: false
+  xy: 737, 408
+  size: 152, 133
+  orig: 203, 203
+  offset: 25, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_030
+  rotate: true
+  xy: 1627, 390
+  size: 151, 132
+  orig: 203, 203
+  offset: 26, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_031
+  rotate: false
+  xy: 891, 407
+  size: 150, 134
+  orig: 203, 203
+  offset: 27, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_032
+  rotate: false
+  xy: 1476, 409
+  size: 149, 135
+  orig: 203, 203
+  offset: 29, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_033
+  rotate: false
+  xy: 1479, 546
+  size: 148, 139
+  orig: 203, 203
+  offset: 30, 57
+  index: -1
+spine_ball_fx/spine_ball_fx_034
+  rotate: false
+  xy: 1180, 543
+  size: 146, 140
+  orig: 203, 203
+  offset: 31, 57
+  index: -1
+spine_ball_fx/spine_ball_fx_035
+  rotate: false
+  xy: 1328, 543
+  size: 146, 140
+  orig: 203, 203
+  offset: 32, 57
+  index: -1
+spine_ball_fx/spine_ball_fx_036
+  rotate: false
+  xy: 156, 402
+  size: 145, 138
+  orig: 203, 203
+  offset: 34, 57
+  index: -1
+spine_ball_fx/spine_ball_fx_037
+  rotate: false
+  xy: 1776, 417
+  size: 145, 140
+  orig: 203, 203
+  offset: 34, 57
+  index: -1
+spine_ball_fx/spine_ball_fx_038
+  rotate: false
+  xy: 1648, 686
+  size: 145, 142
+  orig: 203, 203
+  offset: 34, 56
+  index: -1
+spine_ball_fx/spine_ball_fx_039
+  rotate: false
+  xy: 590, 542
+  size: 145, 141
+  orig: 203, 203
+  offset: 34, 56
+  index: -1
+spine_ball_fx/spine_ball_fx_040
+  rotate: false
+  xy: 890, 686
+  size: 146, 142
+  orig: 203, 203
+  offset: 33, 56
+  index: -1
+spine_ball_fx/spine_ball_fx_041
+  rotate: false
+  xy: 1521, 975
+  size: 146, 145
+  orig: 203, 203
+  offset: 33, 54
+  index: -1
+spine_ball_fx/spine_ball_fx_042
+  rotate: false
+  xy: 1203, 829
+  size: 147, 143
+  orig: 203, 203
+  offset: 32, 56
+  index: -1
+spine_ball_fx/spine_ball_fx_043
+  rotate: false
+  xy: 297, 975
+  size: 147, 146
+  orig: 203, 203
+  offset: 32, 53
+  index: -1
+spine_ball_fx/spine_ball_fx_044
+  rotate: false
+  xy: 1528, 1122
+  size: 148, 146
+  orig: 203, 203
+  offset: 31, 52
+  index: -1
+spine_ball_fx/spine_ball_fx_045
+  rotate: false
+  xy: 1562, 1270
+  size: 149, 147
+  orig: 203, 203
+  offset: 30, 52
+  index: -1
+spine_ball_fx/spine_ball_fx_046
+  rotate: false
+  xy: 1678, 1123
+  size: 149, 145
+  orig: 203, 203
+  offset: 30, 54
+  index: -1
+spine_ball_fx/spine_ball_fx_047
+  rotate: true
+  xy: 771, 1718
+  size: 150, 151
+  orig: 203, 203
+  offset: 29, 49
+  index: -1
+spine_ball_fx/spine_ball_fx_048
+  rotate: false
+  xy: 1072, 1871
+  size: 150, 152
+  orig: 203, 203
+  offset: 29, 49
+  index: -1
+spine_ball_fx/spine_ball_fx_049
+  rotate: false
+  xy: 314, 1567
+  size: 150, 150
+  orig: 203, 203
+  offset: 29, 51
+  index: -1
+spine_ball_fx/spine_ball_fx_050
+  rotate: false
+  xy: 1224, 1871
+  size: 150, 152
+  orig: 203, 203
+  offset: 29, 48
+  index: -1
+spine_ball_fx/spine_ball_fx_051
+  rotate: false
+  xy: 768, 1870
+  size: 150, 153
+  orig: 203, 203
+  offset: 29, 47
+  index: -1
+spine_ball_fx/spine_ball_fx_052
+  rotate: false
+  xy: 156, 1869
+  size: 151, 154
+  orig: 203, 203
+  offset: 28, 47
+  index: -1
+spine_ball_fx/spine_ball_fx_053
+  rotate: false
+  xy: 615, 1871
+  size: 151, 152
+  orig: 203, 203
+  offset: 29, 49
+  index: -1
+spine_ball_fx/spine_ball_fx_054
+  rotate: false
+  xy: 309, 1869
+  size: 151, 154
+  orig: 203, 203
+  offset: 29, 47
+  index: -1
+spine_ball_fx/spine_ball_fx_055
+  rotate: false
+  xy: 2, 1868
+  size: 152, 155
+  orig: 203, 203
+  offset: 29, 46
+  index: -1
+spine_ball_fx/spine_ball_fx_056
+  rotate: false
+  xy: 462, 1869
+  size: 151, 154
+  orig: 203, 203
+  offset: 29, 46
+  index: -1
+spine_ball_fx/spine_ball_fx_057
+  rotate: false
+  xy: 920, 1870
+  size: 150, 153
+  orig: 203, 203
+  offset: 29, 47
+  index: -1
+spine_ball_fx/spine_ball_fx_058
+  rotate: false
+  xy: 1410, 1271
+  size: 150, 147
+  orig: 203, 203
+  offset: 29, 52
+  index: -1
+spine_ball_fx/spine_ball_fx_059
+  rotate: false
+  xy: 925, 1269
+  size: 148, 148
+  orig: 203, 203
+  offset: 30, 52
+  index: -1
+spine_ball_fx/spine_ball_fx_060
+  rotate: true
+  xy: 2, 1288
+  size: 148, 149
+  orig: 203, 203
+  offset: 30, 51
+  index: -1
+spine_ball_fx/spine_ball_fx_061
+  rotate: true
+  xy: 155, 1420
+  size: 148, 151
+  orig: 203, 203
+  offset: 31, 49
+  index: -1
+spine_ball_fx/spine_ball_fx_062
+  rotate: true
+  xy: 953, 1419
+  size: 148, 151
+  orig: 203, 203
+  offset: 31, 49
+  index: -1
+spine_ball_fx/spine_ball_fx_063
+  rotate: true
+  xy: 1563, 1419
+  size: 147, 151
+  orig: 203, 203
+  offset: 32, 50
+  index: -1
+spine_ball_fx/spine_ball_fx_064
+  rotate: true
+  xy: 1713, 1270
+  size: 147, 149
+  orig: 203, 203
+  offset: 32, 51
+  index: -1
+spine_ball_fx/spine_ball_fx_065
+  rotate: false
+  xy: 1224, 1121
+  size: 147, 147
+  orig: 203, 203
+  offset: 32, 53
+  index: -1
+spine_ball_fx/spine_ball_fx_066
+  rotate: true
+  xy: 1206, 974
+  size: 145, 146
+  orig: 203, 203
+  offset: 33, 54
+  index: -1
+spine_ball_fx/spine_ball_fx_067
+  rotate: false
+  xy: 444, 543
+  size: 144, 142
+  orig: 203, 203
+  offset: 33, 57
+  index: -1
+spine_ball_fx/spine_ball_fx_068
+  rotate: false
+  xy: 1198, 400
+  size: 142, 141
+  orig: 203, 203
+  offset: 35, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_069
+  rotate: false
+  xy: 1761, 274
+  size: 141, 141
+  orig: 203, 203
+  offset: 35, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_070
+  rotate: true
+  xy: 594, 398
+  size: 142, 140
+  orig: 203, 203
+  offset: 35, 59
+  index: -1
+spine_ball_fx/spine_ball_fx_071
+  rotate: false
+  xy: 2, 271
+  size: 141, 141
+  orig: 203, 203
+  offset: 36, 58
+  index: -1
+spine_ball_fx/spine_ball_fx_072
+  rotate: false
+  xy: 1043, 269
+  size: 139, 139
+  orig: 203, 203
+  offset: 38, 59
+  index: -1
+spine_ball_fx/spine_ball_fx_073
+  rotate: false
+  xy: 1342, 269
+  size: 139, 138
+  orig: 203, 203
+  offset: 38, 59
+  index: -1
+spine_ball_fx/spine_ball_fx_074
+  rotate: false
+  xy: 1483, 269
+  size: 137, 138
+  orig: 203, 203
+  offset: 40, 59
+  index: -1
+spine_ball_fx/spine_ball_fx_075
+  rotate: false
+  xy: 766, 269
+  size: 136, 136
+  orig: 203, 203
+  offset: 40, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_076
+  rotate: false
+  xy: 904, 270
+  size: 135, 135
+  orig: 203, 203
+  offset: 41, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_077
+  rotate: true
+  xy: 610, 139
+  size: 133, 134
+  orig: 203, 203
+  offset: 42, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_078
+  rotate: false
+  xy: 1184, 139
+  size: 132, 133
+  orig: 203, 203
+  offset: 43, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_079
+  rotate: false
+  xy: 306, 139
+  size: 130, 132
+  orig: 203, 203
+  offset: 45, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_080
+  rotate: false
+  xy: 1716, 1434
+  size: 129, 132
+  orig: 203, 203
+  offset: 46, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_081
+  rotate: false
+  xy: 1740, 143
+  size: 127, 129
+  orig: 203, 203
+  offset: 47, 60
+  index: -1
+spine_ball_fx/spine_ball_fx_082
+  rotate: false
+  xy: 1049, 140
+  size: 127, 127
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_083
+  rotate: false
+  xy: 303, 406
+  size: 127, 123
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_084
+  rotate: true
+  xy: 800, 1589
+  size: 127, 120
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_085
+  rotate: false
+  xy: 305, 23
+  size: 125, 114
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_086
+  rotate: false
+  xy: 591, 29
+  size: 126, 108
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_087
+  rotate: false
+  xy: 1342, 440
+  size: 125, 101
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_088
+  rotate: false
+  xy: 997, 39
+  size: 123, 99
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+spine_ball_fx/spine_ball_fx_089
+  rotate: false
+  xy: 1122, 40
+  size: 123, 97
+  orig: 203, 203
+  offset: 47, 61
+  index: -1
+text_25
+  rotate: true
+  xy: 1943, 669
+  size: 176, 46
+  orig: 176, 233
+  offset: 0, 52
+  index: -1

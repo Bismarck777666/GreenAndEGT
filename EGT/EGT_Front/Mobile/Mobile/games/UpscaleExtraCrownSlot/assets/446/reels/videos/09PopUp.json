@@ -1,0 +1,164 @@
+{"frames": {
+
+"09PopUp_000.png":
+{
+	"frame": {"x":1,"y":1,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_001.png":
+{
+	"frame": {"x":1,"y":317,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_002.png":
+{
+	"frame": {"x":1,"y":633,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_003.png":
+{
+	"frame": {"x":1,"y":949,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_004.png":
+{
+	"frame": {"x":1,"y":1265,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_005.png":
+{
+	"frame": {"x":1,"y":1581,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_006.png":
+{
+	"frame": {"x":317,"y":1,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_007.png":
+{
+	"frame": {"x":633,"y":1,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_008.png":
+{
+	"frame": {"x":949,"y":1,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_009.png":
+{
+	"frame": {"x":1265,"y":1,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_010.png":
+{
+	"frame": {"x":1581,"y":1,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_011.png":
+{
+	"frame": {"x":317,"y":317,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_012.png":
+{
+	"frame": {"x":317,"y":633,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_013.png":
+{
+	"frame": {"x":317,"y":949,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_014.png":
+{
+	"frame": {"x":317,"y":1265,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_015.png":
+{
+	"frame": {"x":317,"y":1581,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_016.png":
+{
+	"frame": {"x":633,"y":317,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_017.png":
+{
+	"frame": {"x":949,"y":317,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+},
+"09PopUp_018.png":
+{
+	"frame": {"x":1265,"y":317,"w":314,"h":314},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":314,"h":314},
+	"sourceSize": {"w":314,"h":314}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "09PopUp.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:f9fc65ad033735e632d60af018edb691:08becbd885bb47ab0b4fe5e77a8be043:275443ac19be4dd9bb91edcd56661890$"
+}
+}

@@ -1,0 +1,562 @@
+{
+  "skeleton": {
+    "hash": "9IE3tX5cSAc",
+    "spine": "4.1.23",
+    "x": -77.32,
+    "y": -77.77,
+    "width": 160,
+    "height": 160,
+    "images": "./images/",
+    "audio": "C:/KAGPID/Amusnet/20 Golden Coins_UpScale/03 Videos/workingFiles/Grapes"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.75,
+      "scaleY": 0.75
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 5.35,
+      "y": 4.46
+    },
+    {
+      "name": "GRAPE",
+      "parent": "bone",
+      "scaleX": 0.63,
+      "scaleY": 0.63
+    },
+    {
+      "name": "GR01",
+      "parent": "GRAPE",
+      "x": 50,
+      "y": -116
+    },
+    {
+      "name": "GR02",
+      "parent": "GRAPE",
+      "x": -131,
+      "y": -101
+    },
+    {
+      "name": "GR03",
+      "parent": "GRAPE",
+      "x": -35,
+      "y": -26
+    },
+    {
+      "name": "GR04",
+      "parent": "GRAPE",
+      "x": 29.22,
+      "y": -41.75
+    },
+    {
+      "name": "LEAF",
+      "parent": "GRAPE",
+      "rotation": -4.69,
+      "x": 15.9,
+      "y": 95.92
+    }
+  ],
+  "slots": [
+    {
+      "name": "grapes_flat_0003_leaf",
+      "bone": "LEAF",
+      "attachment": "grapes_flat_0003_leaf"
+    },
+    {
+      "name": "grapes_flat_0002_base",
+      "bone": "GR04",
+      "attachment": "grapes_flat_0002_base"
+    },
+    {
+      "name": "grapes_flat_0001_layer1",
+      "bone": "GR03",
+      "attachment": "grapes_flat_0001_layer1"
+    },
+    {
+      "name": "grapes_flat_0000_layer2",
+      "bone": "GR02",
+      "attachment": "grapes_flat_0000_layer2"
+    },
+    {
+      "name": "grape",
+      "bone": "GR01",
+      "attachment": "grape"
+    },
+    {
+      "name": "reff sequence/old animation grapes_000",
+      "bone": "GRAPE",
+      "color": "ffffff80"
+    },
+    {
+      "name": "MG_Desktop_FullHD",
+      "bone": "bone",
+      "color": "ffffff85"
+    },
+    {
+      "name": "prerender_effect/effect_000",
+      "bone": "bone",
+      "attachment": "prerender_effect/effect_",
+      "blend": "additive"
+    },
+    {
+      "name": "reff-center-grape",
+      "bone": "root"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "grape": {
+          "grape": {
+            "x": -49.5,
+            "y": 116.5,
+            "width": 373,
+            "height": 329
+          }
+        },
+        "grapes_flat_0000_layer2": {
+          "grapes_flat_0000_layer2": {
+            "x": 131.5,
+            "y": 101.5,
+            "width": 373,
+            "height": 329
+          }
+        },
+        "grapes_flat_0001_layer1": {
+          "grapes_flat_0001_layer1": {
+            "x": 35.5,
+            "y": 26.5,
+            "width": 373,
+            "height": 329
+          }
+        },
+        "grapes_flat_0002_base": {
+          "grapes_flat_0002_base": {
+            "x": -28.72,
+            "y": 42.25,
+            "width": 373,
+            "height": 329
+          }
+        },
+        "grapes_flat_0003_leaf": {
+          "grapes_flat_0003_leaf": {
+            "x": -7.4,
+            "y": -94.54,
+            "width": 373,
+            "height": 329
+          }
+        },
+        "prerender_effect/effect_000": {
+          "prerender_effect/effect_": {
+            "width": 320,
+            "height": 320,
+            "sequence": {
+              "count": 60,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "static": {
+      "slots": {
+        "MG_Desktop_FullHD": {
+          "attachment": [
+            {}
+          ]
+        },
+        "prerender_effect/effect_000": {
+          "rgba": [
+            {
+              "color": "ffffff86"
+            }
+          ]
+        },
+        "reff sequence/old animation grapes_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "prerender_effect/effect_000": {
+            "prerender_effect/effect_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "win": {
+      "slots": {
+        "MG_Desktop_FullHD": {
+          "attachment": [
+            {}
+          ]
+        },
+        "prerender_effect/effect_000": {
+          "rgba": [
+            {
+              "color": "ffffff86"
+            }
+          ]
+        },
+        "reff sequence/old animation grapes_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "LEAF": {
+          "rotate": [
+            {
+              "curve": [
+                0.45,
+                0,
+                0.55,
+                -9.25
+              ]
+            },
+            {
+              "time": 1,
+              "value": -9.25,
+              "curve": [
+                1.45,
+                -9.25,
+                1.55,
+                0
+              ]
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "curve": [
+                0.45,
+                1,
+                0.55,
+                1.085,
+                0.45,
+                1,
+                0.55,
+                1.085
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.085,
+              "y": 1.085,
+              "curve": [
+                1.45,
+                1.085,
+                1.55,
+                1,
+                1.45,
+                1.085,
+                1.55,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "GR01": {
+          "translate": [
+            {
+              "curve": [
+                0.45,
+                0,
+                0.55,
+                0.82,
+                0.45,
+                0,
+                0.55,
+                -6.68
+              ]
+            },
+            {
+              "time": 1,
+              "x": 0.82,
+              "y": -6.68,
+              "curve": [
+                1.45,
+                0.82,
+                1.55,
+                0,
+                1.45,
+                -6.68,
+                1.55,
+                0
+              ]
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "curve": [
+                0.45,
+                1,
+                0.55,
+                1.155,
+                0.45,
+                1,
+                0.55,
+                1.155
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.155,
+              "y": 1.155,
+              "curve": [
+                1.45,
+                1.155,
+                1.55,
+                1,
+                1.45,
+                1.155,
+                1.55,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "GR02": {
+          "translate": [
+            {
+              "curve": [
+                0.45,
+                0,
+                0.55,
+                3.34,
+                0.45,
+                0,
+                0.55,
+                -15.87
+              ]
+            },
+            {
+              "time": 1,
+              "x": 3.34,
+              "y": -15.87,
+              "curve": [
+                1.45,
+                3.34,
+                1.55,
+                0,
+                1.45,
+                -15.87,
+                1.55,
+                0
+              ]
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "curve": [
+                0.45,
+                1,
+                0.55,
+                1.153,
+                0.45,
+                1,
+                0.55,
+                1.153
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.153,
+              "y": 1.153,
+              "curve": [
+                1.45,
+                1.153,
+                1.55,
+                1,
+                1.45,
+                1.153,
+                1.55,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "GR03": {
+          "translate": [
+            {
+              "curve": [
+                0.45,
+                0,
+                0.55,
+                3.34,
+                0.45,
+                0,
+                0.55,
+                -1.67
+              ]
+            },
+            {
+              "time": 1,
+              "x": 3.34,
+              "y": -1.67,
+              "curve": [
+                1.45,
+                3.34,
+                1.55,
+                0,
+                1.45,
+                -1.67,
+                1.55,
+                0
+              ]
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "curve": [
+                0.45,
+                1,
+                0.55,
+                1.124,
+                0.45,
+                1,
+                0.55,
+                1.124
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.124,
+              "y": 1.124,
+              "curve": [
+                1.45,
+                1.124,
+                1.55,
+                1,
+                1.45,
+                1.124,
+                1.55,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        },
+        "GR04": {
+          "translate": [
+            {
+              "curve": [
+                0.45,
+                0,
+                0.55,
+                -2.51,
+                0.45,
+                0,
+                0.55,
+                2.51
+              ]
+            },
+            {
+              "time": 1,
+              "x": -2.51,
+              "y": 2.51,
+              "curve": [
+                1.45,
+                -2.51,
+                1.55,
+                0,
+                1.45,
+                2.51,
+                1.55,
+                0
+              ]
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "curve": [
+                0.45,
+                1,
+                0.55,
+                1.104,
+                0.45,
+                1,
+                0.55,
+                1.104
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.104,
+              "y": 1.104,
+              "curve": [
+                1.45,
+                1.104,
+                1.55,
+                1,
+                1.45,
+                1.104,
+                1.55,
+                1
+              ]
+            },
+            {
+              "time": 2
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "prerender_effect/effect_000": {
+            "prerender_effect/effect_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+    "children": [
+        {
+            "type": "image",
+            "x": 1,
+            "y": 336,
+            "width": 147,
+            "height": 41,
+            "name": "congrats",
+            "picID": "congrats.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "congrats"
+        },
+        {
+            "type": "image",
+            "x": 1,
+            "y": 336,
+            "width": 147,
+            "height": 41,
+            "name": "respin",
+            "picID": "Respin.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "respin"
+        },
+        {
+            "type": "image",
+            "x": 1,
+            "y": 336,
+            "width": 147,
+            "height": 41,
+            "name": "youWon",
+            "picID": "youWon.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "youWon"
+        },
+        {
+            "type": "image",
+            "x": 1,
+            "y": 336,
+            "width": 147,
+            "height": 41,
+            "name": "freespins",
+            "picID": "freespins.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "freespins"
+        },
+        {
+            "type": "image",
+            "x": 1,
+            "y": 336,
+            "width": 147,
+            "height": 41,
+            "name": "totalWin",
+            "picID": "totalWin.png",
+            "movable": true,
+            "visible": true,
+            "scale": 1,
+            "id": "totalWin"
+        },
+        {
+            "type": "text",
+            "x": 505,
+            "y": 475,
+            "fontSize": 25,
+            "fillColor": 16777215,
+            "strokeColor": 1378570,
+            "strokeWidth": 2,
+            "name": "startText",
+            "text": "PRESS ANYWHERE TO CONTINUE",
+            "fontWeight": 800,
+            "id": "startText",
+            "fontFamily": "Arial",
+            "letterSpacing": 0,
+            "lineHeight": 0,
+            "align": "center",
+            "movable": true,
+            "visible": true,
+            "wordWrap": false,
+            "wordWrapWidth": 100,
+            "breakWords": false,
+            "dropShadow": false,
+            "shadowAlpha": 1,
+            "shadowAngle": 0.5235987755982988,
+            "shadowBlur": 0,
+            "dropShadowDistance": 1,
+            "shadowColor": 0
+        }
+    ],
+    "resources": [
+        "en.json"
+    ],
+    "fontNames": [],
+    "videos": [],
+    "videoAlternative": [],
+    "bitmapFonts": [
+        "counter-export"
+    ],
+    "fontStyles": []
+}

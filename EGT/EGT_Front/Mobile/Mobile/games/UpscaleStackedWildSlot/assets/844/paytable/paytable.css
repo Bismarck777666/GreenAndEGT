@@ -1,0 +1,300 @@
+html {
+    font-size: 100%;
+}
+body {
+    font-size: 1em;
+}
+#PaytableContent {
+    background: #000000;
+    padding: 0 87px;
+    overflow: overlay;
+}
+
+#PaytableContent .title {
+    background-image: url('../Mobile/games/UpscaleStackedWildSlot/assets/844/paytable/title.png?v=3');
+    width: 528px;
+    height: 90px;
+    margin: 10px auto 5px auto;
+}
+
+#PaytableContent .panel {
+    background: #534a98;
+    border: 7px solid #9b630d;
+    border-radius: 35px;
+    margin-bottom: 2%;
+    padding: 10px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    float: left;
+}
+#PaytableContent .sectionTitle {
+    font: bold 40px arial, sans-serif;
+    text-shadow: 3px 3px 1px #000000;
+    color: #ffd332;
+    text-align: center;
+}
+#PaytableContent .panel.wild {
+    background: #e19234;
+}
+
+#PaytableContent .panel.wild,
+#PaytableContent .panel.scatter {
+    height: 496px;
+}
+#PaytableContent .panel.wild.ro,
+#PaytableContent .panel.scatter.ro {
+    height: 513px;
+}
+
+#PaytableContent .panel.full {
+    width: 100%;
+}
+#PaytableContent .panel.half {
+    width: 49%;
+}
+#PaytableContent .panel.even {
+    float: right;
+}
+
+#PaytableContent .panel h1 {
+    font: bold 2.5em arial, sans-serif;
+    color: #deaf0f;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 6px;
+    text-shadow: 0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903,
+        0px 0px 2px #001903, 0px 0px 2px #001903, 0px 0px 2px #001903;
+}
+
+#PaytableContent .panel p {
+    color: #ffd332;
+    text-shadow: 0px 1px 5px #000000;
+    font: bold 1.25em arial, sans-serif;
+    line-height: 1.55em;
+    text-align: center;
+    padding: 0 45px;
+}
+
+#PaytableContent .panel.wild p {
+    color: #fff;
+    text-shadow: 3px 2px 5px #000000;
+    height: 30px;
+    line-height: 2.125em;
+    font-weight: bold;
+    font-size: 28px;
+    padding: unset;
+}
+#PaytableContent .panel.wild.bg p {
+    font-size: 23px;
+}
+#PaytableContent .panel.wild p.ru {
+    font-size: 28px;
+}
+
+#PaytableContent .panel.gamble p span#GambleTextLine,
+#PaytableContent .panel.jackpot p span#JackpotTextLine {
+    font-size: 1.182em;
+    color: #fff;
+    margin-left: 10px;
+}
+#PaytableContent .panel.jackpot p span#JackpotTextLine {
+    line-height: 1.5em;
+    margin-left: 5px;
+}
+
+#PaytableContent .image {
+    background-image: url('../Mobile/games/UpscaleStackedWildSlot/assets/844/paytable/sprite.jpg');
+    float: left;
+    width: 212px;
+    height: 166px;
+}
+
+#PaytableContent .image.wild {
+    background-position: -637px -166px;
+    width: 210px;
+}
+#PaytableContent .image.scatter {
+    background-position: -424px -166px;
+    width: 210px;
+}
+#PaytableContent .image.six {
+    background-position: -212px -166px;
+}
+#PaytableContent .image.five {
+    background-position: -000px -166px;
+}
+#PaytableContent .image.four {
+    background-position: -636px -000px;
+}
+#PaytableContent .image.three {
+    background-position: -424px -000px;
+}
+#PaytableContent .image.two {
+    background-position: -212px -000px;
+    margin-left: 5px;
+}
+#PaytableContent .image.one {
+    background-position: -000px -000px;
+    margin-left: 5px;
+}
+
+#PaytableContent .image.jackpot {
+    background-position: -000px -827px;
+    width: 600px;
+    height: 62px;
+}
+#PaytableContent .image.lines {
+    background-position: -000px -343px;
+    width: 1019px;
+    height: 484px;
+}
+
+#PaytableContent .image.center {
+    float: none;
+    margin: 0 auto;
+}
+
+#PaytableContent .image.right {
+    float: right;
+}
+
+#PaytableContent .image.six {
+    float: right;
+}
+
+#PaytableContent .imageContainer {
+    float: left;
+    width: 64%;
+    margin-left: 4%;
+    margin-top: 13px;
+    margin-bottom: 13px;
+}
+
+#PaytableContent .imageContainer.threeImages {
+    margin-left: 3%;
+}
+
+#PaytableContent .scatter .imageContainer,
+#PaytableContent .wild .imageContainer {
+    width: 100%;
+    margin-left: 0;
+}
+
+#PaytableContent .scatter .imageContainer {
+    margin-bottom: 20px;
+}
+
+#PaytableContent .imageContainer.two .image:nth-child(1) {
+    margin-left: 68px;
+}
+
+#PaytableContent .imageContainer.two .image:last-child {
+    margin-left: 70px;
+}
+
+#PaytableContent .panel.six .imageContainer {
+    width: 39%;
+    margin-right: 40px;
+}
+#PaytableContent .linesContainer {
+    color: #fff;
+    text-shadow: 0px 2px 3px #000;
+    width: 55%;
+    float: right;
+    font: bold 33px arial, sans-serif;
+    margin-top: 0;
+}
+
+#PaytableContent .linesContainer .paytableLine .lineBullet {
+    color: #ffd432;
+    text-shadow: 0px 0px 6px #230437, 0px 0px 6px #230437, 0px 0px 6px #230437, 0px 0px 6px #230437, 0px 0px 6px #230437,
+        0px 0px 6px #230437, 0px 0px 6px #230437, 0px 0px 6px #230437;
+    width: 20%;
+    float: left;
+}
+
+#PaytableContent .linesContainer:after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+#PaytableContent .panel.full .linesContainer {
+    width: 31%;
+    margin-top: 32px;
+}
+
+#PaytableContent .wild .linesContainer,
+#PaytableContent .scatter .linesContainer {
+    margin-top: 10px;
+}
+
+#PaytableContent .scatter .linesContainer,
+#PaytableContent .wild .linesContainer {
+    margin-left: auto;
+    margin-right: auto;
+    float: none;
+}
+
+#PaytableContent .panel.six .linesContainer {
+    float: left;
+}
+
+#PaytableContent .linesContainer .paytableLine div {
+    line-height: 1.25em;
+}
+
+#PaytableContent .linesContainer .paytableLine:after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+#PaytableContent .linesContainer .paytableLine .lineContent {
+    width: 107%;
+    text-align: center;
+}
+
+#PaytableContent .jackpotLabel {
+    color: #f0de2e;
+}
+#PaytableContent .cardsLabel {
+    color: #cf3838;
+}
+#PaytableContent .currency,
+#PaytableContent .jackpotGambleCurrency {
+    font-size: 0.5em !important;
+}
+.clearfix * {
+    zoom: 1;
+}
+.clearfix:before,
+.clearfix:after {
+    display: table;
+    content: '';
+    line-height: 0;
+}
+.clearfix:after {
+    clear: both;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.gap {
+    display: block;
+    width: auto;
+    height: 1.25em;
+    line-height: 1.25em;
+    content: '';
+}
+
+.big {
+    font-size: 1.25em;
+}
+
+#PaytableContent {
+    -webkit-text-size-adjust: 100% !important;
+}

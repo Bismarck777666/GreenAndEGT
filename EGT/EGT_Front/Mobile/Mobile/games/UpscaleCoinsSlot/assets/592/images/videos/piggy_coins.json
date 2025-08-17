@@ -1,0 +1,252 @@
+{"frames": {
+
+"piggy_coins_000.png":
+{
+	"frame": {"x":969,"y":195,"w":46,"h":43},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":67,"y":5,"w":46,"h":43},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_001.png":
+{
+	"frame": {"x":969,"y":149,"w":52,"h":44},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":62,"y":4,"w":52,"h":44},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_002.png":
+{
+	"frame": {"x":733,"y":225,"w":58,"h":46},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":58,"y":2,"w":58,"h":46},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_003.png":
+{
+	"frame": {"x":661,"y":280,"w":63,"h":49},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":55,"y":1,"w":63,"h":49},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_004.png":
+{
+	"frame": {"x":661,"y":225,"w":70,"h":53},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":52,"y":0,"w":70,"h":53},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_005.png":
+{
+	"frame": {"x":326,"y":222,"w":76,"h":54},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":49,"y":0,"w":76,"h":54},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_006.png":
+{
+	"frame": {"x":242,"y":215,"w":82,"h":55},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":46,"y":0,"w":82,"h":55},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_007.png":
+{
+	"frame": {"x":242,"y":157,"w":89,"h":56},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":0,"w":89,"h":56},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_008.png":
+{
+	"frame": {"x":923,"y":240,"w":94,"h":57},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":40,"y":0,"w":94,"h":57},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_009.png":
+{
+	"frame": {"x":557,"y":221,"w":102,"h":58},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":37,"y":0,"w":102,"h":58},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_010.png":
+{
+	"frame": {"x":447,"y":221,"w":108,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":0,"w":108,"h":60},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_011.png":
+{
+	"frame": {"x":333,"y":159,"w":112,"h":61},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":0,"w":112,"h":61},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_012.png":
+{
+	"frame": {"x":123,"y":157,"w":117,"h":63},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":33,"y":1,"w":117,"h":63},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_013.png":
+{
+	"frame": {"x":1,"y":157,"w":120,"h":63},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":2,"w":120,"h":63},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_014.png":
+{
+	"frame": {"x":481,"y":155,"w":124,"h":64},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":31,"y":2,"w":124,"h":64},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_015.png":
+{
+	"frame": {"x":796,"y":224,"w":125,"h":68},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":30,"y":0,"w":125,"h":68},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_016.png":
+{
+	"frame": {"x":663,"y":151,"w":131,"h":72},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":27,"y":0,"w":131,"h":72},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_017.png":
+{
+	"frame": {"x":834,"y":149,"w":133,"h":73},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":26,"y":1,"w":133,"h":73},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_018.png":
+{
+	"frame": {"x":342,"y":82,"w":137,"h":75},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":23,"y":2,"w":137,"h":75},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_019.png":
+{
+	"frame": {"x":518,"y":79,"w":143,"h":74},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":5,"w":143,"h":74},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_020.png":
+{
+	"frame": {"x":683,"y":77,"w":149,"h":72},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":8,"w":149,"h":72},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_021.png":
+{
+	"frame": {"x":845,"y":75,"w":152,"h":72},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":10,"w":152,"h":72},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_022.png":
+{
+	"frame": {"x":845,"y":1,"w":157,"h":72},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":10,"w":157,"h":72},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_023.png":
+{
+	"frame": {"x":683,"y":1,"w":160,"h":74},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":9,"w":160,"h":74},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_024.png":
+{
+	"frame": {"x":518,"y":1,"w":163,"h":76},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":11,"w":163,"h":76},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_025.png":
+{
+	"frame": {"x":1,"y":79,"w":164,"h":76},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":13,"w":164,"h":76},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_026.png":
+{
+	"frame": {"x":174,"y":77,"w":166,"h":78},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":16,"w":166,"h":78},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_027.png":
+{
+	"frame": {"x":347,"y":1,"w":169,"h":79},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":17,"w":169,"h":79},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_028.png":
+{
+	"frame": {"x":1,"y":1,"w":171,"h":76},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":20,"w":171,"h":76},
+	"sourceSize": {"w":180,"h":96}
+},
+"piggy_coins_029.png":
+{
+	"frame": {"x":174,"y":1,"w":171,"h":74},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":22,"w":171,"h":74},
+	"sourceSize": {"w":180,"h":96}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "piggy_coins.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:9eb0056806be596e652c655c769dc60a:b12787bef57290b1ff46132bf49e9f01:170b31b8d3f9fe5220b8bbace6c752c2$"
+}
+}

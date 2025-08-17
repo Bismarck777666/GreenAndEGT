@@ -1,0 +1,45 @@
+{"frames": {
+
+"dust_11.png":
+{
+	"frame": {"x":1,"y":1,"w":1280,"h":733},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":39,"w":1280,"h":733},
+	"sourceSize": {"w":1280,"h":800},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"dust_12.png":
+{
+	"frame": {"x":1,"y":736,"w":1280,"h":733},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":39,"w":1280,"h":733},
+	"sourceSize": {"w":1280,"h":800},
+	"pivot": {"x":0.5,"y":0.5}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "dust-5.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+    "related_multi_packs": [
+        "dust-0.json",
+        "dust-1.json",
+        "dust-2.json",
+        "dust-3.json",
+        "dust-4.json",
+        "dust-6.json",
+        "dust-7.json",
+        "dust-8.json",
+        "dust-9.json",
+        "dust-10.json",
+        "dust-11.json",
+        "dust-12.json",
+        "dust-13.json"
+    ],
+	"smartupdate": "$TexturePacker:SmartUpdate:ec3c9469bb3c8d76ff9da30acfa6d7b5:88d4ff8500d44824aac3f03f68b8ab78:b094a1f11a484df1e6a6b599e9a17492$"
+}
+}

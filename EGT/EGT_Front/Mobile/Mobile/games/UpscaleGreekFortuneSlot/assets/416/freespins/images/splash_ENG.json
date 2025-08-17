@@ -1,0 +1,41 @@
+{
+    "frames": {
+        "button.png": {
+            "frame": { "x": 451, "y": 302, "w": 239, "h": 72 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 239, "h": 72 },
+            "sourceSize": { "w": 239, "h": 72 }
+        },
+        "button_click.png": {
+            "frame": { "x": 692, "y": 302, "w": 239, "h": 72 },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 239, "h": 72 },
+            "sourceSize": { "w": 239, "h": 72 }
+        },
+        "Retrigger.png": {
+            "frame": { "x": 451, "y": 1, "w": 411, "h": 299 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 275, "y": 113, "w": 411, "h": 299 },
+            "sourceSize": { "w": 960, "h": 540 }
+        },
+        "Text.png": {
+            "frame": { "x": 1, "y": 1, "w": 448, "h": 360 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 257, "y": 54, "w": 448, "h": 360 },
+            "sourceSize": { "w": 960, "h": 540 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "splash_ENG.png",
+        "format": "RGBA8888",
+        "size": { "w": 1024, "h": 1024 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:9bcf5d7c599189e09707621161411788:fcbf1d370fd5e9474de433e3c3423e76:31ae6a30a9d03368ebe10bce7f167d11$"
+    }
+}

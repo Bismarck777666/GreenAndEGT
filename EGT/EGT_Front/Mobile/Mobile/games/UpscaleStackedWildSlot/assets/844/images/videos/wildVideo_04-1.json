@@ -1,0 +1,93 @@
+{"frames": {
+
+"wildVideo_04_007.png":
+{
+	"frame": {"x":1,"y":1,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_008.png":
+{
+	"frame": {"x":269,"y":1,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_009.png":
+{
+	"frame": {"x":537,"y":1,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_010.png":
+{
+	"frame": {"x":805,"y":1,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_011.png":
+{
+	"frame": {"x":1073,"y":1,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_012.png":
+{
+	"frame": {"x":1341,"y":1,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_013.png":
+{
+	"frame": {"x":1609,"y":1,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_021.png":
+{
+	"frame": {"x":1,"y":681,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_022.png":
+{
+	"frame": {"x":269,"y":681,"w":266,"h":678},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":678},
+	"sourceSize": {"w":266,"h":678}
+},
+"wildVideo_04_023.png":
+{
+	"frame": {"x":537,"y":681,"w":265,"h":678},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":265,"h":678},
+	"sourceSize": {"w":266,"h":678}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "wildVideo_04-1.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"related_multi_packs": [ "wildVideo_04-0.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:0379b24978ad4092b5eeb9ea6738f486:8bb54f31714c9572827baa43d551187b:97587da05d98badb085448b619579f52$"
+}
+}

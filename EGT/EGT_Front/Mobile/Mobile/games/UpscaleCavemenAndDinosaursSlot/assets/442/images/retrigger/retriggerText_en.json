@@ -1,0 +1,41 @@
+{
+    "frames": {
+        "free-s.png": {
+            "frame": { "x": 1, "y": 1, "w": 314, "h": 169 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 48, "y": 29, "w": 314, "h": 169 },
+            "sourceSize": { "w": 405, "h": 206 }
+        },
+        "free.png": {
+            "frame": { "x": 1, "y": 1, "w": 314, "h": 169 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 48, "y": 29, "w": 314, "h": 169 },
+            "sourceSize": { "w": 405, "h": 206 }
+        },
+        "spin-s.png": {
+            "frame": { "x": 1, "y": 172, "w": 389, "h": 163 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 10, "y": 32, "w": 389, "h": 163 },
+            "sourceSize": { "w": 405, "h": 206 }
+        },
+        "spin.png": {
+            "frame": { "x": 1, "y": 337, "w": 313, "h": 159 },
+            "rotated": false,
+            "trimmed": true,
+            "spriteSourceSize": { "x": 48, "y": 34, "w": 313, "h": 159 },
+            "sourceSize": { "w": 405, "h": 206 }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "retriggerText_en.png",
+        "format": "RGBA8888",
+        "size": { "w": 512, "h": 512 },
+        "scale": "1",
+        "smartupdate": "$TexturePacker:SmartUpdate:ed2753bf6d996fa574be9df10515f9ca:673147536b0d806e0eae54a74e76b134:c531869475759977d6392237e915d1ac$"
+    }
+}

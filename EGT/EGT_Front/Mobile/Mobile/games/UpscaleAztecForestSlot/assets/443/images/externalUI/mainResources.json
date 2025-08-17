@@ -1,0 +1,36 @@
+{"frames": {
+
+"fireFly_single__desktop.png":
+{
+	"frame": {"x":365,"y":124,"w":43,"h":43},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":43,"h":43},
+	"sourceSize": {"w":64,"h":64}
+},
+"gameName.png":
+{
+	"frame": {"x":1,"y":124,"w":362,"h":74},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":5,"w":362,"h":74},
+	"sourceSize": {"w":362,"h":79}
+},
+"gameName_Portrait.png":
+{
+	"frame": {"x":1,"y":1,"w":507,"h":121},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":507,"h":121},
+	"sourceSize": {"w":507,"h":121}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "mainResources.png",
+	"format": "RGBA8888",
+	"size": {"w":512,"h":512},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:eb9917843f80de5e141178ea662d5454:5a3bb15e3f0ad20252ff3f0c561f9c4c:7d5d1343b619bb663b2898c3a4911c1c$"
+}
+}

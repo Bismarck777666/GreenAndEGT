@@ -1,0 +1,1763 @@
+{
+  "skeleton": {
+    "hash": "+rhWrS/XTNY",
+    "spine": "4.1.23",
+    "x": -774.15,
+    "y": -468.43,
+    "width": 1254.15,
+    "height": 964.29,
+    "images": "./images/",
+    "audio": "C:/KAGPID/Amusnet/67th Coin Gobbler/07 Bonus Feature"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 1,
+      "scaleY": 1
+    },
+    {
+      "name": "ROOT 02",
+      "parent": "root"
+    },
+    {
+      "name": "rotate coin 2x2",
+      "parent": "ROOT 02",
+      "x": -546.34,
+      "y": 15.14
+    },
+    {
+      "name": "rotate coin 6x6",
+      "parent": "ROOT 02",
+      "x": -546.34,
+      "y": 15.14
+    },
+    {
+      "name": "[PINK] COIN HOLDER 06",
+      "parent": "rotate coin 6x6",
+      "x": -69.08,
+      "y": 273.79
+    },
+    {
+      "name": "rotate coin 5x5",
+      "parent": "ROOT 02",
+      "x": -546.34,
+      "y": 15.14
+    },
+    {
+      "name": "[PINK] COIN HOLDER 05",
+      "parent": "rotate coin 5x5",
+      "x": -231.48,
+      "y": 175.73
+    },
+    {
+      "name": "rotate coin 4x4",
+      "parent": "ROOT 02",
+      "x": -546.34,
+      "y": 15.14
+    },
+    {
+      "name": "[PINK] COIN HOLDER 04",
+      "parent": "rotate coin 4x4",
+      "x": -301.95,
+      "y": 3.65
+    },
+    {
+      "name": "rotate coin 3x3",
+      "parent": "ROOT 02",
+      "x": -546.34,
+      "y": 15.14
+    },
+    {
+      "name": "[PINK] COIN HOLDER 03",
+      "parent": "rotate coin 3x3",
+      "x": -230.63,
+      "y": -158.78
+    },
+    {
+      "name": "[PINK] COIN HOLDER 02",
+      "parent": "rotate coin 2x2",
+      "x": -68.92,
+      "y": -252
+    },
+    {
+      "name": "EFX",
+      "parent": "ROOT 02",
+      "x": -439.23,
+      "y": 31.73
+    },
+    {
+      "name": "[PINK]BAR HOLDER",
+      "parent": "ROOT 02",
+      "x": -590.79,
+      "y": 23.27
+    }
+  ],
+  "slots": [
+    {
+      "name": "new-slots",
+      "bone": "root"
+    },
+    {
+      "name": "COIN HOLDER 06",
+      "bone": "[PINK] COIN HOLDER 06",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "COIN HOLDER 05",
+      "bone": "[PINK] COIN HOLDER 05",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "COIN HOLDER 04",
+      "bone": "[PINK] COIN HOLDER 04",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "COIN HOLDER 03",
+      "bone": "[PINK] COIN HOLDER 03",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "COIN HOLDER 02",
+      "bone": "[PINK] COIN HOLDER 02",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "za Spine za intro EFX normal/EFX normal_000",
+      "bone": "EFX",
+      "attachment": "za Spine za intro EFX normal/EFX normal_"
+    },
+    {
+      "name": "za Spine za intro EFX add/EFX add_000",
+      "bone": "EFX",
+      "attachment": "za Spine za intro EFX add/EFX add_",
+      "blend": "additive"
+    },
+    {
+      "name": "COIN 06",
+      "bone": "[PINK] COIN HOLDER 06"
+    },
+    {
+      "name": "COIN  05",
+      "bone": "[PINK] COIN HOLDER 05",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "COIN 04",
+      "bone": "[PINK] COIN HOLDER 04",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "COIN 03",
+      "bone": "[PINK] COIN HOLDER 03",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "COIN 02",
+      "bone": "[PINK] COIN HOLDER 02",
+      "attachment": "FRONT-DARK EMPTY"
+    },
+    {
+      "name": "BAR HOLDER",
+      "bone": "[PINK]BAR HOLDER",
+      "attachment": "coin_indicator-EMPTY"
+    },
+    {
+      "name": "Coin_Gobbler_portrait_1440x810",
+      "bone": "root"
+    },
+    {
+      "name": "coin_indicator2",
+      "bone": "root"
+    },
+    {
+      "name": "REFF 02",
+      "bone": "root"
+    },
+    {
+      "name": "FRONT6",
+      "bone": "[PINK] COIN HOLDER 02"
+    },
+    {
+      "name": "FRONT7",
+      "bone": "[PINK] COIN HOLDER 03"
+    },
+    {
+      "name": "FRONT8",
+      "bone": "[PINK] COIN HOLDER 04"
+    },
+    {
+      "name": "FRONT9",
+      "bone": "[PINK] COIN HOLDER 05"
+    },
+    {
+      "name": "FRONT10",
+      "bone": "[PINK] COIN HOLDER 06"
+    },
+    {
+      "name": "coin_indicator3",
+      "bone": "[PINK]BAR HOLDER"
+    },
+    {
+      "name": "EFX",
+      "bone": "EFX",
+      "attachment": "za Spine Portrait EXF add/EFX intro PORTRAIT ADD_"
+    },
+    {
+      "name": "EFX2",
+      "bone": "EFX",
+      "attachment": "za Spine Portrait EXF normal/PURPLE EFX normal_"
+    },
+    {
+      "name": "FRONT11",
+      "bone": "[PINK] COIN HOLDER 02"
+    },
+    {
+      "name": "FRONT12",
+      "bone": "[PINK] COIN HOLDER 03"
+    },
+    {
+      "name": "FRONT13",
+      "bone": "[PINK] COIN HOLDER 04"
+    },
+    {
+      "name": "FRONT14",
+      "bone": "[PINK] COIN HOLDER 05"
+    },
+    {
+      "name": "FRONT15",
+      "bone": "[PINK] COIN HOLDER 06"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "BAR HOLDER": {
+          "coin_indicator-EMPTY": {
+            "width": 113,
+            "height": 168
+          }
+        },
+        "COIN 02": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN 03": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN 04": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN  05": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN HOLDER 02": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN HOLDER 03": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN HOLDER 04": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN HOLDER 05": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "COIN HOLDER 06": {
+          "FRONT-DARK EMPTY": {
+            "width": 600,
+            "height": 600
+          }
+        },
+        "EFX": {
+          "za Spine Portrait EXF add/EFX intro PORTRAIT ADD_": {
+            "scaleX": 2,
+            "scaleY": 2,
+            "width": 960,
+            "height": 960,
+            "sequence": {
+              "count": 30,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "EFX2": {
+          "za Spine Portrait EXF normal/PURPLE EFX normal_": {
+            "scaleX": 2,
+            "scaleY": 2,
+            "width": 960,
+            "height": 960,
+            "sequence": {
+              "count": 30,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "za Spine za intro EFX add/EFX add_000": {
+          "za Spine za intro EFX add/EFX add_": {
+            "x": 439.23,
+            "y": -28.26,
+            "scaleX": 2,
+            "scaleY": 2,
+            "width": 960,
+            "height": 540,
+            "sequence": {
+              "count": 16,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        },
+        "za Spine za intro EFX normal/EFX normal_000": {
+          "za Spine za intro EFX normal/EFX normal_": {
+            "x": 439.23,
+            "y": -28.26,
+            "scaleX": 2,
+            "scaleY": 2,
+            "width": 960,
+            "height": 540,
+            "sequence": {
+              "count": 21,
+              "start": 0,
+              "digits": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation intro": {
+      "slots": {
+        "COIN 02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "COIN 03": {
+          "attachment": [
+            {}
+          ]
+        },
+        "COIN 04": {
+          "attachment": [
+            {}
+          ]
+        },
+        "COIN  05": {
+          "attachment": [
+            {}
+          ]
+        },
+        "COIN 06": {
+          "rgba": [
+            {
+              "time": 0.9667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "coin_indicator3": {
+          "attachment": [
+            {}
+          ]
+        },
+        "EFX": {
+          "attachment": [
+            {}
+          ]
+        },
+        "EFX2": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT6": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT7": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT8": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT9": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT10": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT11": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT12": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT13": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT14": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT15": {
+          "attachment": [
+            {}
+          ]
+        },
+        "za Spine za intro EFX add/EFX add_000": {
+          "attachment": [
+            {
+              "time": 0.5333
+            }
+          ]
+        },
+        "za Spine za intro EFX normal/EFX normal_000": {
+          "attachment": [
+            {
+              "time": 0.7
+            }
+          ]
+        }
+      },
+      "bones": {
+        "[PINK] COIN HOLDER 02": {
+          "rotate": [
+            {
+              "curve": [
+                0.129,
+                0,
+                0,
+                -720
+              ]
+            },
+            {
+              "time": 0.6667,
+              "value": -720
+            }
+          ],
+          "translate": [
+            {
+              "x": -52.56,
+              "y": -6.72
+            },
+            {
+              "time": 0.0333
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 03": {
+          "rotate": [
+            {
+              "curve": [
+                0.247,
+                0,
+                0.125,
+                -720
+              ]
+            },
+            {
+              "time": 0.6667,
+              "value": -720
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 04": {
+          "rotate": [
+            {
+              "curve": [
+                0.247,
+                0,
+                0.125,
+                -720
+              ]
+            },
+            {
+              "time": 0.6667,
+              "value": -720
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 05": {
+          "rotate": [
+            {
+              "curve": [
+                0.247,
+                0,
+                0.125,
+                -720
+              ]
+            },
+            {
+              "time": 0.6667,
+              "value": -720
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 06": {
+          "rotate": [
+            {
+              "curve": [
+                0.247,
+                0,
+                0.125,
+                -720
+              ]
+            },
+            {
+              "time": 0.6667,
+              "value": -720
+            }
+          ],
+          "translate": [
+            {
+              "x": -145.11,
+              "y": -50.44
+            },
+            {
+              "time": 0.1333
+            }
+          ]
+        },
+        "rotate coin 2x2": {
+          "rotate": [
+            {
+              "value": -187.29,
+              "curve": [
+                0.185,
+                -187.29,
+                0.124,
+                32.32
+              ]
+            },
+            {
+              "time": 0.5
+            }
+          ]
+        },
+        "rotate coin 3x3": {
+          "rotate": [
+            {
+              "value": -187.29,
+              "curve": [
+                0.21,
+                -187.29,
+                0.141,
+                32.32
+              ]
+            },
+            {
+              "time": 0.5667
+            }
+          ]
+        },
+        "rotate coin 4x4": {
+          "rotate": [
+            {
+              "value": -187.29,
+              "curve": [
+                0.234,
+                -187.29,
+                0.158,
+                32.32
+              ]
+            },
+            {
+              "time": 0.6333
+            }
+          ]
+        },
+        "rotate coin 5x5": {
+          "rotate": [
+            {
+              "value": -187.29,
+              "curve": [
+                0.259,
+                -187.29,
+                0.174,
+                32.32
+              ]
+            },
+            {
+              "time": 0.7
+            }
+          ]
+        },
+        "rotate coin 6x6": {
+          "rotate": [
+            {
+              "value": -187.29,
+              "curve": [
+                0.284,
+                -187.29,
+                0.191,
+                32.32
+              ]
+            },
+            {
+              "time": 0.7667
+            }
+          ]
+        },
+        "EFX": {
+          "translate": [
+            {
+              "x": 70.82
+            },
+            {
+              "time": 0.0333
+            }
+          ]
+        },
+        "ROOT 02": {
+          "translate": [
+            {
+              "x": 37.57
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "za Spine za intro EFX add/EFX add_000": {
+            "za Spine za intro EFX add/EFX add_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "za Spine za intro EFX normal/EFX normal_000": {
+            "za Spine za intro EFX normal/EFX normal_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "animation intro portrait": {
+      "slots": {
+        "COIN 02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "coin_indicator3": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT6": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT7": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT8": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT9": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT10": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT11": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT12": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT13": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT14": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT15": {
+          "attachment": [
+            {}
+          ]
+        },
+        "za Spine za intro EFX add/EFX add_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "za Spine za intro EFX normal/EFX normal_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "EFX": {
+          "translate": [
+            {
+              "x": 439.23,
+              "y": -28.26
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 02": {
+          "rotate": [
+            {
+              "value": 257,
+              "curve": [
+                0,
+                134.02,
+                0.165,
+                -69.79
+              ]
+            },
+            {
+              "time": 0.7333
+            }
+          ],
+          "translate": [
+            {
+              "x": -583.2,
+              "y": 1113.83,
+              "curve": [
+                0,
+                -400.22,
+                0.165,
+                -96.97,
+                0.244,
+                1113.83,
+                0.489,
+                1113.83
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": -200.81,
+              "y": 1113.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.908,
+              "y": 0.908
+            }
+          ]
+        },
+        "rotate coin 2x2": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 3x3": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 4x4": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 5x5": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 6x6": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 03": {
+          "rotate": [
+            {
+              "value": 257,
+              "curve": [
+                0,
+                134.02,
+                0.165,
+                -69.79
+              ]
+            },
+            {
+              "time": 0.7333
+            }
+          ],
+          "translate": [
+            {
+              "x": -421.95,
+              "y": 1019.81,
+              "curve": [
+                0,
+                -166.26,
+                0.165,
+                257.49,
+                0.244,
+                1019.81,
+                0.489,
+                1019.81
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": 112.39,
+              "y": 1019.81
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.906,
+              "y": 0.906
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 04": {
+          "rotate": [
+            {
+              "value": 257,
+              "curve": [
+                0,
+                134.02,
+                0.165,
+                -69.79
+              ]
+            },
+            {
+              "time": 0.7333
+            }
+          ],
+          "translate": [
+            {
+              "x": -351.07,
+              "y": 858.4,
+              "curve": [
+                0,
+                -14.86,
+                0.165,
+                542.35,
+                0.244,
+                858.4,
+                0.489,
+                858.4
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": 351.55,
+              "y": 858.4
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.898,
+              "y": 0.898
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 05": {
+          "rotate": [
+            {
+              "value": 257,
+              "curve": [
+                0,
+                134.02,
+                0.165,
+                -69.79
+              ]
+            },
+            {
+              "time": 0.7333
+            }
+          ],
+          "translate": [
+            {
+              "x": -422.43,
+              "y": 686.25,
+              "curve": [
+                0,
+                0.52,
+                0.165,
+                701.5,
+                0.244,
+                686.25,
+                0.489,
+                686.25
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": 461.47,
+              "y": 686.25
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.881,
+              "y": 0.881
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 06": {
+          "rotate": [
+            {
+              "value": 257,
+              "curve": [
+                0,
+                134.02,
+                0.165,
+                -69.79
+              ]
+            },
+            {
+              "time": 0.7333
+            }
+          ],
+          "translate": [
+            {
+              "x": -581.92,
+              "y": 588.25,
+              "curve": [
+                0,
+                -68.02,
+                0.165,
+                783.69,
+                0.244,
+                588.25,
+                0.489,
+                588.25
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": 492.05,
+              "y": 588.25,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9667,
+              "x": 492.05,
+              "y": 588.25
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.894,
+              "y": 0.894
+            }
+          ]
+        },
+        "[PINK]BAR HOLDER": {
+          "translate": [
+            {
+              "x": 144.77,
+              "y": 819.11
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "EFX": {
+            "za Spine Portrait EXF add/EFX intro PORTRAIT ADD_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "EFX2": {
+            "za Spine Portrait EXF normal/PURPLE EFX normal_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "animation outro": {
+      "slots": {
+        "coin_indicator3": {
+          "attachment": [
+            {}
+          ]
+        },
+        "EFX": {
+          "attachment": [
+            {}
+          ]
+        },
+        "EFX2": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT6": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT7": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT8": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT9": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT10": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT11": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT12": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT13": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT14": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT15": {
+          "attachment": [
+            {}
+          ]
+        },
+        "za Spine za intro EFX add/EFX add_000": {
+          "attachment": [
+            {
+              "time": 0.2
+            },
+            {
+              "time": 0.2333,
+              "name": "za Spine za intro EFX add/EFX add_"
+            },
+            {
+              "time": 0.7333
+            }
+          ]
+        },
+        "za Spine za intro EFX normal/EFX normal_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "[PINK] COIN HOLDER 02": {
+          "rotate": [
+            {
+              "value": -720,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "value": -720,
+              "curve": [
+                0.367,
+                -796.47,
+                0.524,
+                -360
+              ]
+            },
+            {
+              "time": 0.7333,
+              "value": -360
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.4667
+            },
+            {
+              "time": 0.5667,
+              "x": -56.38,
+              "y": -12.13
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 03": {
+          "rotate": [
+            {
+              "value": -720,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "value": -720,
+              "curve": [
+                0.367,
+                -796.47,
+                0.524,
+                -360
+              ]
+            },
+            {
+              "time": 0.7333,
+              "value": -360
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 04": {
+          "rotate": [
+            {
+              "value": -720,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "value": -720,
+              "curve": [
+                0.367,
+                -796.47,
+                0.524,
+                -360
+              ]
+            },
+            {
+              "time": 0.7333,
+              "value": -360
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 05": {
+          "rotate": [
+            {
+              "value": -720,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "value": -720,
+              "curve": [
+                0.367,
+                -796.47,
+                0.524,
+                -360
+              ]
+            },
+            {
+              "time": 0.7333,
+              "value": -360
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 06": {
+          "rotate": [
+            {
+              "value": -720,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "value": -720,
+              "curve": [
+                0.367,
+                -796.47,
+                0.524,
+                -360
+              ]
+            },
+            {
+              "time": 0.7333,
+              "value": -360
+            }
+          ]
+        },
+        "rotate coin 3x3": {
+          "rotate": [
+            {},
+            {
+              "time": 0.1667,
+              "value": -3.75,
+              "curve": [
+                0.326,
+                43.04,
+                0.264,
+                192.76
+              ]
+            },
+            {
+              "time": 0.9667,
+              "value": 192.76
+            }
+          ]
+        },
+        "rotate coin 4x4": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2,
+              "value": -3.75,
+              "curve": [
+                0.352,
+                41.09,
+                0.293,
+                192.76
+              ]
+            },
+            {
+              "time": 0.9667,
+              "value": 192.76
+            }
+          ]
+        },
+        "rotate coin 5x5": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2333,
+              "value": -3.75,
+              "curve": [
+                0.379,
+                39.14,
+                0.323,
+                192.76
+              ]
+            },
+            {
+              "time": 0.9667,
+              "value": 192.76
+            }
+          ]
+        },
+        "rotate coin 6x6": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2667,
+              "value": -3.75,
+              "curve": [
+                0.406,
+                37.19,
+                0.352,
+                208.6
+              ]
+            },
+            {
+              "time": 0.9667,
+              "value": 208.6
+            }
+          ]
+        },
+        "rotate coin 2x2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.1333,
+              "value": -3.75,
+              "curve": [
+                0.263,
+                34.27,
+                0.257,
+                121.01
+              ]
+            },
+            {
+              "time": 0.5667,
+              "value": 167.86
+            }
+          ]
+        },
+        "EFX": {
+          "rotate": [
+            {
+              "time": 0.2333,
+              "value": 95.95
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2333,
+              "x": 8.21,
+              "y": 12.58
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333,
+              "x": 1.1,
+              "y": 1.1
+            }
+          ]
+        },
+        "ROOT 02": {
+          "translate": [
+            {
+              "x": 37.57
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "za Spine za intro EFX add/EFX add_000": {
+            "za Spine za intro EFX add/EFX add_": {
+              "sequence": [
+                {
+                  "time": 0.1667,
+                  "mode": "once",
+                  "delay": 0.0333
+                },
+                {
+                  "time": 0.6667,
+                  "mode": "once",
+                  "index": 15
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "animation outro portrait": {
+      "slots": {
+        "COIN 02": {
+          "attachment": [
+            {}
+          ]
+        },
+        "COIN HOLDER 02": {
+          "attachment": [
+            {
+              "time": 0.1333
+            }
+          ]
+        },
+        "coin_indicator3": {
+          "attachment": [
+            {}
+          ]
+        },
+        "EFX2": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT6": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT7": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT8": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT9": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT10": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT11": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT12": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT13": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT14": {
+          "attachment": [
+            {}
+          ]
+        },
+        "FRONT15": {
+          "attachment": [
+            {}
+          ]
+        },
+        "za Spine za intro EFX add/EFX add_000": {
+          "attachment": [
+            {}
+          ]
+        },
+        "za Spine za intro EFX normal/EFX normal_000": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "EFX": {
+          "rotate": [
+            {
+              "value": 180.61
+            }
+          ],
+          "translate": [
+            {
+              "x": 348.44,
+              "y": 1605.21
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 02": {
+          "translate": [
+            {
+              "x": -200.81,
+              "y": 1113.83
+            },
+            {
+              "time": 0.1333,
+              "x": -167.98,
+              "y": 1113.83,
+              "curve": [
+                0.133,
+                -343.64,
+                0.207,
+                -590.5,
+                0.456,
+                1113.83,
+                0.644,
+                1113.83
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": -590.5,
+              "y": 1113.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.908,
+              "y": 0.908
+            }
+          ]
+        },
+        "rotate coin 2x2": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 3x3": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 4x4": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 5x5": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "rotate coin 6x6": {
+          "translate": [
+            {
+              "x": 546.34,
+              "y": -15.14
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 03": {
+          "translate": [
+            {
+              "x": 112.39,
+              "y": 1019.81
+            },
+            {
+              "time": 0.1333,
+              "x": 145.13,
+              "y": 1019.81,
+              "curve": [
+                0.133,
+                -114.96,
+                0.207,
+                -464.58,
+                0.456,
+                1019.81,
+                0.644,
+                1019.81
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": -464.58,
+              "y": 1019.81
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.906,
+              "y": 0.906
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 04": {
+          "translate": [
+            {
+              "x": 351.55,
+              "y": 858.4
+            },
+            {
+              "time": 0.1333,
+              "x": 384.01,
+              "y": 858.4,
+              "curve": [
+                0.133,
+                30.59,
+                0.207,
+                -432.49,
+                0.456,
+                858.4,
+                0.644,
+                858.4
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": -432.49,
+              "y": 858.4
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.898,
+              "y": 0.898
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 05": {
+          "translate": [
+            {
+              "x": 461.47,
+              "y": 686.25
+            },
+            {
+              "time": 0.1333,
+              "x": 493.31,
+              "y": 686.25,
+              "curve": [
+                0.133,
+                41.94,
+                0.207,
+                -539.84,
+                0.456,
+                686.25,
+                0.644,
+                686.25
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": -539.84,
+              "y": 686.25
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.881,
+              "y": 0.881
+            }
+          ]
+        },
+        "[PINK] COIN HOLDER 06": {
+          "translate": [
+            {
+              "x": 492.05,
+              "y": 588.25
+            },
+            {
+              "time": 0.1333,
+              "x": 524.35,
+              "y": 588.25,
+              "curve": [
+                0.133,
+                -34.47,
+                0.207,
+                -747.63,
+                0.456,
+                588.25,
+                0.644,
+                588.25
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": -747.63,
+              "y": 588.25
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.894,
+              "y": 0.894
+            }
+          ]
+        },
+        "[PINK]BAR HOLDER": {
+          "translate": [
+            {
+              "x": 144.77,
+              "y": 819.11
+            }
+          ]
+        }
+      },
+      "attachments": {
+        "default": {
+          "EFX": {
+            "za Spine Portrait EXF add/EFX intro PORTRAIT ADD_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          },
+          "EFX2": {
+            "za Spine Portrait EXF normal/PURPLE EFX normal_": {
+              "sequence": [
+                {
+                  "mode": "once",
+                  "delay": 0.0333
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
